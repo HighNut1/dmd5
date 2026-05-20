@@ -1,0 +1,9 @@
+method_name,source,eer,auc,allpairs_eer,overlap_proxy,selected_by_test,calibrated,final_test_once,deploy_candidate,diagnostic_only
+Final-D4 reference hard baseline,CTM-chaotic/Final-D4-Freeze,0.07289326765188835,,0.0927801724137931,0.056689453124999956,False,True,True,True,False
+R0 DataHub replay,DataHub/v1_experiment_readiness,0.0727224958949097,,,,False,True,True,False,False
+Ternary diagnostic best,NoBinarization-Diagnostic-v1,0.07142857142857142,,,,True,False,False,False,True
+ConfidenceWeighted diagnostic best,NoBinarization-Diagnostic-v1,0.06748768472906404,,,,True,False,False,False,True
+ConfidenceWeighted calibrated final,ConfidenceWeighted-CTM-Calibrated-v1,0.07717569786535304,,,,False,True,True,False,True
+ReliabilityWeighted-v2 final,ReliabilityWeighted-CTM-v2,0.07520525451559934,,,,False,True,True,False,True
+Ternary-CTM-Calibrated-v1 final,R0_DataHub_Replay,0.07504105090311987,0.9778297755883962,0.0904094827586207,0.05897319018840791,False,True,True,False,True
+Ternary nested CV mean,Ternary-CTM-Calibrated-v1,0.06190476190476191,,,,True,False,False,False,True

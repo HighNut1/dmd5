@@ -1,0 +1,103 @@
+{
+  "prior_experiments_audited": true,
+  "loaded_sources": {
+    "representation_v1": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_decision_report.json"
+    },
+    "global_audit": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_audit_v1/results/global_branch_audit_decision_report.json"
+    },
+    "global_replication": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/global_branch_replication_decision_report.json"
+    },
+    "overlap_repair": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1/results/overlap_repair_decision_report.json"
+    },
+    "aux_global": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/results/aux_global_decision_report.json"
+    },
+    "multimask": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/Quality-Aware-MultiMask-CTM/v1/results/multimask_decision_report.json"
+    },
+    "frozen_d4_eval": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv"
+    },
+    "ctm_aware_v3": {
+      "available": true,
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_decision_report.json"
+    }
+  },
+  "current_strongest_deploy_feasible_main_result": {
+    "method": "Final D4 frozen main CTM",
+    "eer": 0.07289326765188835,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494,
+    "why": "It is the frozen paper/deploy reference with unknown and revocation guardrails satisfied."
+  },
+  "current_lowest_diagnostic_eer": {
+    "method": "global_branch_replication_v2 diagnostic",
+    "eer": 0.07120279146141215,
+    "deploy_feasible": false,
+    "why_not_deploy": "Prior reports repeatedly associate the low-EER region with raw overlap/allpairs failures."
+  },
+  "effective_but_not_deployed": [
+    {
+      "method": "Representation v1",
+      "best_eer": 0.0721264367816092,
+      "reason": "better CTM EER but Pareto/security boundary concerns remain"
+    },
+    {
+      "method": "global replication v2",
+      "best_eer": 0.07120279146141215,
+      "reason": "lowest diagnostic EER but overlap/allpairs risk"
+    },
+    {
+      "method": "overlap repair v1",
+      "best_eer": 0.07124384236453202,
+      "reason": "repair signal but still diagnostic"
+    },
+    {
+      "method": "aux global v1",
+      "best_eer": 0.07175697865353037,
+      "reason": "auxiliary global helps but does not escape Pareto boundary"
+    },
+    {
+      "method": "quality-aware multimask v1",
+      "best_eer": 0.0748768472906404,
+      "reason": "quality masks help diagnostically, but union coverage/revocation fail"
+    }
+  ],
+  "dominant_failure_modes": [
+    "raw_overlap_or_allpairs_failure_when_ctm_eer_improves",
+    "revocation_drop_when_union_coverage_too_high",
+    "fused_template_bit_flip_instability",
+    "single_global_training_near_pareto_boundary"
+  ],
+  "pareto_boundary_summary": {
+    "deploy_reference_eer": 0.07289326765188835,
+    "best_diagnostic_band": [
+      0.07120279146141215,
+      0.0721264367816092
+    ],
+    "interpretation": "Most sub-0.0722 results are diagnostic because they purchase CTM EER with raw geometry or unlinkability cost."
+  },
+  "directions_not_worth_continuing": [
+    "plain binary-head fine-tuning without explicit raw-geometry guardrails",
+    "large-K multimask with high union coverage",
+    "test-set-calibrated score fusion",
+    "unconstrained global fusion that increases bit flip instability"
+  ],
+  "remaining_search_space": [
+    "security-limited template-level score construction",
+    "error-complementary bit subsets that do not expand union coverage",
+    "revocation-aware quality scoring",
+    "confidence-gated/two-stage matching with train-only gates"
+  ]
+}

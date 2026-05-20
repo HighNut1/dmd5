@@ -1,0 +1,26 @@
+{
+  "select_bits_G": 512,
+  "k_symbols": 32,
+  "security_bits": 256,
+  "num_users": 30,
+  "decoder_backends": [
+    "fallback"
+  ],
+  "all_true_rs": false,
+  "any_true_rs": false,
+  "hash_algorithms": [
+    "sha256"
+  ],
+  "save_intermediate_r": true,
+  "save_intermediate_s": true,
+  "save_final_hash": true,
+  "contains_ctm_template": true,
+  "contains_secure_sketch_bits": true,
+  "contains_digest_hex": true,
+  "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K32.npz",
+  "sample_user_id": "001",
+  "sample_image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_1.bmp",
+  "sample_decoder_backend": "fallback",
+  "sample_is_true_rs": false,
+  "sample_digest_hex": "1f0081427726e368ee1f9921adcbf9188c8b878a7bb8e17f7f68fad9f1c4edb2"
+}

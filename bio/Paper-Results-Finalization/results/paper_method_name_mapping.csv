@@ -1,0 +1,39 @@
+internal_method_id,paper_method_name,paper_method_name_zh,paper_role,stage_internal,notes
+freezebn_shortstep_best,Stable Freeze-BN Refinement,Freeze-BN 稳定微调,RawBinary tradeoff evidence,StageB-FreezeBN-v3,A-side RawBinary frontier point with strong CTM performance.
+light_rank_imp_tail_point,Light Tail-ranking Refinement,轻量 tail-ranking 微调,RawBinary tradeoff evidence,StageB-Refine-Tail,B-side RawBinary frontier point with stronger overlap reduction.
+light_rank_tail_point,轻量排序约束点,轻量排序约束点,RawBinary tradeoff evidence,StageB-Refine-Tail,Auto-generated RawBinary label.
+main_reliability_chaotic_ctm,Reliability-aware Chaotic CTM,可靠性感知混沌 CTM,main_method,CTM,Final selected method.
+postprocess_correction_low_eer_unsafe,Low-EER Post-processing Variant,低 EER 后处理变体,Pareto counterexample,Stage2,Low EER but rejected by unknown-key and structural guardrails.
+postprocess_correction_safe_refine,Safe Post-processing Variant,保守后处理变体,Pareto counterexample,Stage2-Refine,"Security-recovered post-processing variant, not selected as the final method."
+prng_ctm,PRNG CTM,伪随机 CTM,baseline,CTM,Pseudo-random protected-template baseline.
+pure_chaos_ctm,Pure Chaos CTM,纯混沌 CTM,baseline,CTM,Pure chaotic selector baseline without reliability guidance.
+random_ctm,Random CTM,随机 CTM,baseline,CTM,Random protected-template baseline.
+raw_full1024_baseline,Raw 1024-bit Hard-binary Baseline,原始 1024 位 hard-binary baseline,baseline,baseline,Reference raw-binary baseline.
+selected_bit_preserve_recomputed_point,CTM选中bit保护点,CTM选中bit保护点,RawBinary tradeoff evidence,StageB-Refine-Tail,Auto-generated RawBinary label.
+tailv2_interp_interp_ab_coarse_a000,Interpolated Refinement Point α=0.0,插值微调点 α=0.0,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a100,Interpolated Refinement Point α=0.100,插值微调点 α=0.100,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a1000,Interpolated Refinement Point α=1.0,插值微调点 α=1.0,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a200,Interpolated Refinement Point α=0.200,插值微调点 α=0.200,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a300,Interpolated Refinement Point α=0.300,插值微调点 α=0.300,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a400,Interpolated Refinement Point α=0.4,插值微调点 α=0.4,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Overlap reaches the baseline-side region but the gate guardrail still fails.
+tailv2_interp_interp_ab_coarse_a500,Interpolated Refinement Point α=0.5,插值微调点 α=0.5,RawBinary interpolation evidence,StageB-Refine-Tail-v2,"Overlap improves and all-pairs ties the baseline, but the gate guardrail still fails."
+tailv2_interp_interp_ab_coarse_a600,Interpolated Refinement Point α=0.600,插值微调点 α=0.600,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a700,Interpolated Refinement Point α=0.700,插值微调点 α=0.700,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a800,Interpolated Refinement Point α=0.800,插值微调点 α=0.800,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_interp_interp_ab_coarse_a900,Interpolated Refinement Point α=0.900,插值微调点 α=0.900,RawBinary interpolation evidence,StageB-Refine-Tail-v2,Auto-generated interpolation label.
+tailv2_micro_v2_t1_batch10,Ultra-light Tail Refinement (v2-t1-batch10),极弱 tail 微调点（v2-t1-batch10）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t1_batch5,Ultra-light Tail Refinement (v2-t1-batch5),极弱 tail 微调点（v2-t1-batch5）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t1_last,Ultra-light Tail Refinement (v2-t1-last),极弱 tail 微调点（v2-t1-last）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t2_batch10,Ultra-light Tail Refinement (v2-t2-batch10),极弱 tail 微调点（v2-t2-batch10）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t2_batch5,Ultra-light Tail Refinement (v2-t2-batch5),极弱 tail 微调点（v2-t2-batch5）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t2_last,Ultra-light Tail Refinement (v2-t2-last),极弱 tail 微调点（v2-t2-last）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t3_batch10,Ultra-light Tail Refinement,极弱 tail 微调点,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Representative ultra-light micro-training point.
+tailv2_micro_v2_t3_batch5,Ultra-light Tail Refinement (v2-t3-batch5),极弱 tail 微调点（v2-t3-batch5）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t3_last,Ultra-light Tail Refinement (v2-t3-last),极弱 tail 微调点（v2-t3-last）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t4_batch10,Ultra-light Tail Refinement (v2-t4-batch10),极弱 tail 微调点（v2-t4-batch10）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t4_batch5,Ultra-light Tail Refinement (v2-t4-batch5),极弱 tail 微调点（v2-t4-batch5）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+tailv2_micro_v2_t4_last,Ultra-light Tail Refinement (v2-t4-last),极弱 tail 微调点（v2-t4-last）,RawBinary microtrain evidence,StageB-Refine-Tail-v2,Auto-generated micro-training label.
+threshold_ranking_best_local,阈值优化局部最佳点,阈值优化局部最佳点,supporting,Stage1,Auto-generated fallback label.
+train_conf_stability_ctm,Confidence-Stability CTM,置信度-稳定性 CTM,ablation,CTM,Deployable reliability baseline before the final chaotic refinement.
+train_confidence_ctm,Confidence-based CTM,置信度 CTM,ablation,CTM,Confidence-only deployable CTM baseline.
+trainable_protected_template_module,Trainable Protected Template Variant,可训练保护模板变体,Pareto counterexample,Ablation,High revocation but poor authentication performance.

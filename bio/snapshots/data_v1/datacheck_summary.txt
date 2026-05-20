@@ -1,0 +1,38 @@
+数据检查报告
+============================================================
+
+core/train 图像数: 560
+core/test 图像数: 240
+enhanced/train 图像数: 3360
+core/train 指纹类别数: 70
+core/test 指纹类别数: 30
+enhanced/train 指纹类别数: 70
+
+通过项:
+  [OK] 所有 bmp 文件名都符合约定格式：finger_impression[_orig|_augN].bmp
+  [OK] 增强集文件名的后缀不会影响 finger_id 解析，标签映射逻辑稳定
+  [OK] core/train 与 core/test 的 finger_id 完全不重叠，没有明显的数据泄漏
+  [OK] enhanced/train 的 finger_id 与 core/train 一致
+  [OK] core/train 与 core/test 的样本基名也不重叠
+  [OK] core/test 中没有 _orig / _augN 文件，测试集未使用增强命名
+  [OK] core/train 保持未增强命名
+  [OK] enhanced/train 中检测到 2800 个增强样本
+  [OK] enhanced/train 中检测到 560 个原图副本 (_orig)
+  [OK] core/train 中所有图片均可正常读取
+  [OK] core/train 中所有图片尺寸均为 224x224
+  [OK] core/train 中所有图片都是灰度图 (L)
+  [OK] core/test 中所有图片均可正常读取
+  [OK] core/test 中所有图片尺寸均为 224x224
+  [OK] core/test 中所有图片都是灰度图 (L)
+  [OK] enhanced/train 中所有图片均可正常读取
+  [OK] enhanced/train 中所有图片尺寸均为 224x224
+  [OK] enhanced/train 中所有图片都是灰度图 (L)
+  [OK] core_train 的抽样拼图已保存到: /root/autodl-tmp/cui/bio/data/processed/datacheck_reports/core_train_samples.png
+  [OK] core_test 的抽样拼图已保存到: /root/autodl-tmp/cui/bio/data/processed/datacheck_reports/core_test_samples.png
+
+警告项:
+  [WARN] core_train 中发现 484 张 ROI 可疑图片，建议人工复查
+  [WARN] core_test 中发现 218 张 ROI 可疑图片，建议人工复查
+
+错误项:
+  无

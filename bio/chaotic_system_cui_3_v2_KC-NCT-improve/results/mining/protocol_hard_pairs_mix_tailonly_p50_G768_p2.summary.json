@@ -1,0 +1,36 @@
+{
+  "input": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_mix_round1_iter2_sameprefix_G768_p2.npz",
+  "output": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_mix_tailonly_p50_G768_p2.npz",
+  "mode": "tail_only",
+  "tail_percentile": 50.0,
+  "duplicate_p30": 1,
+  "duplicate_p20": 1,
+  "duplicate_p10": 1,
+  "duplicate_p05": 0,
+  "input_distance": {
+    "num": 26880,
+    "mean": 0.201807901263237,
+    "std": 0.02759353630244732,
+    "min": 0.08475631475448608,
+    "p01": 0.12996200159192084,
+    "p05": 0.15336677953600883,
+    "p10": 0.16515422463417054,
+    "p20": 0.1793988198041916,
+    "p30": 0.18928027302026748,
+    "p50": 0.20419640839099884,
+    "max": 0.2920951545238495
+  },
+  "output_distance": {
+    "num": 13440,
+    "mean": 0.1802140176296234,
+    "std": 0.019228113815188408,
+    "min": 0.08475631475448608,
+    "p01": 0.1225763787329197,
+    "p05": 0.14216999262571334,
+    "p10": 0.1533661887049675,
+    "p20": 0.1651540219783783,
+    "p30": 0.17316514402627944,
+    "p50": 0.18479594588279724,
+    "max": 0.20419619977474213
+  }
+}

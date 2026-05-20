@@ -1,0 +1,218 @@
+{
+  "mode_line": "CTM-AWARE-JOINT-BINARY-RETRAIN-V1 MODE: joint retraining of binary representation and CTM selector; layer4/head fine-tuning; alternating CTM mask; security/stability guarded; no old-directory writes.",
+  "audit_time": "2026-05-14T14:57:38.091590+00:00",
+  "loaded_resources": [
+    {
+      "name": "aligned_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "exists": true,
+      "sha256": "38ab5c61549122181452f8cf36cac1f5b6b9b2df7b64f0b2fee6ad2f93f4c57d"
+    },
+    {
+      "name": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "exists": true,
+      "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963"
+    },
+    {
+      "name": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "exists": true,
+      "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f"
+    },
+    {
+      "name": "training_data_dir",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "exists": true
+    },
+    {
+      "name": "binary_head_v3_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/binary_head_v3_decision_report.json",
+      "exists": true,
+      "sha256": "c1a1c7ed0f25ea62a41c49d70ef2a53a0f0cb7614948415671bc6156a62bdf26"
+    },
+    {
+      "name": "binary_head_v3_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/best_binary_head_v3_candidate.json",
+      "exists": true,
+      "sha256": "c85e3378c5db773e745a908bd9853854c29db64b2f809d7405948d4e2f430725"
+    },
+    {
+      "name": "binary_head_v3_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/binary_head_v3_summary.csv",
+      "exists": true,
+      "sha256": "a5196ed6733974dcbe54b91e38547686819620f8f91542f3101ef65947167d90"
+    },
+    {
+      "name": "binary_head_v3_recomputed",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/recomputed_ctm_probe.csv",
+      "exists": true,
+      "sha256": "9bc7caf9cde7a224d895ff6a16cb5072f742124894273a2448f5c46cc67d6aea"
+    },
+    {
+      "name": "binary_head_v3_report",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/reports/ctm_aware_binary_head_v3_report.md",
+      "exists": true,
+      "sha256": "76446e15b7ea3bf19be1cac20cb05457f1541c7810d091ca395406a5dd39c613"
+    },
+    {
+      "name": "binary_head_v2_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/binary_head_v2_decision_report.json",
+      "exists": true,
+      "sha256": "9b4f73dd95a8b61955140f60a493618e7ed13a301f031027b3c18628ba52f454"
+    },
+    {
+      "name": "binary_head_v2_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/best_binary_head_v2_candidate.json",
+      "exists": true,
+      "sha256": "9995022724146ac084e90309fcd354d8c0610e9500ac4faeb59e51a0ad2e57c6"
+    },
+    {
+      "name": "binary_head_v2_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/ctm_aware_binary_head_v2_summary.csv",
+      "exists": true,
+      "sha256": "0a24f3566fd28336687906f729adb932d4e9b6a41dd7455d0cb3563a1cac103f"
+    },
+    {
+      "name": "binary_head_v1_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/binary_head_v1_decision_report.json",
+      "exists": true,
+      "sha256": "808f208c389ec7bad7f915ebce7b111228eb353878b9966f07d11544adf12f36"
+    },
+    {
+      "name": "binary_head_v1_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/best_binary_head_candidate.json",
+      "exists": true,
+      "sha256": "20a74a373e500195b2261d745f8f033bf7a1feedd04bee18a9be640224e84da4"
+    },
+    {
+      "name": "binary_head_v1_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/ctm_aware_binary_head_v1_summary.csv",
+      "exists": true,
+      "sha256": "71bf3170119f3e5155efedbded5362cf681044fede573b5923784b4c51f7c67b"
+    },
+    {
+      "name": "ctm_aware_v3_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_decision_report.json",
+      "exists": true,
+      "sha256": "efffc18317fac98be2552d1c5a4850f50b16066da20463661985c57f5a0a6d3a"
+    },
+    {
+      "name": "ctm_aware_v3_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/best_ctm_aware_v3_candidate.json",
+      "exists": true,
+      "sha256": "d264731bac4f54b8401c0d7fd90a2151d3ded625b8f075dd82e70347fa40c723"
+    },
+    {
+      "name": "ctm_aware_v3_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_summary.csv",
+      "exists": true,
+      "sha256": "f0e1bacccf631fd5a5c1562b77da08c638c795f919479968f11923698f553d4b"
+    },
+    {
+      "name": "final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "exists": true
+    },
+    {
+      "name": "bqct_extended_master",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "exists": true,
+      "sha256": "ec2be5b7fbb03901d755642b04c51110edbeda0b547c62a66bf26cc5ea282253"
+    },
+    {
+      "name": "bqct_guardrail",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "exists": true,
+      "sha256": "e79e5300922a86b6c174a2dfed1f1de35a6d6f9f0ba989478e1de779cf000873"
+    },
+    {
+      "name": "bqct_role",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "exists": true,
+      "sha256": "0e5564b1fda594f78e8363857077c0bd3c50a8624b93a3a45930783a6ee0913d"
+    },
+    {
+      "name": "baseline_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "exists": true,
+      "sha256": "bf1ccb6f95a237f9597637cb24f616a04311803f53d57a1cec9343303a65551d"
+    },
+    {
+      "name": "best_ctm_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "exists": true,
+      "sha256": "ee9df638aaafae79df039048a99178b10276a0b828895435368993b62a893e22"
+    },
+    {
+      "name": "global_vs_selected",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "exists": true,
+      "sha256": "28c4f294408bd420fec80f94c88849a7bcd34c7166186494592722ece0950d9f"
+    },
+    {
+      "name": "pareto_master",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_2.csv",
+      "exists": true,
+      "sha256": "9b35b8f0ef8cc7389f7b32d3e801f727e67b67175fe5feb22a05a08b260c6ba2"
+    },
+    {
+      "name": "final_candidate_table",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_candidate_table.csv",
+      "exists": true,
+      "sha256": "b6cadb694355116d458f60bd5f86b0a0694b12d4896840a8ab0a28be05b34e30"
+    },
+    {
+      "name": "stageA_summary",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "exists": true,
+      "sha256": "dac58542942f66616e731c2d754c31eaae0196ca710446e3f6557fc05b010b1e"
+    },
+    {
+      "name": "stageA_full1024",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "exists": true,
+      "sha256": "ee92025e68a5c8ed55f1ed7f2bf0017df98a36f669d511a65d31bcbf104e648d"
+    },
+    {
+      "name": "stageA_allpairs",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "exists": true,
+      "sha256": "2a04bfa1d050e2ea58eb9efb59684b389c3a3913fe6573014cb7f15e458dcadb"
+    },
+    {
+      "name": "stageA_per_bit",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "exists": true,
+      "sha256": "749a97db5affd639f7d4dc0c70b285f6ce941bca06659ad48dd8db9febc2d0b9"
+    },
+    {
+      "name": "stageA_frozen_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "exists": true,
+      "sha256": "c28936036640e14490445bfa9d77f90356288f1789ce64d56afbfbe7de902b14"
+    },
+    {
+      "name": "stageA_recomputed_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "exists": true,
+      "sha256": "f2e306207699efe6c1c48489fdb33969b5a6dea2702385d7e85a0e0fbb1cecec"
+    },
+    {
+      "name": "v3_per_bit_quality_target",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/per_bit_quality_target.csv",
+      "exists": true,
+      "sha256": "c505c6741a8306ba89c3877f4a19f663ab053986bc0cb3d2ad0f55924c906758"
+    },
+    {
+      "name": "v3_ctm_mask_audit",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/ctm_mask_audit.csv",
+      "exists": true,
+      "sha256": "a6e5a1e0bdcd4fe0614d0e26abda5cea43e8d713932f271e26843ee31ba357bd"
+    }
+  ],
+  "missing_sources": [],
+  "old_directory_write_policy": "read-only old directories; all writes constrained to stage root",
+  "baseline_embeddings_available": true,
+  "aligned_checkpoint_available": true
+}

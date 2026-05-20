@@ -1,0 +1,2605 @@
+{
+  "experiment_name": "stage_margin_decorr_search_v1",
+  "epochs": 12,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "alpha_2": 0.01,
+  "alpha_3": 0.05,
+  "near_zero_threshold": 0.2,
+  "annealing_stages": [
+    {
+      "start_epoch": 1,
+      "end_epoch": 4,
+      "beta_start": 1.0,
+      "beta_end": 2.0
+    },
+    {
+      "start_epoch": 5,
+      "end_epoch": 8,
+      "beta_start": 2.0,
+      "beta_end": 6.0
+    },
+    {
+      "start_epoch": 9,
+      "end_epoch": 12,
+      "beta_start": 6.0,
+      "beta_end": 12.0
+    }
+  ],
+  "settings": [
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001
+    }
+  ],
+  "total_search_time_sec": 668.6926069259644,
+  "ranked_results": [
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.01035636636557368,
+      "best_near_zero_ratio": 0.17926432291666666,
+      "final_selection_score": 0.013787937659521899,
+      "final_near_zero_ratio": 0.024296061197916666,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "stable_or_improving",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.0103563729437689,
+      "best_near_zero_ratio": 0.18090413411458334,
+      "final_selection_score": 0.015102963585344456,
+      "final_near_zero_ratio": 0.023372395833333334,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "stable_or_improving",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.010365185265995874,
+      "best_near_zero_ratio": 0.17889404296875,
+      "final_selection_score": 0.017012568418681623,
+      "final_near_zero_ratio": 0.020987955729166667,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.010389198077066491,
+      "best_near_zero_ratio": 0.17895914713541666,
+      "final_selection_score": 0.018202426604779127,
+      "final_near_zero_ratio": 0.02047119140625,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.010476867377075058,
+      "best_near_zero_ratio": 0.17540283203125,
+      "final_selection_score": 0.016239001694725207,
+      "final_near_zero_ratio": 0.022591145833333333,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.010509001642015453,
+      "best_near_zero_ratio": 0.18041178385416667,
+      "final_selection_score": 0.022247776846556617,
+      "final_near_zero_ratio": 0.01822509765625,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.01058924763352455,
+      "best_near_zero_ratio": 0.17651774088541666,
+      "final_selection_score": 0.016016190972551705,
+      "final_near_zero_ratio": 0.023246256510416667,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_epoch": 2,
+      "best_beta": 1.3333333333333333,
+      "best_selection_score": 0.010654961749290428,
+      "best_near_zero_ratio": 0.17458089192708334,
+      "final_selection_score": 0.017063860030068705,
+      "final_near_zero_ratio": 0.022403971354166666,
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      }
+    }
+  ],
+  "best_setting": {
+    "prebinary_margin": 0.15,
+    "alpha_4": 0.01,
+    "alpha_5": 0.001,
+    "best_epoch": 2,
+    "best_beta": 1.3333333333333333,
+    "best_selection_score": 0.01035636636557368,
+    "best_near_zero_ratio": 0.17926432291666666,
+    "final_selection_score": 0.013787937659521899,
+    "final_near_zero_ratio": 0.024296061197916666,
+    "regime": {
+      "hardness": "too_hard",
+      "stability": "stable_or_improving",
+      "decorrelation": "decorr_balanced"
+    }
+  },
+  "full_results": [
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.775190703074137,
+        "e1_semantic": 7.764825439453125,
+        "e2_binary": 0.31053468386332195,
+        "e3_balance": 0.14485057145357133,
+        "e4_prebinary_margin": 0.000390585174318403,
+        "e5_bit_decorrelation": 0.013404002940903107,
+        "near_zero_ratio": 0.17889404296875,
+        "selection_score": 0.010365185265995874,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.648467063903809,
+        "e1_semantic": 9.63145440419515,
+        "e2_binary": 0.040039693812529246,
+        "e3_balance": 0.3310157944758733,
+        "e4_prebinary_margin": 0.00041491401692231495,
+        "e5_bit_decorrelation": 0.05723261659344037,
+        "near_zero_ratio": 0.020987955729166667,
+        "selection_score": 0.017012568418681623
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.54244527220726,
+            "e1_semantic": 2.5334418393316724,
+            "e2_binary": 0.35943574323540645,
+            "e3_balance": 0.10801165783334346,
+            "e4_prebinary_margin": 0.0003576942540738466,
+            "e5_bit_decorrelation": 0.00491658169887073
+          },
+          "val": {
+            "total_loss": 7.239535967508952,
+            "e1_semantic": 7.228564612070719,
+            "e2_binary": 0.34828485051790875,
+            "e3_balance": 0.1495143249630928,
+            "e4_prebinary_margin": 0.00034528575100315113,
+            "e5_bit_decorrelation": 0.00935422801412642,
+            "near_zero_ratio": 0.20515950520833334,
+            "selection_score": 0.010971371838857885
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.24216796752242814,
+            "e1_semantic": 0.23754168647740567,
+            "e2_binary": 0.26163365833816077,
+            "e3_balance": 0.03983240989702089,
+            "e4_prebinary_margin": 0.0003181707206836325,
+            "e5_bit_decorrelation": 0.015140999809262298
+          },
+          "val": {
+            "total_loss": 7.775190703074137,
+            "e1_semantic": 7.764825439453125,
+            "e2_binary": 0.31053468386332195,
+            "e3_balance": 0.14485057145357133,
+            "e4_prebinary_margin": 0.000390585174318403,
+            "e5_bit_decorrelation": 0.013404002940903107,
+            "near_zero_ratio": 0.17889404296875,
+            "selection_score": 0.010365185265995874
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.07458608079524268,
+            "e1_semantic": 0.07090766325681692,
+            "e2_binary": 0.2118497949270975,
+            "e3_balance": 0.030687086337379047,
+            "e4_prebinary_margin": 0.00031330484489444643,
+            "e5_bit_decorrelation": 0.022431931706766287
+          },
+          "val": {
+            "total_loss": 8.085628414154053,
+            "e1_semantic": 8.074044386545816,
+            "e2_binary": 0.25487601161003115,
+            "e3_balance": 0.1802647719780604,
+            "e4_prebinary_margin": 0.0003902992175426334,
+            "e5_bit_decorrelation": 0.018348152097314597,
+            "near_zero_ratio": 0.14249267578125,
+            "selection_score": 0.011584249859276073
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.10417951929959512,
+            "e1_semantic": 0.10071375914184111,
+            "e2_binary": 0.18697966174000785,
+            "e3_balance": 0.03131207903581006,
+            "e4_prebinary_margin": 0.0003308042368319418,
+            "e5_bit_decorrelation": 0.027051221668010668
+          },
+          "val": {
+            "total_loss": 8.578921858469645,
+            "e1_semantic": 8.567389520009359,
+            "e2_binary": 0.21764773627122244,
+            "e3_balance": 0.1864542618393898,
+            "e4_prebinary_margin": 0.0003940772575636705,
+            "e5_bit_decorrelation": 0.029045342033108077,
+            "near_zero_ratio": 0.119873046875,
+            "selection_score": 0.011532176569290458
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.07067009525905762,
+            "e1_semantic": 0.06740577075674775,
+            "e2_binary": 0.18392107848610198,
+            "e3_balance": 0.027881930050040995,
+            "e4_prebinary_margin": 0.00032458750301018536,
+            "e5_bit_decorrelation": 0.027770976580324628
+          },
+          "val": {
+            "total_loss": 8.57395143508911,
+            "e1_semantic": 8.562617333730062,
+            "e2_binary": 0.22315013706684111,
+            "e3_balance": 0.18149937788645426,
+            "e4_prebinary_margin": 0.00040398071869276466,
+            "e5_bit_decorrelation": 0.023819410738845668,
+            "near_zero_ratio": 0.12198486328125,
+            "selection_score": 0.011334329482916898
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.13888732762563796,
+            "e1_semantic": 0.13449162657017863,
+            "e2_binary": 0.1131048216351441,
+            "e3_balance": 0.06440696906121005,
+            "e4_prebinary_margin": 0.0003280269759540845,
+            "e5_bit_decorrelation": 0.04102474557501929
+          },
+          "val": {
+            "total_loss": 9.470407422383627,
+            "e1_semantic": 9.454938888549805,
+            "e2_binary": 0.13243380884329478,
+            "e3_balance": 0.2820343335469564,
+            "e4_prebinary_margin": 0.00038840982403295736,
+            "e5_bit_decorrelation": 0.03866415402541558,
+            "near_zero_ratio": 0.07063395182291667,
+            "selection_score": 0.015468603018046515
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.05649546850694432,
+            "e1_semantic": 0.052163168266304724,
+            "e2_binary": 0.07872978580139932,
+            "e3_balance": 0.06982402035168239,
+            "e4_prebinary_margin": 0.00031823986403954526,
+            "e5_bit_decorrelation": 0.05061965104015101
+          },
+          "val": {
+            "total_loss": 9.790079180399577,
+            "e1_semantic": 9.775592549641926,
+            "e2_binary": 0.10030632267395655,
+            "e3_balance": 0.26859905024369557,
+            "e4_prebinary_margin": 0.0004064624255988747,
+            "e5_bit_decorrelation": 0.04951684772968292,
+            "near_zero_ratio": 0.053023274739583334,
+            "selection_score": 0.014486597210910016
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.012244541973008642,
+            "e1_semantic": 0.009090531173084553,
+            "e2_binary": 0.0600391181984118,
+            "e3_balance": 0.04980634656690416,
+            "e4_prebinary_margin": 0.00031122737148377513,
+            "e5_bit_decorrelation": 0.06019004084879444
+          },
+          "val": {
+            "total_loss": 9.885654067993164,
+            "e1_semantic": 9.87024180094401,
+            "e2_binary": 0.07998331139485042,
+            "e3_balance": 0.2910175194342931,
+            "e4_prebinary_margin": 0.0004155630226402233,
+            "e5_bit_decorrelation": 0.0575401250893871,
+            "near_zero_ratio": 0.04232584635416667,
+            "selection_score": 0.01541240484097895
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.039668989098364756,
+            "e1_semantic": 0.03613272279894556,
+            "e2_binary": 0.062084803038409776,
+            "e3_balance": 0.0570864487439394,
+            "e4_prebinary_margin": 0.00032233899983111767,
+            "e5_bit_decorrelation": 0.05787214860320091
+          },
+          "val": {
+            "total_loss": 9.390917205810547,
+            "e1_semantic": 9.374775822957357,
+            "e2_binary": 0.07551651497681935,
+            "e3_balance": 0.3066668371359507,
+            "e4_prebinary_margin": 0.000392357762514924,
+            "e5_bit_decorrelation": 0.04917888753116131,
+            "near_zero_ratio": 0.03979085286458333,
+            "selection_score": 0.016141609471722038
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.07271595896620836,
+            "e1_semantic": 0.0659365446628293,
+            "e2_binary": 0.04573245451209091,
+            "e3_balance": 0.12531237048762187,
+            "e4_prebinary_margin": 0.0003165827890846967,
+            "e5_bit_decorrelation": 0.0533046882776987
+          },
+          "val": {
+            "total_loss": 9.461889712015788,
+            "e1_semantic": 9.444123268127441,
+            "e2_binary": 0.05917494297027588,
+            "e3_balance": 0.34244086444377897,
+            "e4_prebinary_margin": 0.00040826233647142847,
+            "e5_bit_decorrelation": 0.048657457406322165,
+            "near_zero_ratio": 0.030916341145833335,
+            "selection_score": 0.01776653273266274
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.020144256978251396,
+            "e1_semantic": 0.015096483789273493,
+            "e2_binary": 0.035989788724553017,
+            "e3_balance": 0.09247067368456295,
+            "e4_prebinary_margin": 0.00031060767872813377,
+            "e5_bit_decorrelation": 0.061235510504671506
+          },
+          "val": {
+            "total_loss": 9.444369379679362,
+            "e1_semantic": 9.427699343363445,
+            "e2_binary": 0.053562809030214945,
+            "e3_balance": 0.3215330481529236,
+            "e4_prebinary_margin": 0.0004630744515452534,
+            "e5_bit_decorrelation": 0.05334199716647466,
+            "near_zero_ratio": 0.028519694010416666,
+            "selection_score": 0.01667025323963026
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.04583807616893734,
+            "e1_semantic": 0.039784486317408406,
+            "e2_binary": 0.030118371626096114,
+            "e3_balance": 0.11379247261654762,
+            "e4_prebinary_margin": 0.0003119561333386671,
+            "e5_bit_decorrelation": 0.059662723558999244
+          },
+          "val": {
+            "total_loss": 9.648467063903809,
+            "e1_semantic": 9.63145440419515,
+            "e2_binary": 0.040039693812529246,
+            "e3_balance": 0.3310157944758733,
+            "e4_prebinary_margin": 0.00041491401692231495,
+            "e5_bit_decorrelation": 0.05723261659344037,
+            "near_zero_ratio": 0.020987955729166667,
+            "selection_score": 0.017012568418681623
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.812738609313965,
+        "e1_semantic": 7.802149359385172,
+        "e2_binary": 0.3084610859553019,
+        "e3_balance": 0.1496821790933609,
+        "e4_prebinary_margin": 0.00038705563444333774,
+        "e5_bit_decorrelation": 0.0127867066146185,
+        "near_zero_ratio": 0.17651774088541666,
+        "selection_score": 0.01058924763352455,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.690921020507812,
+        "e1_semantic": 9.674904727935791,
+        "e2_binary": 0.043273601680994034,
+        "e3_balance": 0.31021189987659453,
+        "e4_prebinary_margin": 0.00044834412013490993,
+        "e5_bit_decorrelation": 0.06389307950933774,
+        "near_zero_ratio": 0.023246256510416667,
+        "selection_score": 0.016016190972551705
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.5469604250930606,
+            "e1_semantic": 2.537940378416152,
+            "e2_binary": 0.3598474661509196,
+            "e3_balance": 0.10819080975793657,
+            "e4_prebinary_margin": 0.00035758907795839365,
+            "e5_bit_decorrelation": 0.004873090058875581
+          },
+          "val": {
+            "total_loss": 7.168878300984701,
+            "e1_semantic": 7.157768821716308,
+            "e2_binary": 0.3552088816960653,
+            "e3_balance": 0.15083857476711274,
+            "e4_prebinary_margin": 0.0003470976604148746,
+            "e5_bit_decorrelation": 0.00837969829638799,
+            "near_zero_ratio": 0.20988362630208332,
+            "selection_score": 0.011109339206820976
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.2459391222823234,
+            "e1_semantic": 0.2413347181819734,
+            "e2_binary": 0.2623707334200541,
+            "e3_balance": 0.03918443540377276,
+            "e4_prebinary_margin": 0.00031853145808868465,
+            "e5_bit_decorrelation": 0.0151037117688074
+          },
+          "val": {
+            "total_loss": 7.812738609313965,
+            "e1_semantic": 7.802149359385172,
+            "e2_binary": 0.3084610859553019,
+            "e3_balance": 0.1496821790933609,
+            "e4_prebinary_margin": 0.00038705563444333774,
+            "e5_bit_decorrelation": 0.0127867066146185,
+            "near_zero_ratio": 0.17651774088541666,
+            "selection_score": 0.01058924763352455
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.04430271161808854,
+            "e1_semantic": 0.04074108749628067,
+            "e2_binary": 0.2096561903045291,
+            "e3_balance": 0.02872284927538463,
+            "e4_prebinary_margin": 0.00030862992224727,
+            "e5_bit_decorrelation": 0.02274683190598374
+          },
+          "val": {
+            "total_loss": 8.071268272399902,
+            "e1_semantic": 8.060574467976888,
+            "e2_binary": 0.26578338046868644,
+            "e3_balance": 0.16019263913234075,
+            "e4_prebinary_margin": 0.00041045007528737185,
+            "e5_bit_decorrelation": 0.01811946596329411,
+            "near_zero_ratio": 0.14967041015625,
+            "selection_score": 0.010693794228772943
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.13519983517804315,
+            "e1_semantic": 0.1317181974560732,
+            "e2_binary": 0.18854099341801234,
+            "e3_balance": 0.03125218257662796,
+            "e4_prebinary_margin": 0.00033325784648435987,
+            "e5_bit_decorrelation": 0.02695431015675976
+          },
+          "val": {
+            "total_loss": 8.674308745066325,
+            "e1_semantic": 8.66233762105306,
+            "e2_binary": 0.21434432963530223,
+            "e3_balance": 0.19589248448610305,
+            "e4_prebinary_margin": 0.0003870836168061942,
+            "e5_bit_decorrelation": 0.025494066067039967,
+            "near_zero_ratio": 0.11750895182291667,
+            "selection_score": 0.01197130325906134
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.073193107148455,
+            "e1_semantic": 0.06983116228754321,
+            "e2_binary": 0.18302808403968812,
+            "e3_balance": 0.029948078512790657,
+            "e4_prebinary_margin": 0.0003220030466937238,
+            "e5_bit_decorrelation": 0.027820443885312195
+          },
+          "val": {
+            "total_loss": 8.874060503641765,
+            "e1_semantic": 8.86171522140503,
+            "e2_binary": 0.2230905036131541,
+            "e3_balance": 0.20168142765760422,
+            "e4_prebinary_margin": 0.0004026786210791518,
+            "e5_bit_decorrelation": 0.0222860561683774,
+            "near_zero_ratio": 0.1220703125,
+            "selection_score": 0.012345316047601713
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.1180521566576014,
+            "e1_semantic": 0.11391506915845509,
+            "e2_binary": 0.11355504652573949,
+            "e3_balance": 0.05907281752498377,
+            "e4_prebinary_margin": 0.00032906162807540523,
+            "e5_bit_decorrelation": 0.04131561680918648
+          },
+          "val": {
+            "total_loss": 9.684959411621094,
+            "e1_semantic": 9.670408248901367,
+            "e2_binary": 0.13031088958183926,
+            "e3_balance": 0.2638981769482295,
+            "e4_prebinary_margin": 0.00038012837758287786,
+            "e5_bit_decorrelation": 0.045346578521033125,
+            "near_zero_ratio": 0.06919759114583333,
+            "selection_score": 0.014550966889302557
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.08439153583409885,
+            "e1_semantic": 0.0796305525471412,
+            "e2_binary": 0.08026953612764677,
+            "e3_balance": 0.07806071772107057,
+            "e4_prebinary_margin": 0.0003248048807671737,
+            "e5_bit_decorrelation": 0.048755295415009774
+          },
+          "val": {
+            "total_loss": 9.499370257059732,
+            "e1_semantic": 9.484286880493164,
+            "e2_binary": 0.10363978346188864,
+            "e3_balance": 0.27990231414635974,
+            "e4_prebinary_margin": 0.00042063316019872826,
+            "e5_bit_decorrelation": 0.0434318787107865,
+            "near_zero_ratio": 0.05483805338541667,
+            "selection_score": 0.015083358083851636
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.027677617716558633,
+            "e1_semantic": 0.0236227499698067,
+            "e2_binary": 0.061724255269482026,
+            "e3_balance": 0.06749983811307521,
+            "e4_prebinary_margin": 0.00032013855469856586,
+            "e5_bit_decorrelation": 0.05623058618179389
+          },
+          "val": {
+            "total_loss": 9.714784049987793,
+            "e1_semantic": 9.70056546529134,
+            "e2_binary": 0.08530076096455257,
+            "e3_balance": 0.2660732994476954,
+            "e4_prebinary_margin": 0.00044361160835251214,
+            "e5_bit_decorrelation": 0.05298439065615336,
+            "near_zero_ratio": 0.045003255208333336,
+            "selection_score": 0.014218529204853501
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.04416795381610947,
+            "e1_semantic": 0.039855896305137625,
+            "e2_binary": 0.062294428210173336,
+            "e3_balance": 0.0725581853694859,
+            "e4_prebinary_margin": 0.0003228046368652334,
+            "e5_bit_decorrelation": 0.05474763587117195
+          },
+          "val": {
+            "total_loss": 9.35163459777832,
+            "e1_semantic": 9.336682065327961,
+            "e2_binary": 0.08301263103882471,
+            "e3_balance": 0.2813457320133845,
+            "e4_prebinary_margin": 0.0004333118190212796,
+            "e5_bit_decorrelation": 0.04620999544858932,
+            "near_zero_ratio": 0.0439453125,
+            "selection_score": 0.014952289142886486
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.05359155685153036,
+            "e1_semantic": 0.04806654067998309,
+            "e2_binary": 0.04591094250125544,
+            "e3_balance": 0.10005201090659414,
+            "e4_prebinary_margin": 0.00031669586481127357,
+            "e5_bit_decorrelation": 0.05697220989636013
+          },
+          "val": {
+            "total_loss": 9.451716995239257,
+            "e1_semantic": 9.433206685384114,
+            "e2_binary": 0.055931967496871945,
+            "e3_balance": 0.35783671935399375,
+            "e4_prebinary_margin": 0.000388223798169444,
+            "e5_bit_decorrelation": 0.05142652237166961,
+            "near_zero_ratio": 0.029512532552083335,
+            "selection_score": 0.01851034664100347
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.012906729434395121,
+            "e1_semantic": 0.008479430478542955,
+            "e2_binary": 0.035813152630414284,
+            "e3_balance": 0.07999672343333562,
+            "e4_prebinary_margin": 0.00030893998919054864,
+            "e5_bit_decorrelation": 0.06315236079196135
+          },
+          "val": {
+            "total_loss": 10.162095705668131,
+            "e1_semantic": 10.14586353302002,
+            "e2_binary": 0.049695977568626405,
+            "e3_balance": 0.31329160133997597,
+            "e4_prebinary_margin": 0.0004292154238404085,
+            "e5_bit_decorrelation": 0.06206538404027621,
+            "near_zero_ratio": 0.026021321614583332,
+            "selection_score": 0.016232189535202148
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.017861321417703514,
+            "e1_semantic": 0.013413649847886214,
+            "e2_binary": 0.02992614453569764,
+            "e3_balance": 0.08155262393965608,
+            "e4_prebinary_margin": 0.0003099372487104986,
+            "e5_bit_decorrelation": 0.06458021682642755
+          },
+          "val": {
+            "total_loss": 9.690921020507812,
+            "e1_semantic": 9.674904727935791,
+            "e2_binary": 0.043273601680994034,
+            "e3_balance": 0.31021189987659453,
+            "e4_prebinary_margin": 0.00044834412013490993,
+            "e5_bit_decorrelation": 0.06389307950933774,
+            "near_zero_ratio": 0.023246256510416667,
+            "selection_score": 0.016016190972551705
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.1,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002,
+      "best_val": {
+        "total_loss": 7.700957457224528,
+        "e1_semantic": 7.69056838353475,
+        "e2_binary": 0.31062968174616495,
+        "e3_balance": 0.14495685199896494,
+        "e4_prebinary_margin": 0.00039251085836440326,
+        "e5_bit_decorrelation": 0.013604221244653067,
+        "near_zero_ratio": 0.17895914713541666,
+        "selection_score": 0.010389198077066491,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.460864702860514,
+        "e1_semantic": 9.442662302652995,
+        "e2_binary": 0.03888408020138741,
+        "e3_balance": 0.3538063168525696,
+        "e4_prebinary_margin": 0.0004028594916841636,
+        "e5_bit_decorrelation": 0.05760638515154521,
+        "near_zero_ratio": 0.02047119140625,
+        "selection_score": 0.018202426604779127
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.5522941481499446,
+            "e1_semantic": 2.543252482300713,
+            "e2_binary": 0.35935929814974465,
+            "e3_balance": 0.1086225462633939,
+            "e4_prebinary_margin": 0.0003570607332568172,
+            "e5_bit_decorrelation": 0.004903100958160524
+          },
+          "val": {
+            "total_loss": 7.155113538106282,
+            "e1_semantic": 7.144224071502686,
+            "e2_binary": 0.356696484486262,
+            "e3_balance": 0.14597336848576864,
+            "e4_prebinary_margin": 0.0003554611020566275,
+            "e5_bit_decorrelation": 0.008415627130307256,
+            "near_zero_ratio": 0.2118408203125,
+            "selection_score": 0.010889573745452798
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.252818760878983,
+            "e1_semantic": 0.24816721285737697,
+            "e2_binary": 0.26267252905028204,
+            "e3_balance": 0.039766505653304716,
+            "e4_prebinary_margin": 0.00031820829109554844,
+            "e5_bit_decorrelation": 0.015066253775287242
+          },
+          "val": {
+            "total_loss": 7.700957457224528,
+            "e1_semantic": 7.69056838353475,
+            "e2_binary": 0.31062968174616495,
+            "e3_balance": 0.14495685199896494,
+            "e4_prebinary_margin": 0.00039251085836440326,
+            "e5_bit_decorrelation": 0.013604221244653067,
+            "near_zero_ratio": 0.17895914713541666,
+            "selection_score": 0.010389198077066491
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.05007206110195035,
+            "e1_semantic": 0.04645391128779877,
+            "e2_binary": 0.20970225036144258,
+            "e3_balance": 0.029393857682035084,
+            "e4_prebinary_margin": 0.00030896403103335097,
+            "e5_bit_decorrelation": 0.0226277205206099
+          },
+          "val": {
+            "total_loss": 7.976574738820394,
+            "e1_semantic": 7.965760040283203,
+            "e2_binary": 0.2716403434673945,
+            "e3_balance": 0.16111143579085668,
+            "e4_prebinary_margin": 0.0004199967661406845,
+            "e5_bit_decorrelation": 0.017090069502592085,
+            "near_zero_ratio": 0.15310872395833333,
+            "selection_score": 0.010814555298544777
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.16845048087693396,
+            "e1_semantic": 0.1647807937647615,
+            "e2_binary": 0.18864907090153013,
+            "e3_balance": 0.034453946556008995,
+            "e4_prebinary_margin": 0.0003348001420298325,
+            "e5_bit_decorrelation": 0.02690156656539156
+          },
+          "val": {
+            "total_loss": 8.489078807830811,
+            "e1_semantic": 8.477106030782064,
+            "e2_binary": 0.22456434071063996,
+            "e3_balance": 0.19331248303254445,
+            "e4_prebinary_margin": 0.0004057533204710732,
+            "e5_bit_decorrelation": 0.026576804059247176,
+            "near_zero_ratio": 0.12383219401041666,
+            "selection_score": 0.011972536233261537
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.04679611943928259,
+            "e1_semantic": 0.043592868284100576,
+            "e2_binary": 0.1796707767815817,
+            "e3_balance": 0.026863357185253074,
+            "e4_prebinary_margin": 0.0003153500467306003,
+            "e5_bit_decorrelation": 0.02853426703562339
+          },
+          "val": {
+            "total_loss": 8.531992848714193,
+            "e1_semantic": 8.521018123626709,
+            "e2_binary": 0.23508346776167552,
+            "e3_balance": 0.17139811565478644,
+            "e4_prebinary_margin": 0.0004300150302393983,
+            "e5_bit_decorrelation": 0.022669198798636596,
+            "near_zero_ratio": 0.1302001953125,
+            "selection_score": 0.01097467915855814
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.09047765583021655,
+            "e1_semantic": 0.08678930552255007,
+            "e2_binary": 0.11192397982591674,
+            "e3_balance": 0.04953615013509989,
+            "e4_prebinary_margin": 0.00032374304677692373,
+            "e5_bit_decorrelation": 0.042914238820473356
+          },
+          "val": {
+            "total_loss": 9.342082913716634,
+            "e1_semantic": 9.328213373819986,
+            "e2_binary": 0.13487627009550732,
+            "e3_balance": 0.24856208761533102,
+            "e4_prebinary_margin": 0.0003985952896376451,
+            "e5_bit_decorrelation": 0.04230598844587803,
+            "near_zero_ratio": 0.072314453125,
+            "selection_score": 0.013869450964406135
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.10386453268251249,
+            "e1_semantic": 0.09856712291283266,
+            "e2_binary": 0.07969990120757194,
+            "e3_balance": 0.08796453163737343,
+            "e4_prebinary_margin": 0.0003222413696459539,
+            "e5_bit_decorrelation": 0.04786967333583605
+          },
+          "val": {
+            "total_loss": 9.547435633341472,
+            "e1_semantic": 9.531786600748697,
+            "e2_binary": 0.09680819561084111,
+            "e3_balance": 0.29162040750185647,
+            "e4_prebinary_margin": 0.0003922003845218569,
+            "e5_bit_decorrelation": 0.04600939378142357,
+            "near_zero_ratio": 0.050944010416666664,
+            "selection_score": 0.015648965126454518
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.04844451860214273,
+            "e1_semantic": 0.043912866717160104,
+            "e2_binary": 0.06139075378222125,
+            "e3_balance": 0.07601762119503248,
+            "e4_prebinary_margin": 0.0003185278968885541,
+            "e5_bit_decorrelation": 0.05524635570389884
+          },
+          "val": {
+            "total_loss": 9.2220027923584,
+            "e1_semantic": 9.20671304066976,
+            "e2_binary": 0.07884608258803685,
+            "e3_balance": 0.28783429265022276,
+            "e4_prebinary_margin": 0.00041027591796591876,
+            "e5_bit_decorrelation": 0.05074220026532809,
+            "near_zero_ratio": 0.0416015625,
+            "selection_score": 0.015289865377281482
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.05465076808773336,
+            "e1_semantic": 0.04894714557975974,
+            "e2_binary": 0.060297725101312004,
+            "e3_balance": 0.09981287611382349,
+            "e4_prebinary_margin": 0.0003129270617916648,
+            "e5_bit_decorrelation": 0.05187142305076122
+          },
+          "val": {
+            "total_loss": 9.211771138509114,
+            "e1_semantic": 9.195974540710449,
+            "e2_binary": 0.08386280486981074,
+            "e3_balance": 0.29714308877786,
+            "e4_prebinary_margin": 0.00043946888569432,
+            "e5_bit_decorrelation": 0.04597320581475894,
+            "near_zero_ratio": 0.044600423177083334,
+            "selection_score": 0.015796518276934512
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.0169051138839374,
+            "e1_semantic": 0.012791853841294401,
+            "e2_binary": 0.044918836937064215,
+            "e3_balance": 0.07068722688016438,
+            "e4_prebinary_margin": 0.000310108919178934,
+            "e5_bit_decorrelation": 0.061754148630868824
+          },
+          "val": {
+            "total_loss": 9.557329495747885,
+            "e1_semantic": 9.54216054280599,
+            "e2_binary": 0.0633031189441681,
+            "e3_balance": 0.2880981743335724,
+            "e4_prebinary_margin": 0.00043987941850597657,
+            "e5_bit_decorrelation": 0.06118483282625675,
+            "near_zero_ratio": 0.03363850911458333,
+            "selection_score": 0.015169107160142933
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.02523708504824234,
+            "e1_semantic": 0.02142468293397022,
+            "e2_binary": 0.03637745025612059,
+            "e3_balance": 0.06624319656264215,
+            "e4_prebinary_margin": 0.00031404131205774665,
+            "e5_bit_decorrelation": 0.06509338847938038
+          },
+          "val": {
+            "total_loss": 8.741581344604493,
+            "e1_semantic": 8.72409954071045,
+            "e2_binary": 0.04740699132283529,
+            "e3_balance": 0.3378585120042165,
+            "e4_prebinary_margin": 0.00040943898687449595,
+            "e5_bit_decorrelation": 0.053277880574266114,
+            "near_zero_ratio": 0.024881998697916668,
+            "selection_score": 0.017481740054325196
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.060904261625061434,
+            "e1_semantic": 0.05350590398690353,
+            "e2_binary": 0.029752878019852297,
+            "e3_balance": 0.13965994041590463,
+            "e4_prebinary_margin": 0.0003081694386699902,
+            "e5_bit_decorrelation": 0.05583407767117023
+          },
+          "val": {
+            "total_loss": 9.460864702860514,
+            "e1_semantic": 9.442662302652995,
+            "e2_binary": 0.03888408020138741,
+            "e3_balance": 0.3538063168525696,
+            "e4_prebinary_margin": 0.0004028594916841636,
+            "e5_bit_decorrelation": 0.05760638515154521,
+            "near_zero_ratio": 0.02047119140625,
+            "selection_score": 0.018202426604779127
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.745249716440837,
+        "e1_semantic": 7.734893321990967,
+        "e2_binary": 0.3106118381023407,
+        "e3_balance": 0.14446918070316314,
+        "e4_prebinary_margin": 0.0013305402748907606,
+        "e5_bit_decorrelation": 0.01348354664320747,
+        "near_zero_ratio": 0.17926432291666666,
+        "selection_score": 0.01035636636557368,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.961848831176757,
+        "e1_semantic": 9.948060735066731,
+        "e2_binary": 0.04705665186047554,
+        "e3_balance": 0.2646031906207403,
+        "e4_prebinary_margin": 0.0016491337368885676,
+        "e5_bit_decorrelation": 0.07072027251124383,
+        "near_zero_ratio": 0.024296061197916666,
+        "selection_score": 0.013787937659521899
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "stable_or_improving",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.549623233363742,
+            "e1_semantic": 2.5405940177894775,
+            "e2_binary": 0.35965932479926516,
+            "e3_balance": 0.10831374967736858,
+            "e4_prebinary_margin": 0.0012046570363011034,
+            "e5_bit_decorrelation": 0.00489868588906358
+          },
+          "val": {
+            "total_loss": 7.208728917439779,
+            "e1_semantic": 7.197794278462728,
+            "e2_binary": 0.3501367469628652,
+            "e3_balance": 0.14825567454099656,
+            "e4_prebinary_margin": 0.0011525207742427786,
+            "e5_bit_decorrelation": 0.00896138120442629,
+            "near_zero_ratio": 0.20647786458333334,
+            "selection_score": 0.010934637785625333
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.2384313952000368,
+            "e1_semantic": 0.23383015074900218,
+            "e2_binary": 0.2618289565046628,
+            "e3_balance": 0.03914376405023393,
+            "e4_prebinary_margin": 0.0010677645334951757,
+            "e5_bit_decorrelation": 0.015089605078988133
+          },
+          "val": {
+            "total_loss": 7.745249716440837,
+            "e1_semantic": 7.734893321990967,
+            "e2_binary": 0.3106118381023407,
+            "e3_balance": 0.14446918070316314,
+            "e4_prebinary_margin": 0.0013305402748907606,
+            "e5_bit_decorrelation": 0.01348354664320747,
+            "near_zero_ratio": 0.17926432291666666,
+            "selection_score": 0.01035636636557368
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.06308263620095593,
+            "e1_semantic": 0.059466826081985516,
+            "e2_binary": 0.21243993249677476,
+            "e3_balance": 0.029169210161836375,
+            "e4_prebinary_margin": 0.0010594186533818997,
+            "e5_bit_decorrelation": 0.022356648539148625
+          },
+          "val": {
+            "total_loss": 8.201945241292318,
+            "e1_semantic": 8.190591875712077,
+            "e2_binary": 0.257741571466128,
+            "e3_balance": 0.1749035507440567,
+            "e4_prebinary_margin": 0.0013366965421785912,
+            "e5_bit_decorrelation": 0.017582982778549194,
+            "near_zero_ratio": 0.143798828125,
+            "selection_score": 0.011353543200064452
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.1128583599591539,
+            "e1_semantic": 0.10935771118494726,
+            "e2_binary": 0.18758723232008162,
+            "e3_balance": 0.03173384720548278,
+            "e4_prebinary_margin": 0.001118066947951558,
+            "e5_bit_decorrelation": 0.02690349764057568
+          },
+          "val": {
+            "total_loss": 8.549043496449789,
+            "e1_semantic": 8.537101491292317,
+            "e2_binary": 0.22088353037834169,
+            "e3_balance": 0.19391467422246933,
+            "e4_prebinary_margin": 0.0013508162538831434,
+            "e5_bit_decorrelation": 0.023782193132986625,
+            "near_zero_ratio": 0.12165934244791667,
+            "selection_score": 0.011941859370578704
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.10739987313392617,
+            "e1_semantic": 0.10396284327310111,
+            "e2_binary": 0.18431642956676939,
+            "e3_balance": 0.031105472200683184,
+            "e4_prebinary_margin": 0.0010970030484410624,
+            "e5_bit_decorrelation": 0.027622061657408874
+          },
+          "val": {
+            "total_loss": 8.82287851969401,
+            "e1_semantic": 8.810638236999512,
+            "e2_binary": 0.21744756797949474,
+            "e3_balance": 0.20054223438103994,
+            "e4_prebinary_margin": 0.001339325789983074,
+            "e5_bit_decorrelation": 0.025296646480758984,
+            "near_zero_ratio": 0.12055257161458334,
+            "selection_score": 0.012240277303227534
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.06974104020877608,
+            "e1_semantic": 0.0663252707748186,
+            "e2_binary": 0.11213235124236061,
+            "e3_balance": 0.04479477810008185,
+            "e4_prebinary_margin": 0.001094743769638063,
+            "e5_bit_decorrelation": 0.04376008569129876
+          },
+          "val": {
+            "total_loss": 9.079137547810872,
+            "e1_semantic": 9.063442293802897,
+            "e2_binary": 0.13270876407623292,
+            "e3_balance": 0.28636740148067474,
+            "e4_prebinary_margin": 0.001304647574822108,
+            "e5_bit_decorrelation": 0.036463195271790025,
+            "near_zero_ratio": 0.07053629557291667,
+            "selection_score": 0.015694967385816078
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.08803323572058053,
+            "e1_semantic": 0.08306844140225578,
+            "e2_binary": 0.07935179259095873,
+            "e3_balance": 0.0822290646887961,
+            "e4_prebinary_margin": 0.001082669306058614,
+            "e5_bit_decorrelation": 0.04899689296171779
+          },
+          "val": {
+            "total_loss": 9.636757087707519,
+            "e1_semantic": 9.620227305094401,
+            "e2_binary": 0.09744570205609003,
+            "e3_balance": 0.30996817648410796,
+            "e4_prebinary_margin": 0.0013324100446576873,
+            "e5_bit_decorrelation": 0.043475570529699324,
+            "near_zero_ratio": 0.05157877604166667,
+            "selection_score": 0.016529665515742576
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.05540188527000802,
+            "e1_semantic": 0.05015650514091942,
+            "e2_binary": 0.0607744941399211,
+            "e3_balance": 0.09147090720278876,
+            "e4_prebinary_margin": 0.001064047803880558,
+            "e5_bit_decorrelation": 0.053449288258949915
+          },
+          "val": {
+            "total_loss": 9.449403635660808,
+            "e1_semantic": 9.433843358357747,
+            "e2_binary": 0.07958537936210633,
+            "e3_balance": 0.29402274191379546,
+            "e4_prebinary_margin": 0.0014008248147244255,
+            "e5_bit_decorrelation": 0.04937091680864493,
+            "near_zero_ratio": 0.04273274739583333,
+            "selection_score": 0.015560370054266725
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.045394449638912364,
+            "e1_semantic": 0.04025056921111952,
+            "e2_binary": 0.060932168808011784,
+            "e3_balance": 0.08942336393963723,
+            "e4_prebinary_margin": 0.0010665284832828633,
+            "e5_bit_decorrelation": 0.0527249492172684
+          },
+          "val": {
+            "total_loss": 9.801850128173829,
+            "e1_semantic": 9.785269165039063,
+            "e2_binary": 0.08026735881964366,
+            "e3_balance": 0.3142890304327011,
+            "e4_prebinary_margin": 0.0014092088288938005,
+            "e5_bit_decorrelation": 0.04977899814645449,
+            "near_zero_ratio": 0.042521158854166664,
+            "selection_score": 0.016580996196266885
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.012693965913993972,
+            "e1_semantic": 0.008815865293616384,
+            "e2_binary": 0.0452034947595426,
+            "e3_balance": 0.0670721170093332,
+            "e4_prebinary_margin": 0.0010535714188812388,
+            "e5_bit_decorrelation": 0.06192384167086511
+          },
+          "val": {
+            "total_loss": 9.638704363505045,
+            "e1_semantic": 9.623320643107096,
+            "e2_binary": 0.06340798462430636,
+            "e3_balance": 0.29363455971082053,
+            "e4_prebinary_margin": 0.0014801747010399898,
+            "e5_bit_decorrelation": 0.05307613660891851,
+            "near_zero_ratio": 0.033060709635416664,
+            "selection_score": 0.015383685715403408
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.006458313704379612,
+            "e1_semantic": 0.0034995243722473137,
+            "e2_binary": 0.03651551072086607,
+            "e3_balance": 0.05031621660150233,
+            "e4_prebinary_margin": 0.0010632386464359505,
+            "e5_bit_decorrelation": 0.06719100132939361
+          },
+          "val": {
+            "total_loss": 9.982328033447265,
+            "e1_semantic": 9.968119430541993,
+            "e2_binary": 0.05363462492823601,
+            "e3_balance": 0.27181024352709454,
+            "e4_prebinary_margin": 0.0015650699147954582,
+            "e5_bit_decorrelation": 0.06582119824985663,
+            "near_zero_ratio": 0.027644856770833334,
+            "selection_score": 0.014208330323034899
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.003164988085960171,
+            "e1_semantic": 0.001162350318225522,
+            "e2_binary": 0.030122355380583377,
+            "e3_balance": 0.032374173988189016,
+            "e4_prebinary_margin": 0.0010535842240122812,
+            "e5_bit_decorrelation": 0.07216967883564177
+          },
+          "val": {
+            "total_loss": 9.961848831176757,
+            "e1_semantic": 9.948060735066731,
+            "e2_binary": 0.04705665186047554,
+            "e3_balance": 0.2646031906207403,
+            "e4_prebinary_margin": 0.0016491337368885676,
+            "e5_bit_decorrelation": 0.07072027251124383,
+            "near_zero_ratio": 0.024296061197916666,
+            "selection_score": 0.013787937659521899
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.7467746098836265,
+        "e1_semantic": 7.7362655321756995,
+        "e2_binary": 0.31341060598691306,
+        "e3_balance": 0.1467051441470782,
+        "e4_prebinary_margin": 0.0013421799677113691,
+        "e5_bit_decorrelation": 0.01279477543818454,
+        "near_zero_ratio": 0.18041178385416667,
+        "selection_score": 0.010509001642015453,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.107463455200195,
+        "e1_semantic": 9.085215695699056,
+        "e2_binary": 0.03429910851021608,
+        "e3_balance": 0.43679646849632264,
+        "e4_prebinary_margin": 0.0011966788753246269,
+        "e5_bit_decorrelation": 0.04102875913182894,
+        "near_zero_ratio": 0.01822509765625,
+        "selection_score": 0.022247776846556617
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.5454399395556675,
+            "e1_semantic": 2.536411676520393,
+            "e2_binary": 0.3598422138463883,
+            "e3_balance": 0.10801665266709669,
+            "e4_prebinary_margin": 0.0012062799712155192,
+            "e5_bit_decorrelation": 0.004885798478443619
+          },
+          "val": {
+            "total_loss": 7.17280174891154,
+            "e1_semantic": 7.1617962201436365,
+            "e2_binary": 0.3543886085351308,
+            "e3_balance": 0.14859472811222077,
+            "e4_prebinary_margin": 0.0011698389115432897,
+            "e5_bit_decorrelation": 0.008516027238996079,
+            "near_zero_ratio": 0.21021321614583333,
+            "selection_score": 0.011005535296432209
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.24205471184991656,
+            "e1_semantic": 0.2374263524299576,
+            "e2_binary": 0.2618713413675626,
+            "e3_balance": 0.0394620043713422,
+            "e4_prebinary_margin": 0.0010698453462239178,
+            "e5_bit_decorrelation": 0.015149201377339307
+          },
+          "val": {
+            "total_loss": 7.7467746098836265,
+            "e1_semantic": 7.7362655321756995,
+            "e2_binary": 0.31341060598691306,
+            "e3_balance": 0.1467051441470782,
+            "e4_prebinary_margin": 0.0013421799677113691,
+            "e5_bit_decorrelation": 0.01279477543818454,
+            "near_zero_ratio": 0.18041178385416667,
+            "selection_score": 0.010509001642015453
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.08757589961446467,
+            "e1_semantic": 0.083865721718896,
+            "e2_binary": 0.21458940023467654,
+            "e3_balance": 0.030415698424691245,
+            "e4_prebinary_margin": 0.0010709892999979534,
+            "e5_bit_decorrelation": 0.02207977038231634
+          },
+          "val": {
+            "total_loss": 8.247384230295816,
+            "e1_semantic": 8.236152617136637,
+            "e2_binary": 0.25776614050070445,
+            "e3_balance": 0.1721501976251602,
+            "e4_prebinary_margin": 0.0013394462953632076,
+            "e5_bit_decorrelation": 0.019629122378925484,
+            "near_zero_ratio": 0.14393310546875,
+            "selection_score": 0.011231589334551243
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.11045456625343789,
+            "e1_semantic": 0.10700537216450487,
+            "e2_binary": 0.18522227860632398,
+            "e3_balance": 0.030947064457549935,
+            "e4_prebinary_margin": 0.0011036621423305146,
+            "e5_bit_decorrelation": 0.027544398543735346
+          },
+          "val": {
+            "total_loss": 8.651994132995606,
+            "e1_semantic": 8.639868354797363,
+            "e2_binary": 0.21595084170500436,
+            "e3_balance": 0.19830388923486073,
+            "e4_prebinary_margin": 0.0013198790916552146,
+            "e5_bit_decorrelation": 0.02469242016474406,
+            "near_zero_ratio": 0.11854248046875,
+            "selection_score": 0.012125792880790928
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.05589959385050904,
+            "e1_semantic": 0.05277658644952767,
+            "e2_binary": 0.1825851640530995,
+            "e3_balance": 0.024947929400063698,
+            "e4_prebinary_margin": 0.0010829862401199838,
+            "e5_bit_decorrelation": 0.028100159923945156
+          },
+          "val": {
+            "total_loss": 8.489808209737141,
+            "e1_semantic": 8.478569157918294,
+            "e2_binary": 0.2229637881120046,
+            "e3_balance": 0.17917153388261794,
+            "e4_prebinary_margin": 0.0013648734039937457,
+            "e5_bit_decorrelation": 0.02314397313942512,
+            "near_zero_ratio": 0.12217203776041667,
+            "selection_score": 0.011238656016470243
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.1420165188056195,
+            "e1_semantic": 0.1378348753333003,
+            "e2_binary": 0.11443755310915765,
+            "e3_balance": 0.05946929231286049,
+            "e4_prebinary_margin": 0.0011197883375210775,
+            "e5_bit_decorrelation": 0.041408015539248784
+          },
+          "val": {
+            "total_loss": 9.334696515401204,
+            "e1_semantic": 9.320091565450033,
+            "e2_binary": 0.1384935960173607,
+            "e3_balance": 0.2631342758735021,
+            "e4_prebinary_margin": 0.0013687439806138477,
+            "e5_bit_decorrelation": 0.03598739430308342,
+            "near_zero_ratio": 0.07412516276041667,
+            "selection_score": 0.014605012027764073
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.08049533750994929,
+            "e1_semantic": 0.07565274778420904,
+            "e2_binary": 0.08021992200187274,
+            "e3_balance": 0.07939043023756572,
+            "e4_prebinary_margin": 0.0010939043231441507,
+            "e5_bit_decorrelation": 0.048990223272925335
+          },
+          "val": {
+            "total_loss": 9.434216054280599,
+            "e1_semantic": 9.41889247894287,
+            "e2_binary": 0.10217970858017604,
+            "e3_balance": 0.2846152871847153,
+            "e4_prebinary_margin": 0.0014035522937774659,
+            "e5_bit_decorrelation": 0.04301235390206178,
+            "near_zero_ratio": 0.054052734375,
+            "selection_score": 0.015323644844815139
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.04164653106681293,
+            "e1_semantic": 0.036729649607358236,
+            "e2_binary": 0.06093880065849849,
+            "e3_balance": 0.08463937700504348,
+            "e4_prebinary_margin": 0.001066849665949121,
+            "e5_bit_decorrelation": 0.05418734798828761
+          },
+          "val": {
+            "total_loss": 9.882093938191732,
+            "e1_semantic": 9.86686019897461,
+            "e2_binary": 0.08466429561376572,
+            "e3_balance": 0.2860560218493144,
+            "e4_prebinary_margin": 0.0014876399654895067,
+            "e5_bit_decorrelation": 0.05449769087135792,
+            "near_zero_ratio": 0.04480387369791667,
+            "selection_score": 0.015233694538784523
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.005094323105489214,
+            "e1_semantic": 0.0022279062204428814,
+            "e2_binary": 0.059952393191910924,
+            "e3_balance": 0.043719876211668764,
+            "e4_prebinary_margin": 0.0010476779738729377,
+            "e5_bit_decorrelation": 0.05994553051534153
+          },
+          "val": {
+            "total_loss": 9.847125498453776,
+            "e1_semantic": 9.833230145772298,
+            "e2_binary": 0.08842299183209737,
+            "e3_balance": 0.25846471736828486,
+            "e4_prebinary_margin": 0.0015517205931246281,
+            "e5_bit_decorrelation": 0.05685441133876642,
+            "near_zero_ratio": 0.046647135416666666,
+            "selection_score": 0.013895354609936477
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.00295646766732846,
+            "e1_semantic": 0.0009452405410619187,
+            "e2_binary": 0.045128010869735766,
+            "e3_balance": 0.02941784316762572,
+            "e4_prebinary_margin": 0.0010515123699969123,
+            "e5_bit_decorrelation": 0.06802460577871118
+          },
+          "val": {
+            "total_loss": 9.843712679545085,
+            "e1_semantic": 9.829585647583007,
+            "e2_binary": 0.0667086770137151,
+            "e3_balance": 0.26727728446324667,
+            "e4_prebinary_margin": 0.0015556904021650554,
+            "e5_bit_decorrelation": 0.06506064621110758,
+            "near_zero_ratio": 0.03514404296875,
+            "selection_score": 0.014127125447553894
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.004423475693467827,
+            "e1_semantic": 0.0027607526465934437,
+            "e2_binary": 0.03633036953175352,
+            "e3_balance": 0.0241246864110941,
+            "e4_prebinary_margin": 0.0010575627822185024,
+            "e5_bit_decorrelation": 0.07203374859832581
+          },
+          "val": {
+            "total_loss": 9.420906003316244,
+            "e1_semantic": 9.406544431050618,
+            "e2_binary": 0.053174158682425816,
+            "e3_balance": 0.27470603088537854,
+            "e4_prebinary_margin": 0.0015425286954268813,
+            "e5_bit_decorrelation": 0.06348840954403083,
+            "near_zero_ratio": 0.028401692708333332,
+            "selection_score": 0.014361382114545754
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.11556289852818563,
+            "e1_semantic": 0.10770445762429431,
+            "e2_binary": 0.030127607560938314,
+            "e3_balance": 0.14962136820845662,
+            "e4_prebinary_margin": 0.0010527989982316891,
+            "e5_bit_decorrelation": 0.05504015338207994
+          },
+          "val": {
+            "total_loss": 9.107463455200195,
+            "e1_semantic": 9.085215695699056,
+            "e2_binary": 0.03429910851021608,
+            "e3_balance": 0.43679646849632264,
+            "e4_prebinary_margin": 0.0011966788753246269,
+            "e5_bit_decorrelation": 0.04102875913182894,
+            "near_zero_ratio": 0.01822509765625,
+            "selection_score": 0.022247776846556617
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.15,
+      "alpha_4": 0.02,
+      "alpha_5": 0.002,
+      "best_val": {
+        "total_loss": 7.805630302429199,
+        "e1_semantic": 7.7951533953348795,
+        "e2_binary": 0.30514845450719197,
+        "e3_balance": 0.14740382532278698,
+        "e4_prebinary_margin": 0.001300197661233445,
+        "e5_bit_decorrelation": 0.014593806319559614,
+        "near_zero_ratio": 0.17540283203125,
+        "selection_score": 0.010476867377075058,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 10.195951779683432,
+        "e1_semantic": 10.179712613423666,
+        "e2_binary": 0.04214574644962946,
+        "e3_balance": 0.31335635085900626,
+        "e4_prebinary_margin": 0.001463274913839996,
+        "e5_bit_decorrelation": 0.060230594500899313,
+        "near_zero_ratio": 0.022591145833333333,
+        "selection_score": 0.016239001694725207
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.562809512444905,
+            "e1_semantic": 2.553743380308151,
+            "e2_binary": 0.3597105006376902,
+            "e3_balance": 0.10870320937108426,
+            "e4_prebinary_margin": 0.0012049343913704868,
+            "e5_bit_decorrelation": 0.0048900704273754465
+          },
+          "val": {
+            "total_loss": 7.176104799906413,
+            "e1_semantic": 7.1650593439737955,
+            "e2_binary": 0.35307116905848185,
+            "e3_balance": 0.14946421881516775,
+            "e4_prebinary_margin": 0.001185599435120821,
+            "e5_bit_decorrelation": 0.00888952131693562,
+            "near_zero_ratio": 0.2092529296875,
+            "selection_score": 0.011045413662679493
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.261026883267221,
+            "e1_semantic": 0.25636758885922883,
+            "e2_binary": 0.26292931387821833,
+            "e3_balance": 0.0395679730744589,
+            "e4_prebinary_margin": 0.001075593568107468,
+            "e5_bit_decorrelation": 0.015045085677965767
+          },
+          "val": {
+            "total_loss": 7.805630302429199,
+            "e1_semantic": 7.7951533953348795,
+            "e2_binary": 0.30514845450719197,
+            "e3_balance": 0.14740382532278698,
+            "e4_prebinary_margin": 0.001300197661233445,
+            "e5_bit_decorrelation": 0.014593806319559614,
+            "near_zero_ratio": 0.17540283203125,
+            "selection_score": 0.010476867377075058
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.06626291017801988,
+            "e1_semantic": 0.06260304834604973,
+            "e2_binary": 0.2124684953973407,
+            "e3_balance": 0.029381583480253107,
+            "e4_prebinary_margin": 0.0010620633858100823,
+            "e5_bit_decorrelation": 0.022428046654732456
+          },
+          "val": {
+            "total_loss": 8.178806114196778,
+            "e1_semantic": 8.167505772908529,
+            "e2_binary": 0.2598641832669576,
+            "e3_balance": 0.1727845177054405,
+            "e4_prebinary_margin": 0.0013582368070880573,
+            "e5_bit_decorrelation": 0.017718486425777277,
+            "near_zero_ratio": 0.14650065104166668,
+            "selection_score": 0.011300469426934918
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.13416159313970377,
+            "e1_semantic": 0.13057973683767377,
+            "e2_binary": 0.18731353687388555,
+            "e3_balance": 0.032650330396635195,
+            "e4_prebinary_margin": 0.0011178047340806752,
+            "e5_bit_decorrelation": 0.0269240928104236
+          },
+          "val": {
+            "total_loss": 8.745381418863932,
+            "e1_semantic": 8.732804425557454,
+            "e2_binary": 0.20359453856945037,
+            "e3_balance": 0.20926078855991365,
+            "e4_prebinary_margin": 0.0012287686811760068,
+            "e5_bit_decorrelation": 0.026622926133374372,
+            "near_zero_ratio": 0.1109619140625,
+            "selection_score": 0.012576806039580455
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.081320646032691,
+            "e1_semantic": 0.07787950578855261,
+            "e2_binary": 0.183778715133667,
+            "e3_balance": 0.030524525853494803,
+            "e4_prebinary_margin": 0.0010953610397077033,
+            "e5_bit_decorrelation": 0.02760993681315865
+          },
+          "val": {
+            "total_loss": 8.535584672292073,
+            "e1_semantic": 8.524523162841797,
+            "e2_binary": 0.2300222118695577,
+            "e3_balance": 0.17373738239208858,
+            "e4_prebinary_margin": 0.0014111013772586981,
+            "e5_bit_decorrelation": 0.023150499537587167,
+            "near_zero_ratio": 0.12745768229166668,
+            "selection_score": 0.011061614264920354
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.09367347095782558,
+            "e1_semantic": 0.08978769764126766,
+            "e2_binary": 0.11334982507285618,
+            "e3_balance": 0.052922826029715084,
+            "e4_prebinary_margin": 0.0011086219921708107,
+            "e5_bit_decorrelation": 0.041980753963192306
+          },
+          "val": {
+            "total_loss": 8.977391370137532,
+            "e1_semantic": 8.963353602091471,
+            "e2_binary": 0.14021701415379842,
+            "e3_balance": 0.25082402924696606,
+            "e4_prebinary_margin": 0.0013871630420908333,
+            "e5_bit_decorrelation": 0.03329446688294411,
+            "near_zero_ratio": 0.07542724609375,
+            "selection_score": 0.014037703798493993
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.0483219345033701,
+            "e1_semantic": 0.044255160573603854,
+            "e2_binary": 0.07997430449440365,
+            "e3_balance": 0.06286990780915533,
+            "e4_prebinary_margin": 0.0010891371146066202,
+            "e5_bit_decorrelation": 0.05087636381032921
+          },
+          "val": {
+            "total_loss": 9.401384417215983,
+            "e1_semantic": 9.384958012898762,
+            "e2_binary": 0.09610978364944459,
+            "e3_balance": 0.3071225106716156,
+            "e4_prebinary_margin": 0.0013102858792990446,
+            "e5_bit_decorrelation": 0.04150306147833665,
+            "near_zero_ratio": 0.050089518229166664,
+            "selection_score": 0.01642643521061788
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.06530055572456192,
+            "e1_semantic": 0.059902692662685046,
+            "e2_binary": 0.060912092083266804,
+            "e3_balance": 0.09321625175930205,
+            "e4_prebinary_margin": 0.001065075120866476,
+            "e5_bit_decorrelation": 0.053313943105084555
+          },
+          "val": {
+            "total_loss": 10.102566464742024,
+            "e1_semantic": 10.086058934529623,
+            "e2_binary": 0.07651012738545736,
+            "e3_balance": 0.3120244532823563,
+            "e4_prebinary_margin": 0.0013434479711577295,
+            "e5_bit_decorrelation": 0.05720571254690488,
+            "near_zero_ratio": 0.040673828125,
+            "selection_score": 0.016507604322489353
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.012867613562515803,
+            "e1_semantic": 0.00913710034635317,
+            "e2_binary": 0.059974933309214454,
+            "e3_balance": 0.059892048278734795,
+            "e4_prebinary_margin": 0.001048783670246069,
+            "e5_bit_decorrelation": 0.05759285228947798
+          },
+          "val": {
+            "total_loss": 10.075193786621094,
+            "e1_semantic": 10.060602951049805,
+            "e2_binary": 0.08383814990520477,
+            "e3_balance": 0.2720165858666102,
+            "e4_prebinary_margin": 0.0014737172595535716,
+            "e5_bit_decorrelation": 0.061098162954052286,
+            "near_zero_ratio": 0.04459228515625,
+            "selection_score": 0.014590881463481734
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.02640771985364457,
+            "e1_semantic": 0.023089014178064343,
+            "e2_binary": 0.045622447115324795,
+            "e3_balance": 0.054262640238517804,
+            "e4_prebinary_margin": 0.0010632517908345021,
+            "e5_bit_decorrelation": 0.06404205173963592
+          },
+          "val": {
+            "total_loss": 9.355858675638835,
+            "e1_semantic": 9.338596153259278,
+            "e2_binary": 0.056541477392117186,
+            "e3_balance": 0.33129750390847523,
+            "e4_prebinary_margin": 0.0013185869747151932,
+            "e5_bit_decorrelation": 0.05301529044906298,
+            "near_zero_ratio": 0.030118815104166665,
+            "selection_score": 0.017262692289737362
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.08656612401384683,
+            "e1_semantic": 0.07827162608570819,
+            "e2_binary": 0.035116979568487125,
+            "e3_balance": 0.15637380899417969,
+            "e4_prebinary_margin": 0.00102160815426725,
+            "e5_bit_decorrelation": 0.05210248373803638
+          },
+          "val": {
+            "total_loss": 9.853737767537435,
+            "e1_semantic": 9.83482494354248,
+            "e2_binary": 0.045613357424736024,
+            "e3_balance": 0.36673462589581807,
+            "e4_prebinary_margin": 0.001325160823762417,
+            "e5_bit_decorrelation": 0.04673541560769081,
+            "near_zero_ratio": 0.02427978515625,
+            "selection_score": 0.018912838916728895
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.015943171831202647,
+            "e1_semantic": 0.009707590015993143,
+            "e2_binary": 0.028842858571027006,
+            "e3_balance": 0.11616911735563051,
+            "e4_prebinary_margin": 0.001007982595114126,
+            "e5_bit_decorrelation": 0.05926881468012219
+          },
+          "val": {
+            "total_loss": 10.195951779683432,
+            "e1_semantic": 10.179712613423666,
+            "e2_binary": 0.04214574644962946,
+            "e3_balance": 0.31335635085900626,
+            "e4_prebinary_margin": 0.001463274913839996,
+            "e5_bit_decorrelation": 0.060230594500899313,
+            "near_zero_ratio": 0.022591145833333333,
+            "selection_score": 0.016239001694725207
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.01,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.850282510121663,
+        "e1_semantic": 7.8396272977193195,
+        "e2_binary": 0.3038539826869965,
+        "e3_balance": 0.15141741981108983,
+        "e4_prebinary_margin": 0.0030749631114304066,
+        "e5_bit_decorrelation": 0.014801300751666227,
+        "near_zero_ratio": 0.17458089192708334,
+        "selection_score": 0.010654961749290428,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.689465141296386,
+        "e1_semantic": 9.672401428222656,
+        "e2_binary": 0.042526906232039134,
+        "e3_balance": 0.33096908032894135,
+        "e4_prebinary_margin": 0.00351138001618286,
+        "e5_bit_decorrelation": 0.05502315113941828,
+        "near_zero_ratio": 0.022403971354166666,
+        "selection_score": 0.017063860030068705
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "over_hardened_late",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.546786890711103,
+            "e1_semantic": 2.537745374157315,
+            "e2_binary": 0.3594668543054944,
+            "e3_balance": 0.10826929828950337,
+            "e4_prebinary_margin": 0.0028474175714932027,
+            "e5_bit_decorrelation": 0.0049134449115843465
+          },
+          "val": {
+            "total_loss": 7.1999158223470054,
+            "e1_semantic": 7.188901615142822,
+            "e2_binary": 0.3527316947778066,
+            "e3_balance": 0.149008775750796,
+            "e4_prebinary_margin": 0.002760056173428893,
+            "e5_bit_decorrelation": 0.00889014614901195,
+            "near_zero_ratio": 0.208837890625,
+            "selection_score": 0.011014246443201167
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.25158846942441804,
+            "e1_semantic": 0.24695514710176558,
+            "e2_binary": 0.26291889072883695,
+            "e3_balance": 0.03926966999258314,
+            "e4_prebinary_margin": 0.00255390013612452,
+            "e5_bit_decorrelation": 0.015110087430193311
+          },
+          "val": {
+            "total_loss": 7.850282510121663,
+            "e1_semantic": 7.8396272977193195,
+            "e2_binary": 0.3038539826869965,
+            "e3_balance": 0.15141741981108983,
+            "e4_prebinary_margin": 0.0030749631114304066,
+            "e5_bit_decorrelation": 0.014801300751666227,
+            "near_zero_ratio": 0.17458089192708334,
+            "selection_score": 0.010654961749290428
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.06727343644237234,
+            "e1_semantic": 0.06365822459615413,
+            "e2_binary": 0.2118178503853934,
+            "e3_balance": 0.028990089982038454,
+            "e4_prebinary_margin": 0.002498396289800959,
+            "e5_bit_decorrelation": 0.022545039006287144
+          },
+          "val": {
+            "total_loss": 8.132849025726319,
+            "e1_semantic": 8.12168378829956,
+            "e2_binary": 0.26229461332162224,
+            "e3_balance": 0.16981754501660665,
+            "e4_prebinary_margin": 0.0032046083671351273,
+            "e5_bit_decorrelation": 0.019351323042064904,
+            "near_zero_ratio": 0.14648844401041666,
+            "selection_score": 0.011165220790759971
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.13154056480243093,
+            "e1_semantic": 0.12797929900254876,
+            "e2_binary": 0.18710722135646002,
+            "e3_balance": 0.03273083537462212,
+            "e4_prebinary_margin": 0.0026468469561742886,
+            "e5_bit_decorrelation": 0.02718338935325543
+          },
+          "val": {
+            "total_loss": 8.712481721242268,
+            "e1_semantic": 8.700713920593262,
+            "e2_binary": 0.21576143304506937,
+            "e3_balance": 0.19104020794232687,
+            "e4_prebinary_margin": 0.0030903858908762536,
+            "e5_bit_decorrelation": 0.027516142465174198,
+            "near_zero_ratio": 0.11741129557291667,
+            "selection_score": 0.011768044728940974
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.039519122409235156,
+            "e1_semantic": 0.036405942609001485,
+            "e2_binary": 0.17860388919001535,
+            "e3_balance": 0.025461627844543686,
+            "e4_prebinary_margin": 0.0025029517621511506,
+            "e5_bit_decorrelation": 0.02903042042716628
+          },
+          "val": {
+            "total_loss": 8.589313983917236,
+            "e1_semantic": 8.577821858723958,
+            "e2_binary": 0.22133955458799998,
+            "e3_balance": 0.18438702523708345,
+            "e4_prebinary_margin": 0.0032044099643826485,
+            "e5_bit_decorrelation": 0.027598937166233857,
+            "near_zero_ratio": 0.121875,
+            "selection_score": 0.011492389844544232
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.06778986229383875,
+            "e1_semantic": 0.06440564775728576,
+            "e2_binary": 0.11189900934696198,
+            "e3_balance": 0.04390923372868981,
+            "e4_prebinary_margin": 0.0025904314714439566,
+            "e5_bit_decorrelation": 0.04385790159659726
+          },
+          "val": {
+            "total_loss": 9.295580673217774,
+            "e1_semantic": 9.281228256225585,
+            "e2_binary": 0.13321314454078675,
+            "e3_balance": 0.25896554191907245,
+            "e4_prebinary_margin": 0.0031151244106392066,
+            "e5_bit_decorrelation": 0.04112009573727846,
+            "near_zero_ratio": 0.0716552734375,
+            "selection_score": 0.01435267988120516
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.10344046862973344,
+            "e1_semantic": 0.09843078859682594,
+            "e2_binary": 0.08050468723688807,
+            "e3_balance": 0.08260379084164188,
+            "e4_prebinary_margin": 0.0026020963232786885,
+            "e5_bit_decorrelation": 0.048423005800162046
+          },
+          "val": {
+            "total_loss": 9.280004501342773,
+            "e1_semantic": 9.263965733846028,
+            "e2_binary": 0.09590065131584803,
+            "e3_balance": 0.30006447434425354,
+            "e4_prebinary_margin": 0.0031061050637314716,
+            "e5_bit_decorrelation": 0.04535229243338108,
+            "near_zero_ratio": 0.050455729166666664,
+            "selection_score": 0.016038643573441855
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.0992348324197034,
+            "e1_semantic": 0.09304915504319416,
+            "e2_binary": 0.060811604985169,
+            "e3_balance": 0.11002553637538637,
+            "e4_prebinary_margin": 0.002520829372640167,
+            "e5_bit_decorrelation": 0.05107529026766618
+          },
+          "val": {
+            "total_loss": 10.03653507232666,
+            "e1_semantic": 10.020418866475422,
+            "e2_binary": 0.08310188204050065,
+            "e3_balance": 0.30403450032075247,
+            "e4_prebinary_margin": 0.003448757715523243,
+            "e5_bit_decorrelation": 0.04898949973285198,
+            "near_zero_ratio": 0.04438069661458333,
+            "selection_score": 0.016116220913330714
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.03983087072015873,
+            "e1_semantic": 0.03533969464146399,
+            "e2_binary": 0.06053061256451266,
+            "e3_balance": 0.07611219393355506,
+            "e4_prebinary_margin": 0.002508927666626516,
+            "e5_bit_decorrelation": 0.05517126240191005
+          },
+          "val": {
+            "total_loss": 9.68309046427409,
+            "e1_semantic": 9.666787846883137,
+            "e2_binary": 0.07954290260871251,
+            "e3_balance": 0.3085632453362147,
+            "e4_prebinary_margin": 0.003301255793000261,
+            "e5_bit_decorrelation": 0.04605283153553804,
+            "near_zero_ratio": 0.04178466796875,
+            "selection_score": 0.016302656682363404
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.04948968633654572,
+            "e1_semantic": 0.04425988356760215,
+            "e2_binary": 0.04544582056502501,
+            "e3_balance": 0.09384345862837065,
+            "e4_prebinary_margin": 0.002508492171320887,
+            "e5_bit_decorrelation": 0.058085993819293524
+          },
+          "val": {
+            "total_loss": 9.531487973531087,
+            "e1_semantic": 9.513504981994629,
+            "e2_binary": 0.05597893570860227,
+            "e3_balance": 0.3468011756738027,
+            "e4_prebinary_margin": 0.0030905624696364003,
+            "e5_bit_decorrelation": 0.052261561155319214,
+            "near_zero_ratio": 0.029536946614583334,
+            "selection_score": 0.01798301532662784
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.05600567107044515,
+            "e1_semantic": 0.049011140774625046,
+            "e2_binary": 0.03519074469804764,
+            "e3_balance": 0.13124818667059854,
+            "e4_prebinary_margin": 0.0024249445480693664,
+            "e5_bit_decorrelation": 0.0559649781811805
+          },
+          "val": {
+            "total_loss": 9.706585756937663,
+            "e1_semantic": 9.688629531860352,
+            "e2_binary": 0.04791349445780118,
+            "e3_balance": 0.3478809088468552,
+            "e4_prebinary_margin": 0.0032963852708538374,
+            "e5_bit_decorrelation": 0.05002831866343816,
+            "near_zero_ratio": 0.025447591145833334,
+            "selection_score": 0.017956172558292748
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.01718379683526499,
+            "e1_semantic": 0.012005966977449134,
+            "e2_binary": 0.029329349552946433,
+            "e3_balance": 0.09594856752526193,
+            "e4_prebinary_margin": 0.002425364926013918,
+            "e5_bit_decorrelation": 0.06285428120976402
+          },
+          "val": {
+            "total_loss": 9.689465141296386,
+            "e1_semantic": 9.672401428222656,
+            "e2_binary": 0.042526906232039134,
+            "e3_balance": 0.33096908032894135,
+            "e4_prebinary_margin": 0.00351138001618286,
+            "e5_bit_decorrelation": 0.05502315113941828,
+            "near_zero_ratio": 0.022403971354166666,
+            "selection_score": 0.017063860030068705
+          }
+        }
+      ]
+    },
+    {
+      "prebinary_margin": 0.2,
+      "alpha_4": 0.02,
+      "alpha_5": 0.001,
+      "best_val": {
+        "total_loss": 7.717148049672445,
+        "e1_semantic": 7.706791591644287,
+        "e2_binary": 0.3130975524584452,
+        "e3_balance": 0.1429771383603414,
+        "e4_prebinary_margin": 0.0031847020455946524,
+        "e5_bit_decorrelation": 0.012846460255483786,
+        "near_zero_ratio": 0.18090413411458334,
+        "selection_score": 0.0103563729437689,
+        "epoch": 2,
+        "beta": 1.3333333333333333
+      },
+      "final_val": {
+        "total_loss": 9.778690592447917,
+        "e1_semantic": 9.763587697347004,
+        "e2_binary": 0.04468794216712316,
+        "e3_balance": 0.2902756134668986,
+        "e4_prebinary_margin": 0.0037042245734483004,
+        "e5_bit_decorrelation": 0.06821899885932604,
+        "near_zero_ratio": 0.023372395833333334,
+        "selection_score": 0.015102963585344456
+      },
+      "regime": {
+        "hardness": "too_hard",
+        "stability": "stable_or_improving",
+        "decorrelation": "decorr_balanced"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "beta": 1.0,
+          "train": {
+            "total_loss": 2.5407390282267617,
+            "e1_semantic": 2.531674537488392,
+            "e2_binary": 0.35989493145829154,
+            "e3_balance": 0.10807351484185174,
+            "e4_prebinary_margin": 0.0028502339774387933,
+            "e5_bit_decorrelation": 0.004863267559890768
+          },
+          "val": {
+            "total_loss": 7.15520445505778,
+            "e1_semantic": 7.144303766886393,
+            "e2_binary": 0.36043183207511903,
+            "e3_balance": 0.14462661544481914,
+            "e4_prebinary_margin": 0.0028479484530786674,
+            "e5_bit_decorrelation": 0.008182646974455565,
+            "near_zero_ratio": 0.21494954427083332,
+            "selection_score": 0.010900790709028177
+          }
+        },
+        {
+          "epoch": 2,
+          "beta": 1.3333333333333333,
+          "train": {
+            "total_loss": 0.24730203282975016,
+            "e1_semantic": 0.24263386619942529,
+            "e2_binary": 0.26271645980221886,
+            "e3_balance": 0.03949683840785708,
+            "e4_prebinary_margin": 0.0025541550169388455,
+            "e5_bit_decorrelation": 0.015076389203646354
+          },
+          "val": {
+            "total_loss": 7.717148049672445,
+            "e1_semantic": 7.706791591644287,
+            "e2_binary": 0.3130975524584452,
+            "e3_balance": 0.1429771383603414,
+            "e4_prebinary_margin": 0.0031847020455946524,
+            "e5_bit_decorrelation": 0.012846460255483786,
+            "near_zero_ratio": 0.18090413411458334,
+            "selection_score": 0.0103563729437689
+          }
+        },
+        {
+          "epoch": 3,
+          "beta": 1.6666666666666665,
+          "train": {
+            "total_loss": 0.05070022817789799,
+            "e1_semantic": 0.0470747600708689,
+            "e2_binary": 0.20908260650578,
+            "e3_balance": 0.02925098194252877,
+            "e4_prebinary_margin": 0.00246283089010311,
+            "e5_bit_decorrelation": 0.022836226694995448
+          },
+          "val": {
+            "total_loss": 8.033970896402995,
+            "e1_semantic": 8.023016675313313,
+            "e2_binary": 0.26644132236639656,
+            "e3_balance": 0.16408997178077697,
+            "e4_prebinary_margin": 0.0032912695004294317,
+            "e5_bit_decorrelation": 0.019501908185581365,
+            "near_zero_ratio": 0.14997965494791668,
+            "selection_score": 0.010954239110896984
+          }
+        },
+        {
+          "epoch": 4,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.12455809835699343,
+            "e1_semantic": 0.12095254034336124,
+            "e2_binary": 0.18738953208639508,
+            "e3_balance": 0.03303229349354903,
+            "e4_prebinary_margin": 0.002650738686012725,
+            "e5_bit_decorrelation": 0.027032738853068578
+          },
+          "val": {
+            "total_loss": 8.661637496948241,
+            "e1_semantic": 8.64981517791748,
+            "e2_binary": 0.21843887170155843,
+            "e3_balance": 0.19098725120226542,
+            "e4_prebinary_margin": 0.0031616045317302147,
+            "e5_bit_decorrelation": 0.025811613040665784,
+            "near_zero_ratio": 0.12023111979166666,
+            "selection_score": 0.011822794980804126
+          }
+        },
+        {
+          "epoch": 5,
+          "beta": 2.0,
+          "train": {
+            "total_loss": 0.07473686674964569,
+            "e1_semantic": 0.07127352660477516,
+            "e2_binary": 0.18285015402805238,
+            "e3_balance": 0.031111530986215385,
+            "e4_prebinary_margin": 0.0025769291966710062,
+            "e5_bit_decorrelation": 0.027723872972031435
+          },
+          "val": {
+            "total_loss": 8.537322203318277,
+            "e1_semantic": 8.526278114318847,
+            "e2_binary": 0.23276673058668773,
+            "e3_balance": 0.1725256790717443,
+            "e4_prebinary_margin": 0.0033893723816921313,
+            "e5_bit_decorrelation": 0.02228563278913498,
+            "near_zero_ratio": 0.12869873046875,
+            "selection_score": 0.01104402433987707
+          }
+        },
+        {
+          "epoch": 6,
+          "beta": 3.333333333333333,
+          "train": {
+            "total_loss": 0.10295439690041046,
+            "e1_semantic": 0.09909440892903755,
+            "e2_binary": 0.1135973895234721,
+            "e3_balance": 0.052586138071048824,
+            "e4_prebinary_margin": 0.0026323026389859262,
+            "e5_bit_decorrelation": 0.04206067139194125
+          },
+          "val": {
+            "total_loss": 8.988955815633139,
+            "e1_semantic": 8.97496477762858,
+            "e2_binary": 0.13246867756048838,
+            "e3_balance": 0.25125969350337984,
+            "e4_prebinary_margin": 0.0030846653195718923,
+            "e5_bit_decorrelation": 0.04174406075229247,
+            "near_zero_ratio": 0.07043050130208334,
+            "selection_score": 0.013991108817917607
+          }
+        },
+        {
+          "epoch": 7,
+          "beta": 4.666666666666666,
+          "train": {
+            "total_loss": 0.07577163685068843,
+            "e1_semantic": 0.07126967401487665,
+            "e2_binary": 0.08080030427802176,
+            "e3_balance": 0.07184104768648034,
+            "e4_prebinary_margin": 0.00261044886761478,
+            "e5_bit_decorrelation": 0.04969788214990071
+          },
+          "val": {
+            "total_loss": 9.352260780334472,
+            "e1_semantic": 9.337468783060709,
+            "e2_binary": 0.10315492550532022,
+            "e3_balance": 0.2729807823896408,
+            "e4_prebinary_margin": 0.003341638296842575,
+            "e5_bit_decorrelation": 0.04456060801943143,
+            "near_zero_ratio": 0.05450846354166667,
+            "selection_score": 0.014791981748491525
+          }
+        },
+        {
+          "epoch": 8,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.046116995452237984,
+            "e1_semantic": 0.04166310222464658,
+            "e2_binary": 0.061639256668942315,
+            "e3_balance": 0.07461796418896743,
+            "e4_prebinary_margin": 0.0025551756577832357,
+            "e5_bit_decorrelation": 0.05549878760107926
+          },
+          "val": {
+            "total_loss": 9.122951634724934,
+            "e1_semantic": 9.10639476776123,
+            "e2_binary": 0.08201049615939458,
+            "e3_balance": 0.3124735822280248,
+            "e4_prebinary_margin": 0.003404890513047576,
+            "e5_bit_decorrelation": 0.04505799741794666,
+            "near_zero_ratio": 0.0433837890625,
+            "selection_score": 0.016556939880674085
+          }
+        },
+        {
+          "epoch": 9,
+          "beta": 6.0,
+          "train": {
+            "total_loss": 0.04443034219466859,
+            "e1_semantic": 0.03950651547472392,
+            "e2_binary": 0.06104156820192223,
+            "e3_balance": 0.08418134248682431,
+            "e4_prebinary_margin": 0.002530453384055623,
+            "e5_bit_decorrelation": 0.05373518183117821
+          },
+          "val": {
+            "total_loss": 9.401526832580567,
+            "e1_semantic": 9.3861234664917,
+            "e2_binary": 0.08172848174969355,
+            "e3_balance": 0.2893848637739817,
+            "e4_prebinary_margin": 0.0033942278164128463,
+            "e5_bit_decorrelation": 0.04907522487143676,
+            "near_zero_ratio": 0.042891438802083334,
+            "selection_score": 0.015403487787395715
+          }
+        },
+        {
+          "epoch": 10,
+          "beta": 8.0,
+          "train": {
+            "total_loss": 0.04531502252932461,
+            "e1_semantic": 0.040467638822571775,
+            "e2_binary": 0.04590728894940444,
+            "e3_balance": 0.08557670052562441,
+            "e4_prebinary_margin": 0.0025341021606609935,
+            "e5_bit_decorrelation": 0.05879383534193039
+          },
+          "val": {
+            "total_loss": 9.130125745137532,
+            "e1_semantic": 9.113417307535807,
+            "e2_binary": 0.0565051294863224,
+            "e3_balance": 0.32054165105024973,
+            "e4_prebinary_margin": 0.00311801473920544,
+            "e5_bit_decorrelation": 0.05397093929350376,
+            "near_zero_ratio": 0.029850260416666666,
+            "selection_score": 0.016708465081453325
+          }
+        },
+        {
+          "epoch": 11,
+          "beta": 10.0,
+          "train": {
+            "total_loss": 0.03424346301748994,
+            "e1_semantic": 0.02822302024412368,
+            "e2_binary": 0.03581964355849084,
+            "e3_balance": 0.11108802517964726,
+            "e4_prebinary_margin": 0.0024718483765831306,
+            "e5_bit_decorrelation": 0.05840783438512257
+          },
+          "val": {
+            "total_loss": 9.70586051940918,
+            "e1_semantic": 9.68946132659912,
+            "e2_binary": 0.04976170634229978,
+            "e3_balance": 0.3154798368612925,
+            "e4_prebinary_margin": 0.003437648822243015,
+            "e5_bit_decorrelation": 0.05885479301214218,
+            "near_zero_ratio": 0.025850423177083335,
+            "selection_score": 0.016399216675944628
+          }
+        },
+        {
+          "epoch": 12,
+          "beta": 12.0,
+          "train": {
+            "total_loss": 0.009412308957516437,
+            "e1_semantic": 0.00545626659156932,
+            "e2_binary": 0.029787730070806685,
+            "e3_balance": 0.07084852561709426,
+            "e4_prebinary_margin": 0.0024679165178289014,
+            "e5_bit_decorrelation": 0.06638043278029987
+          },
+          "val": {
+            "total_loss": 9.778690592447917,
+            "e1_semantic": 9.763587697347004,
+            "e2_binary": 0.04468794216712316,
+            "e3_balance": 0.2902756134668986,
+            "e4_prebinary_margin": 0.0037042245734483004,
+            "e5_bit_decorrelation": 0.06821899885932604,
+            "near_zero_ratio": 0.023372395833333334,
+            "selection_score": 0.015102963585344456
+          }
+        }
+      ]
+    }
+  ]
+}

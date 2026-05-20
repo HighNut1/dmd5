@@ -1,0 +1,6 @@
+group_name,scope_key,num_checkpoints,lambda_ctm,lambda_rel,lambda_bin,lambda_bal,lambda_stab,lambda_geo,lambda_key,head_lr,reliability_lr,classifier_lr,layer4_lr,m_key
+G1_head_only_fixed_mask,head_only,2,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,1e-05,1e-06,,
+G2_layer4_fixed_mask_conservative,layer4,3,0.0008,0.0001,0.1,0.01,0.001,0.001,0.0,3e-06,5e-06,1e-06,5e-07,
+G3_layer4_fixed_mask_main,layer4,5,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,1e-05,1e-06,1e-06,
+G4_layer4_alternating_mask,layer4,6,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,1e-05,1e-06,1e-06,
+G5_layer4_fixed_mask_key_security_finetune,layer4,2,0.0008,0.0001,0.1,0.01,0.001,0.001,0.0002,3e-06,5e-06,1e-06,5e-07,0.3

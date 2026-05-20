@@ -1,0 +1,2 @@
+fusion_type,alpha,K,eer,threshold,FA_count,FR_count,corrected_FA_count,corrected_FR_count,new_FA_count,new_FR_count
+global+block_average,0.7,0,0.07963875205254517,0.2589620351791382,477,17,21,0,41,2

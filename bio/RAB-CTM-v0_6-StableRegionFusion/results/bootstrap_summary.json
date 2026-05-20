@@ -1,0 +1,10 @@
+{
+  "num_bootstrap": 1000,
+  "bootstrap_mean_improvement": -0.0013364532019704447,
+  "bootstrap_ci95": [
+    -0.010262725779967188,
+    0.008949096880131346
+  ],
+  "bootstrap_p_improve": 0.345,
+  "improvement_statistically_stable": false
+}

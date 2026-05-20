@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-05-07T04:16:19.669167+00:00",
+  "answers": {
+    "1_r0_eval_reproduced": true,
+    "2_z0_aligned_no_train_reproduced": true,
+    "3_trace_s4_has_intermediate_better_than_last": true,
+    "4_lower_lr_improves_d4": true,
+    "5_shorter_step_improves_d4": true,
+    "6_freeze_bn_plus_preservation_improves_d4": true,
+    "7_stable_candidate_available": true,
+    "8_tail_ready_candidate_available": true,
+    "9_deploy_candidate_available": false,
+    "10_next_step": "StageB_Refine_Tail"
+  },
+  "decision_flags": {
+    "stageB_freezebn_v3_valid": true,
+    "r0_reproduced": true,
+    "z0_aligned_reproduced": true,
+    "trace_s4_better_than_last": true,
+    "lower_lr_helped": true,
+    "shorter_step_helped": true,
+    "preservation_helped": true,
+    "stable_candidate_available": true,
+    "tail_ready_candidate_available": true,
+    "deploy_candidate_available": false,
+    "recommend_stageB_refine_tail": true,
+    "recommend_stageC_small_full_training": false,
+    "need_more_freezebn_stability_fix": false,
+    "recommend_stop_training": false
+  },
+  "recommendation_text": "本阶段已经证明 freeze BN 路线可以把指标压回到稳定候选区间。 下一步可以进入 StageB-Refine-Tail，但仍要保持 freeze BN、低学习率和 preservation 约束。 建议优先使用本阶段 best_freezebn_candidate 作为 tail 实验的初始化点。 后续只允许非常轻量的 tail 修正，并持续监控 frozen D4 与高置信符号位漂移。"
+}

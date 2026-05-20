@@ -1,0 +1,7 @@
+group_name,loss_config,trainable_parts,z_head_lr,reliability_head_lr,tau_lr,lambda_ctm,lambda_rel,lambda_tau,lambda_preserve,lambda_selected_preserve,tau_max,max_batches,save_batches,tau_disabled
+B1_tau_only,tau_only,tau_param,2e-08,1e-06,1e-05,0.0,0.0,0.001,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",false
+B2_reliability_only,reliability_only,reliability_head,2e-08,1e-06,1e-05,0.0005,0.001,0.0,0.0,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true
+B3_reliability_ctm_loss,reliability_ctm_loss,"reliability_head,z_head",2e-08,1e-06,1e-05,0.0005,0.001,0.0,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true
+B4_tau_reliability_preserve,tau_reliability_preserve,"tau_param,reliability_head,z_head",2e-08,1e-06,1e-05,0.0005,0.001,0.001,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",false
+B5_full_binary_head_light,full_binary_head_light,"z_head,reliability_head,tau_param",2e-08,1e-06,1e-05,0.0005,0.001,0.001,0.001,0.001,0.05,20,"[3, 5, 8, 10, 15, 20]",false
+B6_full_binary_head_no_tau,full_binary_head_no_tau,"z_head,reliability_head",2e-08,1e-06,1e-05,0.0005,0.001,0.0,0.001,0.001,0.05,20,"[3, 5, 8, 10, 15, 20]",true

@@ -1,0 +1,95 @@
+{
+  "no_model_training": true,
+  "binary_unchanged": true,
+  "train_samples": 3360,
+  "test_samples": 240,
+  "num_bits": 1024,
+  "train_hard_field_audit": {
+    "available_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "z_field": "embeddings",
+    "hard_field": null,
+    "hard_generated_from_sign_z": true,
+    "hard_normalization": "sign(z>=0)->{-1,+1}",
+    "z_available": true,
+    "z_shape": [
+      3360,
+      1024
+    ],
+    "hard_shape": [
+      3360,
+      1024
+    ],
+    "hard_values": [
+      -1,
+      1
+    ],
+    "labels_field": "labels",
+    "finger_id_field": "user_ids",
+    "paths_field": "image_paths",
+    "impression_id_field": "impression_ids",
+    "sorted_by": [
+      "finger_id",
+      "impression_id",
+      "path"
+    ],
+    "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+    "num_samples": 3360,
+    "num_bits": 1024,
+    "num_fingers_with_at_least_2_samples": 70
+  },
+  "test_hard_field_audit": {
+    "available_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "z_field": "embeddings",
+    "hard_field": null,
+    "hard_generated_from_sign_z": true,
+    "hard_normalization": "sign(z>=0)->{-1,+1}",
+    "z_available": true,
+    "z_shape": [
+      240,
+      1024
+    ],
+    "hard_shape": [
+      240,
+      1024
+    ],
+    "hard_values": [
+      -1,
+      1
+    ],
+    "labels_field": "labels",
+    "finger_id_field": "user_ids",
+    "paths_field": "image_paths",
+    "impression_id_field": "impression_ids",
+    "sorted_by": [
+      "finger_id",
+      "impression_id",
+      "path"
+    ],
+    "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+    "num_samples": 240,
+    "num_bits": 1024,
+    "num_fingers_with_at_least_2_samples": 30
+  },
+  "test_full1024_eer": 0.07816091954022988,
+  "test_full1024_auc": 0.9762819610602862,
+  "test_full1024_genuine_mean": 0.2647182047367096,
+  "test_full1024_impostor_mean": 0.4708213210105896,
+  "reference_full1024_gate_eer": 0.07816091954022988,
+  "matches_reference_full1024": true
+}

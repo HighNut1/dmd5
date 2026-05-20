@@ -1,0 +1,229 @@
+{
+  "baseline_eer": 0.07289326765188835,
+  "best_variant": "original_hard_grid",
+  "best": {
+    "variant": "original_hard_grid",
+    "cv_mean_eer": 0.07047619047619047,
+    "cv_std_eer": 0.028674417556808753,
+    "num_folds_beating_baseline": 4,
+    "best_fold_eer": 0.0261904761904762,
+    "worst_fold_eer": 0.11666666666666667,
+    "mean_corrected_FA": 2.2,
+    "mean_new_FA": 2.6,
+    "mean_net_error_change": 0.2,
+    "selected_regions_frequency": {
+      "7": 2,
+      "12": 1,
+      "3|7": 1,
+      "3|5|12": 1
+    },
+    "selected_alpha_frequency": {
+      "0.4": 4,
+      "0.5": 1
+    },
+    "selected_fusion_type_frequency": {
+      "global_plus_FA_penalized_region": 5
+    }
+  },
+  "per_variant": {
+    "foreground_centered_grid": {
+      "variant": "foreground_centered_grid",
+      "cv_mean_eer": 0.07666666666666666,
+      "cv_std_eer": 0.03080183167389758,
+      "num_folds_beating_baseline": 3,
+      "best_fold_eer": 0.0261904761904762,
+      "worst_fold_eer": 0.11904761904761905,
+      "mean_corrected_FA": 1.6,
+      "mean_new_FA": 2.4,
+      "mean_net_error_change": 1.8,
+      "selected_regions_frequency": {
+        "7": 2,
+        "8": 1,
+        "1": 1,
+        "12": 1
+      },
+      "selected_alpha_frequency": {
+        "0.4": 3,
+        "0.5": 1,
+        "0.6": 1
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "multi_grid_ensemble": {
+      "variant": "multi_grid_ensemble",
+      "cv_mean_eer": 0.07047619047619047,
+      "cv_std_eer": 0.030177103843342584,
+      "num_folds_beating_baseline": 4,
+      "best_fold_eer": 0.023809523809523822,
+      "worst_fold_eer": 0.11904761904761905,
+      "mean_corrected_FA": 3.6,
+      "mean_new_FA": 2.4,
+      "mean_net_error_change": -0.8,
+      "selected_regions_frequency": {
+        "48": 1,
+        "32": 1,
+        "12": 1,
+        "81": 1,
+        "25": 1
+      },
+      "selected_alpha_frequency": {
+        "0.4": 3,
+        "0.5": 2
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "original_hard_grid": {
+      "variant": "original_hard_grid",
+      "cv_mean_eer": 0.07047619047619047,
+      "cv_std_eer": 0.028674417556808753,
+      "num_folds_beating_baseline": 4,
+      "best_fold_eer": 0.0261904761904762,
+      "worst_fold_eer": 0.11666666666666667,
+      "mean_corrected_FA": 2.2,
+      "mean_new_FA": 2.6,
+      "mean_net_error_change": 0.2,
+      "selected_regions_frequency": {
+        "7": 2,
+        "12": 1,
+        "3|7": 1,
+        "3|5|12": 1
+      },
+      "selected_alpha_frequency": {
+        "0.4": 4,
+        "0.5": 1
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "shifted_4x4_grid_dx-8_dy0": {
+      "variant": "shifted_4x4_grid_dx-8_dy0",
+      "cv_mean_eer": 0.07333333333333333,
+      "cv_std_eer": 0.037928205241409295,
+      "num_folds_beating_baseline": 4,
+      "best_fold_eer": 0.01904761904761906,
+      "worst_fold_eer": 0.1380952380952381,
+      "mean_corrected_FA": 3.0,
+      "mean_new_FA": 2.0,
+      "mean_net_error_change": -0.6,
+      "selected_regions_frequency": {
+        "12": 1,
+        "7": 2,
+        "7|12": 1,
+        "0": 1
+      },
+      "selected_alpha_frequency": {
+        "0.5": 3,
+        "0.4": 2
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "shifted_4x4_grid_dx0_dy-8": {
+      "variant": "shifted_4x4_grid_dx0_dy-8",
+      "cv_mean_eer": 0.0838095238095238,
+      "cv_std_eer": 0.032099618183528994,
+      "num_folds_beating_baseline": 3,
+      "best_fold_eer": 0.045238095238095265,
+      "worst_fold_eer": 0.1404761904761905,
+      "mean_corrected_FA": 1.2,
+      "mean_new_FA": 1.0,
+      "mean_net_error_change": 1.0,
+      "selected_regions_frequency": {
+        "7": 1,
+        "3|7": 1,
+        "8": 1,
+        "0|7": 1,
+        "0": 1
+      },
+      "selected_alpha_frequency": {
+        "0.4": 2,
+        "0.5": 1,
+        "0.6": 2
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "shifted_4x4_grid_dx0_dy8": {
+      "variant": "shifted_4x4_grid_dx0_dy8",
+      "cv_mean_eer": 0.08904761904761906,
+      "cv_std_eer": 0.024074713637646728,
+      "num_folds_beating_baseline": 1,
+      "best_fold_eer": 0.045238095238095265,
+      "worst_fold_eer": 0.11904761904761905,
+      "mean_corrected_FA": 1.6,
+      "mean_new_FA": 2.8,
+      "mean_net_error_change": 2.2,
+      "selected_regions_frequency": {
+        "7": 1,
+        "5": 1,
+        "1|3|8": 1,
+        "8": 1,
+        "6": 1
+      },
+      "selected_alpha_frequency": {
+        "0.5": 2,
+        "0.4": 3
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "shifted_4x4_grid_dx8_dy0": {
+      "variant": "shifted_4x4_grid_dx8_dy0",
+      "cv_mean_eer": 0.07285714285714284,
+      "cv_std_eer": 0.02700466072144347,
+      "num_folds_beating_baseline": 2,
+      "best_fold_eer": 0.023809523809523822,
+      "worst_fold_eer": 0.1,
+      "mean_corrected_FA": 1.4,
+      "mean_new_FA": 2.8,
+      "mean_net_error_change": 1.8,
+      "selected_regions_frequency": {
+        "7": 2,
+        "6|7|8": 1,
+        "6|7": 1,
+        "3|6|9": 1
+      },
+      "selected_alpha_frequency": {
+        "0.4": 4,
+        "0.5": 1
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    },
+    "soft_region_pooling_probe": {
+      "variant": "soft_region_pooling_probe",
+      "cv_mean_eer": 0.08142857142857143,
+      "cv_std_eer": 0.0377484213002027,
+      "num_folds_beating_baseline": 2,
+      "best_fold_eer": 0.023809523809523822,
+      "worst_fold_eer": 0.1404761904761905,
+      "mean_corrected_FA": 0.6,
+      "mean_new_FA": 1.2,
+      "mean_net_error_change": 1.2,
+      "selected_regions_frequency": {
+        "2": 1,
+        "6": 1,
+        "2|3|11": 1,
+        "0": 1,
+        "7": 1
+      },
+      "selected_alpha_frequency": {
+        "0.5": 2,
+        "0.4": 2,
+        "0.6": 1
+      },
+      "selected_fusion_type_frequency": {
+        "global_plus_FA_penalized_region": 5
+      }
+    }
+  }
+}

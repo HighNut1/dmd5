@@ -1,0 +1,12 @@
+{
+  "z_head_initialized_from_original": true,
+  "classifier_initialized_from_original": true,
+  "tau_initialized_zero": true,
+  "reliability_initialized_from_ctm_prior": true,
+  "reliability_init_mean": 0.8516819477081299,
+  "reliability_init_std": 0.13206790387630463,
+  "initial_tau_abs_mean": 0.0,
+  "initial_tau_abs_max": 0.0,
+  "notes": "z_head shape mismatch: source=(1024, 512) target=(1024, 1024); original 1024-d z_prebinary wrapped as Binary Head input",
+  "z_head_initialization_mode": "identity_passthrough_over_original_z_prebinary"
+}

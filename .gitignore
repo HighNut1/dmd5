@@ -1,0 +1,23 @@
+# Large experiment artifacts
+**/checkpoints/
+**/embeddings/
+**/runs/
+**/wandb/
+**/cache/
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.h5
+*.hdf5
+
+# Python and local runtime files
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+.venv_*/
+.mypy_cache/
+.pytest_cache/

@@ -1,0 +1,9 @@
+variant,variant_type,status,num_regions,source,fallback_used,dx,dy
+original_hard_grid,original,available,16,previous_pair_level_scores,False,,
+foreground_centered_grid,image_alignment,available,16,/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/foreground_centered_grid_embeddings.npz,False,,
+shifted_4x4_grid_dx-8_dy0,shifted_4x4_grid,available,16,/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx-8_dy0_embeddings.npz,False,-8,0
+shifted_4x4_grid_dx8_dy0,shifted_4x4_grid,available,16,/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx8_dy0_embeddings.npz,False,8,0
+shifted_4x4_grid_dx0_dy-8,shifted_4x4_grid,available,16,/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx0_dy-8_embeddings.npz,False,0,-8
+shifted_4x4_grid_dx0_dy8,shifted_4x4_grid,available,16,/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx0_dy8_embeddings.npz,False,0,8
+soft_region_pooling_probe,soft_score_space_probe,available,16,original_hard_grid weighted by Gaussian neighbors,False,,
+multi_grid_ensemble,multi_grid_score_space_probe,available,89,source embeddings plus available shifted variants,False,,

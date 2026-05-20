@@ -1,0 +1,16 @@
+group_name,epoch,checkpoint_tag,unknown_key_eer,fixed_unknown_far,revocation,bit_flip_vs_R0,progress_role,notes
+D1_head_only_distill,1,epoch1,0.0,NaN,0.4082729381819566,0.0033976236979166665,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D1_head_only_distill,2,epoch2,0.0,NaN,0.41040654480457306,0.005057779947916666,not_candidate,real image-level teacher distillation; model initialized only from aligned checkpoint
+D1_head_only_distill,3,epoch3,0.0,NaN,0.4099442958831787,0.006034342447916666,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,1,epoch1,3.4209085933223865e-05,NaN,0.40974357600013417,0.00411376953125,not_candidate,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,2,epoch2,6.841817186644773e-06,NaN,0.4107679948210716,0.0060791015625,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,3,epoch3,0.0,NaN,0.409495251874129,0.007279459635416667,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,4,epoch4,0.0,NaN,0.4095558375120163,0.00811767578125,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,5,epoch5,0.0,NaN,0.40979622304439545,0.008821614583333333,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,1,epoch1,0.0,NaN,0.4078924283385277,0.0023478190104166668,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,2,epoch2,6.841817186644773e-06,NaN,0.40944548944632214,0.00352783203125,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,3,epoch3,6.841817186644773e-06,NaN,0.4105939691265424,0.004300944010416667,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,4,epoch4,6.841817186644773e-06,NaN,0.4088338414827983,0.0048258463541666664,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,5,epoch5,0.0,NaN,0.41076180214683217,0.005179850260416666,teacher_fit_but_geometry_failed,real image-level teacher distillation; model initialized only from aligned checkpoint
+D4_security_guardrail_finetune,1,epoch1,0.0,NaN,0.4097844772040844,0.001318359375,teacher_not_learned,real image-level teacher distillation; model initialized only from aligned checkpoint
+D4_security_guardrail_finetune,2,epoch2,6.841817186644773e-06,NaN,0.4086046628654003,0.0023681640625,teacher_not_learned,real image-level teacher distillation; model initialized only from aligned checkpoint

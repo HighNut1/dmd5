@@ -1,0 +1,18 @@
+{
+  "datahub_ready": true,
+  "r0_datahub_replay_passed": true,
+  "datahub_r0_frozen_d4_eer": 0.0727224958949097,
+  "datahub_r0_full1024_eer": 0.07816091954022988,
+  "datahub_r0_allpairs_eer": 0.0927801724137931,
+  "datahub_r0_overlap_proxy": 0.056689453124999956,
+  "ofg_v1_clean_ablation_ready": true,
+  "external_supervised_pretrain_ready": true,
+  "external_ssl_pretrain_ready": true,
+  "current_final_d4_eval_ready": true,
+  "old_rawbinary_requires_code_changes": true,
+  "old_ctm_requires_code_changes": true,
+  "nist14_supervised_forbidden": true,
+  "fvc2004_test_leakage_free": true,
+  "blocking_issues": [],
+  "recommended_next_step": "Run OFG-v1 clean ablation first."
+}

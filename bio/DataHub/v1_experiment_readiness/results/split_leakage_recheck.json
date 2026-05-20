@@ -1,0 +1,63 @@
+{
+  "fvc2004_test_in_external_train": false,
+  "fvc2004_test_in_external_ssl": false,
+  "fvc2004_test_in_external_val": false,
+  "fvc2004_test_present_in_excluded_or_reserved": true,
+  "duplicate_or_near_duplicate_in_external": false,
+  "detail": {
+    "external_train": {
+      "standard_path_hits": [],
+      "original_path_hits": [],
+      "sha_hits": [],
+      "global_finger_hits": [],
+      "contains_fvc2004test_dataset": false,
+      "has_hit": false
+    },
+    "external_val": {
+      "standard_path_hits": [],
+      "original_path_hits": [],
+      "sha_hits": [],
+      "global_finger_hits": [],
+      "contains_fvc2004test_dataset": false,
+      "has_hit": false
+    },
+    "external_ssl": {
+      "standard_path_hits": [],
+      "original_path_hits": [],
+      "sha_hits": [],
+      "global_finger_hits": [],
+      "contains_fvc2004test_dataset": false,
+      "has_hit": false
+    },
+    "excluded_or_unsafe": {
+      "standard_path_hits": [],
+      "original_path_hits": [],
+      "sha_hits": [
+        "01738bb1fc413ebffba16695df7a53d2497da43b88b55da2fb62259b24b9ca50",
+        "024e523c0ec08179a09b820d4aa475767b661676f9c15e69063987b2162bf469",
+        "025d352e8f37af45bf1626bbc8b0a678385064519456eff9843e05837383a00c",
+        "02a7abfe29d4f5572b04c816af64834852949871c309283f8501564415b3c84e",
+        "04307b6c0a7c5651c2b4b9760f421e76083384e7dd9d134c42d6ed2e77e72a4d",
+        "0543e1c00ef6f4ed2b0526180b6d86ceccf5a37df6ae8f0e6c60ec36ce2d1d0b",
+        "05af139a645c324b5f966b0c653b96f2dc232ecdb01c949fe1b14712937050a0",
+        "0616a2448a23e4f4f13072c730aea50eb074adf00f6843a0d3cdd0464335ddc0",
+        "06e70622e1d1dda8657913dce20bae4caeeddd488dd6d26dfe0d7e937c86e24c",
+        "07627ebaf08a4e20dbdca6bea472735dbf2095651beab0b1cc1b0812f2581075",
+        "082822058832803fb33245bdfc516b86649f0b956bf64e4e908fd6f35fd39185",
+        "0c34a3219a41607d6466da44cb19d31dcf489a2af72f82704dd589d1e740ecc7",
+        "0cbbd0b0b3811967773283a0e5f5617ed51a31de3a14be032340eee2b275b46d",
+        "0d22148ce9edbab475dd4efed00ae0a7078331ac9790b233eb5aa8dafee81ea5",
+        "0d96f540ede6b664f1ad95ad7a253fd61e521bffa98f50ebb56b6c5e5a79a334",
+        "0dc9b62d9b9a016c5e2a3984c8e36a9051495e7f2b9967e37a6e05774ee153fe",
+        "0e36b690176e1c969964697652aa933f6905592ba2db5c71944055488434e550",
+        "0f281a24d24a5d65f0a13d923e6a7fbeb7f82d98dbd54a7edb92ab3dcb72967b",
+        "10ccd90f9f6527d7e459d5f1daa66757064064cb1d4f3a5580a20e0d0c8eaed2",
+        "111ee5ecea87ee59c7b529527e403b8284558d462c8378fd9b1dda422d75a26f"
+      ],
+      "global_finger_hits": [],
+      "contains_fvc2004test_dataset": false,
+      "has_hit": true
+    }
+  },
+  "fvc2004_test_leakage_free": true
+}

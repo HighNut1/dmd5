@@ -1,0 +1,2 @@
+DEFAULT_P = 16
+DEFAULT_K = 4

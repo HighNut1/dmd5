@@ -1,0 +1,4 @@
+group,tag,checkpoint,final_d4_eer,delta_final_d4,full1024_gate_eer,allpairs_eer,overlap_proxy,unknown_key_eer,revocation,deploy_candidate
+D1_head_soft_preserve,step5,/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step5.pth,0.07316912972085386,0.00027586206896551557,0.07783251231527094,0.09313936781609196,0.0576171875,1.6420361247947458e-05,0.4091025346517563,False
+D1_head_soft_preserve,step10,/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step10.pth,0.07319211822660099,0.00029885057471264187,0.07816091954022988,0.09170258620689656,0.0576171875,3.284072249589491e-06,0.40979884505271913,False
+D1_head_soft_preserve,step20,/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step20.pth,0.07341215106732348,0.0005188834154351285,0.07816091954022988,0.09148706896551724,0.0576171875,1.6420361247947458e-05,0.4108664846420288,False

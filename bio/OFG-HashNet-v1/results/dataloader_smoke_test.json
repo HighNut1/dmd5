@@ -1,0 +1,55 @@
+{
+  "rgb_batch_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "rgb_label_min": 0,
+  "rgb_label_max": 0,
+  "ofg_image_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "ori_sin_shape": [
+    8,
+    1,
+    224,
+    224
+  ],
+  "ori_cos_shape": [
+    8,
+    1,
+    224,
+    224
+  ],
+  "quality_shape": [
+    8,
+    1,
+    224,
+    224
+  ],
+  "foreground_shape": [
+    8,
+    1,
+    224,
+    224
+  ],
+  "prior_stack_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "ofg_label_min": 0,
+  "ofg_label_max": 0,
+  "metadata_has_global_finger_id": true,
+  "no_nan_inf_image": true,
+  "no_nan_inf_prior": true,
+  "labels_in_0_69": true,
+  "random_geometric_augmentation": false,
+  "new_augmented_images_generated": false,
+  "passed": true
+}

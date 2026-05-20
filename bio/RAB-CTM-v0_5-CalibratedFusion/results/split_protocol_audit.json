@@ -1,0 +1,182 @@
+{
+  "protocol_A": {
+    "group_to_split": {
+      "001": "calibration",
+      "090": "calibration",
+      "070": "calibration",
+      "015": "calibration",
+      "085": "calibration",
+      "018": "calibration",
+      "072": "calibration",
+      "029": "calibration",
+      "098": "calibration",
+      "087": "calibration",
+      "032": "calibration",
+      "065": "calibration",
+      "054": "calibration",
+      "004": "calibration",
+      "082": "calibration",
+      "026": "calibration",
+      "078": "calibration",
+      "014": "calibration",
+      "036": "validation",
+      "094": "validation",
+      "058": "validation",
+      "005": "validation",
+      "095": "validation",
+      "076": "validation",
+      "028": "test",
+      "096": "test",
+      "055": "test",
+      "089": "test",
+      "012": "test",
+      "030": "test"
+    },
+    "counts": {
+      "calibration": {
+        "pairs": 2268,
+        "genuine": 126,
+        "impostor": 2142
+      },
+      "excluded_cross_split": {
+        "pairs": 3528,
+        "genuine": 0,
+        "impostor": 3528
+      },
+      "validation": {
+        "pairs": 252,
+        "genuine": 42,
+        "impostor": 210
+      },
+      "test": {
+        "pairs": 252,
+        "genuine": 42,
+        "impostor": 210
+      }
+    },
+    "test_leakage_detected": false,
+    "pair_random_split_used": false
+  },
+  "protocol_B": {
+    "num_folds": 5,
+    "fallback_used": false,
+    "fold_counts": [
+      {
+        "calibration": {
+          "pairs": 2268,
+          "genuine": 126,
+          "impostor": 2142
+        },
+        "excluded_cross_split": {
+          "pairs": 3528,
+          "genuine": 0,
+          "impostor": 3528
+        },
+        "validation": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        },
+        "test": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        }
+      },
+      {
+        "test": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        },
+        "excluded_cross_split": {
+          "pairs": 3528,
+          "genuine": 0,
+          "impostor": 3528
+        },
+        "calibration": {
+          "pairs": 2268,
+          "genuine": 126,
+          "impostor": 2142
+        },
+        "validation": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        }
+      },
+      {
+        "calibration": {
+          "pairs": 2268,
+          "genuine": 126,
+          "impostor": 2142
+        },
+        "excluded_cross_split": {
+          "pairs": 3528,
+          "genuine": 0,
+          "impostor": 3528
+        },
+        "test": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        },
+        "validation": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        }
+      },
+      {
+        "calibration": {
+          "pairs": 2268,
+          "genuine": 126,
+          "impostor": 2142
+        },
+        "excluded_cross_split": {
+          "pairs": 3528,
+          "genuine": 0,
+          "impostor": 3528
+        },
+        "validation": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        },
+        "test": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        }
+      },
+      {
+        "calibration": {
+          "pairs": 2268,
+          "genuine": 126,
+          "impostor": 2142
+        },
+        "excluded_cross_split": {
+          "pairs": 3528,
+          "genuine": 0,
+          "impostor": 3528
+        },
+        "validation": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        },
+        "test": {
+          "pairs": 252,
+          "genuine": 42,
+          "impostor": 210
+        }
+      }
+    ]
+  },
+  "rules": {
+    "same_finger_never_crosses_splits": true,
+    "cross_split_impostor_pairs_excluded": true,
+    "calibration_selects_regions": true,
+    "test_selects_regions": false
+  }
+}

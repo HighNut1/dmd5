@@ -1,0 +1,13 @@
+{
+  "plots_skipped": false,
+  "generated": [
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/delta_z_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/tau_vs_nearzero.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/gate_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/weighted_gap_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/reliability_shift.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/recomputed_vs_frozen_ctm.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/v1_v2_v3_comparison.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/plots/guardrail_heatmap.png"
+  ]
+}

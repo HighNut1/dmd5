@@ -1,0 +1,138 @@
+[
+  {
+    "allowed_uses": [
+      "final_eval"
+    ],
+    "dataset_name": "FVC2004core/test",
+    "final_eval_forbidden": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Current Final-D4/R0 final evaluation split; never used for training/pretraining.",
+    "orientation_prior_required": true,
+    "orientation_prior_risk": "low",
+    "role": "final_eval_only",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+    "ssl_ready": false,
+    "supervised_ready": true
+  },
+  {
+    "allowed_uses": [
+      "excluded_or_reserved"
+    ],
+    "dataset_name": "processed_test",
+    "final_eval_forbidden": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Duplicate/reserved copy of FVC2004 current test; excluded from all training/pretraining.",
+    "orientation_prior_required": false,
+    "orientation_prior_risk": "low",
+    "role": "final_eval_duplicate_or_reserved",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/test",
+    "ssl_ready": false,
+    "supervised_ready": false
+  },
+  {
+    "allowed_uses": [
+      "current_protocol_finetune"
+    ],
+    "dataset_name": "FVC2004enhance/train",
+    "final_eval_forbidden": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Offline _orig + _augN train set; prior is generated from each standard augmented image.",
+    "orientation_prior_required": true,
+    "orientation_prior_risk": "high",
+    "role": "current_protocol_finetune",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+    "ssl_ready": false,
+    "supervised_ready": true
+  },
+  {
+    "allowed_uses": [
+      "excluded_or_reserved"
+    ],
+    "dataset_name": "processed_train",
+    "final_eval_forbidden": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Duplicate of FVC2004enhance/train; excluded to avoid double-counting.",
+    "orientation_prior_required": false,
+    "orientation_prior_risk": "high",
+    "role": "current_protocol_duplicate",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/train",
+    "ssl_ready": false,
+    "supervised_ready": false
+  },
+  {
+    "allowed_uses": [
+      "external_supervised_pretrain",
+      "external_ssl_pretrain",
+      "orientation_quality_pretrain",
+      "cross_database_validation"
+    ],
+    "dataset_name": "FVC2002",
+    "final_eval_forbidden": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "FVC identities are parsed from DB path and b/m/t/plain finger_impression filenames.",
+    "orientation_prior_required": true,
+    "orientation_prior_risk": "medium",
+    "role": "external_supervised_pretrain+external_ssl_pretrain+orientation_quality_pretrain+cross_database_validation",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002",
+    "ssl_ready": true,
+    "supervised_ready": true
+  },
+  {
+    "allowed_uses": [
+      "external_supervised_pretrain",
+      "external_ssl_pretrain",
+      "orientation_quality_pretrain",
+      "cross_database_validation"
+    ],
+    "dataset_name": "FVC2006",
+    "final_eval_forbidden": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "FVC identities are parsed from DB path and b/m/t/plain finger_impression filenames.",
+    "orientation_prior_required": true,
+    "orientation_prior_risk": "medium",
+    "role": "external_supervised_pretrain+external_ssl_pretrain+orientation_quality_pretrain+cross_database_validation",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006",
+    "ssl_ready": true,
+    "supervised_ready": true
+  },
+  {
+    "allowed_uses": [
+      "external_ssl_pretrain",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "dataset_name": "NIST14",
+    "final_eval_forbidden": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Only sequential record ids observed; excluded from supervised verification training.",
+    "orientation_prior_required": true,
+    "orientation_prior_risk": "medium",
+    "role": "external_ssl_pretrain+orientation_quality_pretrain+robustness_pretrain",
+    "source_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14",
+    "ssl_ready": true,
+    "supervised_ready": false
+  },
+  {
+    "allowed_uses": [
+      "excluded_or_unsafe"
+    ],
+    "dataset_name": "FVC2004merge/raw_FVC2004/raw_FVC2004merge",
+    "final_eval_forbidden": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "notes": "Unreadable or label-unusable images from audit; excluded from training.",
+    "orientation_prior_required": false,
+    "orientation_prior_risk": "medium",
+    "role": "excluded_or_unsafe",
+    "source_path": "/root/autodl-tmp/cui/bio/data",
+    "ssl_ready": false,
+    "supervised_ready": false
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "z0_strict_bit_flip_pass": false,
+  "z0_train_bit_flip_vs_R0": 1.0463169642857143e-05,
+  "z0_test_bit_flip_vs_R0": 3.255208333333333e-05,
+  "z0_z_cosine_mean_vs_R0": 1.0,
+  "z0_gate_eer": 0.07816091954022988,
+  "z0_allpairs_eer": 0.0927801724137931,
+  "z0_overlap_proxy": 0.056689453124999956,
+  "r0_gate_eer": 0.07816091954022988,
+  "r0_allpairs_eer": 0.0927801724137931,
+  "r0_overlap_proxy": 0.056689453124999956,
+  "r0_main_ctm_stolen_key_eer": 0.07289326765188835,
+  "r0_unknown_key_eer": 0.0,
+  "r0_revocation": 0.4090270671248436,
+  "selected_bit_quality_gap_z0": 0.20541411638259888,
+  "weighted_hamming_gap_z0": 0.20270130038261414,
+  "notes": "Real image dataloader export matches R0 at metric level. Strict bit_flip<=1e-6 has tiny numeric flips from GPU/PIL/torch forward; the run records this separately as z0_strict_bit_flip_pass."
+}

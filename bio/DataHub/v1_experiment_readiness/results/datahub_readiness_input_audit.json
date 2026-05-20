@@ -1,0 +1,42 @@
+{
+  "datahub_found": true,
+  "decision_json_found": true,
+  "required_manifests_found": true,
+  "adapters_found": true,
+  "validation_passed": true,
+  "split_leakage_free": true,
+  "final_eval_isolated": true,
+  "adapters_ready": true,
+  "missing_files": [],
+  "discovered_dataset_names": [
+    "FVC2002",
+    "FVC2004core",
+    "FVC2004merge",
+    "FVC2004test",
+    "FVC2004train",
+    "FVC2006",
+    "NIST14",
+    "processed_test",
+    "processed_train",
+    "raw_FVC2004",
+    "raw_FVC2004merge"
+  ],
+  "datahub_root": "/root/autodl-tmp/cui/bio/DataHub/v1",
+  "source_decision_json": "/root/autodl-tmp/cui/bio/DataHub/v1/results/datahub_v1_decision.json",
+  "required_manifest_paths": {
+    "master": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/datahub_master_manifest.csv",
+    "fvc2004_current_finetune_train": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "fvc2004_current_final_test": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+    "external_supervised_train_split": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_train_split.csv",
+    "external_supervised_val_split": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_val_split.csv",
+    "external_ssl_train_split": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_ssl_train_split.csv",
+    "external_supervised_pretrain_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/external_supervised_pretrain_manifest.csv",
+    "external_ssl_pretrain_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/external_ssl_pretrain_manifest.csv",
+    "excluded_or_unsafe_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/excluded_or_unsafe_manifest.csv"
+  },
+  "adapter_paths": {
+    "standard_rgb_dataset": "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/standard_rgb_dataset.py",
+    "ofg_prior_dataset": "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/ofg_prior_dataset.py",
+    "ssl_pair_dataset": "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/ssl_pair_dataset.py"
+  }
+}

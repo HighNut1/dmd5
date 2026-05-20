@@ -1,0 +1,22 @@
+{
+  "available": true,
+  "group_name": "V2_B_m5_ultralow_lr",
+  "checkpoint_tag": "batch8",
+  "batch_idx": 8,
+  "bqct_role": "deploy_margin_candidate",
+  "candidate_status": "candidate",
+  "safe_feasible": true,
+  "deploy_feasible": true,
+  "full1024_gate_eer": 0.07816091954022988,
+  "allpairs_eer": 0.09166666666666666,
+  "overlap_proxy": 0.056689453124999956,
+  "frozen_ctm_stolen_key_eer": 0.07279967159277505,
+  "unknown_key_eer": 0.0,
+  "revocation": 0.4090340620279312,
+  "bit_flip_vs_R0": 0.00016276041666666666,
+  "near_zero_ratio_010": 0.19086507161458333,
+  "selected_bit_near_zero_ratio_010": 0.05144115242125496,
+  "selected_bit_quality_gap": 0.4366125734047217,
+  "weighted_hamming_gap": 0.2891377843407758,
+  "selection_rule": "guardrail-first role priority plus selected-bit quality, weighted Hamming, stability and security tie-breaks"
+}

@@ -1,0 +1,17 @@
+{
+  "candidate": "RAB-v0.5-CalibratedFusion",
+  "security_eval_available": false,
+  "unknown_key_eer": null,
+  "revocation": null,
+  "cross_version_distance": null,
+  "baseline_unknown_key_eer": 0.0,
+  "baseline_revocation": 0.4090328508615494,
+  "deploy_candidate_allowed": false,
+  "reason": "pair-level block scores are unkeyed and do not contain key/version templates; unknown-key and revocation must be evaluated after keyed block-score support is added.",
+  "pair_score_audit_rebuilt": true,
+  "best_calibrated_test_eer": 0.06904761904761905,
+  "guardrails": {
+    "unknown_key_eer_max": 0.001,
+    "revocation_min": 0.396
+  }
+}

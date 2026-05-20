@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Main paper results across baselines, ablations, and the frozen final method.}
+\label{tab:main\_results}
+\begin{tabular}{llrrrrl}
+\hline
+Method & Category & Main EER & Unknown & Revocation & Full1024 & Deploy \\
+\hline
+Random CTM baseline & baseline & 7.93\% & 0.11\% & 0.397 & 7.82\% & No \\
+PRNG CTM control & baseline & 7.87\% & 0.02\% & 0.429 & 7.82\% & No \\
+A-best pure chaos CTM & baseline & 7.81\% & 0.02\% & 0.429 & 7.82\% & No \\
+Train confidence\_mean CTM & deployable\_baseline & 7.60\% & 0.00\% & 0.417 & 7.82\% & Yes \\
+R7 confidence+stability & deployable\_baseline & 7.40\% & 0.00\% & 0.421 & 7.82\% & Yes \\
+Ours / Final D4 & final & 7.29\% & 0.00\% & 0.409 & 7.82\% & Yes \\
+KC-NCT + CTM & ablation & 11.08\% & 0.00\% & 0.469 & 10.94\% & No \\
+Full hard binary & full\_matching & 7.82\% & NA & NA & 7.82\% & No \\
+Best full continuous & full\_matching & 7.62\% & NA & NA & 7.62\% & No \\
+Best full soft-binary & full\_matching & 7.47\% & NA & NA & 7.47\% & No \\
+D4 continuous CTM & binarization\_ablation & 7.49\% & 0.00\% & 0.658 & NA & Yes \\
+D4 soft-binary CTM & binarization\_ablation & 7.46\% & 0.11\% & 0.449 & NA & No \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,62 @@
+{
+  "augmentation_geometry_risk": "high",
+  "current_test_image_count": 240,
+  "current_test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "current_train_image_count": 3360,
+  "current_train_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+  "prior_generation_feasible": true,
+  "r0_replay_eer": null,
+  "recommend_add_external_data": true,
+  "recommended_external_data_types": [
+    "FVC2000",
+    "FVC2002",
+    "FVC2006",
+    "NIST SD300/SD302",
+    "unlabeled fingerprint corpora"
+  ],
+  "source_baseline_eer": null,
+  "tasks": [
+    {
+      "current_data_status": "3360 train images over 70 train fingers; 240 test images over 30 test fingers; prior_feasible=True",
+      "enough_current_data": true,
+      "minimum_required_data": "A few hundred readable aligned fingerprint images plus fixed train/test splits.",
+      "reason": "This is a feasibility and plumbing task; current aligned 224x224 images and small-sample prior audit are sufficient.",
+      "recommended_next_action": "Generate priors on a small subset, implement image+prior dataset output, and verify no geometry transforms are applied independently.",
+      "task": "Task A: OFG-v0 prior generation + dataloader joint-transform test"
+    },
+    {
+      "current_data_status": "3360 train images over 70 train fingers; 240 test images over 30 test fingers",
+      "enough_current_data": true,
+      "minimum_required_data": "Current Final-D4 train/test protocol, at least the 70 train fingers and 30 held-out test fingers already present.",
+      "reason": "Current data is enough for a controlled small ablation, but conclusions should be diagnostic because only 560 original train images are expanded to 3360 by augmentation.",
+      "recommended_next_action": "Run geometry-off OFG-v1 against the unchanged Final-D4 protocol, using core or _orig-only checks before augmented training.",
+      "task": "Task B: OFG-v1 4-channel / dual-stream small ablation"
+    },
+    {
+      "current_data_status": "3360 train images over 70 train fingers; 240 test images over 30 test fingers",
+      "enough_current_data": false,
+      "minimum_required_data": "More fingers and cross-database validation, or strict cross-validation with checkpoint-specific security evaluation.",
+      "reason": "Quality-gated attention adds capacity and can overfit the small identity set; current data is suitable for smoke tests, not stable claims.",
+      "recommended_next_action": "Postpone as a main experiment until OFG-v1 shows stable gains; add external pretraining or CV first.",
+      "task": "Task C: OFG-v2 quality-gated attention"
+    },
+    {
+      "current_data_status": "3360 train images over 70 train fingers; 240 test images over 30 test fingers",
+      "enough_current_data": false,
+      "minimum_required_data": "Thousands to tens of thousands of real fingerprint images from additional sensors/datasets, labels optional for SSL.",
+      "reason": "3360 train images are mostly generated from 560 originals, which is too small and too correlated for robust SSL/SupCon pretraining.",
+      "recommended_next_action": "Use FVC2000/FVC2002/FVC2006 and preferably NIST-style larger unlabeled data for pretraining, then fine-tune/evaluate on current protocol.",
+      "task": "Task D: Fingerprint SSL / SupCon pretraining"
+    },
+    {
+      "current_data_status": "3360 train images over 70 train fingers; 240 test images over 30 test fingers",
+      "enough_current_data": false,
+      "minimum_required_data": "Fixed FVC2004/Final-D4 test plus additional training/pretraining data or strong cross-validation evidence.",
+      "reason": "A main claim needs repeated seeds, strict CV or external training data, and the held-out Final-D4 protocol fixed. CTM-Net-v1 did not improve over the source baseline.",
+      "recommended_next_action": "Keep Final-D4 as the final test protocol; use external data only for pretraining or auxiliary validation, never to redefine the test set.",
+      "task": "Task E: Final paper main-result stability validation"
+    }
+  ],
+  "unique_test_fingers": 30,
+  "unique_train_fingers": 70
+}

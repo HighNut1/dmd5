@@ -1,0 +1,32 @@
+{
+  "method": "RAB-Align-v1 region alignment diagnostic",
+  "best_alignment_variant": "original_hard_grid",
+  "best_alignment_cv_mean": 0.07047619047619047,
+  "best_alignment_cv_std": 0.028674417556808753,
+  "num_folds_beating_baseline": 4,
+  "mean_corrected_FA": 2.2,
+  "mean_new_FA": 2.6,
+  "bootstrap": {
+    "variant": "original_hard_grid",
+    "num_bootstrap": 1000,
+    "bootstrap_mean_improvement": 0.007415270935960592,
+    "bootstrap_ci95": [
+      -0.0051765188834154985,
+      0.024893267651888328
+    ],
+    "bootstrap_p_improve": 0.838,
+    "improvement_statistically_stable": false,
+    "consensus_config": {
+      "variant": "original_hard_grid",
+      "regions": [
+        7
+      ],
+      "alpha": 0.4,
+      "fusion_type": "global_plus_FA_penalized_region",
+      "FA_penalty_lambda": 4.0,
+      "complexity_lambda": 0.002,
+      "threshold": 0.298889571428299
+    }
+  },
+  "alignment_success": false
+}

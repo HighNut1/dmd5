@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{RawBinary tradeoff points after tail refinement finalization.}
+\label{tab:rawbinary-tradeoff}
+\begin{tabular}{lcccccccc}
+\toprule
+Method & Stolen-key EER (\%) & Gate EER (\%) & All-pairs EER (\%) & Overlap proxy & Bit flip (\%) & Safe feasible & Deploy feasible & Interpretation \\
+\midrule
+Stable Freeze-BN Refinement & 7.266 & 7.833 & 9.167 & 0.057666015625 & 0.909 & Yes & No & CTM good, overlap bad. \\
+Light Tail-ranking Refinement & 7.297 & 7.816 & 9.282 & 0.05576171875 & 1.002 & Yes & No & Overlap good, CTM slightly worse. \\
+Interpolated Refinement Point $\alpha$=0.4 & 7.288 & 7.898 & 9.163 & 0.056689453125 & 0.944 & Yes & No & Overlap reaches baseline, gate fails. \\
+Interpolated Refinement Point $\alpha$=0.5 & 7.282 & 7.882 & 9.278 & 0.05576171875 & 0.959 & Yes & No & Overlap improves, all-pairs ties, gate fails. \\
+Ultra-light Tail Refinement & 7.267 & 7.849 & 9.159 & 0.057666015625 & 0.920 & Yes & No & CTM improves, overlap fails. \\
+\bottomrule
+\end{tabular}
+\end{table}

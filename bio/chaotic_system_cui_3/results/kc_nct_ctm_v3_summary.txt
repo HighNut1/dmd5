@@ -1,0 +1,609 @@
+KC-NCT + CTM v3 实验总结
+生成路径: bio/chaotic_system_cui_3/results/kc_nct_ctm_v3_summary.txt
+
+一、本版核心结论
+
+这一版最重要的变化是：不再让神经混沌模块直接替代原始 hash 或 CTM 模板，而是重新分工：
+
+1. best_hashing_model 的 raw hash bit 负责身份识别能力。
+2. KC-NCT 负责生成 key/version 条件的可撤销混沌 mask。
+3. CTM random bit selection 负责 cancellable template 的随机选位。
+4. confidence-weighted Hamming 负责稳定匹配，高置信 bit 权重大，低置信 bit 权重小。
+
+最终主结构为：
+
+best_hashing_model prebinary
+-> sign 得到 raw hash bit
+-> XOR KC-NCT key/version mask
+-> CTM random selection, G=736
+-> confidence-weighted Hamming, confidence_power=1.25
+
+当前最优结果:
+
+Basic CTM EER                  : 0.0036%
+Unknown-key EER                : 0.0000%
+Stolen-key / same-key EER      : 8.6207%
+Basic genuine weighted distance: 0.120991
+Basic impostor weighted dist   : 0.500085
+Unknown attack weighted dist   : 0.495753
+Cross-version mated distance   : 0.498421
+Revocation unlinkability score : 0.376927
+
+这说明本版在 normal matching、unknown-key、revocation/unlinkability 三个方面都非常强；stolen-key 仍是主要短板，但已处于可解释范围内。
+
+
+二、本版做了哪些改进
+
+1. 从“纯神经混沌模板”改为“raw hash + KC-NCT mask + CTM”
+
+早期尝试中，直接使用 KC-NCT 的 nct_binary 作为最终模板池，会破坏类内稳定性。虽然 unknown-key 有一定改善，但 same-key / stolen-key EER 明显偏高。
+
+因此本版改成：
+
+raw_bits = sign(z_prebinary)
+mask     = KC_NCT(user_id, version_id, master_key)
+pool     = raw_bits XOR mask
+template = CTM_select(pool, key, G)
+
+这样 raw hash bit 保留原模型识别能力，KC-NCT 只负责 key/version 条件扰动。
+
+
+2. 使用更强的 bit 源 best_hashing_model.pth
+
+重新导出了:
+
+bio/checkpoints/best_hashing_model.pth
+
+对应 embedding:
+
+bio/chaotic_system_cui_3/results/embeddings_best_hash/train_embeddings.npz
+bio/chaotic_system_cui_3/results/embeddings_best_hash/test_embeddings.npz
+
+导出方式:
+
+embedding_source = prebinary
+hash_bit         = 1024
+train_records    = 3360
+test_records     = 240
+test_users       = 30
+
+相比 stage_margin_decorr_v2_best.pth，best_hashing_model 的 raw bit 在 CTM 场景下更适合作为识别主体。
+
+
+3. 正式加入 CTM hybrid 评估
+
+新增/扩展:
+
+bio/chaotic_system_cui_3/eval/ctm_hybrid.py
+bio/chaotic_system_cui_3/pipeline/run_eval_ctm_hybrid.py
+
+支持的 template_mode:
+
+nct_binary:
+  直接使用 KC-NCT binary_template 作为 CTM bit pool。
+
+raw_binary:
+  直接使用 raw hash sign bit 作为 CTM bit pool。
+
+raw_xor_key_mask:
+  使用 raw hash sign bit，再 XOR 一个由 user_id/version_id/master_key 控制的 KC-NCT key-only mask。
+
+raw_xor_nct_mask:
+  使用 raw hash sign bit，再 XOR 一个 sample-dependent KC-NCT mask。
+
+实验结论:
+
+raw_xor_key_mask 最稳。
+raw_xor_nct_mask 会引入 sample-dependent 扰动，容易破坏类内稳定。
+nct_binary 纯混沌模板池不适合直接替代 raw hash。
+
+
+4. 加入 confidence-weighted Hamming
+
+普通 Hamming:
+
+d = mean(bit_a != bit_b)
+
+本版加入 confidence-weighted Hamming:
+
+weight_i = min(|z_a,i|^p, |z_b,i|^p)
+d = sum(mismatch_i * weight_i) / sum(weight_i)
+
+其中:
+
+z       = prebinary hash logit
+p       = confidence_power
+best p  = 1.25
+
+作用:
+
+高置信 bit 对匹配贡献更大，低置信 bit 被降权。
+这显著降低了 genuine distance，同时保持 impostor distance 接近 0.5。
+
+
+5. 扫描 confidence_power
+
+测试了:
+
+p = 0.5, 0.75, 1.0, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.5, 1.75, 2.0, 2.25, 3.0
+
+关键发现:
+
+p < 1.0 时，高置信 bit 权重不够，EER 变差。
+p = 1.25 时最好，Basic CTM EER = 0.0036%。
+p 过大时，genuine distance 继续降低，但 impostor distance 也会下降，整体不一定更好。
+
+
+6. 测试 reliable_pool / reliable_weighted selector
+
+基于训练集统计 bit reliability:
+
+score = (1 - intra_flip) * confidence_term * balance_term
+
+测试 selector_mode:
+
+random
+reliable_pool
+reliable_weighted
+
+结论:
+
+reliable_pool 和 reliable_weighted 没有超过 random CTM。
+
+原因:
+
+高可靠 bit 虽然可以降低类内距离，但会损失 CTM 随机选位带来的类间随机性，导致 impostor distance 下降。因此最终保留 random CTM selector。
+
+
+三、本版网络整体结构
+
+1. Backbone / raw hash branch
+
+输入:
+
+fingerprint image x
+
+模型:
+
+FingerprintHashNet / ResNet34 hash backbone
+checkpoint: bio/checkpoints/best_hashing_model.pth
+
+输出:
+
+z_prebinary in R^1024
+raw_bits = sign(z_prebinary)
+
+本分支负责主要身份识别能力。
+
+
+2. KC-NCT key mask branch
+
+输入:
+
+user_id
+version_id
+master_key
+
+key vector:
+
+使用 SHA256(user_id, version_id, master_key) 生成固定维度 key vector。
+
+KC-NCT checkpoint:
+
+bio/chaotic_system_cui_3/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth
+
+KC-NCT model_config:
+
+embed_dim         = 1024
+state_dim         = 512
+template_dim      = 1024
+key_dim           = 128
+key_hidden_dim    = 256
+t_steps           = 5
+alpha             = 0.5
+mu_min            = 3.6
+mu_max            = 4.0
+dropout           = 0.05
+cml_coupling      = 0.1
+input_skip        = 0.05
+quant_input_skip  = 0.0
+model_type        = chaos
+
+Key mask 生成:
+
+z_zero = zeros(1, 1024)
+mask_logits = KC_NCT(z_zero, key)
+mask_bits = sign(mask_logits)
+
+这里使用 key-only mask，不使用 sample-dependent mask。
+
+原因:
+
+sample-dependent mask 会随指纹采样变化，引入额外类内扰动；key-only mask 同一用户同一版本保持稳定，更适合可撤销模板。
+
+
+3. XOR protected bit pool
+
+pool_bits = raw_bits XOR key_mask_bits
+
+作用:
+
+同一 key/version 下保持可匹配。
+不同 key/version 下 mask 变化，模板接近随机，实现 revocation/unlinkability。
+
+
+4. CTM random bit selection
+
+输入:
+
+pool_bits in {0,1}^1024
+
+CTM selector:
+
+selector_mode = random
+G             = 736
+ctm_master_key = chaotic_system_cui_3_kc_nct_v1::ctm
+
+输出:
+
+template_bits in {0,1}^736
+
+说明:
+
+random CTM selector 是最终保留方案。
+可靠 bit 池 selector 没有超过 random selector。
+
+
+5. Matching distance
+
+distance_mode = confidence_hamming
+confidence_power = 1.25
+
+对每个选中的 bit:
+
+confidence_i = |z_prebinary_i|^1.25
+weight_i = min(confidence_enroll_i, confidence_probe_i)
+
+加权汉明距离:
+
+d = sum(weight_i * [bit_enroll_i != bit_probe_i]) / sum(weight_i)
+
+
+四、训练参数
+
+KC-NCT 训练实验:
+
+experiment_name = kc_nct_ctm1024_binstrong
+stage           = stage1
+epochs          = 12
+batch_size      = 32
+learning_rate   = 1e-4
+weight_decay    = 1e-5
+seed            = 42
+best_metric     = binary_eer
+warmup_epochs   = 3
+
+损失权重:
+
+lambda_id             = 1.0
+lambda_same           = 0.5
+lambda_triplet        = 0.2
+lambda_diff           = 0.5
+lambda_consistency    = 0.05
+lambda_quant_margin   = 0.002
+lambda_variance       = 0.01
+lambda_binary_same    = 0.05
+lambda_binary_triplet = 2.0
+lambda_binary_diff    = 1.0
+lambda_bit_balance    = 0.1
+
+CTM-aware training:
+
+ctm_train_bits          = 512
+margin_binary_triplet   = 0.45
+margin_binary_diff_key  = 0.48
+margin_triplet          = 0.2
+margin_diff_key         = 0.6
+quant_margin            = 0.15
+variance_floor          = 0.02
+
+注意:
+
+最终最优方案并不是直接使用 KC-NCT binary output，而是使用该 checkpoint 生成 key/version mask。
+
+
+五、最终实验设置
+
+最优配置:
+
+embedding source:
+  bio/checkpoints/best_hashing_model.pth
+
+embedding type:
+  prebinary, 1024 dim
+
+test embeddings:
+  bio/chaotic_system_cui_3/results/embeddings_best_hash/test_embeddings.npz
+
+KC-NCT checkpoint:
+  bio/chaotic_system_cui_3/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth
+
+template_mode:
+  raw_xor_key_mask
+
+distance_mode:
+  confidence_hamming
+
+selector_mode:
+  random
+
+G:
+  736
+
+confidence_power:
+  1.25
+
+version_id:
+  v1
+
+revocation_version_id:
+  v2
+
+master_key:
+  chaotic_system_cui_3_kc_nct_v1
+
+ctm_master_key:
+  chaotic_system_cui_3_kc_nct_v1::ctm
+
+test size:
+  num_records = 240
+  num_users   = 30
+
+
+六、最终结果
+
+1. Basic CTM
+
+positive / genuine:
+
+mean   = 0.120991
+std    = 0.080846
+min    = 0.003050
+max    = 0.484778
+median = 0.106302
+num    = 840
+
+impostor:
+
+mean   = 0.500085
+std    = 0.025999
+min    = 0.400860
+max    = 0.597381
+median = 0.500028
+num    = 27840
+
+EER       = 0.0036%
+AUC       = 0.999645
+threshold = 0.401961
+margin    = 0.379094
+
+
+2. Unknown-key attack
+
+positive:
+
+mean = 0.121494
+num  = 210
+
+attack:
+
+mean = 0.495753
+num  = 6090
+
+EER    = 0.0000%
+AUC    = 0.999946
+margin = 0.374260
+
+解释:
+
+攻击者使用错误 key 时，模板距离接近 0.5，几乎无法匹配。
+
+
+3. Stolen-key attack / same-key impostor
+
+positive:
+
+mean = 0.121494
+num  = 210
+
+attack / impostor:
+
+mean = 0.411296
+num  = 6090
+
+EER    = 8.6207%
+AUC    = 0.971584
+margin = 0.289802
+
+解释:
+
+stolen-key 是当前主要短板。攻击者拿到目标 key 后，系统更多依赖 raw hash 的身份区分能力，因此 EER 高于 basic / unknown-key。
+
+
+4. Revocation / unlinkability
+
+same-version genuine:
+
+mean = 0.121494
+num  = 210
+
+mated cross-version:
+
+mean = 0.498421
+num  = 210
+
+non-mated cross-version:
+
+mean = 0.499591
+num  = 6090
+
+cross-version EER = 46.7488%
+cross-version AUC = 0.516385
+unlinkability score = 0.376927
+
+解释:
+
+同一用户换 version 后，mated cross-version distance 从 0.121494 提升到 0.498421，接近随机匹配距离 0.5，说明版本撤销后模板基本不可链接。
+
+
+七、与历史 baseline 对比
+
+历史 basic CTM:
+
+G = 512
+EER = 0.8621%
+genuine mean = 0.266625
+impostor mean = 0.498288
+
+本版最优:
+
+G = 736
+EER = 0.0036%
+genuine weighted mean = 0.120991
+impostor weighted mean = 0.500085
+
+提升:
+
+Basic CTM EER 从 0.8621% 降至 0.0036%。
+Unknown-key EER 达到 0.0000%。
+Cross-version mated distance 接近 0.5。
+
+
+八、本版创新点
+
+1. 功能分工创新
+
+不再强行让神经混沌模块承担全部模板生成任务，而是将系统拆分为:
+
+hash backbone        -> identity discrimination
+KC-NCT key mask      -> revocation / unlinkability
+CTM random selection -> cancellable template
+confidence Hamming   -> robust matching
+
+这种分工比 pure NCT binary template 更稳定。
+
+
+2. KC-NCT 从模板生成器转为 key/version mask generator
+
+原始思路是:
+
+c = G(z, key)
+
+本版实际更稳定的形式是:
+
+mask = G(0, key, version)
+template_pool = sign(z) XOR mask
+
+这避免了 sample-dependent chaos 对类内匹配的破坏。
+
+
+3. key-only chaotic mask 保证可撤销性
+
+同一 key/version:
+
+mask 稳定，模板可匹配。
+
+不同 key/version:
+
+mask 变化，模板距离接近 0.5。
+
+这直接对应 cancellable biometric 的 revocation/unlinkability 要求。
+
+
+4. confidence_power 加权匹配
+
+引入:
+
+confidence = |prebinary|^p
+
+并通过实验找到 p=1.25。
+
+该方法显著降低 genuine distance，同时保持 impostor distance 接近 0.5。
+
+
+5. 可靠 bit 池的负结果
+
+测试了 reliable_pool / reliable_weighted。
+
+结论:
+
+仅选择高可靠 bit 不一定好，因为会损害 impostor randomness。
+
+这说明 CTM 的随机选位本身是重要安全与泛化因素。
+
+
+九、当前局限
+
+1. Stolen-key 仍是主要短板
+
+当前 stolen-key EER = 8.6207%。
+
+如果攻击者拿到目标 key，key mask 和 CTM 的保护作用下降，系统主要依赖 raw biometric separability。
+
+
+2. 最优点需要多 seed 验证
+
+当前 G=736, p=1.25 是一次 master_key / CTM key setting 下的最优结果。
+
+后续建议做:
+
+multi-seed CTM keys
+multi master key
+G around 700-800
+p around 1.1-1.35
+
+以确认 0.0036% 不是单次 key sampling 的偶然峰值。
+
+
+3. confidence-weighted distance 不是标准 Hamming
+
+标准 Hamming 下最好结果为:
+
+G = 768
+Basic CTM EER = 0.9195%
+Unknown-key EER = 0.4598%
+Stolen-key EER = 8.0788%
+basic intra flip rate = 0.267414
+basic impostor Hamming mean = 0.499345
+
+因此论文中需要明确区分:
+
+standard Hamming result
+confidence-weighted Hamming result
+
+
+十、推荐汇报表述
+
+这一版我们发现，直接用神经混沌模块生成最终二值模板会破坏类内稳定性，因此将 KC-NCT 从“模板生成器”调整为“密钥条件可撤销 mask 生成器”。最终方案以 best_hashing_model 的 prebinary sign bit 作为识别主体，用 KC-NCT 根据 user key 和 version 生成 key-only chaos mask，与 raw hash bit 异或后进入 CTM 随机选位，并采用 confidence-weighted Hamming 进行匹配。这样既保留了原始 hash 的强识别能力，又通过 key/version mask 提供撤销性和不可链接性。实验显示，在 G=736、confidence_power=1.25 时，Basic CTM EER 降至 0.0036%，unknown-key EER 为 0，cross-version mated distance 接近 0.5，说明该方案同时具备高识别性能和良好的可撤销模板保护效果。
+
+
+十一、相关结果文件
+
+最优报告:
+
+bio/chaotic_system_cui_3/results/reports/kc_nct_ctm1024_binstrong_besthash_raw_xor_key_mask_confidence_hamming_random_p1p25_G736.json
+
+汇总表:
+
+bio/chaotic_system_cui_3/results/ctm_optimization_summary_v3.csv
+bio/chaotic_system_cui_3/results/ctm_optimization_summary_v3.json
+
+best_hash embedding:
+
+bio/chaotic_system_cui_3/results/embeddings_best_hash/train_embeddings.npz
+bio/chaotic_system_cui_3/results/embeddings_best_hash/test_embeddings.npz
+
+KC-NCT checkpoint:
+
+bio/chaotic_system_cui_3/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth
+

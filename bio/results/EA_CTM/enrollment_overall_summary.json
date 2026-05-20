@@ -1,0 +1,27 @@
+{
+  "hash_bit": 1024,
+  "enroll_index": 0,
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+  "g_list": [
+    512,
+    768
+  ],
+  "num_users": 30,
+  "results": [
+    {
+      "g": 512,
+      "key_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_keys_G512.json",
+      "db_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_db_G512.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_summary_G512.json",
+      "num_users": 30
+    },
+    {
+      "g": 768,
+      "key_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_keys_G768.json",
+      "db_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_db_G768.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_summary_G768.json",
+      "num_users": 30
+    }
+  ]
+}

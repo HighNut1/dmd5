@@ -1,0 +1,2 @@
+comparison,metric,bootstrap_available,num_bootstrap,mean,median,ci_low_025,ci_high_975,improvement_stable_against_R0,notes
+V3_best_minus_R0,ctm_weighted_eer,true,1000,-6.041379310344823e-05,-6.239737274221085e-05,-0.0003564860426929443,0.00023813628899836505,false,seed-level bootstrap over frozen CTM seed rows

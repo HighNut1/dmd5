@@ -1,0 +1,132 @@
+{
+  "best_basic_ctm_overall": {
+    "model": "basic_ctm_more",
+    "scenario": "basic_ctm",
+    "g": 768,
+    "eer": 0.007507183908045977,
+    "auc": 0.9988666957443897,
+    "genuine_mean": 0.26666978001594543,
+    "other_mean": 0.497845858335495
+  },
+  "best_raw_1024bit_overall": {
+    "model": "stage_annealing",
+    "scenario": "raw_1024bit",
+    "g": 1024,
+    "eer": 0.09529454022988505,
+    "auc": 0.9654579955186098,
+    "genuine_mean": 0.261323481798172,
+    "other_mean": 0.4646416902542114
+  },
+  "best_unknown_key_overall": {
+    "model": "zero_margin",
+    "scenario": "unknown_key",
+    "g": 768,
+    "eer": 0.0,
+    "auc": 1.0,
+    "genuine_mean": 0.25181668996810913,
+    "other_mean": 0.49561607837677
+  },
+  "best_unknown_key_by_g": {
+    "128": {
+      "model": "zero_margin",
+      "scenario": "unknown_key",
+      "g": 128,
+      "eer": 0.021839080459770115,
+      "auc": 0.9974345140354993,
+      "genuine_mean": 0.2549479305744171,
+      "other_mean": 0.49931368231773376
+    },
+    "256": {
+      "model": "zero_margin",
+      "scenario": "unknown_key",
+      "g": 256,
+      "eer": 0.011658456486042693,
+      "auc": 0.9996493079990617,
+      "genuine_mean": 0.2503906190395355,
+      "other_mean": 0.4981674551963806
+    },
+    "512": {
+      "model": "zero_margin",
+      "scenario": "unknown_key",
+      "g": 512,
+      "eer": 0.004761904761904762,
+      "auc": 0.9998131206505592,
+      "genuine_mean": 0.2523437440395355,
+      "other_mean": 0.49739229679107666
+    },
+    "768": {
+      "model": "zero_margin",
+      "scenario": "unknown_key",
+      "g": 768,
+      "eer": 0.0,
+      "auc": 1.0,
+      "genuine_mean": 0.25181668996810913,
+      "other_mean": 0.49561607837677
+    },
+    "1024": {
+      "model": "intra_outer",
+      "scenario": "unknown_key",
+      "g": 1024,
+      "eer": 0.11412151067323481,
+      "auc": 0.9550152474783017,
+      "genuine_mean": 0.2513950765132904,
+      "other_mean": 0.47810736298561096
+    }
+  },
+  "best_stolen_key_overall": {
+    "model": "stage_annealing",
+    "scenario": "stolen_key",
+    "g": 512,
+    "eer": 0.10492610837438424,
+    "auc": 0.9596927046680741,
+    "genuine_mean": 0.27121466398239136,
+    "other_mean": 0.4658094048500061
+  },
+  "best_stolen_key_by_g": {
+    "128": {
+      "model": "intra_outer",
+      "scenario": "stolen_key",
+      "g": 128,
+      "eer": 0.13481116584564862,
+      "auc": 0.9402549065603253,
+      "genuine_mean": 0.24996279180049896,
+      "other_mean": 0.4754028022289276
+    },
+    "256": {
+      "model": "intra_outer",
+      "scenario": "stolen_key",
+      "g": 256,
+      "eer": 0.12807881773399016,
+      "auc": 0.9402994761122839,
+      "genuine_mean": 0.2556919753551483,
+      "other_mean": 0.4786009192466736
+    },
+    "512": {
+      "model": "stage_annealing",
+      "scenario": "stolen_key",
+      "g": 512,
+      "eer": 0.10492610837438424,
+      "auc": 0.9596927046680741,
+      "genuine_mean": 0.27121466398239136,
+      "other_mean": 0.4658094048500061
+    },
+    "768": {
+      "model": "stage_annealing",
+      "scenario": "stolen_key",
+      "g": 768,
+      "eer": 0.10952380952380952,
+      "auc": 0.9579017124091016,
+      "genuine_mean": 0.27278026938438416,
+      "other_mean": 0.4648565649986267
+    },
+    "1024": {
+      "model": "intra_outer",
+      "scenario": "stolen_key",
+      "g": 1024,
+      "eer": 0.11412151067323481,
+      "auc": 0.9550152474783017,
+      "genuine_mean": 0.2513950765132904,
+      "other_mean": 0.47810736298561096
+    }
+  }
+}

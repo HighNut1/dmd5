@@ -1,0 +1,6 @@
+figure_id,figure_file,source,caption,paper_usage
+fig1,/root/autodl-tmp/cui/bio/Paper-Results-Finalization/figures/fig1_method_framework.png,generated_local,Framework of the proposed reliability-aware chaotic cancelable template pipeline.,method overview
+fig2,/root/autodl-tmp/cui/bio/Paper-Results-Finalization/figures/fig2_main_ctm_comparison.png,generated_local,Main CTM comparison in terms of stolen-key EER (%).,main comparison
+fig3,/root/autodl-tmp/cui/bio/Paper-Results-Finalization/figures/fig3_auth_vs_unknown_pareto.png,/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown_v1_2.png,Authentication vs unknown-key Pareto view highlighting the final deploy-feasible solution and informative counterexamples.,Pareto analysis
+fig4,/root/autodl-tmp/cui/bio/Paper-Results-Finalization/figures/fig4_overlap_vs_ctm_tradeoff.png,/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/rawbinary_tail_tradeoff_v1_2.png,RawBinary tradeoff between overlap reduction and protected-template discriminability.,RawBinary tradeoff
+fig5,/root/autodl-tmp/cui/bio/Paper-Results-Finalization/figures/fig5_bitflip_vs_ctm.png,/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_ctm_v1_2.png,Bit stability vs CTM stolen-key EER; Tail-refine points remain stable but do not become deploy-feasible.,stability analysis

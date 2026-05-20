@@ -1,0 +1,31 @@
+{
+  "aligned_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "checkpoint_payload_keys": [
+    "epoch",
+    "model_state_dict",
+    "optimizer_state_dict",
+    "best_loss",
+    "config",
+    "source_checkpoint_payload_keys",
+    "history"
+  ],
+  "num_classes": 100,
+  "hash_bit": 1024,
+  "backbone_located": true,
+  "layer4_located": true,
+  "layer4_module": "base_model.backbone[7]",
+  "hash_head_located": true,
+  "hash_head_module": "base_model.hash_layer.fc",
+  "classifier_located": true,
+  "reliability_head_added_in_v2_wrapper": true,
+  "load_missing_keys": [],
+  "load_unexpected_keys": [],
+  "real_forward_keys": [
+    "feature",
+    "z_prebinary",
+    "soft_binary",
+    "hard_binary",
+    "reliability",
+    "identity_logits"
+  ]
+}

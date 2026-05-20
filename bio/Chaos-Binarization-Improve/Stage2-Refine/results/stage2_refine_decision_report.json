@@ -1,0 +1,52 @@
+{
+  "stage2_refine_valid": true,
+  "recommend_next": false,
+  "answers": {
+    "1_r0_reproduced": true,
+    "2_c2_base_reproduced_or_close": false,
+    "3_rho_reduction_helped_unknown": true,
+    "4_alpha_reduction_helped_unknown_or_overlap": true,
+    "5_preserve_far_sign_reduced_far_flip": true,
+    "6_hard_negative_improved_impostor_p5": true,
+    "7_any_method_lowered_full1024_allpairs_eer": false,
+    "8_any_method_lowered_overlap_proxy": false,
+    "9_any_method_kept_or_improved_frozen_d4": false,
+    "10_any_method_kept_c2_recomputed_d4_advantage": false,
+    "11_unknown_revocation_guardrail_kept": true,
+    "12_deployable_candidate_exists": false,
+    "13_diagnostic_candidate_exists": false,
+    "14_recommend_stage2_refine_stability": false,
+    "15_recommend_unknown_guardrail_refine": false,
+    "16_recommend_rawbinary_backbone_tailimprove": true,
+    "17_recommend_stage3_key_conditioned": false,
+    "18_failure_mode_like": "all-pairs tail cannot be fixed by head"
+  },
+  "decision_flags": {
+    "stage2_refine_valid": true,
+    "r0_reproduced": true,
+    "c2_base_reproduced": false,
+    "any_rho_reduction_helped": true,
+    "any_alpha_reduction_helped": true,
+    "any_preserve_helped": true,
+    "any_hardneg_helped": true,
+    "any_full1024_improvement": false,
+    "any_overlap_improvement": false,
+    "any_frozen_d4_improvement": false,
+    "any_recomputed_d4_improvement": false,
+    "any_unknown_guardrail_recovered": true,
+    "best_candidate_available": false,
+    "diagnostic_candidate_available": false,
+    "recommend_stage2_refine_stability": false,
+    "recommend_unknown_guardrail_refine": false,
+    "recommend_rawbinary_backbone_tailimprove": true,
+    "recommend_stage3_key_conditioned": false,
+    "recommend_stop_binary_head_route": false
+  },
+  "best_candidate": {
+    "best_candidate_available": false,
+    "diagnostic_candidate_available": false,
+    "selected_group_name": null,
+    "selection_reason": "no candidate satisfied either deployable or diagnostic criteria"
+  },
+  "recommendation_text": "Stage2-Refine 已先完成 R0 full1024 与 frozen D4 门禁复现，因此本轮 conservative chaos head 结果具备可比性。 C2_base_repro 没有完全贴近 Stage 2 的 C2，但仍能提供有价值的对照。 降低 rho 对 unknown 恢复或结构保守化有帮助，降低 alpha 显示出一定帮助。 preserve 与 far-sign consistency 对 far-bit flip 约束更有效，hard negative 对 impostor low-tail 有一定帮助。 从 full1024 all-pairs 与 overlap_proxy 看，当前 refine 路线仍未超过 R0 基线。 从 frozen D4 与 recomputed D4 看，当前方法没有稳定保住 Stage 2 C2 的优势。 unknown-key 与 revocation guardrail 至少有部分组恢复到可接受区间。 综合来看，更适合转向 RawBinary-Backbone-TailImprove。"
+}

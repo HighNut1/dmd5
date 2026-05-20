@@ -1,0 +1,65 @@
+{
+  "group": "C5_m2_lr5e9_epoch21",
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/checkpoints/M2_margin_mid_batch10.pth",
+  "train_cfg": {
+    "group_name": "C5_m2_lr5e9_epoch21",
+    "lr": 5e-09,
+    "weight_decay": 1e-05,
+    "max_batches": 4,
+    "save_batches": [
+      4
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "num_workers": 2,
+    "seed": 20260520,
+    "beta": 1.0,
+    "freeze_mode": "none",
+    "bn_eval_mode": true,
+    "bn_affine_trainable": false,
+    "grad_clip_norm": 1.0,
+    "margin": 0.15,
+    "lambda_margin": 0.005
+  },
+  "freeze_info": {
+    "num_total_params": 21912484,
+    "num_trainable_params": 21895460,
+    "freeze_mode": "none",
+    "bn_eval_mode": true,
+    "freeze_bn": true,
+    "bn_module_count": 36,
+    "dropout_module_count": 0,
+    "bn_affine_trainable": false
+  },
+  "saved": {
+    "plus4": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C5_m2_lr5e9_epoch21_plus4.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "C5_m2_lr5e9_epoch21",
+      "tag": "plus4",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C5_m2_lr5e9_epoch21_plus4.pth",
+      "full1024_gate_eer": 0.07914614121510673,
+      "allpairs_eer": 0.09145114942528736,
+      "overlap_proxy": 0.056689453124999956,
+      "final_d4_eer": 0.07274548440065681,
+      "unknown_key_eer": 9.852216748768473e-06,
+      "revocation": 0.40958113729953766,
+      "delta_final_d4": -0.00014778325123153413,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "C5_m2_lr5e9_epoch21",
+    "tag": "plus4",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C5_m2_lr5e9_epoch21_plus4.pth",
+    "full1024_gate_eer": 0.07914614121510673,
+    "allpairs_eer": 0.09145114942528736,
+    "overlap_proxy": 0.056689453124999956,
+    "final_d4_eer": 0.07274548440065681,
+    "unknown_key_eer": 9.852216748768473e-06,
+    "revocation": 0.40958113729953766,
+    "delta_final_d4": -0.00014778325123153413,
+    "deploy_candidate": false
+  }
+}

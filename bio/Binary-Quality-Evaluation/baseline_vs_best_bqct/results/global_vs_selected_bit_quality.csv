@@ -1,0 +1,7 @@
+metric_name,global_all_bits_value,selected_bits_value,difference,relative_improvement,direction,interpretation
+genuine_flip_rate,0.05073730716106256,0.04443850538225226,-0.006298801778810301,0.12414537016746138,lower_better,selected bits are more stable than the global average
+impostor_diff_rate,0.48595436505128353,0.4810512487069401,-0.004903116344343428,-0.010089664168004735,higher_better,selected bits give up some raw impostor separation to favor other CTM objectives
+quality_gap,0.435217057890221,0.43661274332468797,0.0013956854344669423,0.0032068720863854317,higher_better,reliability-aware selection improves the stability-discriminability tradeoff
+near_zero_ratio_010,0.05778547014508928,0.05143232873987268,-0.006353141405216596,0.1099435790565511,lower_better,selected bits stay farther from the sign boundary than the global average
+bit_entropy,0.9658510401247529,0.9571507526279581,-0.008700287496794745,-0.009007897838647028,higher_better,selected bits are not chosen to maximize entropy; the selector prioritizes reliability instead
+balance_deviation,0.06059250604538691,0.06755349301938658,0.006960986973999675,-0.11488197845432466,lower_better,selected bits are not chosen to minimize balance deviation; the selector prioritizes reliability instead

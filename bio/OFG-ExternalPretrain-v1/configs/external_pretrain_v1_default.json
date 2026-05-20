@@ -1,0 +1,63 @@
+{
+  "project_root": "/root/autodl-tmp/cui/bio",
+  "experiment_root": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1",
+  "datahub_root": "/root/autodl-tmp/cui/bio/DataHub/v1",
+  "external_train_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_train_split.csv",
+  "external_val_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_val_split.csv",
+  "fvc2004_train_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+  "fvc2004_test_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+  "r0_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "final_d4_config": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+  "profile_cache": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+  "groups": [
+    "G0_R0_DataHub_Replay",
+    "G1_RGB_External_Pretrain",
+    "G2_RGB_External_Pretrain_FVC2004_Finetune",
+    "G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune"
+  ],
+  "optional_groups": [
+    "G4_OFG_Dualstream_External_Pretrain_FVC2004_Finetune"
+  ],
+  "external_epochs": 3,
+  "finetune_epochs": 1,
+  "batch_size": 64,
+  "eval_batch_size": 128,
+  "num_workers": 2,
+  "max_external_train_batches": 0,
+  "max_external_val_batches": 0,
+  "max_finetune_train_batches": 0,
+  "device": "cuda",
+  "seed": 20260520,
+  "eval_beta": 31.0,
+  "lambda_binary": 0.01,
+  "lambda_balance": 0.01,
+  "freeze_bn": true,
+  "freeze_layer1_to_layer3": true,
+  "train_layer4": true,
+  "external_lr_layer4": 0.00001,
+  "external_lr_hash_head": 0.00001,
+  "external_lr_classifier": 0.0001,
+  "external_lr_prior_branch": 0.0001,
+  "finetune_lr_layer4": 0.000003,
+  "finetune_lr_hash_head": 0.000003,
+  "finetune_lr_classifier": 0.00003,
+  "finetune_lr_prior_branch": 0.00003,
+  "weight_decay": 0.00001,
+  "grad_clip_norm": 5.0,
+  "d4_num_seeds": 100,
+  "d4_seed_prefix": "stability",
+  "anchors": {
+    "baseline_eer": 0.07289326765188835,
+    "r0_replay_eer": 0.0727224958949097,
+    "full1024_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494
+  },
+  "tolerance": {
+    "full1024_eer": 0.002,
+    "allpairs_eer": 0.003,
+    "overlap_proxy": 0.01
+  }
+}

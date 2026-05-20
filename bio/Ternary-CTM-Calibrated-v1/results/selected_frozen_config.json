@@ -1,0 +1,22 @@
+{
+  "source_id": "R0_DataHub_Replay",
+  "checkpoint": "DataHub/v1_experiment_readiness/r0_replay",
+  "tau": 0.005,
+  "min_effective_bits": 256,
+  "dim_mode": "selected_finald4",
+  "effective_bits_mean": 764.1730267284219,
+  "effective_bits_p5": 761.0,
+  "validation_invalid_pair_ratio": 0.0,
+  "threshold": 0.12121212482452393,
+  "threshold_source": "calibration_random_eer",
+  "calibration_eer_random": 0.0,
+  "calibration_eer_hard": 0.0,
+  "validation_eer_random": 0.0,
+  "validation_eer_hard": 0.0,
+  "objective": 0.0,
+  "selected_before_final_test": true,
+  "final_test_used_for_config_selection": false,
+  "selection_rule": "min_validation_random_plus_half_hard_with_effective_invalid_gap_fa_penalties",
+  "hard_calibration_top_percent": 20,
+  "deploy_candidate": false
+}

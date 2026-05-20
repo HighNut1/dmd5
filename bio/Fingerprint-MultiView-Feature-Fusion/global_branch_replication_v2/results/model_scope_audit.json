@@ -1,0 +1,6 @@
+{
+  "global_branch_available": true,
+  "local_branch_available": true,
+  "fusion_head_available": true,
+  "trainable_scope": "layer4/hash/classifier + optional local/fusion auxiliary"
+}

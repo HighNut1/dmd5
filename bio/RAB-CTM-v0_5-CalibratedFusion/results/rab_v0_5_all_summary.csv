@@ -1,0 +1,4 @@
+method,test_eer,security_eval_available,unknown_key_eer,revocation,deploy_candidate,diagnostic_candidate,cv_mean_eer,cv_std_eer
+Final-D4 baseline,0.07289326765188835,True,0.0,0.4090328508615494,True,,,
+RAB-v0 leaked diagnostic,0.06592775041050902,False,,,False,True,,
+RAB-v0.5 calibrated frozen test,0.06904761904761905,False,nan,nan,False,True,0.07476190476190477,0.013265131692556307

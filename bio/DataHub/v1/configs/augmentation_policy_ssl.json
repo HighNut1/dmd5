@@ -1,0 +1,44 @@
+{
+  "actual_augmentation_images_generated": false,
+  "blur": {
+    "enabled": true,
+    "sigma_range": [
+      0.0,
+      1.2
+    ]
+  },
+  "contrast": {
+    "enabled": true,
+    "range": [
+      0.7,
+      1.3
+    ]
+  },
+  "crop": {
+    "enabled": true,
+    "scale": [
+      0.85,
+      1.0
+    ]
+  },
+  "cutout": {
+    "enabled": true,
+    "max_fraction": 0.12
+  },
+  "name": "augmentation_policy_ssl",
+  "noise": {
+    "enabled": true,
+    "std_range": [
+      0.0,
+      0.04
+    ]
+  },
+  "prior_rule": "disable prior for SSL augmented views unless prior is recomputed from the augmented image or joint image+prior transform is used",
+  "small_rotation": {
+    "degrees": [
+      -8,
+      8
+    ],
+    "enabled": true
+  }
+}

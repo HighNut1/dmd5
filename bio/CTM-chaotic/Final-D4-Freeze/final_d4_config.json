@@ -1,0 +1,87 @@
+{
+  "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+  "short_name": "D4_hard_binary_CTM_final",
+  "base_embedding_name": "iter2_mix_embedding",
+  "stage": "Final-D4-Freeze",
+  "purpose": "freeze final D4 hard-binary CTM candidate for Paper-Results and tables",
+  "training": {
+    "uses_training": false,
+    "uses_model_changes": false,
+    "uses_checkpoint_changes": false,
+    "uses_raw_embedding_changes": false,
+    "uses_raw_binary_changes": false
+  },
+  "binarization": {
+    "binarization_type": "hard_sign",
+    "threshold": 0,
+    "hard_binary_rule": "raw_embedding >= 0",
+    "binary_length": 1024,
+    "uses_binarization": true,
+    "uses_soft_binary": false,
+    "uses_continuous_template": false,
+    "uses_KC_NCT": false,
+    "uses_quant_logits": false,
+    "uses_protected_template": false
+  },
+  "reliability": {
+    "reliability_source": "train_only",
+    "formula": "0.3 * rank_percentile(train_confidence_mean_i) + 0.7 * rank_percentile(train_genuine_stability_i)",
+    "train_confidence_mean_i": "mean(abs(train_embedding[:, i]))",
+    "train_genuine_stability_i": "1 - train_genuine_flip_rate_i",
+    "normalize_method": "rank_percentile",
+    "w_conf": 0.3,
+    "w_stab": 0.7,
+    "uses_test_global_reliability": false,
+    "uses_random_reliability": false,
+    "uses_shuffled_reliability": false,
+    "uses_constant_reliability": false,
+    "uses_hidden_index_prior": false
+  },
+  "selector": {
+    "selector_type": "reliability_aware_chaotic_CTM_selector",
+    "selector_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+    "map_type": "chebyshev",
+    "order": 6,
+    "burn_in": 100,
+    "G": 768,
+    "eta": 0.04,
+    "fix_mode": "stable_fixed_rank",
+    "combine_mode": "rank_fusion",
+    "stable_fixed_rank_rules": [
+      "If reliability is constant, fall back to pure chaos selector.",
+      "Reliability ties use average rank.",
+      "Do not use bit index tie-break.",
+      "Do not use old current rank_fusion.",
+      "Do not allow hidden low-index prior."
+    ],
+    "uses_old_current_rank_fusion": false,
+    "uses_bit_index_tie_break": false,
+    "hidden_index_bias_allowed": false
+  },
+  "matching": {
+    "distance": "confidence_weighted_hamming",
+    "matching_type": "confidence_weighted_hamming",
+    "template": "hard_binary[selected_bits]",
+    "confidence": "abs(raw_embedding)",
+    "confidence_power": 2.0,
+    "per_sample_mean_normalization": true,
+    "distance_smaller_is_more_similar": true,
+    "ctm_unweighted_distance": "normalized_hamming over selected bits",
+    "ctm_weighted_distance": "confidence-weighted normalized hamming"
+  },
+  "forbidden_features": {
+    "uses_training": false,
+    "uses_KC_NCT": false,
+    "uses_KeyEncoder": false,
+    "uses_NeuralChaosBlock": false,
+    "uses_confidence_gate": false,
+    "uses_trainable_chaos_block": false,
+    "uses_test_global_reliability": false,
+    "uses_old_current_rank_fusion": false,
+    "uses_hidden_bit_index_tie_break": false,
+    "uses_parameter_search": false,
+    "uses_continuous_template": false,
+    "uses_soft_binary": false,
+    "overwrites_old_results": false
+  }
+}

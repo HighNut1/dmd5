@@ -1,0 +1,6 @@
+method_id,group_name,checkpoint_tag,frozen_ctm_eer,recomputed_ctm_eer,old_selected_bits_count,new_selected_bits_count,selected_bit_overlap_count,selected_bit_overlap_ratio,old_selected_quality_gap,new_selected_quality_gap,old_weighted_gap,new_weighted_gap,new_reliability_topk_overlap_with_old_ctm,notes
+probe_01,G1_strong_residual,batch15,0.0728423645320197,0.07275862068965516,0,0,NaN,NaN,0.43661548928135463,0.43661548928135463,0.2891367928824423,0.2891367928824423,NaN,recomputed_ctm_promising
+probe_02,G5_no_reliability_supervision,batch15,0.0728423645320197,0.07275862068965516,0,0,NaN,NaN,0.43661548928135463,0.43661548928135463,0.2891367928824423,0.2891367928824423,NaN,recomputed_ctm_promising
+probe_03,G2_strong_residual_tau,batch5,0.0728423645320197,0.07277504105090311,0,0,NaN,NaN,0.4366148856185682,0.4366148856185682,0.2891367970855229,0.2891367970855229,NaN,recomputed_ctm_promising
+probe_04,G2_strong_residual_tau,batch3,0.0728423645320197,0.0727783251231527,0,0,NaN,NaN,0.43661419224432785,0.43661419224432785,0.28913652792481104,0.28913652792481104,NaN,recomputed_ctm_promising
+probe_05,G1_strong_residual,batch10,0.07284400656814449,0.0727783251231527,0,0,NaN,NaN,0.4366137558656699,0.4366137558656699,0.2891363725638572,0.2891363725638572,NaN,recomputed_ctm_promising

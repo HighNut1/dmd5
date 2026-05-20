@@ -1,0 +1,2 @@
+group,tag,checkpoint,full1024_gate_eer,allpairs_eer,overlap_proxy,final_d4_eer,unknown_key_eer,revocation,delta_final_d4,deploy_candidate
+C5_m2_lr5e9_epoch21,plus4,/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C5_m2_lr5e9_epoch21_plus4.pth,0.07914614121510673,0.09145114942528736,0.056689453124999956,0.07274548440065681,9.852216748768473e-06,0.40958113729953766,-0.00014778325123153413,False

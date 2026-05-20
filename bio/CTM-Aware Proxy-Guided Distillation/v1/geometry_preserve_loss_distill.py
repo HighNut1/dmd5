@@ -1,0 +1,1 @@
+EPS_GEOMETRY = 0.005

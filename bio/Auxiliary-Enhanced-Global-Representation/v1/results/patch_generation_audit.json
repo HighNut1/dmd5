@@ -1,0 +1,13 @@
+{
+  "patch_generation_available": true,
+  "patch_count_requested": 5,
+  "patch_crop_ratio": 0.65,
+  "patches": [
+    "center",
+    "upper-left",
+    "upper-right",
+    "lower-left",
+    "lower-right"
+  ],
+  "local_branch_deploy_candidate_allowed": false
+}

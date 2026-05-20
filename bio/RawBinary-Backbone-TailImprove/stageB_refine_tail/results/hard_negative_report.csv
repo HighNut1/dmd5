@@ -1,0 +1,7 @@
+group_name,hard_negative_enabled,topk,hard_negative_prob,num_users_with_hard_pool,hard_negative_distance_mean,hard_negative_distance_p5,random_negative_distance_mean,random_negative_distance_p5,notes
+O1_b20_orig_5b,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration
+O2_b20_orig_10b,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration
+T2_b20_rank_light,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration
+T5_b20_rank_imp005,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration
+P1_b20_d4_preserve,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration
+P2_b20_tail_d4_preserve,False,10,0.0,0,,,,,hard negative is disabled in stageB_refine_tail default configuration

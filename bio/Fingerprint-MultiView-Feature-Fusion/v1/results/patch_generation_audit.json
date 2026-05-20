@@ -1,0 +1,9 @@
+{
+  "patch_generator_available": true,
+  "default_num_patches": 5,
+  "actual_num_patches": 5,
+  "crop_ratio": 0.65,
+  "fallback_used": false,
+  "fallback_reason": "",
+  "same_source_image_for_global_and_local": true
+}

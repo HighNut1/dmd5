@@ -1,0 +1,2 @@
+version,mode,stolen_key_eer,AUC,threshold,genuine_mean,impostor_mean,gap
+RAB-v3,same-key/stolen-key,0.2266830870279146,0.8544014387364142,0.40234375,0.352632075548172,0.43433457612991333,0.08170250058174133

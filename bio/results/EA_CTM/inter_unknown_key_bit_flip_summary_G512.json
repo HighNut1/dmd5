@@ -1,0 +1,35 @@
+{
+  "protocol_name": "unknown_key",
+  "num_records": 6090,
+  "num_bits": 512,
+  "overall_mean_flip_rate": 0.4987797141075134,
+  "bit_flip_rate_mean": 0.4987797141075134,
+  "bit_flip_rate_std": 0.008490746840834618,
+  "bit_flip_rate_min": 0.4394088685512543,
+  "bit_flip_rate_max": 0.5228242874145508,
+  "bit_flip_rate_median": 0.4990968704223633,
+  "top10_most_stable_bits": [
+    509,
+    4,
+    355,
+    390,
+    493,
+    491,
+    472,
+    351,
+    484,
+    487
+  ],
+  "top10_most_unstable_bits": [
+    399,
+    206,
+    347,
+    20,
+    58,
+    249,
+    330,
+    11,
+    9,
+    27
+  ]
+}

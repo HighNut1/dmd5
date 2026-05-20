@@ -1,0 +1,23 @@
+{
+  "recommend_margin_gate_region": false,
+  "ambiguous_net_error_change": 41,
+  "ambiguous_region_help": false,
+  "safe_pair_harm": false,
+  "safe_net_error_change": 0,
+  "safe_new_error_count": 0,
+  "safe_corrected_error_count": 0,
+  "reason": "no strong evidence that margin-gated region correction improves ambiguous pairs",
+  "consensus_config": {
+    "regions": [
+      1
+    ],
+    "alpha": 0.7,
+    "fusion_type": "global_plus_FA_penalized_region",
+    "FA_penalty_lambda": 2.0,
+    "FR_penalty_lambda": 0.0,
+    "complexity_lambda": 0.0,
+    "margin_width": 0.0,
+    "region_confidence_margin": 0.0,
+    "threshold": 0.2885956048965454
+  }
+}

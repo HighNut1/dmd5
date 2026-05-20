@@ -1,0 +1,2 @@
+method_name,d4_mode,large_100_stolen_key_eer,large_100_stolen_key_eer_target,reproduced,unknown_key_eer,unknown_auc,revocation,ctm_weighted_genuine_mean,ctm_weighted_impostor_mean,ctm_weighted_gap,ctm_unweighted_eer,num_seeds,status,notes
+StageA recomputed D4,recomputed,0.07289326765188835,0.07289326765188835,True,0.0,1.0,0.4090270671248436,0.06339632852974215,0.3525345968123573,0.28913826828261524,0.07556978653530379,100,ok,train-only confidence/stability reliability recomputed inside stageA; selector matches frozen config

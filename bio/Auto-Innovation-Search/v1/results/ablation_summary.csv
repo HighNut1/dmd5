@@ -1,0 +1,3 @@
+comparison,candidate_eer,baseline_eer,delta,candidate_better,selected_alpha,union_coverage
+SEC_QEC_Gaux64_pool256_union0p75 vs exact Final-D4,0.0767832512315271,0.07289326765188835,0.0038899835796387533,False,0.05,0.75
+SEC_QEC_Gaux64_pool384_union0p75 vs exact Final-D4,0.0767832512315271,0.07289326765188835,0.0038899835796387533,False,0.05,0.75

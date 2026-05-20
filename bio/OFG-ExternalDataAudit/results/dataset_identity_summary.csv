@@ -1,0 +1,11 @@
+dataset_name,parse_rule_used,identity_parseable,unique_subjects,unique_fingers,impressions_per_finger_min,impressions_per_finger_max,impressions_per_finger_mean,impressions_per_finger_median,samples_without_identity,supervised_verification_ready,ssl_pretraining_ready,ssl_pretraining_only,notes
+FVC2002,"{""fvc_numeric_finger_impression_with_optional_aug"": 3280, ""unparseable_filename_and_directory"": 101}",True,210,210,8,8,8,8,101,True,True,False,identity parsed from observed filenames/directories
+FVC2004core,"{""fvc_numeric_finger_impression_with_optional_aug"": 800}",True,100,100,8,8,8,8,0,True,True,False,identity parsed from observed filenames/directories
+FVC2004enhance,"{""fvc_numeric_finger_impression_with_optional_aug"": 3360}",True,70,70,8,8,8,8,0,True,True,False,identity parsed from observed filenames/directories
+FVC2004merge,"{""none"": 800}",False,0,0,,,,,0,False,False,False,identity not reliable for supervised verification; no readable images
+FVC2006,"{""fvc_numeric_finger_impression_with_optional_aug"": 4548}",True,140,140,12,12,12,12,0,True,True,False,identity parsed from observed filenames/directories
+NIST14,"{""nist14_sequential_record_id_only"": 8172, ""none"": 9}",False,0,0,,,,,8172,False,True,True,identity not reliable for supervised verification; NIST14 filenames are sequential records only in this scan
+processed_test,"{""numeric_finger_impression_no_dataset_keyword"": 240}",True,30,30,8,8,8,8,0,True,True,False,identity parsed from observed filenames/directories
+processed_train,"{""numeric_finger_impression_no_dataset_keyword"": 3360}",True,70,70,8,8,8,8,0,True,True,False,identity parsed from observed filenames/directories
+raw_FVC2004,"{""none"": 4474}",False,0,0,,,,,0,False,False,False,identity not reliable for supervised verification; no readable images
+raw_FVC2004merge,"{""none"": 800}",False,0,0,,,,,0,False,False,False,identity not reliable for supervised verification; no readable images

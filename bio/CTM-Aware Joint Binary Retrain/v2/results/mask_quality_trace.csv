@@ -1,0 +1,4 @@
+group_name,cycle,mask_source,num_selected_bits,mask_overlap_with_previous,mask_overlap_with_final_d4,selected_quality_gap,weighted_hamming_gap,mean_weight,std_weight,notes
+G0_R0_Z0,0,Final-D4 fixed selected bits from BinaryHead-v3 per_bit_quality_target.csv,768,1.0,1.0,0.43661274332468797,0.28913826828261524,1.0,0.34668073058128357,cycle0 fixed Final-D4 mask
+G4_layer4_alternating_mask,1,dynamic top-768 from current real train embeddings,768,0.8359375,0.8359375,0.4545172452926636,0.460889607667923,0.9999997615814209,0.560962975025177,dynamic mask recomputed from real model exported train embeddings
+G4_layer4_alternating_mask,2,dynamic top-768 from current real train embeddings,768,0.9921875,0.8346354166666666,0.4545708894729614,0.4609190821647644,0.9999995231628418,0.5698805451393127,dynamic mask recomputed from real model exported train embeddings

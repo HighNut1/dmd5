@@ -1,0 +1,297 @@
+{
+  "config": {
+    "mode_line": "CTM-CHAOTIC-PAPER-WRITING-PREP MODE: prepare report, figures, consistency checks, and PPT outline from frozen Paper-Results; no experiments; no old-directory writes.",
+    "output_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing",
+    "paper_results_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results",
+    "final_d4_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+    "no_experiments": true,
+    "no_old_directory_writes": true,
+    "final_candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100"
+  },
+  "input_files": {
+    "paper_results_summary_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/results/paper_results_summary.json",
+      "exists": true
+    },
+    "result_source_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/results/result_source_audit.csv",
+      "exists": true
+    },
+    "result_source_audit_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/results/result_source_audit.json",
+      "exists": true
+    },
+    "main_results_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/main_results.csv",
+      "exists": true
+    },
+    "method_evolution_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/method_evolution.csv",
+      "exists": true
+    },
+    "security_metrics_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/security_metrics.csv",
+      "exists": true
+    },
+    "stability_prefix_results_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/stability_prefix_results.csv",
+      "exists": true
+    },
+    "kcnct_retest_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/kcnct_retest_ablation.csv",
+      "exists": true
+    },
+    "chaos_selector_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/chaos_selector_ablation.csv",
+      "exists": true
+    },
+    "reliability_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/reliability_ablation.csv",
+      "exists": true
+    },
+    "rankfusion_fix_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/rankfusion_fix_ablation.csv",
+      "exists": true
+    },
+    "binarization_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/binarization_ablation.csv",
+      "exists": true
+    },
+    "final_d4_freeze_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/final_d4_freeze_summary.csv",
+      "exists": true
+    },
+    "table_main_results_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_main_results.tex",
+      "exists": true
+    },
+    "table_method_evolution_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_method_evolution.tex",
+      "exists": true
+    },
+    "table_security_metrics_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_security_metrics.tex",
+      "exists": true
+    },
+    "table_binarization_ablation_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_binarization_ablation.tex",
+      "exists": true
+    },
+    "table_stability_prefix_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_stability_prefix.tex",
+      "exists": true
+    },
+    "table_ablation_summary_tex": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_ablation_summary.tex",
+      "exists": true
+    },
+    "plot_main_stolen_eer_bar_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_main_stolen_eer_bar.csv",
+      "exists": true
+    },
+    "plot_security_metrics_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_security_metrics.csv",
+      "exists": true
+    },
+    "plot_method_evolution_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_method_evolution.csv",
+      "exists": true
+    },
+    "plot_prefix_stability_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_prefix_stability.csv",
+      "exists": true
+    },
+    "plot_large_seed_stability_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_large_seed_stability.csv",
+      "exists": true
+    },
+    "plot_binarization_ablation_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_binarization_ablation.csv",
+      "exists": true
+    },
+    "plot_rankfusion_fix_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_rankfusion_fix.csv",
+      "exists": true
+    },
+    "plot_kcnct_retest_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data/plot_kcnct_retest.csv",
+      "exists": true
+    },
+    "paper_results_report_md": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/paper_results_report.md",
+      "exists": true
+    },
+    "readme_paper_results_md": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/README_Paper_Results.md",
+      "exists": true
+    },
+    "final_d4_config_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true
+    },
+    "final_d4_results_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "exists": true
+    },
+    "frozen_d4_summary_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+      "exists": true
+    },
+    "final_d4_reproduction_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_reproduction_report.json",
+      "exists": true
+    },
+    "readme_final_d4_md": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/README_Final_D4.md",
+      "exists": true
+    }
+  },
+  "numeric_consistency": {
+    "numeric_consistency_passed": true,
+    "report_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/numeric_consistency_report.csv",
+    "report_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/numeric_consistency_report.json",
+    "failed_error_check_ids": [],
+    "failed_warning_check_ids": [
+      "warning_random_baseline_source_gap",
+      "warning_prng_baseline_source_gap"
+    ],
+    "warnings": [
+      "warning_random_baseline_source_gap: Random CTM differs slightly across source tables; keep as a read-only warning rather than rewriting old results.",
+      "warning_prng_baseline_source_gap: PRNG CTM uses different reported source rows in old paper tables; this stage records the mismatch but does not rewrite it."
+    ]
+  },
+  "generated_reports": {
+    "draft_report_zh": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/draft_report_zh.md",
+    "draft_paper_outline": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/draft_paper_outline.md",
+    "method_description": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/method_description.md",
+    "experiment_results_analysis": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/experiment_results_analysis.md",
+    "figures_plan": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_plan.md",
+    "readme_paper_writing": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/README_Paper_Writing.md",
+    "ppt_outline": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/ppt_outline.md",
+    "overleaf_table_notes": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/overleaf_table_notes.md",
+    "plot_script": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/scripts/plot_paper_figures.py"
+  },
+  "generated_figures": {
+    "fig1_main_stolen_eer_bar": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.pdf"
+    },
+    "fig2_method_evolution": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.pdf"
+    },
+    "fig3_security_metrics": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.pdf"
+    },
+    "fig4_prefix_stability": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.pdf"
+    },
+    "fig5_binarization_ablation": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.pdf"
+    },
+    "fig6_rankfusion_fix": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.pdf"
+    }
+  },
+  "generated_latex_snippets": [
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_main_results.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_method_evolution.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_security_metrics.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_binarization_ablation.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_stability_prefix.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_ablation_summary.tex"
+  ],
+  "generated_tables_for_paper": [
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/main_results.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/method_evolution.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/security_metrics.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/stability_prefix_results.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/kcnct_retest_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/chaos_selector_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/reliability_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/rankfusion_fix_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/binarization_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/final_d4_freeze_summary.csv"
+  ],
+  "key_claims": [
+    "Final D4 是当前 final。",
+    "Final D4 stolen-key EER = 7.29%。",
+    "unknown-key EER = 0.00%。",
+    "revocation = 0.409。",
+    "hard-binary CTM kept。",
+    "KC-NCT not kept as main。",
+    "next work = RawBinary/SoftBinary TailImprove。"
+  ],
+  "warnings": [
+    "warning_random_baseline_source_gap: Random CTM differs slightly across source tables; keep as a read-only warning rather than rewriting old results.",
+    "warning_prng_baseline_source_gap: PRNG CTM uses different reported source rows in old paper tables; this stage records the mismatch but does not rewrite it."
+  ],
+  "decision_flags": {
+    "paper_results_loaded": true,
+    "final_d4_loaded": true,
+    "numeric_consistency_passed": true,
+    "figures_generated": true,
+    "draft_report_generated": true,
+    "ppt_outline_generated": true,
+    "overleaf_notes_generated": true,
+    "writing_prep_valid": true,
+    "ready_for_teacher_report": true,
+    "ready_for_paper_draft": true
+  },
+  "new_files": [
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/README_Paper_Writing.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/consistency_checker.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/draft_paper_outline.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/draft_report_zh.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/experiment_results_analysis.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figure_script_builder.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.pdf",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.png",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_plan.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_ablation_summary.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_binarization_ablation.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_main_results.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_method_evolution.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_security_metrics.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/latex_snippets/table_stability_prefix.tex",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/method_description.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/overleaf_table_checker.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/overleaf_table_notes.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/paper_writing_common.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/ppt_outline.md",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/ppt_outline_builder.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/report_builder_zh.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/figure_generation_report.json",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/final_d4_reference_values.json",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/numeric_consistency_report.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/numeric_consistency_report.json",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/report_key_claims.json",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/results/writing_prep_summary.json",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/run_paper_writing_prep.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/scripts/plot_paper_figures.py",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/binarization_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/chaos_selector_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/final_d4_freeze_summary.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/kcnct_retest_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/main_results.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/method_evolution.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/rankfusion_fix_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/reliability_ablation.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/security_metrics.csv",
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/stability_prefix_results.csv"
+  ]
+}

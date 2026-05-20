@@ -1,0 +1,180 @@
+{
+  "baseline_embedding_dir": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6",
+  "metadata_files_found": [
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/meta.json",
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/raw_embedding_report.json"
+  ],
+  "metadata_text_hits": [
+    {
+      "file": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/meta.json",
+      "matched_keywords": [
+        "checkpoint",
+        "source_checkpoint",
+        "embedding_source",
+        "iter2",
+        "mix",
+        "hardmine",
+        "te_l020",
+        "m030",
+        "pa05",
+        "pb8",
+        "lr1e6"
+      ],
+      "extracted_paths": [
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/raw_embedding_report.json",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_te_l020_m030_pa05_pb8/v1_protocol_hardmine_te_l020_m030_pa05_pb8_best.pth",
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_mix_round1_iter2_sameprefix_G768_p2.npz"
+      ],
+      "flat_key_examples": {
+        "mode": "resnet34_hash_export",
+        "model_weights": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "embedding_source": "prebinary",
+        "eval_beta": 31.0,
+        "hash_bit": 1024,
+        "device": "cuda",
+        "checkpoint_config.experiment_name": "v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6",
+        "checkpoint_config.source_checkpoint": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_te_l020_m030_pa05_pb8/v1_protocol_hardmine_te_l020_m030_pa05_pb8_best.pth",
+        "checkpoint_config.mined_pairs": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_mix_round1_iter2_sameprefix_G768_p2.npz",
+        "checkpoint_config.epochs": 3,
+        "checkpoint_config.batch_size": 64,
+        "checkpoint_config.protocol_batch_size": 32
+      }
+    },
+    {
+      "file": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/raw_embedding_report.json",
+      "matched_keywords": [
+        "iter2",
+        "mix",
+        "hardmine",
+        "te_l020",
+        "m030",
+        "pa05",
+        "pb8",
+        "lr1e6"
+      ],
+      "extracted_paths": [
+        "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz"
+      ],
+      "flat_key_examples": {
+        "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+        "num_records": 240,
+        "num_users": 30,
+        "space": "normalized",
+        "same_key.positive.mean": 0.32739853858947754,
+        "same_key.positive.std": 0.14617878198623657,
+        "same_key.positive.min": 0.04238015413284302,
+        "same_key.positive.max": 0.8391192555427551,
+        "same_key.positive.median": 0.3107129633426666,
+        "same_key.positive.num": 210,
+        "same_key.impostor.mean": 0.8444037437438965,
+        "same_key.impostor.std": 0.1761867254972458
+      }
+    }
+  ],
+  "possible_checkpoint_paths_from_metadata": [
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_te_l020_m030_pa05_pb8/v1_protocol_hardmine_te_l020_m030_pa05_pb8_best.pth"
+  ],
+  "possible_train_scripts_from_metadata": [
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/train/train_protocol_hardmine.py"
+  ],
+  "possible_extract_scripts_from_metadata": [
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/pipeline/export_candidate_embeddings.py",
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/embedding/export_embeddings.py"
+  ],
+  "npz_audit_train": {
+    "split": "train",
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+    "exists": true,
+    "load_status": "ok",
+    "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+    "npz_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "embedding_key": "embeddings",
+    "user_id_key": "user_ids",
+    "path_key": "image_paths",
+    "order_key": "impression_ids",
+    "variant_key": "variants",
+    "num_samples": 3360,
+    "num_users": 70,
+    "embedding_dim": 1024,
+    "path_examples": [
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug1.bmp",
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug2.bmp",
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug3.bmp"
+    ],
+    "user_id_examples": [
+      "002",
+      "002",
+      "002"
+    ],
+    "order_examples": [
+      1,
+      1,
+      1
+    ],
+    "variant_examples": [
+      "aug1",
+      "aug2",
+      "aug3"
+    ],
+    "warnings": []
+  },
+  "npz_audit_test": {
+    "split": "test",
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+    "exists": true,
+    "load_status": "ok",
+    "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+    "npz_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "embedding_key": "embeddings",
+    "user_id_key": "user_ids",
+    "path_key": "image_paths",
+    "order_key": "impression_ids",
+    "variant_key": "variants",
+    "num_samples": 240,
+    "num_users": 30,
+    "embedding_dim": 1024,
+    "path_examples": [
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_1.bmp",
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_2.bmp",
+      "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_3.bmp"
+    ],
+    "user_id_examples": [
+      "001",
+      "001",
+      "001"
+    ],
+    "order_examples": [
+      1,
+      2,
+      3
+    ],
+    "variant_examples": [
+      "",
+      "",
+      ""
+    ],
+    "warnings": []
+  },
+  "warnings": []
+}

@@ -1,0 +1,31 @@
+{
+  "scheme": "raw_hamming_1024",
+  "description": "直接使用 local_expansion_v2 的原始 1024-bit 二值码，按标准归一化汉明距离评测。",
+  "folder": "raw_hamming_1024",
+  "distance_name": "normalized_hamming",
+  "effective_bits": 1024,
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "genuine": {
+    "mean": 0.24265602231025696,
+    "std": 0.0680520236492157,
+    "min": 0.068359375,
+    "max": 0.521484375,
+    "median": 0.2373046875,
+    "num": 840
+  },
+  "impostor": {
+    "mean": 0.48020684719085693,
+    "std": 0.09010311961174011,
+    "min": 0.1142578125,
+    "max": 0.6962890625,
+    "median": 0.5009765625,
+    "num": 27840
+  },
+  "eer": 0.09026580459770114,
+  "auc": 0.9685231296182266,
+  "eer_threshold": 0.337890625,
+  "margin": 0.23755082488059998
+}

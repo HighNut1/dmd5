@@ -1,0 +1,17 @@
+group_name,cycle,epoch,checkpoint_tag,mask_id,selected_quality_gap,weighted_hamming_gap,mask_overlap_with_FinalD4,mask_overlap_with_previous
+J1_head_only_fixed_mask,0,1,epoch1,cycle0_mask,0.44954327529782706,0.4495702385902405,1.0,1.0
+J1_head_only_fixed_mask,0,2,epoch2,cycle0_mask,0.4495830564526201,0.4496135711669922,1.0,1.0
+J1_head_only_fixed_mask,0,3,epoch3,cycle0_mask,0.4496098124110521,0.4496299624443054,1.0,1.0
+J2_layer4_fixed_mask,0,1,epoch1,cycle0_mask,0.44955475726633204,0.4495834410190582,1.0,1.0
+J2_layer4_fixed_mask,0,2,epoch2,cycle0_mask,0.4496160749646256,0.44963282346725464,1.0,1.0
+J2_layer4_fixed_mask,0,3,epoch3,cycle0_mask,0.4496730693190732,0.44969069957733154,1.0,1.0
+J2_layer4_fixed_mask,0,4,epoch4,cycle0_mask,0.4497180252516995,0.44973525404930115,1.0,1.0
+J2_layer4_fixed_mask,0,5,epoch5,cycle0_mask,0.4497473370222296,0.44976288080215454,1.0,1.0
+J3_layer4_alternating_mask,0,1,cycle0_epoch1,cycle0_mask,0.4495815334660129,0.4496087431907654,1.0,1.0
+J3_layer4_alternating_mask,0,2,cycle0_epoch2,cycle0_mask,0.4496410152557469,0.4496556520462036,1.0,1.0
+J3_layer4_alternating_mask,1,3,cycle1_epoch3,cycle1_mask,0.4611697412353135,0.46114176511764526,0.8372395833333334,0.8372395833333334
+J3_layer4_alternating_mask,1,4,cycle1_epoch4,cycle1_mask,0.46118110872360674,0.4611441195011139,0.8372395833333334,0.8372395833333334
+J4_layer4_alternating_mask_with_key_security,0,1,cycle0_epoch1,cycle0_mask,0.44955711906613577,0.4495849907398224,1.0,1.0
+J4_layer4_alternating_mask_with_key_security,0,2,cycle0_epoch2,cycle0_mask,0.44961138712937687,0.44963327050209045,1.0,1.0
+J4_layer4_alternating_mask_with_key_security,1,3,cycle1_epoch3,cycle1_mask,0.4611428301614318,0.46110421419143677,0.8372395833333334,0.8372395833333334
+J4_layer4_alternating_mask_with_key_security,2,4,cycle2_epoch4,cycle2_mask,0.46121140323038656,0.46118444204330444,0.8372395833333334,1.0

@@ -1,0 +1,2 @@
+config_name,false_accepts_baseline,false_rejects_baseline,false_accepts_candidate,false_rejects_candidate,false_accepts_resolved,false_rejects_resolved,new_false_accepts,new_false_rejects,net_error_change,baseline_pair_mean_threshold,candidate_pair_mean_threshold,resolved_false_accept_examples,resolved_false_reject_examples
+best_auto_candidate,441,16,469,16,4,0,32,0,28,0.14396566152572632,0.15057086944580078,impostor::005::16->51|impostor::014::32->197|impostor::029::72->129|impostor::065::128->82,

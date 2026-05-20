@@ -1,0 +1,61 @@
+{
+  "project_root": "/root/autodl-tmp/cui/bio",
+  "experiment_root": "/root/autodl-tmp/cui/bio/Ternary-CTM-Calibrated-v1",
+  "random_seed": 20260520,
+  "calibration_fraction": 0.5,
+  "impostor_per_genuine": 5,
+  "hard_top_percent_grid": [10, 20, 30],
+  "selection_hard_top_percent": 20,
+  "tau_grid": [0.02, 0.05, 0.1],
+  "min_effective_bits_grid": [384, 512],
+  "low_effective_bits_reference": 384,
+  "selected_seed_index": 0,
+  "nested_cv_folds": 5,
+  "bootstrap_iterations": 100,
+  "bootstrap_mode": "pair",
+  "score_batch_size": 8192,
+  "max_cal_val_gap_without_penalty": 0.02,
+  "ofg_source_tie_penalty": 0.002,
+  "full1024_diagnostic_penalty": 0.05,
+  "r0_train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+  "r0_test_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+  "ofg_embedding_root": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings",
+  "ofg_g2_train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+  "ofg_g2_test_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/test_embeddings.npz",
+  "fvc2004_train_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+  "fvc2004_test_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+  "final_d4_config": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+  "profile_cache": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+  "sources": [
+    {
+      "source_id": "R0_DataHub_Replay",
+      "source_name": "R0_DataHub_Replay",
+      "checkpoint": "DataHub/v1_experiment_readiness/r0_replay",
+      "source_family": "r0",
+      "train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+      "test_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz"
+    },
+    {
+      "source_id": "OFGv1_G2_multichannel_epoch001",
+      "source_name": "OFGv1_G2_multichannel_epoch001",
+      "checkpoint": "OFG-HashNet-v1/G2_OFG_multichannel/epoch001",
+      "source_family": "ofg_v1",
+      "train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+      "test_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/test_embeddings.npz"
+    }
+  ],
+  "anchors": {
+    "baseline_eer": 0.07289326765188835,
+    "r0_replay_eer": 0.0727224958949097,
+    "r0_hard_full1024_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494,
+    "diagnostic_ternary_best": 0.07142857142857142,
+    "diagnostic_weighted_best": 0.06748768472906404,
+    "confidence_weighted_calibrated_final": 0.07717569786535304,
+    "reliability_weighted_v2_final": 0.07520525451559934
+  }
+}
+

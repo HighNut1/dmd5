@@ -1,0 +1,11 @@
+dataset_name,orientation_prior_risk,must_generate_prior_per_image,can_reuse_original_prior_for_augmented,notes
+FVC2002,medium,False,,feature or b-prefixed derivative images observed; generate orientation/quality priors per readable image and do not reuse source priors
+FVC2004core,low,False,,no offline augmentation token observed
+FVC2004enhance,high,True,False,offline augmented images require per-image orientation/quality prior generation
+FVC2004merge,low,False,,no offline augmentation token observed
+FVC2006,medium,False,,feature or b-prefixed derivative images observed; generate orientation/quality priors per readable image and do not reuse source priors
+NIST14,medium,False,,feature or b-prefixed derivative images observed; generate orientation/quality priors per readable image and do not reuse source priors
+processed_test,low,False,,no offline augmentation token observed
+processed_train,high,True,False,offline augmented images require per-image orientation/quality prior generation
+raw_FVC2004,medium,False,,feature or b-prefixed derivative images observed; generate orientation/quality priors per readable image and do not reuse source priors
+raw_FVC2004merge,low,False,,no offline augmentation token observed

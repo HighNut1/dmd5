@@ -1,0 +1,29 @@
+{
+  "experiment": "dual_resnet_gated",
+  "best_loss": 4.413804054260254,
+  "checkpoint_path": "/root/autodl-tmp/cui/bio/new2/dual_resnet_gated/checkpoints/dual_resnet_gated_best.pth",
+  "epochs": 1,
+  "batch_size": 4,
+  "hash_bit": 1024,
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "pretrained": false,
+  "history": [
+    {
+      "loss_total": 4.413804054260254,
+      "loss_base": 4.413764953613281,
+      "loss_id": 4.405338764190674,
+      "loss_quant": 0.014149593189358711,
+      "loss_balance": 0.8284470438957214,
+      "hash_abs_mean": 0.9737777709960938,
+      "near_zero_ratio": 0.00439453125,
+      "diversity": 0.000458938826341182,
+      "gate_balance": 0.002971000038087368,
+      "loss_diversity": 9.178776053886395e-06,
+      "loss_gate_balance": 2.9709999580518343e-05,
+      "epoch": 1,
+      "beta": 50.0,
+      "duration_sec": 0.9220798015594482
+    }
+  ]
+}

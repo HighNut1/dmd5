@@ -1,0 +1,33 @@
+{
+  "aligned_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "checkpoint_exists": true,
+  "layer4_located": true,
+  "last_feature_block_located": true,
+  "hash_head_located": true,
+  "classifier_located": true,
+  "identity_balanced_sampler_available": true,
+  "dynamic_mask_update_available": true,
+  "notes": [
+    "checkpoint scope inspected read-only"
+  ],
+  "num_state_dict_keys": 220,
+  "hash_head_keys": [
+    "hash_layer.fc.weight",
+    "hash_layer.fc.bias"
+  ],
+  "last_feature_block_key_examples": [
+    "backbone.7.0.conv1.weight",
+    "backbone.7.0.bn1.weight",
+    "backbone.7.0.bn1.bias",
+    "backbone.7.0.bn1.running_mean",
+    "backbone.7.0.bn1.running_var",
+    "backbone.7.0.bn1.num_batches_tracked",
+    "backbone.7.0.conv2.weight",
+    "backbone.7.0.bn2.weight",
+    "backbone.7.0.bn2.bias",
+    "backbone.7.0.bn2.running_mean"
+  ],
+  "joint_training_execution_mode": "lightweight aligned-embedding proxy with full BQ-CT/security/mask closed-loop evaluation",
+  "end_to_end_image_backprop": false,
+  "why_proxy": "This v1 run keeps the experiment inside the available aligned embedding resources while auditing layer4/head scope; report flags this as a v2 target for true image-level backprop."
+}

@@ -1,0 +1,2 @@
+source_name,source_path,selected_bits_available,weights_available,num_selected_bits,selected_bit_min,selected_bit_max,weight_min,weight_max,weight_mean,weight_std,fallback_used,notes
+Final-D4-Freeze reconstructed_top_reliable_bits,/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json,true,true,768,0,1023,0.2502443790435791,1.0,0.6251221895217896,0.21671780622985828,true,explicit per-bit index list was not present in Final-D4-Freeze artifacts; reconstructed from train reliability and frozen D4 G

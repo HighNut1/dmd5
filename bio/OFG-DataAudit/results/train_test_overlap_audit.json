@@ -1,0 +1,58 @@
+{
+  "current_train_test_identity_overlap": 0,
+  "current_train_test_identity_overlap_ids": [],
+  "pairs": [
+    {
+      "base_sample_overlap_count": 0,
+      "base_sample_overlap_examples": [],
+      "exact_image_hash_overlap_count": 0,
+      "exact_image_hash_overlap_examples": [],
+      "identity_overlap": [],
+      "identity_overlap_count": 0,
+      "pair": "current_enhance_train_vs_core_test",
+      "test_image_count": 240,
+      "test_unique_fingers": 30,
+      "train_image_count": 3360,
+      "train_unique_fingers": 70
+    },
+    {
+      "base_sample_overlap_count": 0,
+      "base_sample_overlap_examples": [],
+      "exact_image_hash_overlap_count": 0,
+      "exact_image_hash_overlap_examples": [],
+      "identity_overlap": [],
+      "identity_overlap_count": 0,
+      "pair": "core_train_vs_core_test",
+      "test_image_count": 240,
+      "test_unique_fingers": 30,
+      "train_image_count": 560,
+      "train_unique_fingers": 70
+    },
+    {
+      "base_sample_overlap_count": 0,
+      "base_sample_overlap_examples": [],
+      "exact_image_hash_overlap_count": 0,
+      "exact_image_hash_overlap_examples": [],
+      "identity_overlap": [],
+      "identity_overlap_count": 0,
+      "pair": "merge_train_vs_merge_test",
+      "test_image_count": 0,
+      "test_unique_fingers": 0,
+      "train_image_count": 0,
+      "train_unique_fingers": 0
+    },
+    {
+      "base_sample_overlap_count": 0,
+      "base_sample_overlap_examples": [],
+      "exact_image_hash_overlap_count": 0,
+      "exact_image_hash_overlap_examples": [],
+      "identity_overlap": [],
+      "identity_overlap_count": 0,
+      "pair": "processed_train_vs_processed_test",
+      "test_image_count": 240,
+      "test_unique_fingers": 30,
+      "train_image_count": 3360,
+      "train_unique_fingers": 70
+    }
+  ]
+}

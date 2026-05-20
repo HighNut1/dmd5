@@ -1,0 +1,111 @@
+{
+  "scheme": "rnlsh",
+  "version_id": "v1",
+  "revocation_version_id": "v2",
+  "map_name": "logistic",
+  "burn_in": 200,
+  "same_version_matching": {
+    "genuine": {
+      "mean": 0.8458333611488342,
+      "std": 0.18451325595378876,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.875,
+      "num": 210
+    },
+    "impostor": {
+      "mean": 0.9252668023109436,
+      "std": 0.10074859112501144,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "num": 6090
+    },
+    "eer": 0.4438423645320197,
+    "auc": 0.6179564469465948,
+    "eer_threshold": 0.875,
+    "margin": 0.07943344116210938
+  },
+  "unknown_key": {
+    "attack": {
+      "mean": 0.9166256189346313,
+      "std": 0.09854058921337128,
+      "min": 0.375,
+      "max": 1.0,
+      "median": 1.0,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.4975369458128079,
+      "auc": 0.5956134177809056,
+      "eer_threshold": 0.875,
+      "margin": 0.07079225778579712
+    }
+  },
+  "stolen_key": {
+    "attack": {
+      "mean": 0.8911125063896179,
+      "std": 0.15940523147583008,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.48801313628899834,
+      "auc": 0.5735866760497303,
+      "eer_threshold": 0.875,
+      "margin": 0.04527914524078369
+    }
+  },
+  "revocation": {
+    "same_version_genuine": {
+      "mean": 0.8458333611488342,
+      "std": 0.18451325595378876,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.875,
+      "num": 210
+    },
+    "mated_cross_version": {
+      "mean": 0.9297618865966797,
+      "std": 0.08698626607656479,
+      "min": 0.625,
+      "max": 1.0,
+      "median": 1.0,
+      "num": 210
+    },
+    "non_mated_cross_version": {
+      "mean": 0.9241995215415955,
+      "std": 0.10020440071821213,
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "num": 6090
+    },
+    "cross_version_matchability": {
+      "eer": 0.4513957307060755,
+      "auc": 0.494746266322621,
+      "eer_threshold": 0.875,
+      "margin": -0.0055623650550842285
+    },
+    "revocation_shift": 0.08392852544784546
+  },
+  "lyapunov": {
+    "sample_user_id": "001",
+    "map_name": "logistic",
+    "parameter": 3.982576217111506,
+    "initial_state": 0.9581099119911191,
+    "lyapunov_exponent": 0.6241338542478742,
+    "is_positive": true
+  },
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_3/results/embeddings/test_embeddings.npz",
+  "master_key_sha256": "19e12d94b0d306a1cc06f74cf119bc24ca2f59537727857c58e31d87762c31ea",
+  "weighted_match": false,
+  "scheme_config": {
+    "projection_dim": 32,
+    "num_hyperplanes": 32,
+    "bucket_bits": 4,
+    "normalize_projected": true
+  }
+}

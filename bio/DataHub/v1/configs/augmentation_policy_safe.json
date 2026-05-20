@@ -1,0 +1,44 @@
+{
+  "actual_augmentation_images_generated": false,
+  "blur": {
+    "enabled": true,
+    "sigma_range": [
+      0.0,
+      0.8
+    ]
+  },
+  "brightness": {
+    "enabled": true,
+    "range": [
+      0.85,
+      1.15
+    ]
+  },
+  "contrast": {
+    "enabled": true,
+    "range": [
+      0.85,
+      1.15
+    ]
+  },
+  "elastic_transform": {
+    "enabled": false,
+    "reason": "first version does not recommend elastic transform unless prior is recomputed after augmentation"
+  },
+  "gaussian_noise": {
+    "enabled": true,
+    "std_range": [
+      0.0,
+      0.025
+    ]
+  },
+  "name": "augmentation_policy_safe",
+  "prior_rule": "if geometry changes, regenerate orientation/quality prior from the augmented image or jointly transform image+prior",
+  "small_rotation": {
+    "degrees": [
+      -5,
+      5
+    ],
+    "enabled": "optional_only_if_prior_recomputed_after_augmentation"
+  }
+}

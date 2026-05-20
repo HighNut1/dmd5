@@ -1,0 +1,56 @@
+[
+  {
+    "method": "raw_embedding",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.11773399014778325,
+    "unknown_key_eer": NaN,
+    "stolen_key_eer": NaN,
+    "revocation_score": NaN,
+    "lyapunov_mean": NaN
+  },
+  {
+    "method": "smoke_kc_nct_final",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.1326530612244898,
+    "unknown_key_eer": 0.053061224489795916,
+    "stolen_key_eer": 0.1326530612244898,
+    "revocation_score": 0.17461466789245605,
+    "lyapunov_mean": 4.239964485168457
+  },
+  {
+    "method": "smoke_kc_nct_stage1",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.12244897959183673,
+    "unknown_key_eer": 0.08231292517006802,
+    "stolen_key_eer": 0.12244897959183673,
+    "revocation_score": 0.041662514209747314,
+    "lyapunov_mean": 4.0775346755981445
+  },
+  {
+    "method": "smoke_kc_nct_stage2",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.14489795918367346,
+    "unknown_key_eer": 0.07755102040816327,
+    "stolen_key_eer": 0.14489795918367346,
+    "revocation_score": 0.09707134962081909,
+    "lyapunov_mean": 4.160211086273193
+  },
+  {
+    "method": "smoke_kc_nct_stage3",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.1326530612244898,
+    "unknown_key_eer": 0.053061224489795916,
+    "stolen_key_eer": 0.1326530612244898,
+    "revocation_score": 0.17461466789245605,
+    "lyapunov_mean": 4.239964485168457
+  },
+  {
+    "method": "smoke_mlp_key_stage1",
+    "raw_eer": 0.11773399014778325,
+    "same_key_eer": 0.15714285714285714,
+    "unknown_key_eer": 0.16870748299319727,
+    "stolen_key_eer": 0.15714285714285714,
+    "revocation_score": 0.00645679235458374,
+    "lyapunov_mean": 10.680732727050781
+  }
+]

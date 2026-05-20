@@ -1,0 +1,4 @@
+group,checkpoint_tag,full1024_eer,frozen_d4_eer,allpairs_eer,overlap_proxy,bit_flip_vs_R0,selected_bit_flip_vs_R0,security_eval_mode,minimum_pass,diagnostic_candidate,deploy_candidate,strong_candidate
+G0_R0_DataHub_Replay,r0_replay,0.07816091954022988,0.07266174055829228,0.0927801724137931,0.056689453124999956,0.0,0.0,reused_anchor,True,True,False,False
+G2_RGB_External_Pretrain_FVC2004_Finetune,finetune_epoch001,0.11822660098522167,0.10275041050903119,0.10448994252873563,0.06840820312499996,0.19632568359375,0.19147135416666666,reused_anchor,False,True,False,False
+G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune,finetune_epoch001,0.09474548440065682,0.09814449917898195,0.10021551724137931,0.076171875,0.18065185546875,0.17611762152777777,reused_anchor,False,True,False,False

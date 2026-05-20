@@ -1,0 +1,51 @@
+{
+  "found_files": [
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_scores.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_score_audit.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/split_protocol_audit.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_split_assignments.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/calibration_search_grid.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/validation_selection.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/test_frozen_config_eval.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/best_calibrated_fusion_config.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/fa_fr_error_movement.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/security_eval_report.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/rab_v0_5_decision_report.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_block_eer.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_error_complementarity.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_global_plus_region_probe.csv"
+  ],
+  "missing_files": [],
+  "pair_level_scores_found": true,
+  "num_pairs": 6300,
+  "num_genuine": 210,
+  "num_impostor": 6090,
+  "num_blocks": 16,
+  "baseline_eer": 0.07289326765188835,
+  "previous_v0_5_test_eer": 0.06904761904761905,
+  "previous_v0_5_cv_mean": 0.07476190476190477,
+  "previous_best_region": [
+    7
+  ],
+  "previous_security_eval_available": false,
+  "evaluation_valid": true,
+  "resources": {
+    "v0_5_results": {
+      "path": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results",
+      "found": true,
+      "sha256": null
+    },
+    "rab_ctm_results": {
+      "path": "/root/autodl-tmp/cui/bio/RAB-CTM/results",
+      "found": true,
+      "sha256": null
+    },
+    "pair_level_scores": {
+      "path": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_scores.csv",
+      "found": true,
+      "sha256": "d33af0951af81c87205ab7318c0f0c7c35c4d5f4f4ee6d9ce726fac7c0e542b9"
+    }
+  },
+  "config_path": "configs/rab_v0_6_default.json",
+  "write_root": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion"
+}

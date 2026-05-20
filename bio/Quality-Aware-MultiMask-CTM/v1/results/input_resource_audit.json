@@ -1,0 +1,182 @@
+{
+  "train_embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "train_embeddings_exists": true,
+  "test_embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "test_embeddings_exists": true,
+  "ctm_final_d4_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+  "ctm_final_d4_exists": true,
+  "ctm_required_files": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "exists": true
+    }
+  ],
+  "reference_files": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_decision_report.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/best_representation_candidate.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_audit_v1/results/global_branch_audit_decision_report.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/global_branch_replication_decision_report.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1/results/overlap_repair_decision_report.json",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/results/aux_global_decision_report.json",
+      "exists": true
+    }
+  ],
+  "missing_sources": [],
+  "write_root": "/root/autodl-tmp/cui/bio/Quality-Aware-MultiMask-CTM/v1",
+  "train_loaded": true,
+  "test_loaded": true,
+  "profile_cache": {
+    "available": true,
+    "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_rows": 1024,
+    "pair_audit": {
+      "num_train_samples": 3360,
+      "num_train_users": 70,
+      "num_genuine_pairs_used": 78960,
+      "num_impostor_pairs_used": 200000,
+      "pair_sampling_seed": 20260504
+    }
+  },
+  "train_field_audit": {
+    "available_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "z_field": "embeddings",
+    "hard_field": null,
+    "hard_generated_from_sign_z": true,
+    "hard_normalization": "sign(z>=0)->{-1,+1}",
+    "z_available": true,
+    "z_shape": [
+      3360,
+      1024
+    ],
+    "hard_shape": [
+      3360,
+      1024
+    ],
+    "hard_values": [
+      -1,
+      1
+    ],
+    "labels_field": "labels",
+    "finger_id_field": "user_ids",
+    "paths_field": "image_paths",
+    "impression_id_field": "impression_ids",
+    "sorted_by": [
+      "finger_id",
+      "impression_id",
+      "path"
+    ],
+    "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+    "num_samples": 3360,
+    "num_bits": 1024,
+    "num_fingers_with_at_least_2_samples": 70
+  },
+  "test_field_audit": {
+    "available_keys": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "z_field": "embeddings",
+    "hard_field": null,
+    "hard_generated_from_sign_z": true,
+    "hard_normalization": "sign(z>=0)->{-1,+1}",
+    "z_available": true,
+    "z_shape": [
+      240,
+      1024
+    ],
+    "hard_shape": [
+      240,
+      1024
+    ],
+    "hard_values": [
+      -1,
+      1
+    ],
+    "labels_field": "labels",
+    "finger_id_field": "user_ids",
+    "paths_field": "image_paths",
+    "impression_id_field": "impression_ids",
+    "sorted_by": [
+      "finger_id",
+      "impression_id",
+      "path"
+    ],
+    "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+    "num_samples": 240,
+    "num_bits": 1024,
+    "num_fingers_with_at_least_2_samples": 30
+  }
+}

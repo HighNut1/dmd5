@@ -1,0 +1,31 @@
+{
+  "scheme": "stable_confidence_top384",
+  "description": "每对样本只比较稳定度分数和置信度乘积最高的 384 个 bit，形成 top-k 置信度裁剪汉明距离。",
+  "folder": "stable_confidence_top384",
+  "distance_name": "stability_confidence_topk_hamming",
+  "effective_bits": 384,
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "genuine": {
+    "mean": 0.062081728130578995,
+    "std": 0.07620740681886673,
+    "min": 0.0,
+    "max": 0.5421591401100159,
+    "median": 0.03566714748740196,
+    "num": 840
+  },
+  "impostor": {
+    "mean": 0.46418437361717224,
+    "std": 0.1767081767320633,
+    "min": 0.0,
+    "max": 0.872498631477356,
+    "median": 0.5025266408920288,
+    "num": 27840
+  },
+  "eer": 0.08670977011494253,
+  "auc": 0.9693652931718666,
+  "eer_threshold": 0.1686442494392395,
+  "margin": 0.40210264921188354
+}

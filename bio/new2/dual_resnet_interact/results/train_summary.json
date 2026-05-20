@@ -1,0 +1,27 @@
+{
+  "experiment": "dual_resnet_interact",
+  "best_loss": 4.844987392425537,
+  "checkpoint_path": "/root/autodl-tmp/cui/bio/new2/dual_resnet_interact/checkpoints/dual_resnet_interact_best.pth",
+  "epochs": 1,
+  "batch_size": 4,
+  "hash_bit": 1024,
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "pretrained": false,
+  "history": [
+    {
+      "loss_total": 4.844987392425537,
+      "loss_base": 4.844979286193848,
+      "loss_id": 4.8364152908325195,
+      "loss_quant": 0.04491015523672104,
+      "loss_balance": 0.8114955425262451,
+      "hash_abs_mean": 0.9208177924156189,
+      "near_zero_ratio": 0.017822265625,
+      "diversity": 0.00040039405575953424,
+      "loss_diversity": 8.007880751392804e-06,
+      "epoch": 1,
+      "beta": 50.0,
+      "duration_sec": 0.8870139122009277
+    }
+  ]
+}

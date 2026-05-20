@@ -1,0 +1,377 @@
+{
+  "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "num_users": 30,
+  "num_images": 240,
+  "raw_hamming": {
+    "genuine": {
+      "mean": 0.24265602231025696,
+      "std": 0.0680520236492157,
+      "min": 0.068359375,
+      "max": 0.521484375,
+      "median": 0.2373046875,
+      "num": 840
+    },
+    "genuine_percentiles": {
+      "p01": 0.1052539050579071,
+      "p05": 0.14345702528953552,
+      "p25": 0.1943359375,
+      "p50": 0.2373046875,
+      "p75": 0.282470703125,
+      "p95": 0.3664550185203552,
+      "p99": 0.4250195026397705
+    },
+    "impostor": {
+      "mean": 0.48020684719085693,
+      "std": 0.09010311961174011,
+      "min": 0.1142578125,
+      "max": 0.6962890625,
+      "median": 0.5009765625,
+      "num": 27840
+    },
+    "impostor_percentiles": {
+      "p01": 0.2265625,
+      "p05": 0.30078125,
+      "p25": 0.4296875,
+      "p50": 0.5009765625,
+      "p75": 0.5458984375,
+      "p95": 0.595703125,
+      "p99": 0.6240234375
+    },
+    "mean_margin": 0.23755082488059998
+  },
+  "bit_statistics": {
+    "mean_bit_one_ratio": 0.5032918453216553,
+    "std_bit_one_ratio": 0.1197933554649353,
+    "mean_bit_entropy": 0.9568374156951904,
+    "std_bit_entropy": 0.07139573991298676,
+    "mean_intra_flip_rate": 0.24265602231025696,
+    "mean_inter_flip_rate": 0.48020684719085693,
+    "mean_bit_reliability": 0.23755083978176117,
+    "top10_most_unstable_genuine_bits": [
+      {
+        "bit_index": 968,
+        "value": 0.4238095283508301
+      },
+      {
+        "bit_index": 671,
+        "value": 0.4166666567325592
+      },
+      {
+        "bit_index": 731,
+        "value": 0.3880952298641205
+      },
+      {
+        "bit_index": 517,
+        "value": 0.38333332538604736
+      },
+      {
+        "bit_index": 644,
+        "value": 0.3821428716182709
+      },
+      {
+        "bit_index": 71,
+        "value": 0.3821428716182709
+      },
+      {
+        "bit_index": 221,
+        "value": 0.3797619044780731
+      },
+      {
+        "bit_index": 863,
+        "value": 0.37857142090797424
+      },
+      {
+        "bit_index": 1019,
+        "value": 0.375
+      },
+      {
+        "bit_index": 232,
+        "value": 0.375
+      }
+    ],
+    "top10_most_stable_genuine_bits": [
+      {
+        "bit_index": 519,
+        "value": 0.0
+      },
+      {
+        "bit_index": 156,
+        "value": 0.0
+      },
+      {
+        "bit_index": 146,
+        "value": 0.08214285969734192
+      },
+      {
+        "bit_index": 30,
+        "value": 0.09761904925107956
+      },
+      {
+        "bit_index": 892,
+        "value": 0.09880952537059784
+      },
+      {
+        "bit_index": 772,
+        "value": 0.1011904776096344
+      },
+      {
+        "bit_index": 528,
+        "value": 0.10952381044626236
+      },
+      {
+        "bit_index": 363,
+        "value": 0.11190476268529892
+      },
+      {
+        "bit_index": 901,
+        "value": 0.11190476268529892
+      },
+      {
+        "bit_index": 881,
+        "value": 0.1130952388048172
+      }
+    ],
+    "top10_most_reliable_bits": [
+      {
+        "bit_index": 146,
+        "value": 0.4308600127696991
+      },
+      {
+        "bit_index": 772,
+        "value": 0.4126744568347931
+      },
+      {
+        "bit_index": 892,
+        "value": 0.40736860036849976
+      },
+      {
+        "bit_index": 881,
+        "value": 0.39983582496643066
+      },
+      {
+        "bit_index": 413,
+        "value": 0.39983582496643066
+      },
+      {
+        "bit_index": 901,
+        "value": 0.3996613323688507
+      },
+      {
+        "bit_index": 238,
+        "value": 0.3953714966773987
+      },
+      {
+        "bit_index": 148,
+        "value": 0.3891626000404358
+      },
+      {
+        "bit_index": 512,
+        "value": 0.3870997428894043
+      },
+      {
+        "bit_index": 646,
+        "value": 0.38666868209838867
+      }
+    ],
+    "top10_least_reliable_bits": [
+      {
+        "bit_index": 519,
+        "value": 0.0
+      },
+      {
+        "bit_index": 156,
+        "value": 0.0
+      },
+      {
+        "bit_index": 968,
+        "value": 0.03912150859832764
+      },
+      {
+        "bit_index": 328,
+        "value": 0.07165434956550598
+      },
+      {
+        "bit_index": 98,
+        "value": 0.08653530478477478
+      },
+      {
+        "bit_index": 671,
+        "value": 0.08670976758003235
+      },
+      {
+        "bit_index": 50,
+        "value": 0.08762314915657043
+      },
+      {
+        "bit_index": 229,
+        "value": 0.08825944364070892
+      },
+      {
+        "bit_index": 965,
+        "value": 0.0889265239238739
+      },
+      {
+        "bit_index": 731,
+        "value": 0.08927544951438904
+      }
+    ],
+    "top10_lowest_entropy_bits": [
+      {
+        "bit_index": 156,
+        "value": 2.139341813744977e-05
+      },
+      {
+        "bit_index": 519,
+        "value": 2.163880708394572e-05
+      },
+      {
+        "bit_index": 328,
+        "value": 0.48206615447998047
+      },
+      {
+        "bit_index": 528,
+        "value": 0.6303074359893799
+      },
+      {
+        "bit_index": 229,
+        "value": 0.6596075296401978
+      },
+      {
+        "bit_index": 424,
+        "value": 0.6690158247947693
+      },
+      {
+        "bit_index": 338,
+        "value": 0.6782506704330444
+      },
+      {
+        "bit_index": 266,
+        "value": 0.7049450278282166
+      },
+      {
+        "bit_index": 239,
+        "value": 0.7135160565376282
+      },
+      {
+        "bit_index": 285,
+        "value": 0.7219281196594238
+      }
+    ],
+    "top10_highest_entropy_bits": [
+      {
+        "bit_index": 866,
+        "value": 1.0
+      },
+      {
+        "bit_index": 661,
+        "value": 1.0
+      },
+      {
+        "bit_index": 331,
+        "value": 1.0
+      },
+      {
+        "bit_index": 858,
+        "value": 1.0
+      },
+      {
+        "bit_index": 832,
+        "value": 1.0
+      },
+      {
+        "bit_index": 769,
+        "value": 1.0
+      },
+      {
+        "bit_index": 805,
+        "value": 1.0
+      },
+      {
+        "bit_index": 175,
+        "value": 1.0
+      },
+      {
+        "bit_index": 910,
+        "value": 0.9999499320983887
+      },
+      {
+        "bit_index": 928,
+        "value": 0.9999499320983887
+      }
+    ]
+  },
+  "hardest_users_by_genuine_hamming": [
+    {
+      "user_id": "014",
+      "num_pairs": 28,
+      "genuine_mean": 0.3051060140132904,
+      "genuine_std": 0.06060727685689926,
+      "genuine_max": 0.42578125
+    },
+    {
+      "user_id": "015",
+      "num_pairs": 28,
+      "genuine_mean": 0.3030482828617096,
+      "genuine_std": 0.09943348914384842,
+      "genuine_max": 0.521484375
+    },
+    {
+      "user_id": "005",
+      "num_pairs": 28,
+      "genuine_mean": 0.2907366156578064,
+      "genuine_std": 0.062495019286870956,
+      "genuine_max": 0.4326171875
+    },
+    {
+      "user_id": "032",
+      "num_pairs": 28,
+      "genuine_mean": 0.2847028374671936,
+      "genuine_std": 0.04182027280330658,
+      "genuine_max": 0.3642578125
+    },
+    {
+      "user_id": "036",
+      "num_pairs": 28,
+      "genuine_mean": 0.2818429172039032,
+      "genuine_std": 0.08380506187677383,
+      "genuine_max": 0.4306640625
+    },
+    {
+      "user_id": "065",
+      "num_pairs": 28,
+      "genuine_mean": 0.2775530219078064,
+      "genuine_std": 0.04037735238671303,
+      "genuine_max": 0.36328125
+    },
+    {
+      "user_id": "018",
+      "num_pairs": 28,
+      "genuine_mean": 0.2740652859210968,
+      "genuine_std": 0.059954557567834854,
+      "genuine_max": 0.3857421875
+    },
+    {
+      "user_id": "030",
+      "num_pairs": 28,
+      "genuine_mean": 0.2696010172367096,
+      "genuine_std": 0.0496484711766243,
+      "genuine_max": 0.3798828125
+    },
+    {
+      "user_id": "004",
+      "num_pairs": 28,
+      "genuine_mean": 0.2640903890132904,
+      "genuine_std": 0.05652109161019325,
+      "genuine_max": 0.3955078125
+    },
+    {
+      "user_id": "090",
+      "num_pairs": 28,
+      "genuine_mean": 0.2585100531578064,
+      "genuine_std": 0.06246230751276016,
+      "genuine_max": 0.3974609375
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Conclusion Draft
+
+We presented a reliability-aware chaotic protected-template method for fingerprint binary hashing and evaluated it under authentication, unknown-key security, revocation, and structural stability constraints. The final evidence shows that Reliability-aware Chaotic CTM is the most balanced deploy-feasible solution among the explored variants. It also shows that lower authentication EER alone is not a sufficient selection rule: the low-EER post-processing variant remains an informative but infeasible counterexample, and RawBinary tail refinement ultimately converges to a Pareto tradeoff rather than a better final method. Future work should focus on CTM-aware retraining rather than continuing the current tail-refine line.

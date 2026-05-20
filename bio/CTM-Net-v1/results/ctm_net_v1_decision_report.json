@@ -1,0 +1,53 @@
+{
+  "actually_evaluated": [
+    "E1_head_only_fixed_selector",
+    "E2_layer4_head_fixed_selector",
+    "E3_rab_hardpairs_10",
+    "E3_rab_hardpairs_20",
+    "R0_replay"
+  ],
+  "actually_trained": [
+    "E1_head_only_fixed_selector",
+    "E2_layer4_head_fixed_selector",
+    "E3_rab_hardpairs_10",
+    "E3_rab_hardpairs_20"
+  ],
+  "allpairs_eer": 0.09536637931034483,
+  "baseline_eer": 0.07289326765188835,
+  "best_checkpoint": "/root/autodl-tmp/cui/bio/CTM-Net-v1/checkpoints/E1_head_only_fixed_selector/default/last.pth",
+  "best_experiment": "E1_head_only_fixed_selector",
+  "best_frozen_d4_eer": 0.07371100164203613,
+  "best_full1024_eer": 0.07914614121510673,
+  "bit_flip_vs_R0": 0.04611409505208333,
+  "corrected_FA_count": 10.91,
+  "created_utc": "2026-05-19T05:22:56.619004+00:00",
+  "deploy_candidate": false,
+  "diagnostic_candidate": false,
+  "fallback_log": [],
+  "implemented": [
+    "E1 head-only fixed selector training",
+    "E2 layer4+head fixed selector training",
+    "E3 RAB hardpair 10/20 ablation when hardpair bank is available",
+    "per-checkpoint frozen D4/full1024/allpairs/overlap/drift/security-anchor evaluation"
+  ],
+  "invalid_candidate": false,
+  "new_FA_count": 16.93,
+  "overlap_proxy": 0.056640625,
+  "r0_replay_eer": 0.0727224958949097,
+  "r0_replay_valid": true,
+  "recommend_ctm_net_v2_multikey": false,
+  "recommend_rab_hardpair_distillation": true,
+  "recommend_spatial_attention": false,
+  "recommend_stop_ctm_net": true,
+  "revocation": 0.4090328508615494,
+  "security_anchor_limitation": "unknown/revocation metrics for E1/E2/E3 use reused_final_d4_anchor and are not checkpoint-specific.",
+  "security_eval_available": true,
+  "security_eval_mode": "reused_final_d4_anchor",
+  "selected_bit_flip_vs_R0": 0.04732530381944444,
+  "source": "CTM-Net-v1 summarize",
+  "stop_reason": "No E1/E2/E3 default checkpoint improved over the source baseline.",
+  "strong_candidate": false,
+  "unavailable": [],
+  "unavailable_metrics": [],
+  "unknown_key_eer": 0.0
+}

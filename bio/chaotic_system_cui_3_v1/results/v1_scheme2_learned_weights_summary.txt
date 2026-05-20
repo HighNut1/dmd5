@@ -1,0 +1,133 @@
+V1 scheme 2: learned per-bit weights summary
+
+Goal
+
+- Keep confidence_hamming as the main distance.
+- Learn a global 1024-dim bit weight vector on train embeddings.
+- Evaluation distance becomes:
+  d = sum(w_i * min(|z_a,i|^p, |z_b,i|^p) * mismatch_i)
+      / sum(w_i * min(|z_a,i|^p, |z_b,i|^p))
+
+Implemented files
+
+- train/train_bit_weights.py
+- eval/ctm_hybrid.py now supports --bit-weight-path for confidence_hamming.
+- pipeline/run_eval_ctm_hybrid.py supports --bit-weight-path.
+- pipeline/run_eval_ctm_stability.py supports --bit-weight-path.
+- pipeline/run_selector_sweep.py supports --bit-weight-path.
+
+Weight files
+
+- results/embeddings_best_hash/learned_bit_weights_p1p25.npz
+- results/embeddings_best_hash/learned_bit_weights_p1p25_conservative.npz
+- results/embeddings_best_hash/learned_bit_weights_p1p25_blend25.npz
+- results/embeddings_best_hash/learned_bit_weights_p1p25_blend50.npz
+- results/embeddings_best_hash/learned_bit_weights_p1p25_blend75.npz
+
+Single-seed comparison, G=736, p=1.25
+
+No learned weights:
+
+- Basic EER             : 0.3448%
+- Basic genuine mean    : 0.120331
+- Basic impostor mean   : 0.498812
+- Same/Stolen EER       : 9.1461%
+- Same genuine mean     : 0.121691
+- Stolen attack mean    : 0.412706
+- Unknown-key EER       : 0.0000%
+- Revocation mated mean : 0.494757
+- Unlinkability         : 0.373067
+
+Learned weights, aggressive:
+
+- Basic EER             : 0.5496%
+- Basic genuine mean    : 0.129744
+- Basic impostor mean   : 0.498926
+- Same/Stolen EER       : 8.9984%
+- Same genuine mean     : 0.131052
+- Stolen attack mean    : 0.444504
+- Unknown-key EER       : 0.0000%
+- Revocation mated mean : 0.494635
+- Unlinkability         : 0.363582
+
+Learned weights, conservative:
+
+- Basic EER             : 0.2443%
+- Basic genuine mean    : 0.120818
+- Basic impostor mean   : 0.498797
+- Same/Stolen EER       : 9.0640%
+- Same genuine mean     : 0.122187
+- Stolen attack mean    : 0.414627
+- Unknown-key EER       : 0.0000%
+- Revocation mated mean : 0.494836
+- Unlinkability         : 0.372649
+
+Interpretation for single-seed G=736
+
+- Aggressive learned weights push stolen attack distance upward, 0.412706 -> 0.444504.
+- But genuine distance also increases, 0.121691 -> 0.131052.
+- EER improves only slightly, 9.1461% -> 8.9984%, and Basic EER worsens.
+- Conservative learned weights mostly preserves genuine distance, but gives only tiny EER movement.
+
+Best blended-weight sweep candidate
+
+Source:
+results/v1_learned_weights_blend50_sweep.json
+
+Configuration:
+
+- template_mode        : raw_xor_key_mask
+- distance_mode        : confidence_hamming
+- selector_mode        : random
+- G                    : 752
+- confidence_power     : 2.0
+- bit weights          : learned_bit_weights_p1p25_blend50.npz
+
+Single-seed:
+
+- Basic EER            : 0.1257%
+- Same/Stolen EER      : 8.2266%
+
+10-seed stability, learned blend50, G=752, p=2.0
+
+Source:
+results/reports/v1_learned_blend50_G752_p2_stability.json
+
+- Mean Basic EER       : 0.2256%
+- Mean Basic genuine   : 0.080398
+- Mean Basic impostor  : 0.500244
+- Mean Same/Stolen EER : 8.7373%
+- Mean Same genuine    : 0.080166
+- Mean Stolen attack   : 0.393630
+- Mean Unknown EER     : 0.2775%
+- Revocation mated     : 0.497578
+- Unlinkability        : 0.417412
+
+10-seed no-weight comparison, G=752, p=2.0
+
+Source:
+results/reports/v1_no_weights_G752_p2_stability.json
+
+- Mean Basic EER       : 0.1261%
+- Mean Basic genuine   : 0.075111
+- Mean Basic impostor  : 0.500153
+- Mean Same/Stolen EER : 8.5616%
+- Mean Same genuine    : 0.075019
+- Mean Stolen attack   : 0.367758
+- Mean Unknown EER     : 0.1330%
+- Revocation mated     : 0.497214
+- Unlinkability        : 0.422195
+
+Conclusion
+
+- Scheme 2 produced useful diagnostics but is not yet a good replacement.
+- Learned weights can raise stolen attack distance, but they also raise genuine distance.
+- The best-looking single-seed weighted result did not hold under 10 CTM seeds.
+- For G=752, p=2.0, learned blend50 is worse than no learned weights in mean stolen-key EER:
+  8.7373% vs 8.5616%.
+- Current recommendation: do not adopt this learned-weight variant as the main model.
+
+Next direction
+
+- If continuing scheme 2, train weights with an explicit validation objective and early stopping on validation EER, not only train-pair distance gap.
+- Otherwise move to raw hash backbone fine-tuning, because same/stolen-key remains mostly a raw hash discrimination problem.

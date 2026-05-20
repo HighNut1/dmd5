@@ -1,0 +1,4 @@
+method_name,config_name,ctm_eer,delta_vs_main_ctm,delta_vs_representation_v1,unknown_key_eer,revocation,union_coverage,storage_multiplier,security_guardrails_passed,pareto_feasible,candidate_role
+Exact-Final-D4,B0_main_CTM_exact_Final_D4,0.07289326765188835,0.0,0.0007668308702791504,0.0,0.409041745364666,0.75,1,True,False,baseline
+SEC-QEC-CTM,SEC_QEC_Gaux64_pool256_union0p75,0.0767832512315271,0.0038899835796387533,0.004656814449917904,0.0,0.4069062384963036,0.75,2,True,False,no_gain
+SEC-QEC-CTM,SEC_QEC_Gaux64_pool384_union0p75,0.0767832512315271,0.0038899835796387533,0.004656814449917904,0.0,0.4069062384963036,0.75,2,True,False,no_gain

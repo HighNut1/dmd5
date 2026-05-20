@@ -1,0 +1,2 @@
+candidate,security_eval_available,unknown_key_eer,revocation,cross_version_distance,baseline_unknown_key_eer,baseline_revocation,deploy_candidate_allowed,reason
+RAB-v0.5-CalibratedFusion,False,nan,nan,nan,0.0,0.4090328508615494,False,pair-level block scores are unkeyed and do not contain key/version templates; unknown-key and revocation must be evaluated after keyed block-score support is added.

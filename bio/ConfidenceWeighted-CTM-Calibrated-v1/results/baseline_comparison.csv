@@ -1,0 +1,7 @@
+method_name,source,eer,auc,allpairs_eer,overlap_proxy,selected_by_test,calibrated,final_test_once,deploy_candidate,diagnostic_only
+Final-D4 reference hard baseline,CTM-chaotic/Final-D4-Freeze,0.07289326765188835,,0.0927801724137931,0.056689453124999956,False,True,True,True,False
+R0 DataHub replay,DataHub/v1_experiment_readiness,0.0727224958949097,,,,False,True,True,False,False
+R0 selected weighted best from diagnostic,NoBinarization-Diagnostic-v1,0.0722495894909688,,,,True,False,False,False,True
+OFG G2 hard Final-D4 from OFG-v1,OFG-HashNet-v1/G2_OFG_multichannel/epoch001,0.0740952380952381,,,,False,True,True,False,False
+NoBinarization diagnostic best,NoBinarization-Diagnostic-v1,0.06748768472906404,,,,True,False,False,False,True
+ConfidenceWeighted-CTM-Calibrated-v1 candidate,R0_DataHub_Replay,0.07717569786535304,0.9771201814058957,0.09260057471264367,0.07581493407487822,False,True,True,False,True

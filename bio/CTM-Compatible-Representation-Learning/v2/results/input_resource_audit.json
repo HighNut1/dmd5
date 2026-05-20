@@ -1,0 +1,223 @@
+{
+  "stage": "ctm_compatible_representation_learning_v2",
+  "mode_line": "CTM-COMPATIBLE-REPRESENTATION-LEARNING-V2 MODE: guardrail repair and dense validation of G3 ArcFace+SupCon representation learning; preserve CTM gain while repairing gate/allpairs; real image-level training; no old-directory writes.",
+  "created_at": "2026-05-15T07:59:25.925719+00:00",
+  "loaded_resources": [
+    "aligned_checkpoint",
+    "baseline_train_embeddings",
+    "baseline_test_embeddings",
+    "v1_decision",
+    "v1_best",
+    "v1_summary",
+    "v1_feature_eval",
+    "v1_z_eval",
+    "v1_binary_eval",
+    "v1_report",
+    "final_d4_dir",
+    "final_d4_config",
+    "final_d4_selected_bits_audit",
+    "stageA_summary",
+    "stageA_full1024",
+    "stageA_allpairs",
+    "stageA_per_bit",
+    "stageA_frozen_d4",
+    "stageA_recomputed_d4",
+    "bqct_extended_master",
+    "bqct_guardrail",
+    "bqct_role",
+    "baseline_bqct",
+    "best_ctm_bqct",
+    "global_vs_selected",
+    "pareto_master",
+    "final_candidate_table",
+    "ctm_aware_v3_decision",
+    "binary_head_v3_decision",
+    "joint_v2_decision",
+    "proxy_distillation_decision",
+    "per_bit_quality_target"
+  ],
+  "missing_sources": [],
+  "resources": [
+    {
+      "name": "aligned_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "exists": true
+    },
+    {
+      "name": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "v1_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "v1_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/best_representation_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "v1_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_summary.csv",
+      "exists": true
+    },
+    {
+      "name": "v1_feature_eval",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/feature_space_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "v1_z_eval",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/z_space_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "v1_binary_eval",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/binary_space_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "v1_report",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/reports/ctm_compatible_representation_learning_v1_report.md",
+      "exists": true
+    },
+    {
+      "name": "final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "exists": true
+    },
+    {
+      "name": "final_d4_config",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true
+    },
+    {
+      "name": "final_d4_selected_bits_audit",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_summary",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_full1024",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_allpairs",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_per_bit",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_frozen_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_recomputed_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "bqct_extended_master",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "exists": true
+    },
+    {
+      "name": "bqct_guardrail",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "exists": true
+    },
+    {
+      "name": "bqct_role",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "exists": true
+    },
+    {
+      "name": "baseline_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "name": "best_ctm_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "name": "global_vs_selected",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "exists": true
+    },
+    {
+      "name": "pareto_master",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_2.csv",
+      "exists": true
+    },
+    {
+      "name": "final_candidate_table",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_candidate_table.csv",
+      "exists": true
+    },
+    {
+      "name": "ctm_aware_v3_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "binary_head_v3_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/binary_head_v3_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "joint_v2_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware Joint Binary Retrain/v2/results/joint_retrain_v2_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "proxy_distillation_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware Proxy-Guided Distillation/v1/results/proxy_guided_distillation_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "per_bit_quality_target",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/per_bit_quality_target.csv",
+      "exists": true
+    }
+  ],
+  "dataset_candidates": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance",
+      "exists": true
+    }
+  ],
+  "write_root": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v2",
+  "no_old_directory_writes": true,
+  "real_model_initialized_only_from_aligned_checkpoint": true
+}

@@ -1,0 +1,122 @@
+Current vs /bio/models baseline comparison
+Date: 2026-04-28
+
+Current best model
+- Checkpoint:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/v1_scheme3_pair_anchor_nocls/v1_scheme3_pair_anchor_nocls_best.pth
+- Embeddings:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_pair_anchor_nocls/
+- Recommended protocol:
+  raw_xor_key_mask + random CTM + confidence_hamming
+  G=768, confidence_power=2.0
+
+Baseline model from /bio/models line
+- Architecture/code:
+  /root/autodl-tmp/cui/bio/models/backbone/resnet34/model.py
+- Baseline checkpoint:
+  /root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth
+- Baseline embeddings used in v1 comparison:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_best_hash/
+
+Raw hash comparison
+- Reports:
+  results/reports/v1_compare_baseline_besthash_raw_embedding.json
+  results/reports/v1_compare_current_pair_anchor_raw_embedding.json
+- Baseline raw EER: 8.6371%
+- Current raw EER: 8.1117%
+- Relative raw EER reduction: 6.08%
+- Baseline raw Hamming EER: 8.4893%
+- Current raw Hamming EER: 8.2266%
+- Relative raw Hamming EER reduction: 3.09%
+- Baseline raw intra flip: 26.9262%
+- Current raw intra flip: 26.7090%
+- Relative raw intra flip reduction: 0.81%
+
+System-level comparison, each model with its recommended protocol
+- Baseline protocol:
+  baseline best_hash embeddings + G=736 + confidence_power=1.25
+  report: results/reports/v1_compare_baseline_besthash_G736_p1p25_20seed.json
+- Current protocol:
+  v1_scheme3_pair_anchor_nocls embeddings + G=768 + confidence_power=2.0
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_20seed_stability.json
+
+20-seed results
+- Baseline Basic EER: 0.3157%
+- Current Basic EER: 0.0506%
+- Basic EER reduction: 83.96%
+
+- Baseline Unknown-key EER: 0.1445%
+- Current Unknown-key EER: 0.0131%
+- Unknown-key EER reduction: 90.91%
+
+- Baseline Same/Stolen-key EER: 8.6888%
+- Current Same/Stolen-key EER: 8.3309%
+- Same/Stolen-key EER reduction: 4.12%
+
+- Baseline weighted genuine mean: 0.121385
+- Current weighted genuine mean: 0.073973
+- Weighted genuine mean reduction: 39.06%
+
+- Baseline stolen attack mean: 0.411620
+- Current stolen attack mean: 0.369459
+- Note: attack mean became lower by 10.24%, so the EER improvement mainly comes from genuine distances becoming much lower.
+
+- Baseline unlinkability: 0.376108
+- Current unlinkability: 0.423946
+- Unlinkability improvement: 12.72%
+
+Same-protocol model-only comparison
+- Fixed protocol:
+  G=768, confidence_power=2.0, random CTM, confidence_hamming
+- Baseline report:
+  results/reports/v1_compare_baseline_besthash_G768_p2_20seed.json
+- Current report:
+  results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_20seed_stability.json
+
+20-seed results
+- Baseline Basic EER: 0.1419%
+- Current Basic EER: 0.0506%
+- Basic EER reduction: 64.30%
+
+- Baseline Unknown-key EER: 0.1420%
+- Current Unknown-key EER: 0.0131%
+- Unknown-key EER reduction: 90.75%
+
+- Baseline Same/Stolen-key EER: 8.6872%
+- Current Same/Stolen-key EER: 8.3309%
+- Same/Stolen-key EER reduction: 4.10%
+
+- Baseline weighted genuine mean: 0.075243
+- Current weighted genuine mean: 0.073973
+- Weighted genuine mean reduction: 1.69%
+
+- Baseline stolen attack mean: 0.367094
+- Current stolen attack mean: 0.369459
+- Stolen attack mean increase: 0.64%
+
+- Baseline unlinkability: 0.422622
+- Current unlinkability: 0.423946
+- Unlinkability improvement: 0.31%
+
+Reference: old /bio/models standard-CTM report
+- Source:
+  /root/autodl-tmp/cui/bio/results/ctm_model_comparison_summary.json
+- This is not exactly the same protocol because it uses the old standard-Hamming CTM line, not v1 confidence_hamming + KC-NCT mask.
+- Old basic CTM best at G=768:
+  Basic EER: 0.7507%
+  Genuine mean: 0.266670
+  Impostor mean: 0.497846
+- Current recommended 20-seed:
+  Basic EER: 0.0506%
+  Weighted genuine mean: 0.073973
+  Weighted impostor mean: 0.499356
+- Reference-level Basic EER reduction: about 93.25%
+
+Conclusion
+- Yes, the current v1 model has real improvement.
+- Under fixed same protocol, the model itself improves:
+  Basic EER -64.30%, Unknown-key EER -90.75%, Same/Stolen-key EER -4.10%.
+- Under each model's recommended protocol, the system-level improvement is stronger:
+  Basic EER -83.96%, Unknown-key EER -90.91%, Same/Stolen-key EER -4.12%, unlinkability +12.72%.
+- The main caveat:
+  current improvements rely heavily on confidence-weighted Hamming. Raw intra flip only improves slightly, and the system-level stolen attack mean is lower than the baseline recommended protocol.

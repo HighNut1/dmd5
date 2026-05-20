@@ -1,0 +1,150 @@
+{
+  "resource_paths": {
+    "datahub_root": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1",
+      "exists": true,
+      "readable": true
+    },
+    "external_supervised_train": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_train_split.csv",
+      "exists": true,
+      "readable": true
+    },
+    "external_supervised_val": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_val_split.csv",
+      "exists": true,
+      "readable": true
+    },
+    "fvc2004_finetune_train": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+      "exists": true,
+      "readable": true
+    },
+    "fvc2004_final_test": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+      "exists": true,
+      "readable": true
+    },
+    "standard_rgb_adapter": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/standard_rgb_dataset.py",
+      "exists": true,
+      "readable": true
+    },
+    "ofg_prior_adapter": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/ofg_prior_dataset.py",
+      "exists": true,
+      "readable": true
+    },
+    "r0_checkpoint": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "exists": true,
+      "readable": true
+    },
+    "final_d4_config": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true,
+      "readable": true
+    },
+    "profile_cache": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "exists": true,
+      "readable": true
+    }
+  },
+  "manifest_audits": {
+    "external_supervised_train": {
+      "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_train_split.csv",
+      "row_count": 6937,
+      "readable_standard_image_count": 6937,
+      "readable_prior_count": 6937,
+      "image_224_count": 6937,
+      "prior_keys_ok_count": 6937,
+      "prior_224_count": 6937,
+      "finite_prior_count": 6937,
+      "dataset_name_distribution": {
+        "FVC2002": 2989,
+        "FVC2006": 3948
+      },
+      "unique_global_fingers": 305,
+      "standard_image_path_count": 6937,
+      "prior_npz_path_count": 6937,
+      "failures": []
+    },
+    "external_supervised_val": {
+      "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_val_split.csv",
+      "row_count": 992,
+      "readable_standard_image_count": 992,
+      "readable_prior_count": 992,
+      "image_224_count": 992,
+      "prior_keys_ok_count": 992,
+      "prior_224_count": 992,
+      "finite_prior_count": 992,
+      "dataset_name_distribution": {
+        "FVC2002": 392,
+        "FVC2006": 600
+      },
+      "unique_global_fingers": 45,
+      "standard_image_path_count": 992,
+      "prior_npz_path_count": 992,
+      "failures": []
+    },
+    "fvc2004_finetune_train": {
+      "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+      "row_count": 3360,
+      "readable_standard_image_count": 3360,
+      "readable_prior_count": 3360,
+      "image_224_count": 3360,
+      "prior_keys_ok_count": 3360,
+      "prior_224_count": 3360,
+      "finite_prior_count": 3360,
+      "dataset_name_distribution": {
+        "FVC2004train": 3360
+      },
+      "unique_global_fingers": 70,
+      "standard_image_path_count": 3360,
+      "prior_npz_path_count": 3360,
+      "failures": []
+    },
+    "fvc2004_final_test": {
+      "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+      "row_count": 240,
+      "readable_standard_image_count": 240,
+      "readable_prior_count": 240,
+      "image_224_count": 240,
+      "prior_keys_ok_count": 240,
+      "prior_224_count": 240,
+      "finite_prior_count": 240,
+      "dataset_name_distribution": {
+        "FVC2004test": 240
+      },
+      "unique_global_fingers": 30,
+      "standard_image_path_count": 240,
+      "prior_npz_path_count": 240,
+      "failures": []
+    }
+  },
+  "external_supervised_dataset_names": [
+    "FVC2002",
+    "FVC2006"
+  ],
+  "external_supervised_only_fvc2002_fvc2006": true,
+  "nist14_supervised_forbidden": true,
+  "fvc2004_final_test_leakage_counts": {
+    "standard_image_path": 0,
+    "original_image_path": 0,
+    "standard_sha256": 0,
+    "global_finger_id": 0
+  },
+  "fvc2004_final_test_leakage_examples": {
+    "standard_image_path": [],
+    "original_image_path": [],
+    "standard_sha256": [],
+    "global_finger_id": []
+  },
+  "fvc2004_final_test_not_in_external_supervised": true,
+  "ssl_used": false,
+  "new_augmented_images_generated": false,
+  "gate_passed": true,
+  "gate_failed": false,
+  "gate_reasons": []
+}

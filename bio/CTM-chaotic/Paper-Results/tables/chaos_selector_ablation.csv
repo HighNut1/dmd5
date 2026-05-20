@@ -1,0 +1,8 @@
+method,selector,G,order,burn_in,reliability,eta,stolen_key_EER,unknown_key_EER,revocation,deploy_allowed,comment
+Random CTM,random,768,NA,NA,none,NA,0.07933497536945813,0.001077175697865353,0.3965159958600998,False,Reference random selector.
+PRNG CTM,prng_control,768,NA,NA,none,NA,0.0789367816091954,NA,NA,False,Pseudo-random control.
+A-best pure chaos,chebyshev_chaos,768,5,100,none,NA,0.07806732348111659,0.00019704433497536947,0.4287182530760765,False,Pre-reliability chaos baseline.
+B diagnostic best,confidence_chaos,768,5,100,test-global confidence_median,0.05,0.07308292282430214,3.284072249589491e-05,0.41614357456564904,False,Diagnostic only because it uses test-global reliability.
+Train-global deploy,confidence_chaos,768,5,100,train-global confidence_mean,0.08,0.07595238095238095,1.477832512315271e-05,0.41671137064695357,True,Train-only deployable reliability reference.
+R7,confidence_chaos,768,5,100,confidence+stability hybrid,0.08,0.07398357963875206,0.0,0.4205725651979446,True,Validated deploy candidate before D4.
+Final D4,reliability-aware chaotic CTM,768,6,100,confidence+stability hybrid,0.04,0.07289326765188835,0.0,0.4090328508615494,True,Frozen final deploy candidate.

@@ -1,0 +1,27 @@
+{
+  "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+  "protocol_frozen": true,
+  "enrollment_rule": "For each user/finger, the sample with the smallest impression_id is used as enrollment.",
+  "genuine_probe_rule": "All remaining impressions from the same user/finger are genuine probes.",
+  "impostor_rule": "Samples from other user/finger identities are impostors.",
+  "stolen_key_rule": "Attacker samples are evaluated with the target user's key.",
+  "unknown_key_rule": "Attacker samples are evaluated with a wrong key / unknown key.",
+  "revocation_rule": "Templates from the same user under different seed/key versions are evaluated for unlinkability.",
+  "ctm_seed_ranges": {
+    "large_30": "0..29",
+    "large_50": "0..49",
+    "large_100": "0..99"
+  },
+  "seed_prefixes": [
+    "stability",
+    "stability_alt1",
+    "stability_alt2",
+    "stability_alt3"
+  ],
+  "eval_scopes": [
+    "large_30",
+    "large_50",
+    "large_100"
+  ],
+  "notes": "Protocol is frozen for final D4. It is read-only with respect to all previous experiment directories."
+}

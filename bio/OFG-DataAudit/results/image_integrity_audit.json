@@ -1,0 +1,911 @@
+{
+  "corrupt_image_count": 800,
+  "corrupt_images": [
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/005_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/012_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/014_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/015_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/018_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/026_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/028_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/029_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/030_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_4.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_5.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_6.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_7.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/032_8.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/036_1.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/036_2.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/036_3.bmp"
+    },
+    {
+      "error": "image file is truncated (586 bytes not processed)",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/036_4.bmp"
+    }
+  ],
+  "duplicate_hash_groups": [
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/033_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/033_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/033_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0014b29d31531b7a4d604e28c034e47e6d0ca8d40ec5be2176fdf038fa8a9c2b"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/048_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/048_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/048_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "013709b6b2fa425444840c963fe357bcf957440a42c90198483e6a5c92d78d7e"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/066_1.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/066_1_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/066_1_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "019a4d2ac8f0e1ec05513d66fa57ccbc9f55da52630c4911511bf89c709d04e0"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/086_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/086_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/086_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "03127ce85cd86f426db2d4d516df8bca37e5c6b35530eb4d44a656782c0dbea1"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/064_3.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/064_3_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/064_3_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0381295b806b2aa0a793b8230f1ab9bc60e713aed43be58ddf12b06bdf06da21"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/009_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/009_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/009_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "03b611b69a7cd39eb45c0812c838c7e779b0ab41cfe104a9da393ea508f7a305"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/068_1.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/068_1_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/068_1_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "040c5ebe55a68af45bde1eefe38028168363647a4407d7fec4c018591406afc9"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/011_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/011_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/011_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "04867dc02496750d5035ac88ec5128458fac9c62efefd3e3f71973c5564f858e"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/050_5.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/050_5_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/050_5_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "04b4f9bf6a5ecfccf99788542870215b65a287685ed488fabc75ff3f0cba4b21"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/040_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/040_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/040_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "051be388784c74b2444b41285c5dea80a6c9a93f130685e55afcd30ebb63b8ad"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/038_5.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/038_5_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/038_5_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "05239df69904cb89fd815c442644fc3971765729196144ae0f7e896f5e194fd1"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/060_7.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/060_7_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/060_7_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "05685ab783a1d77d8aee11d8482fcb0fa8c665cda6e9787687df2c55e52d11b5"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/047_1.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/047_1_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/047_1_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "05fb393bf7b58596e902487a79a664c448349149cf53d0ec2055b798e3874beb"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/074_5.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/074_5_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/074_5_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "06dd19db429ea4e61fef5fef0b2d19f5ad1336416ef0750a32320de0cd3cdddb"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/061_7.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/061_7_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/061_7_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "07070016c49aabb99f925aa6b17b0eb6a01238167576084ad5af7d713feda4c6"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/077_6.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/077_6_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/077_6_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "083346d34605b510205c1e85c0bead1ef167cd25e6bfc8541eb4a31c338bf3c3"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/100_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/100_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/100_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "08f487059130155a62f1d73bfbce081f22d01584f912b415a1f7f5cc7893c185"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/017_3.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/017_3_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/017_3_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "096c43aae9e42090ab44c4186a7a4cee2423d30fc25fd2a7c0d4c703e25a4153"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/056_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/056_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/056_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0997476dcf086043d481fc1e6a87e9c2f91b1463628fcaca4ea6f546fad6511a"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/088_3.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/088_3_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/088_3_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0a215f3113398b2a0608eccad287ee5db080a2c1c7b2fed63aff590b618f62be"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/069_3.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/069_3_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/069_3_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0abce9cf7a396b257cfe48bfa35b9f4e0db021970e7a43962ba6af9cdadb19e5"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/091_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/091_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/091_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0b0db4329fb170acff08ade1573ab8fa749cf96155c83c0dd208338474b68e14"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/093_5.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/093_5_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/093_5_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0b7ca5fadb339dae9d66c7bf2649e08df88735bdcc01c245bb50967fd245e5a3"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/037_5.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/037_5_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/037_5_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0c5d48a41b21e6a1b162bf76edc7f300d2302e70a2811800c9a66950262db69e"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/062_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/062_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/062_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0c877abe26eb6aee018635302cf30eed46ebf0b22adedc01caaa35ecfb779c01"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/060_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/060_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/060_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0cce40d2f5d76ec8534f1508e41f174768ef1b37df90799989142984a9bf7f07"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/003_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/003_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/003_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0cd85b415d064e5a385bba5c81912efee01c312dc8b2737993c50cfd38600be9"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/093_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/093_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/093_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0d38e8eb182ec25526ae0f50beefaa246fbfbf1f9b8e290bb6038ea13ca521ff"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/083_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/083_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/083_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0d592a353230e0187b8f3abf373ec7e0c53ae64219adfa709fdb03f2439befaa"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/009_1.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/009_1_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/009_1_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0d67459a97d5658cf795e1bb9a8b9fcbefcb4bb6dddbe353ca47c54f38944528"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/044_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/044_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/044_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0d7739bda87541b719d31b530bbabb0f6c0925c726f24f2f202c0260bb5bbc06"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/049_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/049_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/049_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0e2893f7c460c2fa4454bc1bc088995b670b5ee3fe454a979764593206298826"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/017_6.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/017_6_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/017_6_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0e29d116ca5776c9dba4058795a1be29ec150ed8ff05bb8d8b4e25d42a306db9"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/056_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/056_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/056_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "0f1879bed53da16e429140b5f843399a3244477cc0e70d487d84a29c9a36f301"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/052_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/052_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/052_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "1020145ff859590440e0a1b234facb35a9e08565c514c76b805bb9e7af4c32e2"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/013_2.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/013_2_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/013_2_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "10c86d70ab2550257eea112fa1e0ec13889b09811019394eb91e81b0e7052cce"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/020_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/020_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/020_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "11191ef4027fcd3668e73d8783b4c46a556b1e31a399b835a92d35a92268d680"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/097_8.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/097_8_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/097_8_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "119dbb2c5d1ade83c823f2c91425efa5c6fe120e3275e0d46a0d12cfac350651"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/048_1.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/048_1_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/048_1_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "124a3686ac096a4b1cd6d086d1b3e80c67833f3dec513a385d30036dbd0a0104"
+    },
+    {
+      "count": 3,
+      "paths": [
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/073_4.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/073_4_orig.bmp",
+        "/root/autodl-tmp/cui/bio/data/processed/train/073_4_orig.bmp"
+      ],
+      "paths_omitted": 0,
+      "sha256": "12ac9f4194a070ae88fb81bcd61ee6de42c625328c303d84a04878e098d84b45"
+    }
+  ],
+  "enhance_from_core_audit": {
+    "core_base_count": 560,
+    "core_train_image_count": 560,
+    "enhance_base_count": 560,
+    "enhance_data_appears_derived_from_core_train": true,
+    "enhance_items_per_core_base_distribution": {
+      "6": 560
+    },
+    "enhance_suffix_counts": {
+      "aug1": 560,
+      "aug2": 560,
+      "aug3": 560,
+      "aug4": 560,
+      "aug5": 560,
+      "orig": 560
+    },
+    "enhance_train_image_count": 3360,
+    "extra_enhance_base_not_in_core": [],
+    "missing_core_base_in_enhance": [],
+    "orig_hash_matches_core_count": 560,
+    "orig_hash_mismatch_examples": []
+  },
+  "missing_scan_paths": [
+    "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/test"
+  ],
+  "processed_root": "/root/autodl-tmp/cui/bio/data/processed",
+  "r0_replay_alignment": {
+    "meta": {
+      "cache_reused": false,
+      "checkpoint_sha256": "38ab5c61549122181452f8cf36cac1f5b6b9b2df7b64f0b2fee6ad2f93f4c57d",
+      "checkpoint_used": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "dataset_source": {
+        "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+        "train_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train"
+      },
+      "device": "cuda",
+      "embedding_source": "prebinary",
+      "eval_beta": 31.0,
+      "mode": "r0_checkpoint_replay_export",
+      "model_info": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "num_classes": 100,
+        "sha256": "38ab5c61549122181452f8cf36cac1f5b6b9b2df7b64f0b2fee6ad2f93f4c57d",
+        "source": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "unexpected_keys": []
+      },
+      "source": "CTM-Net-v1 model_loader.export_r0_replay_embeddings",
+      "test_export": {
+        "embedding_shape": [
+          240,
+          1024
+        ],
+        "num_records": 240,
+        "path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/test_embeddings.npz",
+        "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+        "source": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/test_embeddings.npz"
+      },
+      "train_export": {
+        "embedding_shape": [
+          3360,
+          1024
+        ],
+        "num_records": 3360,
+        "path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/train_embeddings.npz",
+        "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+        "source": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/train_embeddings.npz"
+      }
+    },
+    "meta_exists": true,
+    "meta_path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/meta.json",
+    "test_embedding_shape": [
+      240,
+      1024
+    ],
+    "test_embeddings_240_match_real_images": true,
+    "test_image_path_count": 240,
+    "test_image_paths_exist_count": 240,
+    "test_image_paths_readable_count": 240,
+    "test_labels_shape": [
+      240
+    ],
+    "test_missing_path_examples": [],
+    "test_npz": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/test_embeddings.npz",
+    "test_npz_exists": true,
+    "test_unique_fingers_in_npz": 30,
+    "train_embedding_shape": [
+      3360,
+      1024
+    ],
+    "train_embeddings_3360_match_real_images": true,
+    "train_image_path_count": 3360,
+    "train_image_paths_exist_count": 3360,
+    "train_image_paths_readable_count": 3360,
+    "train_labels_shape": [
+      3360
+    ],
+    "train_missing_path_examples": [],
+    "train_npz": "/root/autodl-tmp/cui/bio/CTM-Net-v1/cache/r0_replay/train_embeddings.npz",
+    "train_npz_exists": true,
+    "train_unique_fingers_in_npz": 70
+  },
+  "total_scanned_image_files_under_processed": 8562
+}

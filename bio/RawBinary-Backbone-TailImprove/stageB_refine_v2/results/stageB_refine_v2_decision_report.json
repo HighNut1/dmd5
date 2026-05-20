@@ -1,0 +1,38 @@
+{
+  "generated_utc": "2026-05-07T03:23:22.216113+00:00",
+  "answers": {
+    "1_r0_eval_reproduced": true,
+    "2_z0_aligned_no_train_reproduced": true,
+    "3_aligned_loader_stable": true,
+    "4_original_loss_low_lr_stable": false,
+    "5_freeze_bn_helped": true,
+    "6_freeze_backbone_helped": false,
+    "7_preservation_helped": false,
+    "8_sign_preservation_helped": false,
+    "9_light_tail_helped_without_breaking_d4": false,
+    "10_stable_candidate_available": false,
+    "11_tail_ready_candidate_available": false,
+    "12_deploy_candidate_available": false,
+    "13_next_step": "continue_training_stability_fix"
+  },
+  "decision_flags": {
+    "stageB_refine_v2_valid": true,
+    "r0_reproduced": true,
+    "z0_aligned_reproduced": true,
+    "aligned_loader_ok": true,
+    "original_low_lr_stable": false,
+    "freeze_bn_helped": true,
+    "freeze_backbone_helped": false,
+    "preserve_helped": false,
+    "sign_preserve_helped": false,
+    "light_tail_helped": false,
+    "stable_candidate_available": false,
+    "tail_ready_candidate_available": false,
+    "deploy_candidate_available": false,
+    "recommend_stageB_refine_tail": false,
+    "recommend_stageC_small_full_training": false,
+    "recommend_back_to_loader_align": false,
+    "need_training_stability_fix": true
+  },
+  "recommendation_text": "当前已经通过了 aligned checkpoint 的 Z0 门禁，但训练阶段还没有出现满足 stable 条件的候选。 这说明主要矛盾已经不是 loader，而是微调稳定性本身。 建议继续围绕更小学习率、freeze 策略和 preservation 权重做修正，而不要扩大搜索范围。 在 stable candidate 出现之前，不建议进入 StageB-Refine-Tail，也不建议进入 StageC small full training。 本阶段生成的 drift_metrics 和 checkpoint_eval_trace 可以作为下一轮稳定性修复的硬比较基线。 尤其要优先降低 bit flip 与 high-confidence sign flip，再观察 gate 和 D4 是否同步回稳。"
+}

@@ -1,0 +1,145 @@
+{
+  "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3/checkpoints/kc_nct_stage3_best.pth",
+  "stage": "stage3",
+  "epoch": 1,
+  "best_metric": 0.18341543513957306,
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3/results/embeddings/test_embeddings.npz",
+  "num_records": 240,
+  "num_users": 30,
+  "template_dim": 512,
+  "select_bits": 512,
+  "chaos_master_key": "chaotic_system_cui_3_kc_nct_v1",
+  "ctm_master_key": "chaotic_system_cui_3_kc_nct_v1::ctm",
+  "ctm": {
+    "same_key": {
+      "positive": {
+        "mean": 0.0021298362407833338,
+        "std": 0.0019026255467906594,
+        "min": 0.0,
+        "max": 0.0078125,
+        "median": 0.001953125,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.004848175682127476,
+        "std": 0.0024296992924064398,
+        "min": 0.0,
+        "max": 0.013671875,
+        "median": 0.00390625,
+        "num": 6090
+      },
+      "eer": 0.21839080459770116,
+      "auc": 0.8036679959340058,
+      "eer_threshold": 0.001953125,
+      "margin": 0.002718339441344142
+    },
+    "unknown_key": {
+      "positive": {
+        "mean": 0.0021298362407833338,
+        "std": 0.0019026255467906594,
+        "min": 0.0,
+        "max": 0.0078125,
+        "median": 0.001953125,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.005603448487818241,
+        "std": 0.0024896529503166676,
+        "min": 0.0,
+        "max": 0.013671875,
+        "median": 0.005859375,
+        "num": 6090
+      },
+      "eer": 0.1367816091954023,
+      "auc": 0.8577695675971538,
+      "eer_threshold": 0.001953125,
+      "margin": 0.0034736122470349073
+    },
+    "stolen_key": {
+      "positive": {
+        "mean": 0.0021298362407833338,
+        "std": 0.0019026255467906594,
+        "min": 0.0,
+        "max": 0.0078125,
+        "median": 0.001953125,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.004848175682127476,
+        "std": 0.0024296992924064398,
+        "min": 0.0,
+        "max": 0.013671875,
+        "median": 0.00390625,
+        "num": 6090
+      },
+      "eer": 0.21839080459770116,
+      "auc": 0.8036679959340058,
+      "eer_threshold": 0.001953125,
+      "margin": 0.002718339441344142
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.0021298362407833338,
+        "std": 0.0019026255467906594,
+        "min": 0.0,
+        "max": 0.0078125,
+        "median": 0.001953125,
+        "num": 210
+      },
+      "mated_cross_version": {
+        "mean": 0.003404017770662904,
+        "std": 0.0023503839038312435,
+        "min": 0.0,
+        "max": 0.009765625,
+        "median": 0.00390625,
+        "num": 210
+      },
+      "non_mated_cross_version": {
+        "mean": 0.005495048128068447,
+        "std": 0.0024262825027108192,
+        "min": 0.0,
+        "max": 0.015625,
+        "median": 0.005859375,
+        "num": 6090
+      },
+      "cross_version_eer": 0.41050903119868637,
+      "cross_version_auc": 0.7287989678630072,
+      "unlinkability_score": 0.00127418152987957
+    }
+  },
+  "distance_note": "KC-NCT binary_template followed by CTM user/version-specific bit selection and normalized Hamming matching.",
+  "distance_summary": {
+    "same_key_genuine": {
+      "mean": 0.0021298362407833338,
+      "std": 0.0019026255467906594,
+      "min": 0.0,
+      "max": 0.0078125,
+      "median": 0.001953125,
+      "num": 210
+    },
+    "same_key_impostor": {
+      "mean": 0.004848175682127476,
+      "std": 0.0024296992924064398,
+      "min": 0.0,
+      "max": 0.013671875,
+      "median": 0.00390625,
+      "num": 6090
+    },
+    "unknown_attack": {
+      "mean": 0.005603448487818241,
+      "std": 0.0024896529503166676,
+      "min": 0.0,
+      "max": 0.013671875,
+      "median": 0.005859375,
+      "num": 6090
+    },
+    "stolen_attack": {
+      "mean": 0.004848175682127476,
+      "std": 0.0024296992924064398,
+      "min": 0.0,
+      "max": 0.013671875,
+      "median": 0.00390625,
+      "num": 6090
+    }
+  }
+}

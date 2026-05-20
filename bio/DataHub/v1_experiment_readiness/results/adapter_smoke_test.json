@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": {
+    "modules_loaded": true,
+    "standard_fvc2004_current_finetune_train": true,
+    "standard_external_supervised_train": true,
+    "ofg_fvc2004_current_finetune_train": true,
+    "ofg_fvc2004_current_final_test": true,
+    "ssl_external_ssl_train": true,
+    "ssl_external_ssl_train_nist14": true
+  },
+  "sample_count": 6,
+  "prior_default_disabled_for_ssl": true
+}

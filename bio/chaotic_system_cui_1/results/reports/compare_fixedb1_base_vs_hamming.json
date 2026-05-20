@@ -1,0 +1,34 @@
+{
+  "base_checkpoint": "bio/chaotic_system_cui_1/results/checkpoints/compare_fixedb1_base_v1.pth",
+  "hamming_checkpoint": "bio/chaotic_system_cui_1/results/checkpoints/compare_fixedb1_hamming_v1.pth",
+  "base": {
+    "binary_same_key_eer": 0.20016420361247947,
+    "binary_genuine_mean": 0.1441592276096344,
+    "binary_impostor_mean": 0.19063270092010498,
+    "binary_unknown_key_eer": 0.18440065681444992,
+    "binary_stolen_key_eer": 0.22216748768472908,
+    "continuous_same_key_eer": 0.14039408866995073,
+    "flip1_binary_mean": 0.00311279296875,
+    "flip5_binary_mean": 0.008544921875
+  },
+  "hamming": {
+    "binary_same_key_eer": 0.17717569786535303,
+    "binary_genuine_mean": 0.1694568395614624,
+    "binary_impostor_mean": 0.23337438702583313,
+    "binary_unknown_key_eer": 0.17274220032840723,
+    "binary_stolen_key_eer": 0.18949096880131364,
+    "continuous_same_key_eer": 0.16026272577996717,
+    "flip1_binary_mean": 0.00201416015625,
+    "flip5_binary_mean": 0.00604248046875
+  },
+  "delta_hamming_minus_base": {
+    "binary_same_key_eer": -0.022988505747126436,
+    "binary_genuine_mean": 0.025297611951828003,
+    "binary_impostor_mean": 0.04274168610572815,
+    "binary_unknown_key_eer": -0.01165845648604269,
+    "binary_stolen_key_eer": -0.03267651888341544,
+    "continuous_same_key_eer": 0.019868637110016435,
+    "flip1_binary_mean": -0.0010986328125,
+    "flip5_binary_mean": -0.00250244140625
+  }
+}

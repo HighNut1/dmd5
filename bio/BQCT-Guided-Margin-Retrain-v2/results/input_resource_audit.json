@@ -1,0 +1,271 @@
+{
+  "generated_utc": "2026-05-12T15:00:20.788515+00:00",
+  "mode_line": "BQCT-GUIDED-MARGIN-RETRAIN-V2 MODE: preservation-guided weak margin retraining to test whether V1 CTM/selected-bit gains can be kept while restoring raw gate/all-pairs guardrails; no old-directory writes.",
+  "stage_root": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2",
+  "loaded_resources": [
+    "aligned_checkpoint",
+    "baseline_train_embeddings",
+    "baseline_test_embeddings",
+    "training_data_dir",
+    "v1_decision_report_json",
+    "v1_best_candidate_json",
+    "v1_summary_csv",
+    "v1_checkpoint_eval_csv",
+    "v1_selected_bit_quality_eval_csv",
+    "v1_report_md",
+    "bqct_extended_master_table_csv",
+    "bqct_guardrail_table_csv",
+    "bqct_role_table_csv",
+    "bqct_extended_decision_report_json",
+    "baseline_bqct_metrics_csv",
+    "best_ctm_bqct_metrics_csv",
+    "global_vs_selected_bit_quality_csv",
+    "baseline_vs_best_decision_report_json",
+    "stageA_summary_csv",
+    "stageA_full1024_eval_csv",
+    "stageA_allpairs_eval_csv",
+    "stageA_per_bit_quality_csv",
+    "stageA_frozen_d4_eval_csv",
+    "stageA_recomputed_d4_eval_csv",
+    "final_d4_dir",
+    "final_d4_config_json",
+    "final_d4_manifest_json",
+    "final_d4_results_json",
+    "final_d4_selected_bits_audit_csv"
+  ],
+  "missing_sources": [],
+  "resource_status": [
+    {
+      "resource_id": "aligned_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "training_data_dir",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "required": false,
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/bqct_margin_retrain_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_best_candidate_json",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/best_margin_candidate.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/bqct_margin_retrain_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_checkpoint_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/bqct_checkpoint_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_selected_bit_quality_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/selected_bit_quality_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v1_report_md",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/reports/bqct_guided_margin_retrain_v1_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_extended_master_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_guardrail_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_role_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_extended_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "best_ctm_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "global_vs_selected_bit_quality_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_full1024_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_allpairs_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_per_bit_quality_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_frozen_d4_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_recomputed_d4_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "required": false,
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_config_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_manifest_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_results_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_selected_bits_audit_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    }
+  ]
+}

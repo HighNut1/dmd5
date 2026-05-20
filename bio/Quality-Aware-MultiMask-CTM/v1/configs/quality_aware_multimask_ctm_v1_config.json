@@ -1,0 +1,29 @@
+{
+  "main_ctm_eer": 0.07289326765188835,
+  "ctm_aware_retrain_v3_eer": 0.0726912972085385,
+  "representation_v1_best_eer": 0.0721264367816092,
+  "global_audit_best_eer": 0.07198275862068965,
+  "global_replication_best_eer": 0.07120279146141215,
+  "overlap_repair_best_eer": 0.07124384236453202,
+  "aux_global_v1_best_eer": 0.07175697865353037,
+  "unknown_guardrail": 0.001,
+  "revocation_guardrail": 0.396,
+  "mask_overlap_guardrail": 0.5,
+  "max_K": 5,
+  "max_union_coverage_ratio_soft": 0.9,
+  "random_seed": 20260520,
+  "bit_quality_max_genuine_pairs_per_finger": 200000,
+  "bit_quality_max_impostor_pairs": 200000,
+  "train_impostor_sample_per_user": 512,
+  "no_model_training": true,
+  "binary_unchanged": true,
+  "distance_weighting": [
+    "unweighted",
+    "quality_weighted"
+  ],
+  "fusion_methods": [
+    "mean",
+    "weighted",
+    "trimmed_mean_for_K_ge_5"
+  ]
+}

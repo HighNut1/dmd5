@@ -1,0 +1,13 @@
+{
+  "group": "D5_m2_teacher_guardrail",
+  "tag": "step12",
+  "checkpoint": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D5_m2_teacher_guardrail_step12.pth",
+  "final_d4_eer": 0.07252545155993433,
+  "delta_final_d4": -0.00036781609195402076,
+  "full1024_gate_eer": 0.07816091954022988,
+  "allpairs_eer": 0.09148706896551724,
+  "overlap_proxy": 0.0576171875,
+  "unknown_key_eer": 1.3136288998357964e-05,
+  "revocation": 0.41003032863140104,
+  "deploy_candidate": true
+}

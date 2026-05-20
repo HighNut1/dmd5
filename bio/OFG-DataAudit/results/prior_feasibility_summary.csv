@@ -1,0 +1,6 @@
+split_name,split_path,available_images,sampled_images,error_count,foreground_ratio_mean,foreground_ratio_min,foreground_ratio_max,quality_mean,orientation_valid_ratio_mean,nan_count,inf_count,prior_generation_feasible
+FVC2004core/test,/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test,240,20,0,0.5939233896683672,0.4826809630102041,0.6507294323979592,0.24851710498332977,0.5837093431122449,0,0,True
+FVC2004core/train,/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train,560,20,0,0.590996691645408,0.40634964923469385,0.6499920280612245,0.24531439766287805,0.581397480867347,0,0,True
+FVC2004enhance/train,/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train,3360,20,0,0.586944953762755,0.46041932397959184,0.6499920280612245,0.2188912734389305,0.5802774234693878,0,0,True
+test,/root/autodl-tmp/cui/bio/data/processed/test,240,20,0,0.6090182557397957,0.5162627551020408,0.6503706951530612,0.23395261466503142,0.5989128268494899,0,0,True
+train,/root/autodl-tmp/cui/bio/data/processed/train,3360,20,0,0.6050841039540814,0.5082908163265306,0.6499920280612245,0.23870784789323807,0.5996900908801021,0,0,True

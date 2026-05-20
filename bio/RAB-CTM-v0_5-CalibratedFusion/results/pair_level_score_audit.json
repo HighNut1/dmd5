@@ -1,0 +1,29 @@
+{
+  "pair_score_table_available": false,
+  "pair_score_table_rebuilt": true,
+  "embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "num_pairs": 6300,
+  "num_genuine": 210,
+  "num_impostor": 6090,
+  "expected_num_genuine": 210,
+  "expected_num_impostor": 6090,
+  "counts_match_previous": true,
+  "selected_bits": {
+    "found": true,
+    "path": "/root/autodl-tmp/cui/bio/Quality-Aware-MultiMask-CTM/v1/masks/B0_FinalD4_single.json",
+    "fallback": false,
+    "source": "Quality-Aware-MultiMask reconstructed Final-D4 mask"
+  },
+  "selected_bit_count": 768,
+  "final_d4_recomputed_eer": 0.07323481116584563,
+  "final_d4_recomputed_threshold": 0.21114060282707214,
+  "final_d4_reference_eer": 0.07289326765188835,
+  "rab_v0_leaked_diagnostic_recomputed_eer": 0.06592775041050902,
+  "rab_v0_leaked_diagnostic_expected_eer": 0.06592775041050902,
+  "rab_v0_leaked_regions": [
+    7,
+    3,
+    5
+  ],
+  "rab_v0_leaked_alpha": 0.3
+}

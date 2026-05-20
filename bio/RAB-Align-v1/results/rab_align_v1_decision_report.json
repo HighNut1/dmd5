@@ -1,0 +1,22 @@
+{
+  "baseline_eer": 0.07289326765188835,
+  "previous_v0_6_mean": 0.05904761904761905,
+  "previous_v0_6_std": 0.031780140406597296,
+  "best_alignment_variant": "original_hard_grid",
+  "best_alignment_cv_mean": 0.07047619047619047,
+  "best_alignment_cv_std": 0.028674417556808753,
+  "num_folds_beating_baseline": 4,
+  "mean_corrected_FA": 2.2,
+  "mean_new_FA": 2.6,
+  "bootstrap_ci95": [
+    -0.0051765188834154985,
+    0.024893267651888328
+  ],
+  "bootstrap_p_improve": 0.838,
+  "alignment_success": false,
+  "strong_alignment_success": false,
+  "recommend_rab_v1_5": false,
+  "recommend_rab_v4_nct": false,
+  "stop_rab_score_fusion": false,
+  "stop_reason": "best alignment still has high cross-fold variance"
+}

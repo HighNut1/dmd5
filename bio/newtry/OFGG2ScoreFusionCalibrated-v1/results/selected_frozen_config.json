@@ -1,0 +1,9 @@
+{
+  "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+  "kind": "fusion",
+  "normalization": "robust",
+  "component_a": "g2_soft_b10_sel",
+  "component_b": "g2_ternary_t02_sel",
+  "alpha": 0.05,
+  "calibration_threshold": -3.942713499069214
+}

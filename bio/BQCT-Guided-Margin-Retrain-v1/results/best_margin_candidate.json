@@ -1,0 +1,22 @@
+{
+  "available": true,
+  "group_name": "M5_margin_decorr_ablation",
+  "checkpoint_tag": "batch5",
+  "batch_idx": "5",
+  "bqct_role": "near_zero_only_not_candidate",
+  "candidate_status": "diagnostic_only",
+  "safe_feasible": "true",
+  "deploy_feasible": "false",
+  "full1024_gate_eer": "0.07881773399014778",
+  "allpairs_eer": "0.09306752873563219",
+  "overlap_proxy": "0.056689453124999956",
+  "frozen_ctm_stolen_key_eer": "0.07265024630541872",
+  "unknown_key_eer": "0.0",
+  "revocation": "0.4090329945087433",
+  "bit_flip_vs_R0": "0.0005818684895833333",
+  "near_zero_ratio_010": "0.19081217447916665",
+  "selected_bit_near_zero_ratio_010": "0.051459649496734455",
+  "selected_bit_quality_gap": "0.4366156213179932",
+  "weighted_hamming_gap": "0.28918074598734395",
+  "selection_rule": "guardrail-first role priority plus selected-bit quality, weighted Hamming, stability and security tie-breaks"
+}

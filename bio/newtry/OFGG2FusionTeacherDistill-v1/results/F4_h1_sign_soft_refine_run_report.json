@@ -1,0 +1,152 @@
+{
+  "group": "F4_h1_sign_soft_refine",
+  "group_cfg": {
+    "name": "F4_h1_sign_soft_refine",
+    "start_checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H1_datahub_score_soft_step6.pth",
+    "trainable_mode": "layer4_head",
+    "lr": 2e-08,
+    "weight_decay": 1e-05,
+    "max_batches": 12,
+    "save_steps": [
+      2,
+      4,
+      8,
+      12
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "seed": 20260533,
+    "lambda_original": 0.9,
+    "lambda_fusion": 0.2,
+    "component_weight": 0.2,
+    "lambda_preserve": 0.2,
+    "lambda_high_conf": 0.08,
+    "lambda_compact": 0.02,
+    "lambda_ofg_z": 0.02,
+    "lambda_ofg_soft_b10": 0.05,
+    "lambda_ofg_sign": 0.04,
+    "max_pairs": 128
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H1_datahub_score_soft_step6.pth",
+  "trainable_info": {
+    "trainable_mode": "layer4_head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 13735012
+  },
+  "norm_params": {
+    "soft_b10": {
+      "median": 0.46913157403469086,
+      "iqr": 0.08665067702531815
+    },
+    "ternary_t02": {
+      "median": 0.4682539701461792,
+      "iqr": 0.08929827809333801
+    },
+    "alpha_soft": 0.05,
+    "alpha_ternary": 0.95,
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "num_calibration_pairs": 236880
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "ofg_train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+    "base_r0_train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step2": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step2.pth",
+    "step4": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step4.pth",
+    "step8": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step8.pth",
+    "step12": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step12.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "F4_h1_sign_soft_refine",
+      "tag": "step2",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step2.pth",
+      "final_d4_eer": 0.07251888341543514,
+      "delta_final_d4": -0.0003743842364532096,
+      "full1024_gate_eer": 0.07799671592775041,
+      "allpairs_eer": 0.09166666666666666,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 9.852216748768473e-06,
+      "revocation": 0.4096673715114594,
+      "deploy_candidate": true
+    },
+    {
+      "group": "F4_h1_sign_soft_refine",
+      "tag": "step4",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step4.pth",
+      "final_d4_eer": 0.07249261083743842,
+      "delta_final_d4": -0.0004006568144499234,
+      "full1024_gate_eer": 0.07799671592775041,
+      "allpairs_eer": 0.09159482758620689,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.40922447621822355,
+      "deploy_candidate": true
+    },
+    {
+      "group": "F4_h1_sign_soft_refine",
+      "tag": "step8",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step8.pth",
+      "final_d4_eer": 0.07274220032840722,
+      "delta_final_d4": -0.00015106732348112162,
+      "full1024_gate_eer": 0.07799671592775041,
+      "allpairs_eer": 0.09155890804597701,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.40966626048088073,
+      "deploy_candidate": true
+    },
+    {
+      "group": "F4_h1_sign_soft_refine",
+      "tag": "step12",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step12.pth",
+      "final_d4_eer": 0.07251888341543514,
+      "delta_final_d4": -0.0003743842364532096,
+      "full1024_gate_eer": 0.07799671592775041,
+      "allpairs_eer": 0.09152298850574712,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4107253187894821,
+      "deploy_candidate": true
+    }
+  ],
+  "best": {
+    "group": "F4_h1_sign_soft_refine",
+    "tag": "step4",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F4_h1_sign_soft_refine_step4.pth",
+    "final_d4_eer": 0.07249261083743842,
+    "delta_final_d4": -0.0004006568144499234,
+    "full1024_gate_eer": 0.07799671592775041,
+    "allpairs_eer": 0.09159482758620689,
+    "overlap_proxy": 0.0576171875,
+    "unknown_key_eer": 3.284072249589491e-06,
+    "revocation": 0.40922447621822355,
+    "deploy_candidate": true
+  }
+}

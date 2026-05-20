@@ -1,0 +1,29 @@
+{
+  "output": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_iter3_from_iter2mix_G768_p2_s8_top24.npz",
+  "source_train_embeddings": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "num_records": 3360,
+  "num_users": 70,
+  "num_pairs": 13440,
+  "num_ctm_seeds": 8,
+  "top_per_target": 24,
+  "select_bits": 768,
+  "confidence_power": 2.0,
+  "version_id": "v1",
+  "ctm_master_key_base": "chaotic_system_cui_3_v1_kc_nct_v1::ctm",
+  "seed_prefix": "hardmine",
+  "reference_distance": {
+    "num": 13440,
+    "mean": 0.20660492777824402,
+    "std": 0.027382155880331993,
+    "min": 0.09139958769083023,
+    "p01": 0.13104925826191902,
+    "p05": 0.15583237931132315,
+    "p10": 0.16973368525505067,
+    "median": 0.2099229395389557,
+    "p90": 0.2379480466246605,
+    "max": 0.2878815233707428
+  },
+  "unique_enroll_images": 70,
+  "unique_attack_images": 2009,
+  "unique_attack_users": 70
+}

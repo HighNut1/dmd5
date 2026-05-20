@@ -1,0 +1,5 @@
+group_name,trainable_scope,mask_source,epochs,lambda_ctm,lambda_rel,lambda_bin,lambda_bal,lambda_stab,lambda_geo,lambda_key,head_lr,layer4_lr,reliability_lr,classifier_lr
+J1_head_only_fixed_mask,hash/binary head + reliability head; backbone frozen,fixed_FinalD4,3,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,0.0,1e-05,1e-06
+J2_layer4_fixed_mask,layer4 + hash/binary head + reliability head,fixed_FinalD4,5,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,1e-06,1e-05,1e-06
+J3_layer4_alternating_mask,layer4 + hash/binary head + reliability head,alternating_dynamic_topG,4,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0,5e-06,1e-06,1e-05,1e-06
+J4_layer4_alternating_mask_with_key_security,layer4 + hash/binary head + reliability head + wrong-key loss,alternating_dynamic_topG_with_key_security,4,0.001,0.0001,0.1,0.01,0.0005,0.0005,0.0002,5e-06,1e-06,1e-05,1e-06

@@ -1,0 +1,16 @@
+group_name,epoch,checkpoint_tag,frozen_ctm_stolen_key_eer,recomputed_ctm_stolen_key_eer,notes
+D1_head_only_distill,1,epoch1,0.07469211822660098,0.07469211822660098,real image-level teacher distillation; model initialized only from aligned checkpoint
+D1_head_only_distill,2,epoch2,0.07544471811713191,0.07544471811713191,real image-level teacher distillation; model initialized only from aligned checkpoint
+D1_head_only_distill,3,epoch3,0.0737616310892173,0.0737616310892173,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,1,epoch1,0.07527367268746579,0.07527367268746579,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,2,epoch2,0.07601258894362342,0.07601258894362342,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,3,epoch3,0.07464422550629447,0.07464422550629447,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,4,epoch4,0.0742952928297756,0.0742952928297756,real image-level teacher distillation; model initialized only from aligned checkpoint
+D2_layer4_head_distill,5,epoch5,0.07373426382047071,0.07373426382047071,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,1,epoch1,0.07458264915161467,0.07458264915161467,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,2,epoch2,0.07526683087027915,0.07526683087027915,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,3,epoch3,0.0738847837985769,0.0738847837985769,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,4,epoch4,0.07341269841269842,0.07341269841269842,real image-level teacher distillation; model initialized only from aligned checkpoint
+D3_layer4_head_distill_ctm_geo,5,epoch5,0.07401477832512314,0.07401477832512314,real image-level teacher distillation; model initialized only from aligned checkpoint
+D4_security_guardrail_finetune,1,epoch1,0.07491789819376027,0.07491789819376027,real image-level teacher distillation; model initialized only from aligned checkpoint
+D4_security_guardrail_finetune,2,epoch2,0.07456896551724139,0.07456896551724139,real image-level teacher distillation; model initialized only from aligned checkpoint

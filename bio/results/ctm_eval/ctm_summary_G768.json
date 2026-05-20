@@ -1,0 +1,16 @@
+{
+  "hash_bit": 1024,
+  "select_bits_G": 768,
+  "num_samples": 240,
+  "num_genuine_pairs": 840,
+  "num_imposter_pairs": 27840,
+  "genuine_mean": 0.26666978001594543,
+  "imposter_mean": 0.497845858335495,
+  "eer": 0.007507183908045977,
+  "roc_auc": 0.9988666957443897,
+  "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+  "user_key_path": "/root/autodl-tmp/cui/bio/results/ctm_eval/user_keys_768.json",
+  "distance_plot": "/root/autodl-tmp/cui/bio/results/ctm_eval/ctm_distance_distribution_G768.png",
+  "roc_plot": "/root/autodl-tmp/cui/bio/results/ctm_eval/ctm_roc_curve_G768.png",
+  "scenario": "same-user key (basic CTM)"
+}

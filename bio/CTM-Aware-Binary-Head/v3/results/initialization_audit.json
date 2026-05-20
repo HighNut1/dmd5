@@ -1,0 +1,17 @@
+{
+  "feature_extractor_located": true,
+  "original_hash_head_located": true,
+  "z_base_from_original_hash_head": true,
+  "classifier_initialized_from_original": true,
+  "residual_adapter_zero_initialized": true,
+  "alpha_init_value": 0.03,
+  "tau_initialized_zero": true,
+  "reliability_initialized_from_prior": true,
+  "reliability_init_mean": 0.8516819477081299,
+  "reliability_init_std": 0.13206790387630463,
+  "initial_delta_z_abs_mean": 0.0,
+  "initial_delta_z_abs_max": 0.0,
+  "initial_tau_abs_mean": 0.0,
+  "initial_tau_abs_max": 0.0,
+  "notes": "ok"
+}

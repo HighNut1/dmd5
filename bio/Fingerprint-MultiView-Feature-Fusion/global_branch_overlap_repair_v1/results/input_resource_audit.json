@@ -1,0 +1,119 @@
+{
+  "mode_line": "GLOBAL-BRANCH-OVERLAP-REPAIR-V1 MODE: repair raw overlap from strong global CTM checkpoint; global branch only; fused/local disabled for candidate; ultra-light short-run guardrail repair; no old-directory writes.",
+  "stage": "global_branch_overlap_repair_v1",
+  "created_at": "2026-05-15T13:12:17.381932+00:00",
+  "write_root": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1",
+  "no_old_directory_writes": true,
+  "allowed_checkpoint_initialization": [
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch2.5.pth",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch4.pth"
+  ],
+  "loaded_resources": [
+    "main_start_checkpoint",
+    "aux_start_epoch2p5",
+    "aux_start_epoch4",
+    "baseline_train_embeddings",
+    "baseline_test_embeddings",
+    "ctm_final_d4_dir",
+    "ctm_final_d4_config",
+    "ctm_selected_bits_audit",
+    "replication_decision",
+    "replication_best_candidate",
+    "replication_checkpoint_eval",
+    "replication_report",
+    "repr_v1_decision",
+    "repr_v1_best"
+  ],
+  "missing_sources": [],
+  "resources": [
+    {
+      "name": "main_start_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+      "exists": true
+    },
+    {
+      "name": "aux_start_epoch2p5",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch2.5.pth",
+      "exists": true
+    },
+    {
+      "name": "aux_start_epoch4",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch4.pth",
+      "exists": true
+    },
+    {
+      "name": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "ctm_final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "exists": true
+    },
+    {
+      "name": "ctm_final_d4_config",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true
+    },
+    {
+      "name": "ctm_selected_bits_audit",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "exists": true
+    },
+    {
+      "name": "replication_decision",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/global_branch_replication_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "replication_best_candidate",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/best_global_replication_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "replication_checkpoint_eval",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/checkpoint_eval_global.csv",
+      "exists": true
+    },
+    {
+      "name": "replication_report",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/reports/global_branch_replication_v2_report.md",
+      "exists": true
+    },
+    {
+      "name": "repr_v1_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "repr_v1_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/best_representation_candidate.json",
+      "exists": true
+    }
+  ],
+  "dataset_candidates": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance",
+      "exists": true
+    }
+  ]
+}

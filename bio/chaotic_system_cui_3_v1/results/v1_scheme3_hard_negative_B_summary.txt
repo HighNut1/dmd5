@@ -1,0 +1,101 @@
+Scheme B: hard-negative mining for Scheme 3
+Date: 2026-04-26
+
+Scope
+- All files were written under:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1
+- The baseline folder was not modified:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3
+
+Purpose
+- Improve same/stolen-key EER by focusing the training loss on the closest batch-level impostors.
+- This targets the main remaining weakness of Scheme 3: global pair loss improves genuine stability, but does not push the hardest impostors far enough.
+
+Code change
+- train/train_hash_stolen_key.py now supports:
+  --lambda-hard-diff
+  --hard-negative-k
+  --hard-margin-diff
+- Hard negative loss:
+  for each sample, select the top-k nearest negative samples in the current batch and apply a margin loss only to those distances.
+
+Sweep script
+- pipeline/run_scheme3_hard_negative_sweep.py
+
+Single-seed sweep outputs
+- results/v1_scheme3_hard_negative_sweep_B.json
+- results/v1_scheme3_hard_negative_sweep_B.csv
+
+Candidates tested
+- hard_k=4, lambda_hard_diff=0.5, lambda_diff=0.3, anchor=1.0
+- hard_k=8, lambda_hard_diff=0.5, lambda_diff=0.3, anchor=1.0
+- hard_k=4, lambda_hard_diff=0.8, lambda_diff=0.2, anchor=1.0
+- hard_k=8, lambda_hard_diff=0.8, lambda_diff=0.2, anchor=1.0
+- hard_k=4, lambda_hard_diff=1.0, lambda_diff=0.0, anchor=1.25
+- hard_k=4, lambda_hard_diff=0.8, lambda_diff=0.2, anchor=1.25, hard_margin=0.55
+
+Best single-seed candidate
+- Candidate:
+  v1_scheme3_B_hardk4_hd08_d02_a10
+- Loss weights:
+  lambda_same=0.3
+  lambda_diff=0.2
+  lambda_hard_diff=0.8
+  lambda_anchor=1.0
+  hard_negative_k=4
+  hard_margin_diff=0.50
+- Best single-seed protocol:
+  G=720, confidence_power=2.0
+- Single-seed metrics:
+  Basic EER: 0.0216%
+  Unknown-key EER: 0.0164%
+  Same/stolen-key EER: 7.7340%
+  Same-key genuine mean: 0.073272
+  Stolen attack mean: 0.369596
+
+10-seed stability for best hard-negative candidate, G=720/p2
+- Report:
+  results/reports/v1_scheme3_B_hardk4_hd08_d02_a10_G720_p2_stability.json
+- Basic EER mean/std: 0.0489% / 0.0356%
+- Unknown-key EER mean/std: 0.0263% / 0.0313%
+- Same/stolen-key EER mean/std: 8.2348% / 0.2365%
+- Same-key genuine mean/std: 0.074301 / 0.000421
+- Stolen attack mean/std: 0.369648 / 0.002393
+- Revocation mated mean/std: 0.498329 / 0.003001
+- Revocation unlinkability mean/std: 0.424028 / 0.002848
+
+10-seed stability for same hard-negative candidate, G=768/p2
+- Report:
+  results/reports/v1_scheme3_B_hardk4_hd08_d02_a10_G768_p2_stability.json
+- Basic EER mean/std: 0.0284% / 0.0288%
+- Unknown-key EER mean/std: 0.0066% / 0.0150%
+- Same/stolen-key EER mean/std: 8.2529% / 0.2329%
+- Same-key genuine mean/std: 0.074148 / 0.000793
+- Stolen attack mean/std: 0.368939 / 0.001647
+- Revocation mated mean/std: 0.497856 / 0.006533
+- Revocation unlinkability mean/std: 0.423708 / 0.006833
+
+Comparison to current best Scheme 3
+- Current best:
+  v1_scheme3_pair_anchor_nocls + random CTM + G=768 + confidence_power=2.0
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_stability.json
+- Current best 10-seed:
+  Basic EER: 0.0277%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2135%
+  Same-key genuine mean: 0.073689
+  Stolen attack mean: 0.369076
+  Revocation unlinkability: 0.424215
+- Best hard-negative 10-seed:
+  Basic EER: 0.0489% at G=720, or 0.0284% at G=768
+  Unknown-key EER: 0.0263% at G=720, or 0.0066% at G=768
+  Same/stolen-key EER: 8.2348% at G=720, or 8.2529% at G=768
+
+Conclusion
+- Scheme B did not improve the current best.
+- Batch-level hard-negative mining keeps the model stable but does not push same/stolen-key EER below the current pair-anchor baseline.
+- Increasing hard loss weight, using top-8, removing global diff, or increasing hard margin did not help in this focused sweep.
+- Current best remains:
+  v1_scheme3_pair_anchor_nocls + random CTM + G=768 + confidence_power=2.0
+- Recommended next direction:
+  move to teacher pair-distance constraints or protocol-aware hard negatives computed from cached embeddings, because in-batch hard negatives are probably not aligned closely enough with the final stolen-key protocol.

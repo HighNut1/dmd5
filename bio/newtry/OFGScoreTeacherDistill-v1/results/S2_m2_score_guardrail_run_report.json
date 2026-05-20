@@ -1,0 +1,123 @@
+{
+  "group": "S2_m2_score_guardrail",
+  "group_cfg": {
+    "name": "S2_m2_score_guardrail",
+    "start_checkpoint": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/checkpoints/M2_margin_mid_batch10.pth",
+    "trainable_mode": "layer4_head",
+    "lr": 1e-08,
+    "weight_decay": 1e-05,
+    "max_batches": 12,
+    "save_steps": [
+      2,
+      4,
+      8,
+      12
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "sampler_epoch": 31,
+    "seed": 20260525,
+    "lambda_original": 1.0,
+    "lambda_score": 0.25,
+    "lambda_ofg_soft": 0.04,
+    "lambda_preserve": 0.18,
+    "lambda_high_conf": 0.06,
+    "max_pairs": 128
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/checkpoints/M2_margin_mid_batch10.pth",
+  "trainable_info": {
+    "trainable_mode": "layer4_head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 13735012
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step2": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step2.pth",
+    "step4": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step4.pth",
+    "step8": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step8.pth",
+    "step12": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step12.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "S2_m2_score_guardrail",
+      "tag": "step2",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step2.pth",
+      "final_d4_eer": 0.07258456486042693,
+      "delta_final_d4": -0.0003087027914614182,
+      "full1024_gate_eer": 0.07783251231527094,
+      "allpairs_eer": 0.09152298850574712,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4100444734096527,
+      "deploy_candidate": true
+    },
+    {
+      "group": "S2_m2_score_guardrail",
+      "tag": "step4",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step4.pth",
+      "final_d4_eer": 0.07257471264367817,
+      "delta_final_d4": -0.0003185550082101807,
+      "full1024_gate_eer": 0.07783251231527094,
+      "allpairs_eer": 0.09145114942528736,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 9.852216748768473e-06,
+      "revocation": 0.41032345831394196,
+      "deploy_candidate": true
+    },
+    {
+      "group": "S2_m2_score_guardrail",
+      "tag": "step8",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step8.pth",
+      "final_d4_eer": 0.07257471264367817,
+      "delta_final_d4": -0.0003185550082101807,
+      "full1024_gate_eer": 0.07783251231527094,
+      "allpairs_eer": 0.09159482758620689,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4099438261985779,
+      "deploy_candidate": true
+    },
+    {
+      "group": "S2_m2_score_guardrail",
+      "tag": "step12",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step12.pth",
+      "final_d4_eer": 0.07259441707717569,
+      "delta_final_d4": -0.00029885057471265575,
+      "full1024_gate_eer": 0.07783251231527094,
+      "allpairs_eer": 0.09159482758620689,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4095272159576416,
+      "deploy_candidate": true
+    }
+  ],
+  "best": {
+    "group": "S2_m2_score_guardrail",
+    "tag": "step4",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S2_m2_score_guardrail_step4.pth",
+    "final_d4_eer": 0.07257471264367817,
+    "delta_final_d4": -0.0003185550082101807,
+    "full1024_gate_eer": 0.07783251231527094,
+    "allpairs_eer": 0.09145114942528736,
+    "overlap_proxy": 0.0576171875,
+    "unknown_key_eer": 9.852216748768473e-06,
+    "revocation": 0.41032345831394196,
+    "deploy_candidate": true
+  }
+}

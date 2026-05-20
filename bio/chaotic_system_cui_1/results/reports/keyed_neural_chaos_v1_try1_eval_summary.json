@@ -1,0 +1,305 @@
+{
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/test_embeddings.npz",
+  "num_records": 240,
+  "num_users": 30,
+  "beta_eval": 12.0,
+  "continuous": {
+    "same_key": {
+      "positive": {
+        "mean": 0.27680981159210205,
+        "std": 0.06145356968045235,
+        "min": 0.11966848373413086,
+        "max": 0.5182369947433472,
+        "median": 0.2773497998714447,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.3703213930130005,
+        "std": 0.06047512963414192,
+        "min": 0.17039704322814941,
+        "max": 0.5897112488746643,
+        "median": 0.36982181668281555,
+        "num": 6090
+      },
+      "eer": 0.2004926108374384,
+      "auc": 0.865824536711236,
+      "eer_threshold": 0.3193765878677368,
+      "margin": 0.09351158142089844
+    },
+    "unknown_key": {
+      "positive": {
+        "mean": 0.27680981159210205,
+        "std": 0.06145356968045235,
+        "min": 0.11966848373413086,
+        "max": 0.5182369947433472,
+        "median": 0.2773497998714447,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.37145137786865234,
+        "std": 0.06050167232751846,
+        "min": 0.16931968927383423,
+        "max": 0.5874799489974976,
+        "median": 0.3709019422531128,
+        "num": 6090
+      },
+      "eer": 0.19655172413793104,
+      "auc": 0.8684510125889436,
+      "eer_threshold": 0.32038670778274536,
+      "margin": 0.09464156627655029
+    },
+    "stolen_key": {
+      "positive": {
+        "mean": 0.27680981159210205,
+        "std": 0.06145356968045235,
+        "min": 0.11966848373413086,
+        "max": 0.5182369947433472,
+        "median": 0.2773497998714447,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.3687340021133423,
+        "std": 0.0602717362344265,
+        "min": 0.171170175075531,
+        "max": 0.582402229309082,
+        "median": 0.3680404722690582,
+        "num": 6090
+      },
+      "eer": 0.20032840722495895,
+      "auc": 0.8621448119477676,
+      "eer_threshold": 0.3182886838912964,
+      "margin": 0.09192419052124023
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.27680981159210205,
+        "std": 0.06145356968045235,
+        "min": 0.11966848373413086,
+        "max": 0.5182369947433472,
+        "median": 0.2773497998714447,
+        "num": 210
+      },
+      "mated_cross_version": {
+        "mean": 0.2788695991039276,
+        "std": 0.061321500688791275,
+        "min": 0.11895787715911865,
+        "max": 0.515152096748352,
+        "median": 0.28060343861579895,
+        "num": 210
+      },
+      "non_mated_cross_version": {
+        "mean": 0.37084290385246277,
+        "std": 0.06044413894414902,
+        "min": 0.17607218027114868,
+        "max": 0.5888189077377319,
+        "median": 0.37002280354499817,
+        "num": 6090
+      },
+      "cross_version_eer": 0.20262725779967158,
+      "cross_version_auc": 0.8621495034795527,
+      "revocation_shift": 0.0020597875118255615
+    }
+  },
+  "binary": {
+    "same_key": {
+      "positive": {
+        "mean": 0.15809151530265808,
+        "std": 0.03170512244105339,
+        "min": 0.08203125,
+        "max": 0.28515625,
+        "median": 0.16015625,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.20280878245830536,
+        "std": 0.03069150820374489,
+        "min": 0.1015625,
+        "max": 0.3125,
+        "median": 0.203125,
+        "num": 6090
+      },
+      "eer": 0.20476190476190476,
+      "auc": 0.8501939166471185,
+      "eer_threshold": 0.17578125,
+      "margin": 0.04471726715564728
+    },
+    "unknown_key": {
+      "positive": {
+        "mean": 0.15809151530265808,
+        "std": 0.03170512244105339,
+        "min": 0.08203125,
+        "max": 0.28515625,
+        "median": 0.16015625,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.20372024178504944,
+        "std": 0.030825890600681305,
+        "min": 0.09765625,
+        "max": 0.31640625,
+        "median": 0.203125,
+        "num": 6090
+      },
+      "eer": 0.24088669950738917,
+      "auc": 0.8541981390257252,
+      "eer_threshold": 0.1796875,
+      "margin": 0.04562872648239136
+    },
+    "stolen_key": {
+      "positive": {
+        "mean": 0.15809151530265808,
+        "std": 0.03170512244105339,
+        "min": 0.08203125,
+        "max": 0.28515625,
+        "median": 0.16015625,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.2023373395204544,
+        "std": 0.0306041669100523,
+        "min": 0.09765625,
+        "max": 0.3125,
+        "median": 0.203125,
+        "num": 6090
+      },
+      "eer": 0.21198686371100164,
+      "auc": 0.8480346391430136,
+      "eer_threshold": 0.17578125,
+      "margin": 0.044245824217796326
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.15809151530265808,
+        "std": 0.03170512244105339,
+        "min": 0.08203125,
+        "max": 0.28515625,
+        "median": 0.16015625,
+        "num": 210
+      },
+      "mated_cross_version": {
+        "mean": 0.15915179252624512,
+        "std": 0.03162456303834915,
+        "min": 0.07421875,
+        "max": 0.2890625,
+        "median": 0.16015625,
+        "num": 210
+      },
+      "non_mated_cross_version": {
+        "mean": 0.2035149782896042,
+        "std": 0.030812345445156097,
+        "min": 0.09765625,
+        "max": 0.31640625,
+        "median": 0.203125,
+        "num": 6090
+      },
+      "cross_version_eer": 0.2374384236453202,
+      "cross_version_auc": 0.8485866760497303,
+      "revocation_shift": 0.0010602772235870361
+    }
+  },
+  "key_sensitivity": {
+    "num_records": 64,
+    "flip_1_bit": {
+      "continuous_distance": {
+        "mean": 8.554942905902863e-05,
+        "std": 4.295280450605787e-05,
+        "min": 1.6450881958007812e-05,
+        "max": 0.00021916627883911133,
+        "median": 8.568167686462402e-05,
+        "num": 64
+      },
+      "binary_distance": {
+        "mean": 0.00152587890625,
+        "std": 0.002250037621706724,
+        "min": 0.0,
+        "max": 0.0078125,
+        "median": 0.0,
+        "num": 64
+      },
+      "lyapunov_proxy": {
+        "mean": 0.2540265917778015,
+        "std": 0.011889779940247536,
+        "min": 0.22652661800384521,
+        "max": 0.28270500898361206,
+        "median": 0.2536233365535736,
+        "num": 64
+      }
+    },
+    "flip_5_bit": {
+      "continuous_distance": {
+        "mean": 0.0004463503137230873,
+        "std": 0.0002296010934514925,
+        "min": 9.012222290039062e-05,
+        "max": 0.0011342763900756836,
+        "median": 0.0004050731658935547,
+        "num": 64
+      },
+      "binary_distance": {
+        "mean": 0.00396728515625,
+        "std": 0.004448035266250372,
+        "min": 0.0,
+        "max": 0.015625,
+        "median": 0.00390625,
+        "num": 64
+      },
+      "lyapunov_proxy": {
+        "mean": 0.25310468673706055,
+        "std": 0.012454379349946976,
+        "min": 0.2298273742198944,
+        "max": 0.2815551161766052,
+        "median": 0.2544865012168884,
+        "num": 64
+      }
+    }
+  },
+  "checkpoint": "bio/chaotic_system_cui_1/results/checkpoints/keyed_neural_chaos_v1_try1.pth",
+  "device": "cuda",
+  "checkpoint_meta": {
+    "experiment_name": "keyed_neural_chaos_v1_try1",
+    "epoch": 1,
+    "best_binary_same_key_eer": 0.20476190476190476,
+    "embedding_config": {
+      "train_embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/train_embeddings.npz",
+      "test_embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/test_embeddings.npz",
+      "embedding_dim": 512,
+      "use_normalized_embedding": true
+    },
+    "chaos_config": {
+      "key_dim": 128,
+      "key_hidden_dim": 128,
+      "state_dim": 256,
+      "template_dim": 256,
+      "num_steps": 4,
+      "residual_alpha": 0.35,
+      "mu_min": 3.6,
+      "mu_max": 4.0,
+      "beta_start": 1.0,
+      "beta_end": 12.0
+    },
+    "train_config": {
+      "experiment_name": "keyed_neural_chaos_v1_try1",
+      "epochs": 5,
+      "batch_size": 128,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0001,
+      "num_workers": 0,
+      "seed": 42,
+      "grad_clip_norm": 5.0,
+      "eval_every": 1,
+      "max_train_samples": 0,
+      "near_key_flips": 2,
+      "triplet_margin": 0.2,
+      "unlink_margin": 0.45,
+      "key_margin": 0.3,
+      "lyapunov_target": 0.02,
+      "match_weight": 1.0,
+      "triplet_weight": 1.0,
+      "unlink_weight": 0.7,
+      "key_weight": 0.5,
+      "lyapunov_weight": 0.1,
+      "decor_weight": 0.02,
+      "quant_weight": 0.01,
+      "balance_weight": 0.01
+    }
+  }
+}

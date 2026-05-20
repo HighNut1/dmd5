@@ -1,0 +1,48 @@
+{
+  "mode_line": "RAWBINARY-BACKBONE-TAILIMPROVE-STAGEA MODE: baseline reproduction and train/eval loop audit only; no tail-aware loss; no model improvement; no Final-D4 changes; no old-directory writes.",
+  "input_paths": {
+    "train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+    "test_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+    "final_d4_results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "final_d4_config_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "final_d4_manifest_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "final_d4_selected_bits_audit_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+    "frozen_d4_summary_for_paper_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+    "stage0_summary_json": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/stage0_summary.json",
+    "stage1_summary_json": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_summary.json",
+    "stage2_summary_json": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/stage2_summary.json",
+    "stage2_refine_summary_json": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/stage2_refine_summary.json"
+  },
+  "target_metrics": {
+    "full1024_gate_eer": 0.07816091954022988,
+    "frozen_d4_large100_stolen_key_eer": 0.07289326765188835,
+    "frozen_d4_unknown_key_eer": 0.0,
+    "frozen_d4_revocation": 0.4090328508615494,
+    "allpairs_full1024_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956
+  },
+  "tolerances": {
+    "full1024_eer_tolerance": 0.0001,
+    "d4_eer_tolerance": 0.0005,
+    "allpairs_eer_tolerance": 0.0005
+  },
+  "training_resource_search_roots": [
+    "/root/autodl-tmp/cui/bio/models",
+    "/root/autodl-tmp/cui/bio/dataProject",
+    "/root/autodl-tmp/cui/bio/data",
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve",
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining",
+    "/root/autodl-tmp/cui/bio/checkpoints"
+  ],
+  "train_smoke": {
+    "batch_size": 8,
+    "num_workers": 0,
+    "learning_rate": 0.0001,
+    "max_batches": 20,
+    "train_beta": 1.0,
+    "extract_batch_size": 32,
+    "extract_num_workers": 0,
+    "extract_beta": 50.0,
+    "device": ""
+  }
+}

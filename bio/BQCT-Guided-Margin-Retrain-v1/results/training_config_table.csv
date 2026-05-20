@@ -1,0 +1,6 @@
+group_name,enabled,loss_config,lr,margin,selected_margin,lambda_margin,lambda_sel_margin,lambda_sel_quality,lambda_decorr,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+M1_margin_light,true,original_plus_prebinary_margin_light,1e-07,0.1,0.1,0.002,0.0,0.0,0.0,20,"[5, 10, 20]",true,true,1.0,fixed1
+M2_margin_mid,true,original_plus_prebinary_margin_mid,1e-07,0.15,0.15,0.005,0.0,0.0,0.0,20,"[5, 10, 20]",true,true,1.0,fixed1
+M3_selected_margin,true,original_plus_global_and_selected_margin,1e-07,0.1,0.1,0.002,0.005,0.0,0.0,20,"[5, 10, 20]",true,true,1.0,fixed1
+M4_selected_margin_quality,true,original_plus_selected_margin_quality,1e-07,0.1,0.1,0.0,0.003,0.001,0.0,20,"[5, 10, 20]",true,true,1.0,fixed1
+M5_margin_decorr_ablation,true,original_plus_prebinary_margin_decorr,1e-07,0.1,0.1,0.002,0.0,0.0,0.0001,20,"[5, 10, 20]",true,true,1.0,fixed1

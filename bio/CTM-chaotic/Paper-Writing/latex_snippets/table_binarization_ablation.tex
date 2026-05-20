@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Binarization ablation comparing full matching and protected-template CTM settings.}
+\label{tab:binarization\_ablation}
+\begin{tabular}{llrrrl}
+\hline
+Method & Template & EER & Unknown & Revocation & Guardrail \\
+\hline
+full hard binary & full\_embedding & 7.82\% & NA & NA & No \\
+best full continuous & full\_embedding & 7.62\% & NA & NA & No \\
+best full soft-binary & full\_embedding & 7.47\% & NA & NA & No \\
+D4 hard-binary CTM & selected\_bits & 7.29\% & 0.00\% & 0.409 & Yes \\
+D4 continuous CTM & selected\_dims & 7.49\% & 0.00\% & 0.658 & Yes \\
+D4 soft-binary CTM & selected\_dims & 7.46\% & 0.11\% & 0.449 & No \\
+\hline
+\end{tabular}
+\end{table}

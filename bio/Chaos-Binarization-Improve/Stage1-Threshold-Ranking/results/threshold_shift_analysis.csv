@@ -1,0 +1,7 @@
+group_name,threshold_abs_mean,threshold_abs_p95,threshold_abs_max,num_bits_abs_tau_gt_005,num_bits_abs_tau_gt_010,num_bits_abs_tau_gt_020,interpretation
+R0,0.0,0.0,0.0,0,0,0,threshold shift is tiny; behavior stays close to identity baseline
+T1,0.07578675394630974,0.208251991122961,0.35721686482429504,579,274,58,threshold shift is relatively large; check for threshold overfitting
+T2,0.08145124192015984,0.2083377584815024,0.369406521320343,616,323,57,threshold shift is relatively large; check for threshold overfitting
+T3,0.005979928628214282,0.012611488578841088,0.08773048222064972,16,0,0,threshold shift is tiny; behavior stays close to identity baseline
+T4,0.02608790827835708,0.030670769800058978,0.0356156804178075,0,0,0,threshold shift is moderate and still conservative
+T5,0.05133353835419591,0.06032829965944377,0.06782886474939005,607,0,0,threshold shift is relatively large; check for threshold overfitting

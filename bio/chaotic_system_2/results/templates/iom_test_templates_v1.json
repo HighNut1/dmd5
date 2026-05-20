@@ -1,0 +1,17 @@
+{
+  "scheme": "iom",
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/test_embeddings.npz",
+  "output": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/templates/iom_test_templates_v1.npz",
+  "num_records": 240,
+  "template_shape": [
+    240,
+    127
+  ],
+  "version_id": "v1",
+  "map_name": "logistic",
+  "burn_in": 256,
+  "window_size": 8,
+  "stride": 4,
+  "selector": "argmax",
+  "master_key_sha256": "205cebd79c7f894bf709f05493d5742892d2d33b3d0a8e8107a571d482487bc7"
+}

@@ -1,0 +1,5 @@
+group_name,seed,fusion_type,lambda_arc,lambda_supcon,lambda_bin,lambda_bal,lambda_aux,lambda_div,lambda_ctm,lambda_geo,lambda_stab,global_layer4_lr,local_layer4_lr,hash_head_lr,fusion_head_lr,arcface_head_lr,classifier_lr,layer4_lr
+R1_F4_exact_replication,20260520,gated,1.0,0.2,0.05,0.01,0.1,0.001,0.0001,0.001,0.0,5e-07,5e-07,2e-06,3e-06,3e-06,1e-06,
+R1_F4_exact_replication,20260521,gated,1.0,0.2,0.05,0.01,0.1,0.001,0.0001,0.001,0.0,5e-07,5e-07,2e-06,3e-06,3e-06,1e-06,
+R1_F4_exact_replication,20260522,gated,1.0,0.2,0.05,0.01,0.1,0.001,0.0001,0.001,0.0,5e-07,5e-07,2e-06,3e-06,3e-06,1e-06,
+R2_global_only_light_ctm_control,20260520,global,1.0,0.2,0.05,0.01,0.0,0.0,0.0001,0.001,0.0,5e-07,5e-07,2e-06,3e-06,3e-06,1e-06,5e-07

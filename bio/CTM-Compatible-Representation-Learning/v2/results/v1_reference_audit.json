@@ -1,0 +1,30 @@
+{
+  "v1_best_group": "G3_ArcFace_SupCon",
+  "v1_best_checkpoint": "epoch2",
+  "v1_best_recomputed_ctm_eer": 0.0721264367816092,
+  "v1_best_gate": 0.07823994252873563,
+  "v1_best_allpairs": 0.09292385057471264,
+  "v1_best_overlap": 0.055712890624999956,
+  "v1_best_unknown": 0.0,
+  "v1_best_revocation": 0.40954192106922466,
+  "v1_best_bit_flip": 0.006294759114583334,
+  "v1_best_role": "effective_representation_progress",
+  "constant_reference": {
+    "v1_best_recomputed_ctm_eer": 0.0721264367816092,
+    "v1_best_gate": 0.07823994252873563,
+    "v1_best_allpairs": 0.09292385057471264,
+    "v1_best_overlap": 0.055712890624999956
+  },
+  "source_files_available": {
+    "decision": true,
+    "best": true,
+    "summary": true
+  },
+  "notes": "V2 reads v1 results only for reference and never initializes from v1 checkpoints.",
+  "diff_from_constants": {
+    "ctm": 0.0,
+    "gate": 0.0,
+    "allpairs": 0.0,
+    "overlap": 0.0
+  }
+}

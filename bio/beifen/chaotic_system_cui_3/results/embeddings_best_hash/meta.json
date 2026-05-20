@@ -1,0 +1,28 @@
+{
+  "mode": "resnet34_hash_export",
+  "model_weights": "bio/checkpoints/best_hashing_model.pth",
+  "embedding_source": "prebinary",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "device": "cuda",
+  "checkpoint_config": {},
+  "num_classes": 100,
+  "train_export": {
+    "path": "bio/chaotic_system_cui_3/results/embeddings_best_hash/train_embeddings.npz",
+    "num_records": 3360,
+    "embedding_shape": [
+      3360,
+      1024
+    ],
+    "sha256": "2e4f7d0d2d2a1a59a345d649cce4945e959281060bb223171c25dcf8aac39d81"
+  },
+  "test_export": {
+    "path": "bio/chaotic_system_cui_3/results/embeddings_best_hash/test_embeddings.npz",
+    "num_records": 240,
+    "embedding_shape": [
+      240,
+      1024
+    ],
+    "sha256": "1ae8a421c6dc102ee5d5bfe69cdf28704315020bc160cf5380a347b460d396e0"
+  }
+}

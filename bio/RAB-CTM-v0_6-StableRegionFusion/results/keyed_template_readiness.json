@@ -1,0 +1,16 @@
+{
+  "sample_level_block_codes_available": true,
+  "block_template_generation_available": true,
+  "selected_bit_mask_available": true,
+  "versioned_block_template_possible": true,
+  "unknown_key_eval_possible": false,
+  "revocation_eval_possible": false,
+  "required_next_implementation": [
+    "export sample-level aligned block binary codes, not only pair-level scores",
+    "derive per-block selected-bit masks under key/version namespace",
+    "evaluate same-key, unknown-key, and cross-version revocation with protected block templates",
+    "add alignment metadata such as core-point or soft attention region IDs"
+  ],
+  "recommend_rab_v1_5_aligned_blocks": true,
+  "note": "Contiguous 16x64 codes can be reconstructed from embeddings, but v0.6 pair-level scores alone are insufficient for unknown/revocation evaluation."
+}

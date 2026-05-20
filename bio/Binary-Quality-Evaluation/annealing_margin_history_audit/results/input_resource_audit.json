@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-05-12T11:09:19.298216+00:00",
+  "mode_line": "ANNEALING-MARGIN-HISTORY-AUDIT MODE: audit previous annealing and margin-aware binarization experiments; no training; no model modification; no old-directory writes.",
+  "base_dir": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/annealing_margin_history_audit",
+  "loaded_resources": [
+    "annealing_dir",
+    "results_dir",
+    "checkpoints_dir",
+    "baseline_bqct_results_dir",
+    "extended_bqct_results_dir"
+  ],
+  "missing_sources": [],
+  "resource_status": [
+    {
+      "resource_id": "annealing_dir",
+      "path": "/root/autodl-tmp/cui/bio/annealing",
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "results_dir",
+      "path": "/root/autodl-tmp/cui/bio/results",
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "checkpoints_dir",
+      "path": "/root/autodl-tmp/cui/bio/checkpoints",
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_bqct_results_dir",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results",
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "extended_bqct_results_dir",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results",
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    }
+  ],
+  "notes": "annealing source inventory ignores old __pycache__ bytecode artifacts and focuses on readable source/results metadata."
+}

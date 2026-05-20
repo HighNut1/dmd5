@@ -1,0 +1,27 @@
+{
+  "hash_bit": 1024,
+  "g_list": [
+    512,
+    768
+  ],
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "num_users": 30,
+  "enroll_index": 0,
+  "probe_start_index": 1,
+  "probe_count_per_user": {
+    "min": 7,
+    "max": 7,
+    "mean": 7.0
+  },
+  "protocol_counts": {
+    "genuine": 210,
+    "unknown_key": 6090,
+    "stolen_key": 6090
+  },
+  "protocol_files": {
+    "genuine": "/root/autodl-tmp/cui/bio/results/EA_CTM/protocol_genuine.json",
+    "unknown_key": "/root/autodl-tmp/cui/bio/results/EA_CTM/protocol_unknown_key.json",
+    "stolen_key": "/root/autodl-tmp/cui/bio/results/EA_CTM/protocol_stolen_key.json"
+  },
+  "anchor_enrollment_db": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_db_G512.npz"
+}

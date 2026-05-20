@@ -1,0 +1,59 @@
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+.venv_*/
+.venv*/
+venv/
+env/
+
+# Raw datasets and generated training artifacts
+data/
+**/data
+**/data/
+**/checkpoints/
+**/checkpoint/
+**/embeddings/
+**/embedding/
+**/cache/
+**/score_records/
+**/logs/
+**/runs/
+**/wandb/
+
+# Local networking/proxy helper, unrelated to the biometrics project.
+clash-for-autodl/
+
+# Model/data blobs that exceed normal GitHub limits
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# Raw fingerprint/image datasets; generated plots remain tracked.
+*.bmp
+*.tif
+*.tiff
+
+# Known oversized result table.
+Unknown-Key-Risk-Audit/results/unknown_score_records.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

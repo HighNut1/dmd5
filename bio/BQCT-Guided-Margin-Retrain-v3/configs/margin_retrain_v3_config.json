@@ -1,0 +1,402 @@
+{
+  "runtime": {
+    "seed": 20260508,
+    "device": "auto",
+    "extract_batch_size": 64,
+    "extract_num_workers": 2,
+    "beta": 1.0,
+    "beta_mode": "fixed1",
+    "num_ctm_seeds": 100,
+    "num_bootstrap": 1000,
+    "bootstrap_seed": 20260508,
+    "py_compile_after_run": true
+  },
+  "inputs": {
+    "aligned_checkpoint": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "required": true
+    },
+    "baseline_train_embeddings": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "required": true
+    },
+    "baseline_test_embeddings": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "required": true
+    },
+    "training_data_dir": {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "required": false
+    },
+    "v2_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/v2_decision_report.json",
+      "required": false
+    },
+    "v2_best_candidate_json": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/v2_best_candidate.json",
+      "required": false
+    },
+    "v2_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/v2_margin_retrain_summary.csv",
+      "required": false
+    },
+    "v2_checkpoint_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/v2_bqct_checkpoint_eval.csv",
+      "required": false
+    },
+    "v2_guardrail_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/v2_guardrail_eval.csv",
+      "required": false
+    },
+    "v2_report_md": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/reports/bqct_guided_margin_retrain_v2_report.md",
+      "required": false
+    },
+    "v1_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/bqct_margin_retrain_decision_report.json",
+      "required": false
+    },
+    "v1_best_candidate_json": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/best_margin_candidate.json",
+      "required": false
+    },
+    "v1_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/bqct_margin_retrain_summary.csv",
+      "required": false
+    },
+    "bqct_extended_master_table_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "required": false
+    },
+    "bqct_guardrail_table_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "required": false
+    },
+    "bqct_role_table_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "required": false
+    },
+    "bqct_extended_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_decision_report.json",
+      "required": false
+    },
+    "baseline_bqct_metrics_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "required": false
+    },
+    "best_ctm_bqct_metrics_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "required": false
+    },
+    "global_vs_selected_bit_quality_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "required": false
+    },
+    "baseline_vs_best_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_decision_report.json",
+      "required": false
+    },
+    "stageA_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "required": false
+    },
+    "stageA_full1024_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "required": false
+    },
+    "stageA_allpairs_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "required": false
+    },
+    "stageA_per_bit_quality_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "required": false
+    },
+    "stageA_frozen_d4_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "required": false
+    },
+    "stageA_recomputed_d4_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "required": false
+    },
+    "final_d4_dir": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "required": false
+    },
+    "final_d4_config_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "required": false
+    },
+    "final_d4_manifest_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "required": false
+    },
+    "final_d4_results_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "required": false
+    },
+    "final_d4_selected_bits_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "required": false
+    }
+  },
+  "targets": {
+    "full1024_gate_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "best_ctm_stolen_key_eer": 0.07289326765188835,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090270671248436
+  },
+  "tolerances": {
+    "full1024_gate_tolerance": 0.000001,
+    "allpairs_tolerance": 0.000001,
+    "overlap_tolerance": 0.000001,
+    "d4_tolerance": 0.0005,
+    "unknown_key_max": 0.001,
+    "revocation_min": 0.396,
+    "z0_bit_flip_max": 0.0,
+    "z0_z_cosine_min": 0.9995
+  },
+  "guardrails": {
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015
+  },
+  "v2_reference": {
+    "best_group": "V2_B_m5_ultralow_lr",
+    "best_checkpoint": "batch8",
+    "best_seed": 20260513,
+    "best_frozen_ctm_stolen_key_eer": 0.07279967159277505,
+    "best_gate_eer": 0.07816091954022988,
+    "best_allpairs_eer": 0.09166666666666666,
+    "best_overlap": 0.056689453124999956,
+    "best_unknown": 0.0,
+    "best_revocation": 0.4090340620279312,
+    "best_bit_flip": 0.00016276041666666666
+  },
+  "stability": {
+    "replication_group_prefix": "V3_R_exact_replication",
+    "batch_window_min": 6,
+    "batch_window_max": 10,
+    "stable_window_min_hits": 2,
+    "multi_seed_min_hits": 2,
+    "near_deploy_gate_slack": 0.0005,
+    "near_deploy_allpairs_slack": 0.0005,
+    "near_deploy_overlap_slack": 0.001
+  },
+  "groups": [
+    {
+      "group_name": "V3_R_exact_replication_seed20260508",
+      "enabled": true,
+      "group_family": "replication",
+      "loss_config": "exact_v2b_margin_decorr",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_R_exact_replication_seed20260509",
+      "enabled": true,
+      "group_family": "replication",
+      "loss_config": "exact_v2b_margin_decorr",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260509,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_R_exact_replication_seed20260510",
+      "enabled": true,
+      "group_family": "replication",
+      "loss_config": "exact_v2b_margin_decorr",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260510,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_S1_exact",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "exact_v2b_margin_decorr",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_S2_lower_lr",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "lower_lr_v2b_margin_decorr",
+      "lr": 1e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_S3_higher_lr",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "higher_lr_v2b_margin_decorr",
+      "lr": 3e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_S4_weaker_margin",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "weaker_margin_decorr",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.0005,
+      "lambda_decorr": 0.00005
+    },
+    {
+      "group_name": "V3_S5_weaker_decorr",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "weaker_decorr_margin",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00002
+    },
+    {
+      "group_name": "V3_S6_stronger_decorr",
+      "enabled": true,
+      "group_family": "local_sweep",
+      "loss_config": "stronger_decorr_margin",
+      "lr": 2e-8,
+      "weight_decay": 1e-5,
+      "max_batches": 12,
+      "save_batches": [6, 7, 8, 9, 10, 12],
+      "users_per_batch": 4,
+      "samples_per_user": 4,
+      "num_workers": 2,
+      "seed": 20260508,
+      "beta": 1.0,
+      "freeze_mode": "none",
+      "freeze_bn": true,
+      "bn_eval_mode": true,
+      "bn_affine_trainable": false,
+      "grad_clip_norm": 1.0,
+      "margin": 0.10,
+      "lambda_margin": 0.001,
+      "lambda_decorr": 0.00008
+    }
+  ]
+}

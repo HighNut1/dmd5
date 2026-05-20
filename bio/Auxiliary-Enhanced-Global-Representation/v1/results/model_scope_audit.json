@@ -1,0 +1,28 @@
+{
+  "device": "cuda",
+  "real_model_initialized_only_from_aligned_checkpoint": true,
+  "global_branch": {
+    "freeze_layer1_layer3": true,
+    "train_layer4": true,
+    "train_hash_head": true
+  },
+  "local_branch": {
+    "freeze_layer1_layer3": true,
+    "train_layer4": true,
+    "train_hash_head": true,
+    "deploy_candidate_allowed": false
+  },
+  "ctm_auxiliary_head": {
+    "train_all": true,
+    "deploy_candidate_allowed": false
+  },
+  "classifier_arcface": {
+    "train": true
+  },
+  "fused_deploy_allowed": false,
+  "candidate_selection_branch": "global",
+  "fallback": {
+    "local_patch_count_requested": 5,
+    "oom_fallback_used": false
+  }
+}

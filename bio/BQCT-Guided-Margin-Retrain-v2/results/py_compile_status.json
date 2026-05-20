@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "command": "/root/miniconda3/bin/python -m py_compile run_bqct_guided_margin_retrain_v2.py load_margin_v2_resources.py margin_v2_losses.py selected_bit_v2_utils.py preservation_losses.py train_margin_v2.py export_margin_v2_embeddings.py evaluate_bqct_v2_checkpoints.py evaluate_margin_v2_security.py select_margin_v2_candidate.py plot_margin_v2.py summarize_margin_v2.py",
+  "output": "",
+  "returncode": 0
+}

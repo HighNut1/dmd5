@@ -1,0 +1,23 @@
+{
+  "train_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "test_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "split_seed": 20260519,
+  "search": {
+    "region_subset_size": [1, 2, 3, 4],
+    "alpha": [0.3, 0.5, 0.7],
+    "fusion_type": ["global_plus_topk_region", "global_plus_weighted_region", "global_plus_FA_penalized_region"],
+    "K": [6],
+    "max_drop": [2],
+    "w_max": [0.15],
+    "FA_penalty_lambda": [0.0, 1.0, 2.0],
+    "FR_penalty_lambda": [0.0, 0.5],
+    "complexity_lambda": [0.0, 0.001]
+  },
+  "reliability": {
+    "reliability_coeff_values": [0.0, 1.0],
+    "reliability_alpha": [0.5],
+    "reliability_K": [6],
+    "reliability_w_max": [0.15]
+  }
+}
+

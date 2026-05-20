@@ -1,0 +1,387 @@
+{
+  "embeddings_path": "bio/chaotic_system_3/results/embeddings/test_embeddings_smoke_dual_threshold.npz",
+  "raw_embedding": {
+    "genuine": {
+      "mean": 0.6811392903327942,
+      "std": 0.14271701872348785,
+      "min": 0.36384743452072144,
+      "max": 0.9700708389282227,
+      "median": 0.6914899945259094,
+      "num": 42
+    },
+    "impostor": {
+      "mean": 0.9776436686515808,
+      "std": 0.10013128817081451,
+      "min": 0.658072292804718,
+      "max": 1.2090024948120117,
+      "median": 0.991280198097229,
+      "num": 210
+    },
+    "eer": 0.12380952380952381,
+    "auc": 0.9530612244897959,
+    "eer_threshold": 0.8613764047622681,
+    "margin": 0.2965043783187866,
+    "protocol": "first-image-enrollment_rest-probe",
+    "num_users": 6
+  },
+  "iom": {
+    "scheme": "iom",
+    "version_id": "v1",
+    "revocation_version_id": "v2",
+    "map_name": "logistic",
+    "burn_in": 200,
+    "same_version_matching": {
+      "genuine": {
+        "mean": 0.7428410649299622,
+        "std": 0.14201843738555908,
+        "min": 0.4671923518180847,
+        "max": 1.0,
+        "median": 0.799315869808197,
+        "num": 42
+      },
+      "impostor": {
+        "mean": 0.8790575265884399,
+        "std": 0.0973108634352684,
+        "min": 0.466675341129303,
+        "max": 1.0,
+        "median": 0.8670239448547363,
+        "num": 210
+      },
+      "eer": 0.2714285714285714,
+      "auc": 0.7880952380952381,
+      "eer_threshold": 0.8004165887832642,
+      "margin": 0.13621646165847778
+    },
+    "unknown_key": {
+      "attack": {
+        "mean": 0.8612985014915466,
+        "std": 0.10447242110967636,
+        "min": 0.5330830812454224,
+        "max": 1.0,
+        "median": 0.8667522668838501,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.30952380952380953,
+        "auc": 0.757482993197279,
+        "eer_threshold": 0.8003261089324951,
+        "margin": 0.11845743656158447
+      }
+    },
+    "stolen_key": {
+      "attack": {
+        "mean": 0.8694756031036377,
+        "std": 0.10677451640367508,
+        "min": 0.5996600389480591,
+        "max": 1.0,
+        "median": 0.8669617176055908,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.29523809523809524,
+        "auc": 0.7587301587301587,
+        "eer_threshold": 0.800352931022644,
+        "margin": 0.12663453817367554
+      }
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.7428410649299622,
+        "std": 0.14201843738555908,
+        "min": 0.4671923518180847,
+        "max": 1.0,
+        "median": 0.799315869808197,
+        "num": 42
+      },
+      "mated_cross_version": {
+        "mean": 0.8460354804992676,
+        "std": 0.10843638330698013,
+        "min": 0.5331546068191528,
+        "max": 1.0,
+        "median": 0.8660500049591064,
+        "num": 42
+      },
+      "non_mated_cross_version": {
+        "mean": 0.8758859634399414,
+        "std": 0.0962003543972969,
+        "min": 0.5321550965309143,
+        "max": 1.0,
+        "median": 0.8670682907104492,
+        "num": 210
+      },
+      "cross_version_matchability": {
+        "eer": 0.44761904761904764,
+        "auc": 0.5769274376417234,
+        "eer_threshold": 0.8667599558830261,
+        "margin": 0.029850482940673828
+      },
+      "revocation_shift": 0.10319441556930542
+    },
+    "lyapunov": {
+      "sample_user_id": "001",
+      "map_name": "logistic",
+      "parameter": 3.982576217111506,
+      "initial_state": 0.9581099119911191,
+      "lyapunov_exponent": 0.6241338542478742,
+      "is_positive": true
+    }
+  },
+  "rnlsh": {
+    "scheme": "rnlsh",
+    "version_id": "v1",
+    "revocation_version_id": "v2",
+    "map_name": "logistic",
+    "burn_in": 200,
+    "same_version_matching": {
+      "genuine": {
+        "mean": 0.8318446278572083,
+        "std": 0.1325523555278778,
+        "min": 0.43757158517837524,
+        "max": 1.0,
+        "median": 0.874915361404419,
+        "num": 42
+      },
+      "impostor": {
+        "mean": 0.9184530973434448,
+        "std": 0.07300601899623871,
+        "min": 0.6249076724052429,
+        "max": 1.0,
+        "median": 0.937494695186615,
+        "num": 210
+      },
+      "eer": 0.32857142857142857,
+      "auc": 0.7448979591836734,
+      "eer_threshold": 0.875051736831665,
+      "margin": 0.08660846948623657
+    },
+    "unknown_key": {
+      "attack": {
+        "mean": 0.9226134419441223,
+        "std": 0.06398557871580124,
+        "min": 0.625083327293396,
+        "max": 1.0,
+        "median": 0.9374821782112122,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.3142857142857143,
+        "auc": 0.7537414965986395,
+        "eer_threshold": 0.8750542402267456,
+        "margin": 0.09076881408691406
+      }
+    },
+    "stolen_key": {
+      "attack": {
+        "mean": 0.9196486473083496,
+        "std": 0.09456764161586761,
+        "min": 0.5000137686729431,
+        "max": 1.0,
+        "median": 0.9375207424163818,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.2904761904761905,
+        "auc": 0.7493197278911565,
+        "eer_threshold": 0.8750542402267456,
+        "margin": 0.08780401945114136
+      }
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.8318446278572083,
+        "std": 0.1325523555278778,
+        "min": 0.43757158517837524,
+        "max": 1.0,
+        "median": 0.874915361404419,
+        "num": 42
+      },
+      "mated_cross_version": {
+        "mean": 0.9360066652297974,
+        "std": 0.07892852276563644,
+        "min": 0.6874350905418396,
+        "max": 1.0,
+        "median": 0.937537431716919,
+        "num": 42
+      },
+      "non_mated_cross_version": {
+        "mean": 0.9270907640457153,
+        "std": 0.06780561804771423,
+        "min": 0.6250551342964172,
+        "max": 1.0,
+        "median": 0.9375113248825073,
+        "num": 210
+      },
+      "cross_version_matchability": {
+        "eer": 0.5238095238095238,
+        "auc": 0.4614512471655329,
+        "eer_threshold": 0.9375128149986267,
+        "margin": -0.008915901184082031
+      },
+      "revocation_shift": 0.10416203737258911
+    },
+    "lyapunov": {
+      "sample_user_id": "001",
+      "map_name": "logistic",
+      "parameter": 3.982576217111506,
+      "initial_state": 0.9581099119911191,
+      "lyapunov_exponent": 0.6241338542478742,
+      "is_positive": true
+    }
+  },
+  "dual_threshold": {
+    "scheme": "dual_threshold",
+    "version_id": "v1",
+    "revocation_version_id": "v2",
+    "map_name": "logistic",
+    "burn_in": 200,
+    "same_version_matching": {
+      "genuine": {
+        "mean": 0.3586898446083069,
+        "std": 0.10443567484617233,
+        "min": 0.18408498167991638,
+        "max": 0.5946723222732544,
+        "median": 0.33934134244918823,
+        "num": 42
+      },
+      "impostor": {
+        "mean": 0.4970695972442627,
+        "std": 0.05952901393175125,
+        "min": 0.3262132406234741,
+        "max": 0.6833685040473938,
+        "median": 0.4997669458389282,
+        "num": 210
+      },
+      "eer": 0.2,
+      "auc": 0.8639455782312926,
+      "eer_threshold": 0.44683167338371277,
+      "margin": 0.1383797526359558
+    },
+    "unknown_key": {
+      "attack": {
+        "mean": 0.487993448972702,
+        "std": 0.08727047592401505,
+        "min": 0.2502037286758423,
+        "max": 0.7238489985466003,
+        "median": 0.48880863189697266,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.22380952380952382,
+        "auc": 0.8224489795918367,
+        "eer_threshold": 0.423653244972229,
+        "margin": 0.12930360436439514
+      }
+    },
+    "stolen_key": {
+      "attack": {
+        "mean": 0.48092836141586304,
+        "std": 0.07659638673067093,
+        "min": 0.2747184634208679,
+        "max": 0.6882473826408386,
+        "median": 0.4807590842247009,
+        "num": 210
+      },
+      "comparison": {
+        "eer": 0.21428571428571427,
+        "auc": 0.823922902494331,
+        "eer_threshold": 0.43386152386665344,
+        "margin": 0.12223851680755615
+      }
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.3586898446083069,
+        "std": 0.10443567484617233,
+        "min": 0.18408498167991638,
+        "max": 0.5946723222732544,
+        "median": 0.33934134244918823,
+        "num": 42
+      },
+      "mated_cross_version": {
+        "mean": 0.48203885555267334,
+        "std": 0.06979182362556458,
+        "min": 0.34146589040756226,
+        "max": 0.6746227741241455,
+        "median": 0.4844399690628052,
+        "num": 42
+      },
+      "non_mated_cross_version": {
+        "mean": 0.5049527287483215,
+        "std": 0.0694243460893631,
+        "min": 0.2789331078529358,
+        "max": 0.7426725625991821,
+        "median": 0.5003248453140259,
+        "num": 210
+      },
+      "cross_version_matchability": {
+        "eer": 0.44761904761904764,
+        "auc": 0.5982993197278912,
+        "eer_threshold": 0.49030235409736633,
+        "margin": 0.022913873195648193
+      },
+      "revocation_shift": 0.12334901094436646
+    },
+    "lyapunov": {
+      "sample_user_id": "001",
+      "map_name": "logistic",
+      "parameter": 3.982576217111506,
+      "initial_state": 0.9581099119911191,
+      "lyapunov_exponent": 0.6241338542478742,
+      "is_positive": true
+    }
+  },
+  "weighted_match": true,
+  "reliability": {
+    "num_records": 960,
+    "num_users": 20,
+    "embedding_dim": 512,
+    "score_mean": 0.6897148489952087,
+    "score_std": 0.02438286878168583,
+    "score_min": 0.6176247000694275,
+    "score_max": 0.7749395370483398,
+    "stability_mean": 0.9157939553260803,
+    "stability_std": 0.03232721984386444,
+    "inter_separation_mean": 0.522819995880127,
+    "inter_separation_std": 0.004952543415129185,
+    "balance_mean": 0.987847626209259,
+    "balance_std": 0.008646845817565918,
+    "certainty_mean": 0.8739054203033447,
+    "certainty_std": 0.016709506511688232,
+    "top_indices": [
+      36,
+      23,
+      299,
+      65,
+      192,
+      0,
+      227,
+      390,
+      136,
+      494
+    ],
+    "top_scores": [
+      0.7749395370483398,
+      0.7650965452194214,
+      0.7568715214729309,
+      0.7560607194900513,
+      0.7554193139076233,
+      0.7522290349006653,
+      0.7521525621414185,
+      0.7460620403289795,
+      0.7436574697494507,
+      0.7429658770561218
+    ],
+    "reliable_top_k": 128,
+    "user_subset_size": 64,
+    "selection_enabled": true,
+    "force_compute": true,
+    "candidate_count": 128,
+    "candidate_ratio": 0.25,
+    "delta_scale": 0.25,
+    "threshold_stat": "median",
+    "use_normalized_embedding": true,
+    "intra_weight": 0.5,
+    "inter_weight": 0.35,
+    "balance_weight": 0.15
+  }
+}

@@ -1,0 +1,4 @@
+split,num_pairs,num_genuine,num_impostor,num_images,num_fingers,impostor_sampling,impostor_per_genuine
+calibration,236880,39480,197400,1680,35,fixed_seed_sampled,5
+validation,236880,39480,197400,1680,35,fixed_seed_sampled,5
+final_test,6300,210,6090,240,30,fvc2004_enroll_probe_protocol,

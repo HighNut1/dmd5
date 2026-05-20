@@ -1,0 +1,25 @@
+{
+  "genuine": {
+    "mean": 0.7048410773277283,
+    "std": 0.13139677047729492,
+    "min": 0.36384743452072144,
+    "max": 1.0253031253814697,
+    "median": 0.7133591175079346,
+    "num": 210
+  },
+  "impostor": {
+    "mean": 0.9808975458145142,
+    "std": 0.10482002794742584,
+    "min": 0.4488794803619385,
+    "max": 1.3859241008758545,
+    "median": 0.989637017250061,
+    "num": 6090
+  },
+  "eer": 0.11904761904761904,
+  "auc": 0.9512213621080617,
+  "eer_threshold": 0.8606856465339661,
+  "margin": 0.2760564684867859,
+  "protocol": "first-image-enrollment_rest-probe",
+  "num_users": 30,
+  "embeddings_path": "bio/chaotic_system_2/results/embeddings/test_embeddings.npz"
+}

@@ -1,0 +1,103 @@
+{
+  "standard_rgb_dataset_supported": true,
+  "ofg_prior_dataset_supported": true,
+  "random_geometric_augmentation": false,
+  "new_augmented_images_generated": false,
+  "image_normalization": "RGB ImageNet mean/std",
+  "prior_normalization": "float tensor, no ImageNet normalization",
+  "checks": [
+    {
+      "split": "external_train",
+      "rgb_batch_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "rgb_label_min": 99,
+      "rgb_label_max": 99,
+      "ofg_image_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "ori_sin_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "ori_cos_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "quality_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "prior_stack_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "ofg_label_min": 99,
+      "ofg_label_max": 99,
+      "metadata_has_required_fields": true,
+      "no_nan_inf_image": true,
+      "no_nan_inf_prior": true
+    },
+    {
+      "split": "fvc2004_train",
+      "rgb_batch_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "rgb_label_min": 0,
+      "rgb_label_max": 0,
+      "ofg_image_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "ori_sin_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "ori_cos_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "quality_shape": [
+        8,
+        1,
+        224,
+        224
+      ],
+      "prior_stack_shape": [
+        8,
+        3,
+        224,
+        224
+      ],
+      "ofg_label_min": 0,
+      "ofg_label_max": 0,
+      "metadata_has_required_fields": true,
+      "no_nan_inf_image": true,
+      "no_nan_inf_prior": true
+    }
+  ],
+  "passed": true
+}

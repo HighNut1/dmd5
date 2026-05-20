@@ -1,0 +1,614 @@
+[
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_config",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_manifest",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_results_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_results_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_reproduction_report",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_reproduction_report.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_reproduction_report.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "frozen_d4_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "frozen_d4_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "final_d4_selected_bits_audit_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Final-D4-Freeze",
+    "logical_key": "readme_final_d4",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/README_Final_D4.md",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/README_Final_D4.md",
+    "file_type": "text"
+  },
+  {
+    "source_group": "KC-NCT Effect Retest",
+    "logical_key": "kcnct_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/KC-NCT_effect_retest/results/kcnct_effect_retest_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/KC-NCT_effect_retest/results/kcnct_effect_retest_summary.csv | /root/autodl-tmp/cui/bio/KC-NCT_effect_retest/kcnct_effect_retest_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "KC-NCT Effect Retest",
+    "logical_key": "kcnct_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/KC-NCT_effect_retest/results/kcnct_effect_retest_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/KC-NCT_effect_retest/results/kcnct_effect_retest_summary.json | /root/autodl-tmp/cui/bio/KC-NCT_effect_retest/kcnct_effect_retest_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/A",
+    "logical_key": "a_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A/results/ctm_chaotic_A_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A/results/ctm_chaotic_A_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/A",
+    "logical_key": "a_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A/results/ctm_chaotic_A_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A/results/ctm_chaotic_A_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/A-stability",
+    "logical_key": "a_stability_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/A-stability",
+    "logical_key": "a_stability_summary_json",
+    "required": false,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/A-stability",
+    "logical_key": "a_stability_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/A-stability",
+    "logical_key": "a_stability_aggregate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_aggregate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/A-stability/results/ctm_chaotic_A_stability_aggregate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B",
+    "logical_key": "b_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B",
+    "logical_key": "b_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B",
+    "logical_key": "b_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B",
+    "logical_key": "b_aggregate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_aggregate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B/results/ctm_chaotic_B_aggregate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy",
+    "logical_key": "b_deploy_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy",
+    "logical_key": "b_deploy_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy",
+    "logical_key": "b_deploy_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy",
+    "logical_key": "b_deploy_aggregate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_aggregate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/ctm_chaotic_B_deploy_aggregate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy",
+    "logical_key": "b_deploy_reliability_audit_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/reliability_source_audit.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy/results/reliability_source_audit.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy-random-control",
+    "logical_key": "random_control_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy-random-control",
+    "logical_key": "random_control_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy-random-control",
+    "logical_key": "random_control_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy-random-control",
+    "logical_key": "random_control_aggregate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_aggregate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_control_stability_aggregate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "CTM-chaotic/B-deploy-random-control",
+    "logical_key": "random_control_seed_audit_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_reliability_seed_audit.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/B-deploy-random-control/results/random_reliability_seed_audit.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "RankFusion-Sanity",
+    "logical_key": "rankfusion_sanity_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/rankfusion_sanity_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/rankfusion_sanity_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "RankFusion-Sanity",
+    "logical_key": "rankfusion_sanity_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/rankfusion_sanity_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/rankfusion_sanity_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "RankFusion-Sanity",
+    "logical_key": "rankfusion_sanity_selected_index_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/selected_bit_index_analysis.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Sanity/results/selected_bit_index_analysis.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "rankfusion_fix_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "rankfusion_fix_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "rankfusion_fix_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "rankfusion_fix_aggregate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_aggregate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_aggregate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "tie_fix_ablation_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/tie_fix_ablation.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/tie_fix_ablation.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "fixed_deploy_recheck_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/fixed_deploy_recheck.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/fixed_deploy_recheck.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "RankFusion-Fix",
+    "logical_key": "selected_bit_analysis_fixed_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/selected_bit_analysis_fixed.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/selected_bit_analysis_fixed.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "reliability_redesign_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "reliability_redesign_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "reliability_redesign_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_redesign_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "best_reliability_candidate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/best_reliability_candidate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/best_reliability_candidate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "reliability_control_audit_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_control_audit.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_control_audit.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "reliability_control_audit_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_control_audit.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/reliability_control_audit.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Reliability-Redesign",
+    "logical_key": "bit_reliability_profile_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/bit_reliability_profile.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Redesign/results/bit_reliability_profile.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "reliability_validation_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "reliability_validation_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "reliability_validation_aggregate_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_aggregate.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/reliability_validation_aggregate.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "prefix_stability_report_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/prefix_stability_report.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/prefix_stability_report.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "control_distribution_audit_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/control_distribution_audit.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/control_distribution_audit.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "control_distribution_audit_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/control_distribution_audit.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/control_distribution_audit.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Reliability-Validation-Stability",
+    "logical_key": "best_validated_candidate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/best_validated_candidate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/best_validated_candidate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "best_deploy_refined_candidate_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/best_deploy_refined_candidate.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/best_deploy_refined_candidate.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "deploy_refine_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "deploy_refine_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "top_candidates_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/top_candidates.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/top_candidates.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "final_candidate_stability_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "control_audit_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/control_audit.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/control_audit.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Deploy-Refine",
+    "logical_key": "control_audit_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/control_audit.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/control_audit.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "binarization_summary_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "binarization_summary_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.json",
+    "file_type": "json"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "full_embedding_comparison_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/full_embedding_comparison.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/full_embedding_comparison.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "ctm_binary_vs_continuous_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/ctm_binary_vs_continuous.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/ctm_binary_vs_continuous.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "soft_binary_beta_sweep_csv",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/soft_binary_beta_sweep.csv",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/soft_binary_beta_sweep.csv",
+    "file_type": "csv"
+  },
+  {
+    "source_group": "Binarization-Ablation",
+    "logical_key": "binarization_decision_report_json",
+    "required": true,
+    "status": "ok",
+    "chosen_path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_decision_report.json",
+    "candidate_paths": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_decision_report.json",
+    "file_type": "json"
+  }
+]

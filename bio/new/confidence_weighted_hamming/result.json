@@ -1,0 +1,31 @@
+{
+  "scheme": "confidence_weighted_hamming",
+  "description": "对每对样本按 bit 置信度最小值加权，弱化临界 bit 的 mismatch 惩罚。",
+  "folder": "confidence_weighted_hamming",
+  "distance_name": "confidence_weighted_hamming",
+  "effective_bits": 1024,
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "genuine": {
+    "mean": 0.16424702107906342,
+    "std": 0.07557696849107742,
+    "min": 0.018409790471196175,
+    "max": 0.5330888032913208,
+    "median": 0.15152360498905182,
+    "num": 840
+  },
+  "impostor": {
+    "mean": 0.4729069471359253,
+    "std": 0.12216493487358093,
+    "min": 0.05295359715819359,
+    "max": 0.7506906986236572,
+    "median": 0.5008878111839294,
+    "num": 27840
+  },
+  "eer": 0.08764367816091954,
+  "auc": 0.9699561268472907,
+  "eer_threshold": 0.27286097407341003,
+  "margin": 0.3086599111557007
+}

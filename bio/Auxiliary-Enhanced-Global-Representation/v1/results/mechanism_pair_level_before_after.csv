@@ -1,0 +1,2 @@
+r0_genuine_p90,best_genuine_p90,r0_genuine_p95,best_genuine_p95,r0_impostor_p10,best_impostor_p10,r0_impostor_p5,best_impostor_p5,r0_overlap,best_overlap,genuine_tail_lowered,impostor_floor_raised,raw_overlap_improved,ctm_improvement_with_raw_overlap_tradeoff
+0.36435546875,0.36533203125,0.39067382812499996,0.3916015625,0.373046875,0.373046875,0.333984375,0.333984375,0.056689453124999956,0.0576171875,false,false,false,true

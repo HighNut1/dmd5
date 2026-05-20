@@ -1,0 +1,5 @@
+group_name,seed,num_checkpoints,best_checkpoint,best_global_ctm,best_role,num_strong_checkpoints,stable_window_detected
+R1_F4_exact_replication,20260520,7,epoch3.5,0.07120279146141215,effective_global_progress,0,false
+R1_F4_exact_replication,20260521,7,epoch3.5,0.07284482758620689,not_candidate,0,false
+R1_F4_exact_replication,20260522,7,epoch3,0.0727832512315271,not_candidate,0,false
+R2_global_only_light_ctm_control,20260520,7,epoch2,0.07229064039408867,effective_global_progress,0,false

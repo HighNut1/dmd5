@@ -1,0 +1,107 @@
+{
+  "group": "S3_head_score_probe",
+  "group_cfg": {
+    "name": "S3_head_score_probe",
+    "trainable_mode": "head",
+    "lr": 8e-07,
+    "weight_decay": 1e-05,
+    "max_batches": 16,
+    "save_steps": [
+      4,
+      8,
+      16
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "sampler_epoch": 9,
+    "seed": 20260526,
+    "lambda_original": 0.9,
+    "lambda_score": 0.35,
+    "lambda_ofg_soft": 0.06,
+    "lambda_preserve": 0.1,
+    "lambda_high_conf": 0.04,
+    "max_pairs": 128
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "trainable_info": {
+    "trainable_mode": "head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 627812
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step4": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step4.pth",
+    "step8": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step8.pth",
+    "step16": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step16.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "S3_head_score_probe",
+      "tag": "step4",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step4.pth",
+      "final_d4_eer": 0.07257471264367815,
+      "delta_final_d4": -0.00031855500821019456,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.09306752873563219,
+      "overlap_proxy": 0.056640625,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4100434768199921,
+      "deploy_candidate": false
+    },
+    {
+      "group": "S3_head_score_probe",
+      "tag": "step8",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step8.pth",
+      "final_d4_eer": 0.07277504105090313,
+      "delta_final_d4": -0.00011822660098521898,
+      "full1024_gate_eer": 0.07848932676518884,
+      "allpairs_eer": 0.09173850574712644,
+      "overlap_proxy": 0.056640625,
+      "unknown_key_eer": 1.3136288998357964e-05,
+      "revocation": 0.40950953364372256,
+      "deploy_candidate": false
+    },
+    {
+      "group": "S3_head_score_probe",
+      "tag": "step16",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step16.pth",
+      "final_d4_eer": 0.07299178981937604,
+      "delta_final_d4": 9.852216748769405e-05,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.09170258620689656,
+      "overlap_proxy": 0.056640625,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.41023611783981323,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "S3_head_score_probe",
+    "tag": "step4",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step4.pth",
+    "final_d4_eer": 0.07257471264367815,
+    "delta_final_d4": -0.00031855500821019456,
+    "full1024_gate_eer": 0.07832512315270936,
+    "allpairs_eer": 0.09306752873563219,
+    "overlap_proxy": 0.056640625,
+    "unknown_key_eer": 3.284072249589491e-06,
+    "revocation": 0.4100434768199921,
+    "deploy_candidate": false
+  }
+}

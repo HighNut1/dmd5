@@ -1,0 +1,38 @@
+{
+  "mode_line": "CHAOS-BINARIZATION-STAGE0 MODE: raw hard-binary diagnostics only; no training; no model changes; no Final-D4 changes; no old-directory writes.",
+  "binarization_type": "hard_sign",
+  "threshold": 0,
+  "binary_length": 1024,
+  "entropy_log_base": 2,
+  "pair_sample_seed": 20260504,
+  "max_train_genuine_pairs": 200000,
+  "max_train_impostor_pairs": 200000,
+  "max_test_impostor_pairs": 200000,
+  "full1024_eer_target": 0.07816091954022988,
+  "eer_tolerance": 0.0001,
+  "train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "test_embedding_path_primary": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "test_embedding_path_fallback": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "final_d4_results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+  "final_d4_selected_bits_audit_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+  "final_d4_config_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+  "final_d4_manifest_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+  "final_d4_freeze_script": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/freeze_d4_candidate.py",
+  "d4_selector": {
+    "w_conf": 0.3,
+    "w_stab": 0.7,
+    "eta": 0.04,
+    "G": 768,
+    "map_type": "chebyshev",
+    "order": 6,
+    "burn_in": 100,
+    "fix_mode": "stable_fixed_rank",
+    "seed_prefixes": [
+      "stability",
+      "stability_alt1",
+      "stability_alt2",
+      "stability_alt3"
+    ],
+    "num_ctm_seeds": 100
+  }
+}

@@ -1,0 +1,8 @@
+group_name,seed,enabled,loss_config,lr,lambda_g,lambda_i,lambda_tail,lambda_margin,lambda_preserve,lambda_selected_preserve,m_imp,m_gap,margin,topK_genuine,topK_impostor,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+G1_tail_weak_preserve,20260515,true,tail_weak_preserve,2e-08,0.0,0.0,0.001,0.0,0.001,0.0,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G2_tail_weaker_preserve,20260515,true,tail_weaker_preserve,2e-08,0.0,0.0,0.0005,0.0,0.001,0.0,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G3_tail_ultraweak_preserve,20260515,true,tail_ultraweak_preserve,2e-08,0.0,0.0,0.0003,0.0,0.001,0.0,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G4_tail_weaker_light_preserve,20260515,true,tail_weaker_light_preserve,2e-08,0.0,0.0,0.0005,0.0,0.0005,0.0,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G5_tail_selected_preserve,20260515,true,tail_selected_preserve,2e-08,0.0,0.0,0.0005,0.0,0.0005,0.001,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G6_tail_selected_preserve_stronger,20260515,true,tail_selected_preserve_stronger,2e-08,0.0,0.0,0.0005,0.0,0.001,0.001,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+G7_v2_best_recheck_no_preserve,20260515,true,v2_best_recheck_no_preserve,2e-08,0.0,0.0,0.001,0.0,0.0,0.0,0.45,0.1,0.1,16,32,12,"[3, 4, 5, 6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1

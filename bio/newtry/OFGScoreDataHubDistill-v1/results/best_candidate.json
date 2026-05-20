@@ -1,0 +1,13 @@
+{
+  "group": "H3_datahub_layer3_probe",
+  "tag": "step10",
+  "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step10.pth",
+  "final_d4_eer": 0.07344827586206897,
+  "delta_final_d4": 0.0005550082101806186,
+  "full1024_gate_eer": 0.07832512315270936,
+  "allpairs_eer": 0.0913433908045977,
+  "overlap_proxy": 0.057666015624999956,
+  "unknown_key_eer": 0.0,
+  "revocation": 0.4107548129558563,
+  "deploy_candidate": false
+}

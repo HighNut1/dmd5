@@ -1,0 +1,45 @@
+[
+  {
+    "group": "G0_R0_replay",
+    "num_classes": 100,
+    "hash_bit": 1024,
+    "loaded_from_r0": true,
+    "classifier_loaded": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "special_initialization": "exact R0 replay"
+  },
+  {
+    "group": "G1_RGB_train_control",
+    "num_classes": 70,
+    "hash_bit": 1024,
+    "loaded_from_r0": true,
+    "classifier_loaded": false,
+    "missing_keys": [
+      "classifier.weight",
+      "classifier.bias"
+    ],
+    "unexpected_keys": [],
+    "special_initialization": "R0 backbone/hash loaded; split-local 70-class classifier initialized."
+  },
+  {
+    "group": "G2_OFG_multichannel",
+    "num_classes": 70,
+    "hash_bit": 1024,
+    "loaded_from_r0": true,
+    "classifier_loaded": false,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "special_initialization": "RGB conv weights copied; prior channels initialized from 0.1 * RGB mean; R0 backbone/hash loaded; classifier initialized."
+  },
+  {
+    "group": "G3_OFG_dualstream_gate",
+    "num_classes": 70,
+    "hash_bit": 1024,
+    "loaded_from_r0": true,
+    "classifier_loaded": false,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "special_initialization": "Image stem/layer1-4/hash head initialized from R0; prior branch/gate/alpha and classifier initialized."
+  }
+]

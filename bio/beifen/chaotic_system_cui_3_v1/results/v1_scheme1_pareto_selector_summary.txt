@@ -1,0 +1,97 @@
+Scheme 1: Pareto multi-objective bit selector
+Date: 2026-04-26
+
+Scope
+- All experiments were run under:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1
+- The baseline folder was not modified:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3
+
+Baseline reference from chaotic_system_cui_3 summary
+- Template: best_hashing_model prebinary -> sign raw_bits -> XOR key-only KC-NCT mask -> random CTM select -> confidence_hamming
+- Basic CTM EER: 0.0036%
+- Unknown-key EER: 0.0000%
+- Same/stolen-key EER: 8.6207%
+- Basic genuine weighted distance: 0.120991
+- Same-key genuine weighted distance: 0.121494
+- Stolen attack weighted distance: 0.411296
+- Revocation mated mean: 0.498421
+- Revocation unlinkability: 0.376927
+
+Implementation
+- Added Pareto selector score files under:
+  results/embeddings_best_hash/pareto_scores/
+- Added selector modes in eval/ctm_hybrid.py:
+  pareto_pool, pareto_weighted
+- Main sweep:
+  results/v1_pareto_selector_sweep_medium.json
+  results/v1_pareto_selector_sweep_medium.csv
+- Top-K sweep:
+  results/v1_pareto_selector_sweep_topk.json
+  results/v1_pareto_selector_sweep_topk.csv
+
+Single-seed sweep, best by objective
+- Config: score=gp0.8_sp0_cp1_bp1, pool_factor=1.25, G=768, confidence_power=2.0
+- Basic EER: 0.0790%
+- Unknown-key EER: 0.0493%
+- Same/stolen-key EER: 8.1117%
+- Same-key genuine mean: 0.092891
+- Stolen attack mean: 0.455635
+- Revocation mated mean: 0.490017
+- Revocation unlinkability: 0.397126
+
+10-seed stability for the single-seed best
+- Report:
+  results/reports/v1_pareto_gp0.8_sp0_G768_p2_pf1.25_stability.json
+- Basic EER mean/std: 0.8484% / 0.1469%
+- Unknown-key EER mean/std: 0.1297% / 0.1473%
+- Same/stolen-key EER mean/std: 8.6223% / 0.2499%
+- Same-key genuine mean/std: 0.093615 / 0.000372
+- Stolen attack mean/std: 0.457198 / 0.000815
+- Revocation mated mean/std: 0.497138 / 0.005096
+- Revocation unlinkability mean/std: 0.403523 / 0.005180
+
+10-seed stability for the second candidate
+- Config: score=gp1_sp1_cp1_bp1, pool_factor=1.25, G=736, confidence_power=2.0
+- Report:
+  results/reports/v1_pareto_gp1_sp1_G736_p2_pf1.25_stability.json
+- Basic EER mean/std: 0.9371% / 0.3638%
+- Unknown-key EER mean/std: 0.3284% / 0.2648%
+- Same/stolen-key EER mean/std: 8.5764% / 0.2691%
+- Same-key genuine mean/std: 0.093961 / 0.000359
+- Stolen attack mean/std: 0.458913 / 0.000692
+- Revocation mated mean/std: 0.496567 / 0.003782
+- Revocation unlinkability mean/std: 0.402605 / 0.003716
+
+Top-K deterministic check
+- pool_factor=1.0 removes CTM seed variation by selecting the top G Pareto bits.
+- Direct 10-seed check:
+  score=gp0.8_sp0_cp1_bp1, G=768, confidence_power=2.0
+  results/reports/v1_pareto_topk_gp0.8_sp0_G768_p2_pf1.0_stability.json
+- Basic EER: 1.3649%
+- Unknown-key EER: 1.5435%
+- Same/stolen-key EER: 8.2923%
+- Same-key genuine mean: 0.095008
+- Stolen attack mean: 0.469340
+- Revocation mated mean: 0.465648
+- Revocation unlinkability: 0.370640
+
+Top-K sweep best by objective
+- Report:
+  results/v1_pareto_selector_sweep_topk.json
+- Config: score=gp1.5_sp1_cp1_bp1, pool_factor=1.0, G=704, confidence_power=1.5
+- Basic EER: 0.7220%
+- Unknown-key EER: 1.2315%
+- Same/stolen-key EER: 8.1609%
+- Same-key genuine mean: 0.121319
+- Stolen attack mean: 0.471459
+- Revocation mated mean: 0.466473
+- Revocation unlinkability: 0.345154
+
+Conclusion
+- Scheme 1 improves the same/stolen-key attack distance and can reduce same/stolen-key EER in single-seed or deterministic top-K settings.
+- The gain is not a good trade-off:
+  - pooled Pareto selection is not stable across CTM seeds;
+  - deterministic top-K stabilizes the result but degrades Basic EER and unknown-key EER too much;
+  - same/stolen-key EER is at best only modestly better than the baseline while Basic EER becomes orders of magnitude worse.
+- Current recommendation: do not adopt Scheme 1 as the next baseline. Keep the code and reports for analysis, but move optimization toward model-side training or protocol-aware loss instead of selector-only changes.

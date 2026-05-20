@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-05-07T02:40:08.596371+00:00",
+  "answers": {
+    "1_baseline_metadata_has_checkpoint_source": true,
+    "2_checkpoint_candidate_count": 761,
+    "3_evaluated_checkpoint_candidate_count": 8,
+    "4_best_hashing_model_confirmed_mismatch": true,
+    "5_strong_aligned_candidate_found": true,
+    "6_minimal_aligned_candidate_found": true,
+    "7_only_partial_candidate": false,
+    "8_path_order_alignment_issue": false,
+    "9_extractor_preprocess_primary_issue": false,
+    "10_checkpoint_source_missing": false,
+    "11_next_step_options": {
+      "return_stageB_refine_v2": true,
+      "embedding_reproduce_from_mix": true,
+      "redefine_reproducible_baseline": false,
+      "stop_backbone_training_and_paper_only": false
+    }
+  },
+  "decision_flags": {
+    "loader_align_valid": true,
+    "baseline_metadata_found": true,
+    "checkpoint_candidates_found": true,
+    "best_hashing_model_confirmed_mismatch": true,
+    "path_order_issue_found": false,
+    "extractor_issue_likely": false,
+    "checkpoint_source_issue_likely": true,
+    "strong_aligned_candidate_available": true,
+    "minimal_aligned_candidate_available": true,
+    "partial_candidate_available": false,
+    "aligned_candidate_available": true,
+    "recommend_stageB_refine_v2": true,
+    "recommend_embedding_reproduce_from_mix": true,
+    "recommend_redefine_reproducible_baseline": false,
+    "recommend_stop_backbone_training": false,
+    "recommend_paper_writing_only": false,
+    "need_manual_investigation": false
+  },
+  "recommendation_text": "本阶段已经证明 baseline embedding 不是不可复现，而是之前使用了错误的 checkpoint 来源。 metadata 直接指向的 iter2_mix checkpoint 可以在 no-train 条件下复现 Stage A baseline。 因此下一步应当回到 StageB-Refine-v2，但先把 checkpoint、extractor output source 和 baseline path order 固定下来。 建议同时补一轮 Embedding-Reproduce-From-Mix，把这条真实来源链路单独固化成可重复脚本。 在完成这一步之前，不要再用 best_hashing_model.pth 继续做 tail-aware 训练判断。"
+}

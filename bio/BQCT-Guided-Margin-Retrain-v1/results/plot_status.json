@@ -1,0 +1,11 @@
+{
+  "plots_skipped": false,
+  "generated": [
+    "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/plots/near_zero_vs_checkpoint.png",
+    "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/plots/selected_quality_vs_checkpoint.png",
+    "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/plots/stolen_eer_vs_near_zero.png",
+    "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/plots/overlap_vs_selected_quality.png",
+    "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/plots/bqct_guardrail_heatmap.png"
+  ],
+  "failure_reason": ""
+}

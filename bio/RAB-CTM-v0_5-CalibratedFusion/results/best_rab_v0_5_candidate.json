@@ -1,0 +1,26 @@
+{
+  "method": "RAB-v0.5 calibrated fusion",
+  "test_eer": 0.06904761904761905,
+  "cv_mean_eer": 0.07476190476190477,
+  "cv_std_eer": 0.013265131692556307,
+  "config": {
+    "fusion_type": "global_plus_FA_penalized_region",
+    "region_subset_size": 1,
+    "selected_regions": [
+      7
+    ],
+    "alpha": 0.5,
+    "K": 0,
+    "max_drop": 0,
+    "w_max": 0.1,
+    "FA_penalty_lambda": 4.0,
+    "FR_penalty_lambda": 0.0,
+    "complexity_lambda": 0.0
+  },
+  "corrected_FA_count": 3,
+  "new_FA_count": 2,
+  "net_error_change": 0,
+  "deploy_candidate": false,
+  "diagnostic_candidate": true,
+  "security_eval_available": false
+}

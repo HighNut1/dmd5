@@ -1,0 +1,13 @@
+{
+  "group": "F5_aligned_sign_soft_probe",
+  "tag": "step12",
+  "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F5_aligned_sign_soft_probe_step12.pth",
+  "final_d4_eer": 0.07277504105090311,
+  "delta_final_d4": -0.00011822660098523285,
+  "full1024_gate_eer": 0.07865353037766831,
+  "allpairs_eer": 0.09306752873563219,
+  "overlap_proxy": 0.056689453124999956,
+  "unknown_key_eer": 3.284072249589491e-06,
+  "revocation": 0.4101266884803772,
+  "deploy_candidate": false
+}

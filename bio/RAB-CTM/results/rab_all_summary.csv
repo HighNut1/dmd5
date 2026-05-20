@@ -1,0 +1,6 @@
+version,fusion_type,stolen_key_eer,unknown_key_eer,revocation,deploy_candidate,diagnostic_candidate,alpha,corrected_FA_count,corrected_FR_count,new_FA_count,new_FR_count,K
+Final-D4-reference,hard-binary weighted CTM,0.07289326765188835,0.0,0.4090328508615494,True,,,,,,,
+RAB-v0,global+best_multi_region,0.06592775041050902,nan,nan,False,True,,,,,,
+RAB-v1,global+block_stable-bit,0.07963875205254517,nan,nan,False,True,0.7,21,0,41,2,
+RAB-v2,global+block_average,0.07963875205254517,nan,nan,False,True,0.7,21,0,41,2,0
+RAB-v3,block_subkey_protection,0.2266830870279146,0.031773399014778325,0.15239956974983215,False,True,,,,,,

@@ -1,0 +1,5 @@
+group,checkpoint_tag,FA_count,FR_count,corrected_FA_count,new_FA_count,corrected_FR_count,new_FR_count,net_error_change
+G0_R0_replay,r0_replay,609.33,182.82,0.0,0.0,0.0,0.0,0.0
+G1_RGB_train_control,epoch001,630.91,182.4,410.13,563.07,3.0,169.41,319.35
+G2_OFG_multichannel,epoch001,617.64,182.0,397.42,555.92,3.0,169.0,324.49999999999994
+G3_OFG_dualstream_gate,epoch001,642.64,178.79,406.92,575.06,3.0,165.79,330.9299999999999

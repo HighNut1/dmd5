@@ -1,0 +1,56 @@
+{
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_softsame_E3_l060_proto030_anchor008_g22to28_lr1e7/test_embeddings.npz",
+  "stats_scope": "bit statistics use each eval record protected with its own user key",
+  "distance_scope": "same-key protocol; impostor probes are protected with the target user's key",
+  "per_bit_mean_abs_definition": "mean(abs(mean(signed_bits, axis=records)))",
+  "rows": [
+    {
+      "checkpoint_label": "v4_O0_original_baseline",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth",
+      "source": "binary_template",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.14500558376312256,
+      "impostor_mean": 0.26326441764831543,
+      "gap": 0.11825883388519287,
+      "eer": 0.2361247947454844,
+      "bit_positive_ratio": 0.511083984375,
+      "per_bit_mean_abs": 0.20016275346279144,
+      "per_bit_variance_mean": 0.9371217489242554,
+      "bit_balance": 0.7998372316360474
+    },
+    {
+      "checkpoint_label": "v4_O0_original_baseline",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth",
+      "source": "quant_logits_sign",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.14500558376312256,
+      "impostor_mean": 0.26326441764831543,
+      "gap": 0.11825883388519287,
+      "eer": 0.2361247947454844,
+      "bit_positive_ratio": 0.511083984375,
+      "per_bit_mean_abs": 0.20016275346279144,
+      "per_bit_variance_mean": 0.9371217489242554,
+      "bit_balance": 0.7998372316360474
+    },
+    {
+      "checkpoint_label": "v4_O0_original_baseline",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth",
+      "source": "protected_embedding_sign",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.13404947519302368,
+      "impostor_mean": 0.22496023774147034,
+      "gap": 0.09091076254844666,
+      "eer": 0.19458128078817735,
+      "bit_positive_ratio": 0.5021728515625,
+      "per_bit_mean_abs": 0.21463215351104736,
+      "per_bit_variance_mean": 0.9275230765342712,
+      "bit_balance": 0.7853678464889526
+    }
+  ]
+}

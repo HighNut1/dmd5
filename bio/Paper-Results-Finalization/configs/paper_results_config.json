@@ -1,0 +1,69 @@
+{
+  "mode_line": "PAPER-RESULTS-FINALIZATION MODE: freeze final experimental story, generate paper-ready tables/figures/reports/drafts; no training; no model evaluation; no old-directory writes.",
+  "project_root": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization",
+  "source_paths": {
+    "pareto_master_v1_2_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_2.csv",
+    "pareto_decision_v1_2_json": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_v1_2_decision_report.json",
+    "pareto_final_candidate_v1_2_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/final_candidate_table_v1_2.csv",
+    "pareto_tail_tradeoff_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/tail_v2_tradeoff_summary.csv",
+    "pareto_report_v1_2_md": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report_v1_2.md",
+    "pareto_plot_auth_vs_unknown": "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown_v1_2.png",
+    "pareto_plot_overlap_vs_ctm": "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/overlap_vs_ctm_v1_2.png",
+    "pareto_plot_rawbinary_tradeoff": "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/rawbinary_tail_tradeoff_v1_2.png",
+    "pareto_plot_bitflip_vs_ctm": "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_ctm_v1_2.png",
+    "unknown_audit_summary_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_summary.csv",
+    "unknown_bootstrap_ci_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/bootstrap_unknown_ci.csv",
+    "unknown_fixed_threshold_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/fixed_threshold_audit.csv",
+    "unknown_decision_json": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_decision_report.json",
+    "unknown_report_md": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/reports/unknown_key_audit_report.md",
+    "ctm_main_results_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/main_results.csv",
+    "ctm_final_d4_results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "ctm_frozen_summary_for_paper_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+    "stagea_summary_csv": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+    "tail_v2_decision_json": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/stageB_refine_tail_v2_decision_report.json",
+    "tail_v2_append_csv": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/pareto_append_v1_1.csv",
+    "tail_v2_report_md": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/reports/stageB_refine_tail_v2_report.md"
+  },
+  "guardrails": {
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015,
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956
+  },
+  "main_ctm_comparison_methods": [
+    "raw_full1024_baseline",
+    "random_ctm",
+    "prng_ctm",
+    "pure_chaos_ctm",
+    "train_confidence_ctm",
+    "train_conf_stability_ctm",
+    "main_reliability_chaotic_ctm"
+  ],
+  "pareto_key_methods": [
+    "main_reliability_chaotic_ctm",
+    "postprocess_correction_low_eer_unsafe",
+    "freezebn_shortstep_best",
+    "light_rank_imp_tail_point",
+    "tailv2_interp_interp_ab_coarse_a400",
+    "tailv2_interp_interp_ab_coarse_a500",
+    "trainable_protected_template_module",
+    "raw_full1024_baseline"
+  ],
+  "unknown_audit_methods": [
+    "main_reliability_chaotic_ctm",
+    "postprocess_correction_low_eer_unsafe",
+    "postprocess_correction_safe_refine",
+    "freezebn_shortstep_best",
+    "light_rank_imp_tail_point"
+  ],
+  "rawbinary_tradeoff_methods": [
+    "freezebn_shortstep_best",
+    "light_rank_imp_tail_point",
+    "tailv2_interp_interp_ab_coarse_a400",
+    "tailv2_interp_interp_ab_coarse_a500",
+    "tailv2_micro_v2_t3_batch10"
+  ]
+}

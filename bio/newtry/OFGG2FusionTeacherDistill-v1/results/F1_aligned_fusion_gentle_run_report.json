@@ -1,0 +1,133 @@
+{
+  "group": "F1_aligned_fusion_gentle",
+  "group_cfg": {
+    "name": "F1_aligned_fusion_gentle",
+    "trainable_mode": "layer4_head",
+    "lr": 2e-07,
+    "weight_decay": 1e-05,
+    "max_batches": 18,
+    "save_steps": [
+      6,
+      12,
+      18
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "seed": 20260530,
+    "lambda_original": 0.75,
+    "lambda_fusion": 0.35,
+    "component_weight": 0.2,
+    "lambda_preserve": 0.12,
+    "lambda_high_conf": 0.05,
+    "lambda_compact": 0.02,
+    "max_pairs": 128
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "trainable_info": {
+    "trainable_mode": "layer4_head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 13735012
+  },
+  "norm_params": {
+    "soft_b10": {
+      "median": 0.46913157403469086,
+      "iqr": 0.08665067702531815
+    },
+    "ternary_t02": {
+      "median": 0.4682539701461792,
+      "iqr": 0.08929827809333801
+    },
+    "alpha_soft": 0.05,
+    "alpha_ternary": 0.95,
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "num_calibration_pairs": 236880
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "ofg_train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+    "base_r0_train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step6": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step6.pth",
+    "step12": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step12.pth",
+    "step18": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step18.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "F1_aligned_fusion_gentle",
+      "tag": "step6",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step6.pth",
+      "final_d4_eer": 0.07315599343185548,
+      "delta_final_d4": 0.00026272577996713786,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.09274425287356322,
+      "overlap_proxy": 0.057666015624999956,
+      "unknown_key_eer": 1.3136288998357964e-05,
+      "revocation": 0.4091996991634369,
+      "deploy_candidate": false
+    },
+    {
+      "group": "F1_aligned_fusion_gentle",
+      "tag": "step12",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step12.pth",
+      "final_d4_eer": 0.0731559934318555,
+      "delta_final_d4": 0.00026272577996715174,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.09292385057471264,
+      "overlap_proxy": 0.05859375,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.41089444518089296,
+      "deploy_candidate": false
+    },
+    {
+      "group": "F1_aligned_fusion_gentle",
+      "tag": "step18",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step18.pth",
+      "final_d4_eer": 0.07291954022988505,
+      "delta_final_d4": 2.627257799669991e-05,
+      "full1024_gate_eer": 0.08111658456486043,
+      "allpairs_eer": 0.09295977011494252,
+      "overlap_proxy": 0.05859375,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4108785593509674,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "F1_aligned_fusion_gentle",
+    "tag": "step18",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionTeacherDistill-v1/checkpoints/F1_aligned_fusion_gentle_step18.pth",
+    "final_d4_eer": 0.07291954022988505,
+    "delta_final_d4": 2.627257799669991e-05,
+    "full1024_gate_eer": 0.08111658456486043,
+    "allpairs_eer": 0.09295977011494252,
+    "overlap_proxy": 0.05859375,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4108785593509674,
+    "deploy_candidate": false
+  }
+}

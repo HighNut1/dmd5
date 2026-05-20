@@ -1,0 +1,107 @@
+{
+  "mode": "resnet34_hash_export",
+  "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/v1_scheme3_A_lr2e6_anchor100_diff10_same03/v1_scheme3_A_lr2e6_anchor100_diff10_same03_best.pth",
+  "embedding_source": "prebinary",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "device": "cuda",
+  "checkpoint_config": {
+    "experiment_name": "v1_scheme3_A_lr2e6_anchor100_diff10_same03",
+    "source_checkpoint": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+    "epochs": 4,
+    "batch_size": 64,
+    "learning_rate": 2e-06,
+    "weight_decay": 1e-05,
+    "beta_start": 31.0,
+    "beta_end": 31.0,
+    "lambda_cls": 0.0,
+    "lambda_same": 0.3,
+    "lambda_diff": 1.0,
+    "lambda_anchor": 1.0,
+    "lambda_quant": 0.01,
+    "lambda_balance": 0.01,
+    "lambda_margin": 0.005,
+    "margin_diff": 0.5,
+    "prebinary_margin": 0.15,
+    "grad_clip_norm": 5.0,
+    "seed": 43,
+    "num_workers": 4,
+    "max_batches": 0,
+    "device": "cuda",
+    "hash_bit": 1024,
+    "num_classes": 100
+  },
+  "num_classes": 100,
+  "train_export": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_A_lr2e6_anchor100_diff10_same03/train_embeddings.npz",
+    "num_records": 3360,
+    "embedding_shape": [
+      3360,
+      1024
+    ],
+    "sha256": "f4299e78123f19a73700e166492c2ec33bf41a2755b1bcb055f55e4032bb3ee7"
+  },
+  "test_export": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_A_lr2e6_anchor100_diff10_same03/test_embeddings.npz",
+    "num_records": 240,
+    "embedding_shape": [
+      240,
+      1024
+    ],
+    "sha256": "3b4448acbce66f44b93e4e85e358489d1c513ee16621ec263357e55219a458a0"
+  },
+  "raw_eval": {
+    "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_A_lr2e6_anchor100_diff10_same03/test_embeddings.npz",
+    "num_records": 240,
+    "num_users": 30,
+    "space": "normalized",
+    "same_key": {
+      "positive": {
+        "mean": 0.33363547921180725,
+        "std": 0.1457483023405075,
+        "min": 0.05241668224334717,
+        "max": 0.8336628079414368,
+        "median": 0.3164142370223999,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.8344593644142151,
+        "std": 0.1768842488527298,
+        "min": 0.07757890224456787,
+        "max": 1.242215633392334,
+        "median": 0.8643069863319397,
+        "num": 6090
+      },
+      "eer": 0.08144499178981937,
+      "auc": 0.9739322855579013,
+      "eer_threshold": 0.5506490468978882,
+      "margin": 0.5008238554000854
+    },
+    "raw_hamming": {
+      "positive": {
+        "mean": 0.26819196343421936,
+        "std": 0.06954126060009003,
+        "min": 0.1025390625,
+        "max": 0.4638671875,
+        "median": 0.26708984375,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.46831831336021423,
+        "std": 0.06566352397203445,
+        "min": 0.1201171875,
+        "max": 0.6201171875,
+        "median": 0.4794921875,
+        "num": 6090
+      },
+      "eer": 0.0832512315270936,
+      "auc": 0.9743639064821331,
+      "eer_threshold": 0.3662109375,
+      "margin": 0.20012634992599487
+    },
+    "raw_eer": 0.08144499178981937,
+    "raw_auc": 0.9739322855579013,
+    "raw_hamming_eer": 0.0832512315270936,
+    "raw_intra_flip_rate": 0.26819196343421936
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "mode_line": "CHAOS-BINARIZATION-STAGE2 MODE: residual MLP and chaos binary head for hard-binary improvement; no backbone training; no key-conditioned template; no Final-D4 changes; no old-directory writes.",
+  "seed": 20260504,
+  "beta_start": 1.0,
+  "beta_end": 20.0,
+  "beta_schedule": "linear",
+  "batch_users": 16,
+  "samples_per_user": 4,
+  "val_ratio": 0.1,
+  "epochs": 50,
+  "early_stop_patience": 10,
+  "margin_rank": 0.15,
+  "margin_imp": 0.35,
+  "margin_imp_fallback": 0.30,
+  "optimizer": "AdamW",
+  "scheduler": "fixed",
+  "weight_decay": 1e-05,
+  "grad_clip_norm": 5.0,
+  "full1024_eer_target": 0.07816091954022988,
+  "full1024_eer_tolerance": 0.0001,
+  "frozen_d4_target": 0.07289326765188835,
+  "d4_eer_tolerance": 0.0005,
+  "train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "test_embedding_path_primary": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "test_embedding_path_fallback": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "final_d4_files": {
+    "final_d4_results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "final_d4_config_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "final_d4_manifest_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "final_d4_selected_bits_audit_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv"
+  },
+  "stage0_files": {
+    "stage0_summary_json": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/stage0_summary.json",
+      "fallback": null
+    },
+    "stage0_decision_report_json": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/stage0_decision_report.json",
+      "fallback": null
+    },
+    "per_bit_quality_train_csv": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/per_bit_quality_train.csv",
+      "fallback": null
+    },
+    "per_bit_quality_test_csv": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/per_bit_quality_test.csv",
+      "fallback": null
+    },
+    "per_bit_quality_merged_csv": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/per_bit_quality_merged.csv",
+      "fallback": null
+    },
+    "bad_bits_report_csv": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/results/bad_bits_report.csv",
+      "fallback": null
+    }
+  },
+  "stage1_files": {
+    "stage1_summary_csv": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_summary.csv",
+      "fallback": null
+    },
+    "stage1_summary_json": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_summary.json",
+      "fallback": null
+    },
+    "stage1_decision_report_json": {
+      "primary": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_decision_report.json",
+      "fallback": null
+    }
+  },
+  "d4_selector": {
+    "w_conf": 0.3,
+    "w_stab": 0.7,
+    "eta": 0.04,
+    "G": 768,
+    "map_type": "chebyshev",
+    "order": 6,
+    "burn_in": 100,
+    "fix_mode": "stable_fixed_rank",
+    "confidence_power": 2.0,
+    "seed_prefix": "stability",
+    "num_ctm_seeds": 100
+  },
+  "groups": [
+    {
+      "group_name": "R0",
+      "model_type": "identity",
+      "trainable": false,
+      "residual_strength": 0.0,
+      "T": 0,
+      "alpha": 0.0,
+      "state_dim": 1024,
+      "dropout": 0.0,
+      "lr": 0.0,
+      "weight_decay": 0.0,
+      "checkpoint_name": "R0_identity.pt"
+    },
+    {
+      "group_name": "B1",
+      "model_type": "linear_residual",
+      "trainable": true,
+      "residual_strength": 0.1,
+      "T": 0,
+      "alpha": 0.0,
+      "state_dim": 1024,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "weight_decay": 1e-05,
+      "checkpoint_name": "B1_linear_rho01_best.pt"
+    },
+    {
+      "group_name": "B2",
+      "model_type": "mlp_residual",
+      "trainable": true,
+      "residual_strength": 0.1,
+      "T": 0,
+      "alpha": 0.0,
+      "state_dim": 1024,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "checkpoint_name": "B2_mlp_rho01_best.pt"
+    },
+    {
+      "group_name": "B3",
+      "model_type": "mlp_residual",
+      "trainable": true,
+      "residual_strength": 0.2,
+      "T": 0,
+      "alpha": 0.0,
+      "state_dim": 1024,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "checkpoint_name": "B3_mlp_rho02_best.pt"
+    },
+    {
+      "group_name": "C1",
+      "model_type": "chaos_binary_head",
+      "trainable": true,
+      "residual_strength": 0.1,
+      "T": 3,
+      "alpha": 0.2,
+      "state_dim": 1024,
+      "dropout": 0.0,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "checkpoint_name": "C1_chaos_T3_a02_rho01_best.pt"
+    },
+    {
+      "group_name": "C2",
+      "model_type": "chaos_binary_head",
+      "trainable": true,
+      "residual_strength": 0.1,
+      "T": 5,
+      "alpha": 0.2,
+      "state_dim": 1024,
+      "dropout": 0.0,
+      "lr": 0.0001,
+      "weight_decay": 1e-05,
+      "checkpoint_name": "C2_chaos_T5_a02_rho01_best.pt"
+    }
+  ]
+}

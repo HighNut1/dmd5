@@ -1,0 +1,15 @@
+{
+  "plots_skipped": false,
+  "plot_paths": [
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/global_local_fused_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/fused_vs_global_gate_allpairs.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/branch_cosine_over_training.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/fusion_gate_statistics.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/ctm_eer_over_training.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/recomputed_vs_frozen_ctm.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/unknown_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/bitflip_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/fusion_vs_representation_v1.png",
+    "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/plots/guardrail_heatmap.png"
+  ]
+}

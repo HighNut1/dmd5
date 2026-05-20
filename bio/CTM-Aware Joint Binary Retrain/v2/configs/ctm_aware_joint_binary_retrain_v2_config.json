@@ -1,0 +1,233 @@
+{
+  "mode_line": "CTM-AWARE-JOINT-BINARY-RETRAIN-V2 MODE: real image-level layer4/head joint retraining; validate v1 proxy signal with dataloader forward/backward; CTM hard-tail loss; security/stability guarded; no old-directory writes.",
+  "stage_root": "/root/autodl-tmp/cui/bio/CTM-Aware Joint Binary Retrain/v2",
+  "aligned_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "baseline_train_npz": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "baseline_test_npz": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "real_image_training": true,
+  "proxy_only": false,
+  "max_train_batches_per_epoch": 8,
+  "train_batch_size": 64,
+  "d4_fast_num_seeds": 24,
+  "groups": [
+    {
+      "group_name": "G1_head_only_fixed_mask",
+      "scope_key": "head_only",
+      "config": {
+        "lambda_ctm": 0.001,
+        "lambda_rel": 0.0001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.0005,
+        "lambda_geo": 0.0005,
+        "lambda_key": 0.0,
+        "head_lr": 5e-06,
+        "reliability_lr": 1e-05,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        {
+          "cycle": 0,
+          "epoch": 1,
+          "checkpoint_tag": "epoch1",
+          "beta": 1.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 2,
+          "checkpoint_tag": "epoch2",
+          "beta": 5.0
+        }
+      ]
+    },
+    {
+      "group_name": "G2_layer4_fixed_mask_conservative",
+      "scope_key": "layer4",
+      "config": {
+        "lambda_ctm": 0.0008,
+        "lambda_rel": 0.0001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.001,
+        "lambda_geo": 0.001,
+        "lambda_key": 0.0,
+        "layer4_lr": 5e-07,
+        "head_lr": 3e-06,
+        "reliability_lr": 5e-06,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        {
+          "cycle": 0,
+          "epoch": 1,
+          "checkpoint_tag": "epoch1",
+          "beta": 1.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 2,
+          "checkpoint_tag": "epoch2",
+          "beta": 5.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 3,
+          "checkpoint_tag": "epoch3",
+          "beta": 10.0
+        }
+      ]
+    },
+    {
+      "group_name": "G3_layer4_fixed_mask_main",
+      "scope_key": "layer4",
+      "config": {
+        "lambda_ctm": 0.001,
+        "lambda_rel": 0.0001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.0005,
+        "lambda_geo": 0.0005,
+        "lambda_key": 0.0,
+        "layer4_lr": 1e-06,
+        "head_lr": 5e-06,
+        "reliability_lr": 1e-05,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        {
+          "cycle": 0,
+          "epoch": 1,
+          "checkpoint_tag": "epoch1",
+          "beta": 1.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 2,
+          "checkpoint_tag": "epoch2",
+          "beta": 5.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 3,
+          "checkpoint_tag": "epoch3",
+          "beta": 10.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 4,
+          "checkpoint_tag": "epoch4",
+          "beta": 10.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 5,
+          "checkpoint_tag": "epoch5",
+          "beta": 10.0
+        }
+      ]
+    },
+    {
+      "group_name": "G4_layer4_alternating_mask",
+      "scope_key": "layer4",
+      "config": {
+        "lambda_ctm": 0.001,
+        "lambda_rel": 0.0001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.0005,
+        "lambda_geo": 0.0005,
+        "lambda_key": 0.0,
+        "layer4_lr": 1e-06,
+        "head_lr": 5e-06,
+        "reliability_lr": 1e-05,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        {
+          "cycle": 0,
+          "epoch": 1,
+          "checkpoint_tag": "cycle0_epoch1",
+          "beta": 1.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 2,
+          "checkpoint_tag": "cycle0_epoch2",
+          "beta": 5.0
+        },
+        {
+          "cycle": 1,
+          "epoch": 3,
+          "checkpoint_tag": "cycle1_epoch1",
+          "beta": 10.0,
+          "update_mask_before": true
+        },
+        {
+          "cycle": 1,
+          "epoch": 4,
+          "checkpoint_tag": "cycle1_epoch2",
+          "beta": 10.0
+        },
+        {
+          "cycle": 2,
+          "epoch": 5,
+          "checkpoint_tag": "cycle2_epoch1",
+          "beta": 10.0,
+          "update_mask_before": true
+        },
+        {
+          "cycle": 2,
+          "epoch": 6,
+          "checkpoint_tag": "cycle2_epoch2",
+          "beta": 10.0
+        }
+      ]
+    },
+    {
+      "group_name": "G5_layer4_fixed_mask_key_security_finetune",
+      "scope_key": "layer4",
+      "config": {
+        "lambda_ctm": 0.0008,
+        "lambda_rel": 0.0001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.001,
+        "lambda_geo": 0.001,
+        "lambda_key": 0.0002,
+        "m_key": 0.3,
+        "layer4_lr": 5e-07,
+        "head_lr": 3e-06,
+        "reliability_lr": 5e-06,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        {
+          "cycle": 0,
+          "epoch": 1,
+          "checkpoint_tag": "epoch1",
+          "beta": 5.0
+        },
+        {
+          "cycle": 0,
+          "epoch": 2,
+          "checkpoint_tag": "epoch2",
+          "beta": 10.0
+        }
+      ]
+    }
+  ],
+  "guardrails": {
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "ctm_aware_retrain_v3_eer": 0.0726912972085385,
+    "binary_head_v3_recomputed_eer": 0.07275862068965516,
+    "joint_v1_proxy_best_eer": 0.06543277914614123,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015,
+    "r0_selected_bit_quality_gap": 0.43661274332468797,
+    "r0_weighted_hamming_gap": 0.28913826828261524
+  }
+}

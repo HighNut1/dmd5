@@ -1,0 +1,170 @@
+{
+  "mode_line": "CTM-COMPATIBLE-REPRESENTATION-LEARNING-V1 MODE: representation-level retraining with ArcFace/SupCon/hard mining before CTM-compatible fine-tune; real image-level training; security/stability guarded; no old-directory writes.",
+  "stage_root": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1",
+  "aligned_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "baseline_train_npz": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "baseline_test_npz": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "dataset_candidates": [
+    "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+    "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train",
+    "/root/autodl-tmp/cui/bio/data/processed/train",
+    "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance"
+  ],
+  "real_image_training": true,
+  "proxy_only": false,
+  "max_train_batches": 10,
+  "export_batch_size": 192,
+  "d4_fast_num_seeds": 24,
+  "groups": [
+    {
+      "group_name": "G1_CE_binary_baseline",
+      "epochs": 3,
+      "config": {
+        "lambda_arc": 0.0,
+        "lambda_supcon": 0.0,
+        "lambda_hard": 0.0,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_stab": 0.0,
+        "layer4_lr": 1e-06,
+        "hash_head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      }
+    },
+    {
+      "group_name": "G2_ArcFace_representation",
+      "epochs": 5,
+      "config": {
+        "lambda_arc": 1.0,
+        "lambda_supcon": 0.0,
+        "lambda_hard": 0.0,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_stab": 0.0,
+        "arcface_s": 30,
+        "arcface_m": 0.3,
+        "layer4_lr": 1e-06,
+        "hash_head_lr": 5e-06,
+        "arcface_head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      }
+    },
+    {
+      "group_name": "G3_ArcFace_SupCon",
+      "epochs": 5,
+      "config": {
+        "lambda_arc": 1.0,
+        "lambda_supcon": 0.2,
+        "lambda_hard": 0.0,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_stab": 0.0,
+        "temperature": 0.07,
+        "arcface_s": 30,
+        "arcface_m": 0.3,
+        "layer4_lr": 1e-06,
+        "hash_head_lr": 5e-06,
+        "arcface_head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      }
+    },
+    {
+      "group_name": "G4_ArcFace_SupCon_HardMining",
+      "epochs": 5,
+      "config": {
+        "lambda_arc": 1.0,
+        "lambda_supcon": 0.2,
+        "lambda_hard": 0.2,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_stab": 0.0,
+        "temperature": 0.07,
+        "hard_margin": 0.2,
+        "topk_positive": 16,
+        "topk_negative": 32,
+        "arcface_s": 30,
+        "arcface_m": 0.3,
+        "layer4_lr": 1e-06,
+        "hash_head_lr": 5e-06,
+        "arcface_head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      }
+    },
+    {
+      "group_name": "G5_G4_Light_CTM_Compatible",
+      "epochs": 3,
+      "config": {
+        "lambda_arc": 1.0,
+        "lambda_supcon": 0.2,
+        "lambda_hard": 0.2,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0005,
+        "lambda_geo": 0.001,
+        "lambda_stab": 0.0,
+        "temperature": 0.07,
+        "hard_margin": 0.2,
+        "ctm_margin": 0.1,
+        "geometry_eps": 0.005,
+        "topk_positive": 16,
+        "topk_negative": 32,
+        "arcface_s": 30,
+        "arcface_m": 0.3,
+        "layer4_lr": 5e-07,
+        "hash_head_lr": 3e-06,
+        "arcface_head_lr": 3e-06,
+        "classifier_lr": 1e-06
+      }
+    },
+    {
+      "group_name": "G6_G5_Security_Finetune",
+      "epochs": 2,
+      "conditional": true,
+      "config": {
+        "lambda_arc": 1.0,
+        "lambda_supcon": 0.2,
+        "lambda_hard": 0.2,
+        "lambda_bin": 0.05,
+        "lambda_bal": 0.01,
+        "lambda_ctm": 0.0005,
+        "lambda_geo": 0.0015,
+        "lambda_stab": 0.001,
+        "temperature": 0.07,
+        "hard_margin": 0.2,
+        "ctm_margin": 0.1,
+        "geometry_eps": 0.005,
+        "topk_positive": 16,
+        "topk_negative": 32,
+        "arcface_s": 30,
+        "arcface_m": 0.3,
+        "layer4_lr": 3e-07,
+        "hash_head_lr": 2e-06,
+        "arcface_head_lr": 2e-06,
+        "classifier_lr": 1e-06
+      }
+    }
+  ],
+  "guardrails": {
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "ctm_aware_retrain_v3_eer": 0.0726912972085385,
+    "binary_head_v3_recomputed_eer": 0.07275862068965516,
+    "joint_v2_real_best_eer": 0.07281061850027366,
+    "proxy_distillation_best_eer": 0.07341269841269842,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015,
+    "r0_selected_bit_quality_gap": 0.43661274332468797,
+    "r0_weighted_hamming_gap": 0.28913826828261524
+  }
+}

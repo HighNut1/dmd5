@@ -1,0 +1,21 @@
+method_name,seed_prefix,large_100_percent
+R7 original,stability,7.398357963875206
+Final D4,stability,7.289326765188835
+A-best,stability,7.806732348111659
+Train confidence_mean,stability,7.595238095238095
+Random baseline,stability,7.933497536945813
+R7 original,stability_alt1,7.405911330049261
+Final D4,stability_alt1,7.314121510673235
+A-best,stability_alt1,7.854022988505747
+Train confidence_mean,stability_alt1,7.617569786535304
+Random baseline,stability_alt1,7.853366174055829
+R7 original,stability_alt2,7.419704433497537
+Final D4,stability_alt2,7.299671592775041
+A-best,stability_alt2,7.786206896551724
+Train confidence_mean,stability_alt2,7.601477832512316
+Random baseline,stability_alt2,7.839901477832513
+R7 original,stability_alt3,7.400656814449919
+Final D4,stability_alt3,7.299507389162561
+A-best,stability_alt3,7.917405582922825
+Train confidence_mean,stability_alt3,7.61264367816092
+Random baseline,stability_alt3,7.831691297208539

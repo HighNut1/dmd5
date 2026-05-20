@@ -1,0 +1,47 @@
+{
+  "mode_line": "AUXILIARY-ENHANCED-GLOBAL-REPRESENTATION-V1 MODE: training-time auxiliary branches, deployment-time global branch only; local/CTM auxiliary guidance with adaptive raw guardrails; no fused deploy; no old-directory writes.",
+  "real_image_training": true,
+  "real_dataloader_forward_backward": true,
+  "embeddings_exported_from_real_checkpoint": true,
+  "aligned_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "r0_constants": {
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "ctm_aware_retrain_v3_eer": 0.0726912972085385,
+    "representation_v1_best_eer": 0.0721264367816092,
+    "global_audit_best_eer": 0.07198275862068965,
+    "global_replication_best_eer": 0.07120279146141215,
+    "overlap_repair_best_eer": 0.07124384236453202,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015
+  },
+  "r0_baseline_raw": {
+    "r0_gate_eer": 0.07816091954022988,
+    "r0_allpairs_eer": 0.0927801724137931,
+    "r0_overlap": 0.056689453124999956,
+    "r0_genuine_mean": 0.2629057466983795,
+    "r0_impostor_mean": 0.4685870409011841,
+    "r0_gap": 0.20568129420280457,
+    "r0_genuine_p90": 0.36435546875,
+    "r0_genuine_p95": 0.39067382812499996,
+    "r0_impostor_p10": 0.373046875,
+    "r0_impostor_p5": 0.333984375
+  },
+  "z0_global_raw": {
+    "gate": 0.07816091954022988,
+    "allpairs": 0.0927801724137931,
+    "overlap": 0.056689453124999956,
+    "ctm": 0.07270114942528737,
+    "unknown": 0.0,
+    "revocation": 0.40797584131360054,
+    "bit_flip_vs_R0": 3.255208333333333e-05
+  },
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "strict_bit_flip_observed": 3.255208333333333e-05,
+  "strict_bit_flip_nonterminal": true,
+  "global_branch_only_for_candidate": true
+}

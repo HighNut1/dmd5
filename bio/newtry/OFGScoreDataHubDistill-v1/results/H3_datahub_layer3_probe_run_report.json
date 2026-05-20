@@ -1,0 +1,109 @@
+{
+  "group": "H3_datahub_layer3_probe",
+  "group_cfg": {
+    "name": "H3_datahub_layer3_probe",
+    "trainable_mode": "layer3_layer4_head",
+    "lr": 1e-07,
+    "weight_decay": 1e-05,
+    "max_batches": 20,
+    "save_steps": [
+      5,
+      10,
+      20
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "seed": 20260529,
+    "lambda_original": 0.85,
+    "lambda_score": 0.45,
+    "lambda_ofg_soft": 0.1,
+    "lambda_preserve": 0.16,
+    "lambda_high_conf": 0.06,
+    "lambda_compact": 0.02,
+    "max_pairs": 128
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "trainable_info": {
+    "trainable_mode": "layer3_layer4_head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 20550756
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "ofg_train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+    "base_r0_train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step5": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step5.pth",
+    "step10": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step10.pth",
+    "step20": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step20.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "H3_datahub_layer3_probe",
+      "tag": "step5",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step5.pth",
+      "final_d4_eer": 0.07348440065681446,
+      "delta_final_d4": 0.0005911330049261088,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.09145114942528736,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.41006726264953614,
+      "deploy_candidate": false
+    },
+    {
+      "group": "H3_datahub_layer3_probe",
+      "tag": "step10",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step10.pth",
+      "final_d4_eer": 0.07344827586206897,
+      "delta_final_d4": 0.0005550082101806186,
+      "full1024_gate_eer": 0.07832512315270936,
+      "allpairs_eer": 0.0913433908045977,
+      "overlap_proxy": 0.057666015624999956,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4107548129558563,
+      "deploy_candidate": false
+    },
+    {
+      "group": "H3_datahub_layer3_probe",
+      "tag": "step20",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step20.pth",
+      "final_d4_eer": 0.07348111658456485,
+      "delta_final_d4": 0.0005878489326765074,
+      "full1024_gate_eer": 0.07947454844006568,
+      "allpairs_eer": 0.09145114942528736,
+      "overlap_proxy": 0.057666015624999956,
+      "unknown_key_eer": 2.9556650246305422e-05,
+      "revocation": 0.41101129531860353,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "H3_datahub_layer3_probe",
+    "tag": "step10",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H3_datahub_layer3_probe_step10.pth",
+    "final_d4_eer": 0.07344827586206897,
+    "delta_final_d4": 0.0005550082101806186,
+    "full1024_gate_eer": 0.07832512315270936,
+    "allpairs_eer": 0.0913433908045977,
+    "overlap_proxy": 0.057666015624999956,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4107548129558563,
+    "deploy_candidate": false
+  }
+}

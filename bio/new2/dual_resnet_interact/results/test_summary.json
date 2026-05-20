@@ -1,0 +1,30 @@
+{
+  "scheme": "dual_resnet_interact",
+  "model_weights": "/root/autodl-tmp/cui/bio/new2/dual_resnet_interact/checkpoints/dual_resnet_interact_best.pth",
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "num_users": 2,
+  "num_records": 16,
+  "hash_bit": 1024,
+  "eval_beta": 50.0,
+  "raw_hash": {
+    "genuine": {
+      "mean": 0.02654157392680645,
+      "std": 0.01220439001917839,
+      "min": 0.005859375,
+      "max": 0.0625,
+      "median": 0.0244140625,
+      "num": 56
+    },
+    "impostor": {
+      "mean": 0.035369873046875,
+      "std": 0.01562163233757019,
+      "min": 0.01171875,
+      "max": 0.0712890625,
+      "median": 0.03076171875,
+      "num": 64
+    },
+    "eer": 0.40625,
+    "auc": 0.6643415178571428,
+    "eer_threshold": 0.0263671875
+  }
+}

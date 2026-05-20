@@ -1,0 +1,5 @@
+{
+  "best_candidate_available": false,
+  "selected_group_name": null,
+  "selection_reason": "no candidate satisfied both guardrails and the minimum full1024/overlap improvements"
+}

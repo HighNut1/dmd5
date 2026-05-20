@@ -1,0 +1,83 @@
+{
+  "adapter_smoke_test": {
+    "all_smoke_tests_passed": true,
+    "tests": {
+      "ofg_prior_dataset": {
+        "dataset_len": 7929,
+        "image_batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "ok": true,
+        "ori_sin_batch_shape": [
+          4,
+          1,
+          224,
+          224
+        ],
+        "quality_batch_shape": [
+          4,
+          1,
+          224,
+          224
+        ]
+      },
+      "ssl_pair_dataset": {
+        "dataset_len": 16101,
+        "ok": true,
+        "view1_batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "view2_batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ]
+      },
+      "standard_rgb_dataset": {
+        "dataset_len": 3360,
+        "image_batch_shape": [
+          4,
+          3,
+          224,
+          224
+        ],
+        "ok": true
+      }
+    }
+  },
+  "excluded_samples_not_in_training_manifest": true,
+  "external_supervised_manifest_only_fvc2002_fvc2006": true,
+  "fvc2004_current_test_not_in_external_pretrain_manifest": true,
+  "global_finger_count": 450,
+  "global_label_int_conflicts": [],
+  "global_label_int_no_conflict": true,
+  "master_manifest_readable": true,
+  "master_manifest_rows": 29944,
+  "max_images_per_global_finger": 48,
+  "min_images_per_global_finger": 8,
+  "nist14_not_in_supervised_manifest": true,
+  "prior_failures": [],
+  "prior_files_checked": 19701,
+  "prior_files_readable": true,
+  "split_leakage_check": {
+    "duplicate_or_near_duplicate_in_external": false,
+    "final_test_identity_overlap_with_train": [],
+    "fvc2004_test_in_external_ssl": false,
+    "fvc2004_test_in_external_train": false,
+    "fvc2004_test_in_external_val": false,
+    "leakage_free": true,
+    "train_val_identity_overlap": []
+  },
+  "split_leakage_free": true,
+  "standard_image_failures": [],
+  "standard_images_checked": 19701,
+  "standard_images_readable": true,
+  "validation_passed": true
+}

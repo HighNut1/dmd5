@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Unknown-key security audit of representative methods.}
+\label{tab:unknown-key-audit}
+\begin{tabular}{lccccccc}
+\toprule
+Method & Stolen-key EER (\%) & Unknown-key EER (\%) & Unknown-key 95\% CI (\%) & Fixed unknown FAR (\%) & Bit flip (\%) & Risk status & Decision \\
+\midrule
+Reliability-aware Chaotic CTM (Ours) & 7.289 & 0.000 & [0.000, 0.000] & 0.000 & 0.000 & safe & Selected as the final deploy-feasible method. \\
+Low-EER Post-processing Variant & 6.960 & 0.228 & [0.190, 0.263] & 0.000 & 8.259 & risk & Reject as final candidate: fixed FAR=0 at the audited threshold, but unknown-key EER CI remains above the guardrail and structural drift is high. \\
+Safe Post-processing Variant & 7.730 & 0.005 & [0.003, 0.007] & 0.000 & 4.860 & safe & Safer than the low-EER post-processing variant, but not selected as the final method. \\
+Stable Freeze-BN Refinement & 7.266 & 0.000 & [0.000, 0.000] & 0.000 & 0.909 & safe & Safe frontier evidence only; overlap guardrail still fails. \\
+Light Tail-ranking Refinement & 7.297 & 0.000 & [0.000, 0.000] & 0.000 & 1.002 & safe & Tradeoff evidence only; CTM EER remains slightly worse than the main method. \\
+\bottomrule
+\end{tabular}
+\end{table}

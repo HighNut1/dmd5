@@ -1,0 +1,4 @@
+{
+  "patch_generation_used": false,
+  "reason": "overlap repair v1 disables local/fused branches; global branch only"
+}

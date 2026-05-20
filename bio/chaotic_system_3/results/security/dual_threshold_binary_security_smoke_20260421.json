@@ -1,0 +1,122 @@
+{
+  "scheme": "dual_threshold",
+  "version_id": "v1",
+  "revocation_version_id": "v2",
+  "map_name": "logistic",
+  "burn_in": 200,
+  "same_version_matching": {
+    "genuine": {
+      "mean": 0.3778831958770752,
+      "std": 0.05150623992085457,
+      "min": 0.265625,
+      "max": 0.48046875,
+      "median": 0.375,
+      "num": 42
+    },
+    "impostor": {
+      "mean": 0.490420401096344,
+      "std": 0.020980501547455788,
+      "min": 0.431640625,
+      "max": 0.552734375,
+      "median": 0.48828125,
+      "num": 210
+    },
+    "eer": 0.08571428571428572,
+    "auc": 0.9747165532879818,
+    "eer_threshold": 0.4609375,
+    "margin": 0.1125372052192688
+  },
+  "unknown_key": {
+    "attack": {
+      "mean": 0.4900669753551483,
+      "std": 0.022342531010508537,
+      "min": 0.423828125,
+      "max": 0.544921875,
+      "median": 0.490234375,
+      "num": 210
+    },
+    "comparison": {
+      "eer": 0.08095238095238096,
+      "auc": 0.9722222222222222,
+      "eer_threshold": 0.458984375,
+      "margin": 0.11218377947807312
+    }
+  },
+  "stolen_key": {
+    "attack": {
+      "mean": 0.47464656829833984,
+      "std": 0.03337989002466202,
+      "min": 0.365234375,
+      "max": 0.54296875,
+      "median": 0.4755859375,
+      "num": 210
+    },
+    "comparison": {
+      "eer": 0.1523809523809524,
+      "auc": 0.9301020408163266,
+      "eer_threshold": 0.4375,
+      "margin": 0.09676337242126465
+    }
+  },
+  "revocation": {
+    "same_version_genuine": {
+      "mean": 0.3778831958770752,
+      "std": 0.05150623992085457,
+      "min": 0.265625,
+      "max": 0.48046875,
+      "median": 0.375,
+      "num": 42
+    },
+    "mated_cross_version": {
+      "mean": 0.4909784197807312,
+      "std": 0.02349150739610195,
+      "min": 0.439453125,
+      "max": 0.53515625,
+      "median": 0.4921875,
+      "num": 42
+    },
+    "non_mated_cross_version": {
+      "mean": 0.49270832538604736,
+      "std": 0.023530734702944756,
+      "min": 0.408203125,
+      "max": 0.556640625,
+      "median": 0.494140625,
+      "num": 210
+    },
+    "cross_version_matchability": {
+      "eer": 0.4857142857142857,
+      "auc": 0.5238662131519275,
+      "eer_threshold": 0.4921875,
+      "margin": 0.0017299056053161621
+    },
+    "revocation_shift": 0.113095223903656
+  },
+  "lyapunov": {
+    "sample_user_id": "001",
+    "map_name": "logistic",
+    "parameter": 3.982576217111506,
+    "initial_state": 0.9581099119911191,
+    "lyapunov_exponent": 0.6241338542478742,
+    "is_positive": true
+  },
+  "embeddings_path": "bio/chaotic_system_3/results/embeddings/test_embeddings_smoke_dual_threshold.npz",
+  "master_key_sha256": "19e12d94b0d306a1cc06f74cf119bc24ca2f59537727857c58e31d87762c31ea",
+  "weighted_match": false,
+  "scheme_config": {
+    "output_mode": "binary",
+    "uncertain_value": 0
+  },
+  "dual_threshold": {
+    "num_records": 960,
+    "embedding_dim": 512,
+    "threshold_stat": "median",
+    "delta_scale": 0.25,
+    "use_normalized_embedding": true,
+    "tau_mean": -0.00033601262839511037,
+    "tau_std": 0.013725108467042446,
+    "delta_mean": 0.008225547149777412,
+    "delta_std": 0.0012887687189504504,
+    "delta_min": 0.004949607886373997,
+    "delta_max": 0.013128185644745827
+  }
+}

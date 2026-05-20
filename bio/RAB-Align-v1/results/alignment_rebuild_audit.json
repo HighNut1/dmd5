@@ -1,0 +1,82 @@
+{
+  "variant_audits": [
+    {
+      "variant": "foreground_centered_grid",
+      "status": "rebuilt",
+      "path": "/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/foreground_centered_grid_embeddings.npz",
+      "num_samples": 240,
+      "device": "cuda",
+      "model": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "num_classes": 100,
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "unexpected_keys": []
+      }
+    },
+    {
+      "variant": "shifted_4x4_grid_dx-8_dy0",
+      "status": "rebuilt",
+      "path": "/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx-8_dy0_embeddings.npz",
+      "num_samples": 240,
+      "device": "cuda",
+      "model": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "num_classes": 100,
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "cache_hit": true
+      }
+    },
+    {
+      "variant": "shifted_4x4_grid_dx8_dy0",
+      "status": "rebuilt",
+      "path": "/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx8_dy0_embeddings.npz",
+      "num_samples": 240,
+      "device": "cuda",
+      "model": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "num_classes": 100,
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "cache_hit": true
+      }
+    },
+    {
+      "variant": "shifted_4x4_grid_dx0_dy-8",
+      "status": "rebuilt",
+      "path": "/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx0_dy-8_embeddings.npz",
+      "num_samples": 240,
+      "device": "cuda",
+      "model": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "num_classes": 100,
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "cache_hit": true
+      }
+    },
+    {
+      "variant": "shifted_4x4_grid_dx0_dy8",
+      "status": "rebuilt",
+      "path": "/root/autodl-tmp/cui/bio/RAB-Align-v1/cache/shifted_4x4_grid_dx0_dy8_embeddings.npz",
+      "num_samples": 240,
+      "device": "cuda",
+      "model": {
+        "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+        "num_classes": 100,
+        "hash_bit": 1024,
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "cache_hit": true
+      }
+    }
+  ],
+  "fallbacks": [],
+  "num_available_variants": 8,
+  "num_unavailable_variants": 0,
+  "note": "Image-level variants are recomputed through the existing hash model when possible; multi_grid and soft variants are explicitly score-space probes from real embeddings/scores."
+}

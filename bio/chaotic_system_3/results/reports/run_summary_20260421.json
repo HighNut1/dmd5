@@ -1,0 +1,71 @@
+{
+  "raw_embedding": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_3/results/reports/raw_embedding_eval_20260421.json",
+    "same_version": {
+      "genuine_mean": 0.7048410773277283,
+      "impostor_mean": 0.9808975458145142,
+      "eer": 0.11904761904761904,
+      "auc": 0.9512213621080617,
+      "margin": 0.2760564684867859
+    }
+  },
+  "iom_default": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_3/results/security/iom_security_20260421.json",
+    "params": {
+      "map_name": "logistic",
+      "burn_in": 200,
+      "window_size": 8,
+      "stride": 4,
+      "selector": "argmax"
+    },
+    "same_version": {
+      "genuine_mean": 0.7700786590576172,
+      "impostor_mean": 0.8744993209838867,
+      "eer": 0.14663382594417076,
+      "auc": 0.909667292204238,
+      "margin": 0.10442066192626953
+    },
+    "unknown_key_eer": 0.15779967159277505,
+    "stolen_key_eer": 0.1896551724137931,
+    "cross_version_eer": 0.5203612479474549
+  },
+  "rnlsh_default_same_version_only": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_3/results/templates/rnlsh_smoke_v1_cached.npz",
+    "params": {
+      "map_name": "logistic",
+      "burn_in": 200,
+      "projection_dim": 512,
+      "num_hyperplanes": 256,
+      "bucket_bits": 4
+    },
+    "same_version": {
+      "genuine_mean": 0.8531994223594666,
+      "impostor_mean": 0.9241763949394226,
+      "eer": 0.3505747126436782,
+      "auc": 0.7556677613574165,
+      "margin": 0.07097697257995605
+    },
+    "note": "default RNLSH template build completed; same-version metrics computed from cached default templates"
+  },
+  "rnlsh_light_full_security": {
+    "path": "/root/autodl-tmp/cui/bio/chaotic_system_3/results/security/rnlsh_security_light_20260421.json",
+    "params": {
+      "map_name": "logistic",
+      "burn_in": 200,
+      "projection_dim": 32,
+      "num_hyperplanes": 32,
+      "bucket_bits": 4,
+      "normalize_projected": true
+    },
+    "same_version": {
+      "genuine_mean": 0.8458333611488342,
+      "impostor_mean": 0.9252668023109436,
+      "eer": 0.4438423645320197,
+      "auc": 0.6179564469465948,
+      "margin": 0.07943344116210938
+    },
+    "unknown_key_eer": 0.4975369458128079,
+    "stolen_key_eer": 0.48801313628899834,
+    "cross_version_eer": 0.4513957307060755
+  }
+}

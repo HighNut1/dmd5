@@ -1,0 +1,52 @@
+{
+  "experiment": "no_binarization_eval",
+  "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/no_binarization/no_binarization_v1_best.pth",
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "num_users": 30,
+  "num_images": 240,
+  "cosine": {
+    "metric": "cosine_distance",
+    "genuine": {
+      "mean": 0.40368252992630005,
+      "std": 0.19114018976688385,
+      "min": 0.045629918575286865,
+      "max": 1.0706349611282349,
+      "median": 0.37850940227508545,
+      "num": 840
+    },
+    "impostor": {
+      "mean": 0.9516348838806152,
+      "std": 0.2501096725463867,
+      "min": 0.07267194986343384,
+      "max": 1.5873997211456299,
+      "median": 0.9771479964256287,
+      "num": 27840
+    },
+    "eer": 0.12248563218390805,
+    "auc": 0.9483006208949096,
+    "eer_threshold": 0.6417471170425415
+  },
+  "normalized_euclidean": {
+    "metric": "normalized_euclidean_distance",
+    "genuine": {
+      "mean": 0.4455397427082062,
+      "std": 0.10653863847255707,
+      "min": 0.16984646022319794,
+      "max": 0.7443832755088806,
+      "median": 0.44281381368637085,
+      "num": 840
+    },
+    "impostor": {
+      "mean": 0.6881945133209229,
+      "std": 0.09512909501791,
+      "min": 0.19372175633907318,
+      "max": 0.8911561965942383,
+      "median": 0.7040826082229614,
+      "num": 27840
+    },
+    "eer": 0.12302442528735633,
+    "auc": 0.9477733305966064,
+    "eer_threshold": 0.5742788910865784
+  },
+  "note": "该对照组不经过 tanh/beta/sign，不构建二值码，也不进行 CTM 评估。"
+}

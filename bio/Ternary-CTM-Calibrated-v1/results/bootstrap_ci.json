@@ -1,0 +1,13 @@
+{
+  "bootstrap_mode": "pair",
+  "iterations_requested": 500,
+  "iterations_valid": 500,
+  "mean_improvement": 0.0013192600858461345,
+  "ci95_low": -0.0032923468583579553,
+  "ci95_high": 0.005084071719511282,
+  "p_improve": 0.784,
+  "statistically_stable": false,
+  "candidate_score_csv": "/root/autodl-tmp/cui/bio/Ternary-CTM-Calibrated-v1/cache/scores_final_test_R0_DataHub_Replay_tau0p005_min256_selected_finald4.csv",
+  "baseline_score_csv": "/root/autodl-tmp/cui/bio/Ternary-CTM-Calibrated-v1/cache/scores_final_test_R0_DataHub_Replay_hard_hamming_selected_finald4.csv",
+  "diagnostic_only": true
+}

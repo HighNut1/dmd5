@@ -1,0 +1,26 @@
+{
+  "mode_line": "CTM-CHAOTIC-BINARIZATION-ABLATION MODE: compare continuous embedding, hard binary, soft binary, binary CTM, and continuous selected-dim CTM; no training; raw embedding and raw binary will not be modified.",
+  "test_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "train_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "train_profile_meta": {
+    "dataset_name": "train",
+    "num_samples": 3360,
+    "num_users": 70,
+    "genuine_pair_count": 78960,
+    "impostor_pair_count": 200000,
+    "max_impostor_pairs": 200000,
+    "sample_seed": 20260504
+  },
+  "D4": {
+    "group_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+    "selector_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+    "distance_type": "",
+    "weight_type": "",
+    "eer": null
+  },
+  "guardrails": {
+    "unknown_key_eer_max": 0.001,
+    "revocation_min": 0.396
+  },
+  "old_deploy_refine_best": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/best_deploy_refined_candidate.json"
+}

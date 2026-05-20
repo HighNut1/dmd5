@@ -1,0 +1,47 @@
+{
+  "external_supervised_train": {
+    "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_train_split.csv",
+    "image_count": 6937,
+    "dataset_names": [
+      "FVC2002",
+      "FVC2006"
+    ],
+    "unique_global_fingers": 305,
+    "unique_labels": 305,
+    "label_min": 0,
+    "label_max": 449,
+    "num_classes_needed_if_using_global_label_int": 450
+  },
+  "external_supervised_val": {
+    "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/external_supervised_val_split.csv",
+    "image_count": 992,
+    "dataset_names": [
+      "FVC2002",
+      "FVC2006"
+    ],
+    "unique_global_fingers": 45,
+    "unique_labels": 45,
+    "label_min": 5,
+    "label_max": 432,
+    "num_classes_needed_if_using_global_label_int": 433
+  },
+  "external_supervised_combined": {
+    "image_count": 7929,
+    "dataset_names": [
+      "FVC2002",
+      "FVC2006"
+    ],
+    "unique_global_fingers": 350,
+    "unique_labels": 350,
+    "num_classes_needed_if_using_global_label_int": 450,
+    "nist14_in_supervised": false
+  },
+  "train_val_identity_overlap": [],
+  "train_val_label_overlap_count": 0,
+  "label_guidance": {
+    "global_label_int_is_cross_dataset_safe": true,
+    "subset_splits_may_not_be_contiguous": true,
+    "external_supervised_num_classes_for_classifier_if_not_remapping": 450,
+    "recommended_training_behavior": "Use a split-local remap for CrossEntropy training, or allocate classifier outputs up to max(global_label_int)+1."
+  }
+}

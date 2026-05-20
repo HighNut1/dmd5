@@ -1,0 +1,152 @@
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass, is_dataclass
+from pathlib import Path
+from typing import Any
+
+
+CURRENT_DIR = Path(__file__).resolve().parent
+BIO_ROOT = CURRENT_DIR.parent
+REPO_ROOT = BIO_ROOT.parent
+
+SOURCE_ROOT = BIO_ROOT / "chaotic_system_2"
+SOURCE_CHECKPOINT = SOURCE_ROOT / "checkpoints" / "arcface_resnet50_512d_best_embedding_model.pth"
+SOURCE_TRAIN_EMBEDDINGS = SOURCE_ROOT / "results" / "embeddings" / "train_embeddings.npz"
+SOURCE_TEST_EMBEDDINGS = SOURCE_ROOT / "results" / "embeddings" / "test_embeddings.npz"
+
+CHECKPOINT_DIR = CURRENT_DIR / "checkpoints"
+RESULT_DIR = CURRENT_DIR / "results"
+EMBEDDING_RESULT_DIR = RESULT_DIR / "embeddings"
+REPORT_RESULT_DIR = RESULT_DIR / "reports"
+TEMPLATE_RESULT_DIR = RESULT_DIR / "templates"
+TRAJECTORY_RESULT_DIR = RESULT_DIR / "trajectory"
+
+DEFAULT_EXPERIMENT_NAME = "kc_nct"
+DEFAULT_MASTER_KEY = "chaotic_system_cui_2_kc_nct_v1"
+DEFAULT_VERSION_ID = "v1"
+DEFAULT_REVOCATION_VERSION_ID = "v2"
+VERSION_LIST = ("v1", "v2")
+
+
+@dataclass(frozen=True)
+class EmbeddingConfig:
+    train_embeddings_path: Path = EMBEDDING_RESULT_DIR / "train_embeddings.npz"
+    test_embeddings_path: Path = EMBEDDING_RESULT_DIR / "test_embeddings.npz"
+    source_train_embeddings_path: Path = SOURCE_TRAIN_EMBEDDINGS
+    source_test_embeddings_path: Path = SOURCE_TEST_EMBEDDINGS
+    source_checkpoint_path: Path = SOURCE_CHECKPOINT
+    embedding_dim: int = 512
+    use_normalized_embedding: bool = True
+    export_batch_size: int = 64
+    export_num_workers: int = 4
+    seed: int = 42
+
+
+@dataclass(frozen=True)
+class ChaosModelConfig:
+    embed_dim: int = 512
+    state_dim: int = 512
+    template_dim: int = 512
+    key_dim: int = 128
+    key_hidden_dim: int = 256
+    t_steps: int = 5
+    alpha: float = 0.5
+    mu_min: float = 3.6
+    mu_max: float = 4.0
+    dropout: float = 0.0
+
+
+@dataclass(frozen=True)
+class LossConfig:
+    lambda_id: float = 1.0
+    lambda_same: float = 1.0
+    lambda_triplet: float = 0.5
+    lambda_diff: float = 0.5
+    lambda_key_sep: float = 0.5
+    lambda_lya: float = 0.01
+    lambda_decor: float = 0.001
+    margin_triplet: float = 0.2
+    margin_diff_key: float = 0.6
+    margin_key_sep: float = 0.6
+    lya_target: float = 0.02
+
+
+@dataclass(frozen=True)
+class TrainConfig:
+    experiment_name: str = DEFAULT_EXPERIMENT_NAME
+    batch_size: int = 32
+    epochs_stage1: int = 30
+    epochs_stage2: int = 30
+    epochs_stage3: int = 20
+    learning_rate: float = 1e-4
+    weight_decay: float = 1e-5
+    num_workers: int = 0
+    seed: int = 42
+    grad_clip_norm: float = 5.0
+    eval_every: int = 1
+    max_train_samples: int = 0
+    master_key: str = DEFAULT_MASTER_KEY
+    version_id: str = DEFAULT_VERSION_ID
+    revocation_version_id: str = DEFAULT_REVOCATION_VERSION_ID
+
+
+@dataclass(frozen=True)
+class EvalConfig:
+    master_key: str = DEFAULT_MASTER_KEY
+    version_id: str = DEFAULT_VERSION_ID
+    revocation_version_id: str = DEFAULT_REVOCATION_VERSION_ID
+    max_records: int = 0
+    max_key_sensitivity_records: int = 256
+    key_sensitivity_flip_counts: tuple[int, ...] = (1, 5)
+
+
+def ensure_runtime_dirs() -> None:
+    for path in (
+        CHECKPOINT_DIR,
+        RESULT_DIR,
+        EMBEDDING_RESULT_DIR,
+        REPORT_RESULT_DIR,
+        TEMPLATE_RESULT_DIR,
+        TRAJECTORY_RESULT_DIR,
+    ):
+        path.mkdir(parents=True, exist_ok=True)
+
+
+def checkpoint_path(stage_name: str, experiment_name: str = DEFAULT_EXPERIMENT_NAME) -> Path:
+    return CHECKPOINT_DIR / f"{experiment_name}_{stage_name}_best.pth"
+
+
+def last_checkpoint_path(stage_name: str, experiment_name: str = DEFAULT_EXPERIMENT_NAME) -> Path:
+    return CHECKPOINT_DIR / f"{experiment_name}_{stage_name}_last.pth"
+
+
+def history_path(stage_name: str, experiment_name: str = DEFAULT_EXPERIMENT_NAME) -> Path:
+    return REPORT_RESULT_DIR / f"{experiment_name}_{stage_name}_history.json"
+
+
+def eval_report_path(name: str, experiment_name: str = DEFAULT_EXPERIMENT_NAME) -> Path:
+    return REPORT_RESULT_DIR / f"{experiment_name}_{name}.json"
+
+
+def summary_json_path() -> Path:
+    return RESULT_DIR / "summary_table.json"
+
+
+def summary_csv_path() -> Path:
+    return RESULT_DIR / "summary_table.csv"
+
+
+def dataclass_to_dict(obj: Any) -> Any:
+    if is_dataclass(obj):
+        return dataclass_to_dict(asdict(obj))
+    if isinstance(obj, dict):
+        return {str(key): dataclass_to_dict(value) for key, value in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [dataclass_to_dict(value) for value in obj]
+    if isinstance(obj, Path):
+        return str(obj)
+    return obj
+
+
+ensure_runtime_dirs()
+

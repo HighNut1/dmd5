@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-05-08T11:38:01.627302+00:00",
+  "mode_line": "UNKNOWN-KEY-RISK-AUDIT MODE: audit unknown-key risk for low-EER post-processing point; no training; score/distribution/bootstrap/fixed-threshold analysis only; no old-directory writes.",
+  "pareto_master_table_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table.csv",
+  "pareto_report_available": true,
+  "pareto_decision_report_available": true,
+  "pareto_report_excerpt": "# Pareto Frontier Analysis Report\n\n## 1. 目的\n\n本阶段不是训练模型，也不是改写任何旧实验目录，而是把已有 CTM、可训练保护模板生成、embedding 后处理修正和 RawBinary 微调结果统一整理到一个多目标 Pareto 分析框架中。当前输出强调的是约束下的折中位置，而不是单个最小 EER。附加说明：plots generated，missing source count = 10。\n\n## 2. 指标定义\n\n- `stolen-key EER`：protected template 在 stolen-key 协议下的认证错误率，越低越好。\n- `unknown-key EER`：unknown-key 安全风险指标，越低越好，且当前 guardrail 为 `<= 0.001`。\n- `revocation`：不同 key 下模板的可撤销/可区分程度，越高越好，且当前 guardrail 为 `>= 0.396`。\n- `overlap_proxy`：genuine tail 与 impostor tail 的重叠代理指标，越低越好。\n- `bit_flip_vs_R0`：相对 R0 的 bit drift，越低越好。\n- `allpairs EER`：full1024 all-pairs 认证误差，越低越好。\n- `full1024 gate EER`：full1024 gate 口径误差，越低越好。\n\n## 3. Pareto Dominance 定义\n\n如果 A 在所有参与指标上都不差于 B，并且至少在一个指标上严格更好，那么 A dominates B。反过来，如果 A 的 `stolen-key EER` 更低，但 `unknown-key EER` 更高，那么两者互不支配，因为它们分别在不同目标上占优。\n\n#",
+  "explicit_sources": {
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table.csv": true,
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_decision_report.json": true,
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report.md": true,
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json": true,
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json": true,
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json": true,
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/stage2_summary.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/stage2_decision_report.json": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/recomputed_d4_eval.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/frozen_d4_eval.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/full1024_eval.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/configs/stage2_config.json": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/checkpoints/C2_chaos_T5_a02_rho01_best.pt": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/stage2_refine_summary.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/stage2_refine_decision_report.json": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/unknown_guardrail_eval.csv": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/configs/stage2_refine_config.json": true,
+    "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/checkpoints/C2_preserve03_best.pt": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/stageB_freezebn_v3_summary.csv": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/stageB_refine_tail_summary.csv": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/d4_selected_bit_drift.csv": true,
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz": true,
+    "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/embeddings/Trace_S4_like_batch20_train_embeddings.npz": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/embeddings/Trace_S4_like_batch20_test_embeddings.npz": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/embeddings/T5_b20_rank_imp005_last_train_embeddings.npz": true,
+    "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/embeddings/T5_b20_rank_imp005_last_test_embeddings.npz": true
+  },
+  "missing_sources": [],
+  "keyword_hits": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/verify_frozen_d4.py",
+      "filename": "verify_frozen_d4.py"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json",
+      "filename": "frozen_d4_summary_for_paper.json"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.csv",
+      "filename": "frozen_d4_summary_for_paper.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/frozen_d4_eval.csv",
+      "filename": "frozen_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/recomputed_d4_eval.csv",
+      "filename": "recomputed_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/frozen_d4_eval.csv",
+      "filename": "frozen_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/recomputed_d4_eval.csv",
+      "filename": "recomputed_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/unknown_guardrail_eval.csv",
+      "filename": "unknown_guardrail_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "filename": "frozen_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "filename": "recomputed_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/frozen_d4_eval.csv",
+      "filename": "frozen_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/recomputed_d4_eval.csv",
+      "filename": "recomputed_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/frozen_d4_eval.csv",
+      "filename": "frozen_d4_eval.csv"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/recomputed_d4_eval.csv",
+      "filename": "recomputed_d4_eval.csv"
+    }
+  ],
+  "score_direction_uncertain": false,
+  "notes": [
+    "Target methods are loaded from pareto_master_table.csv when available.",
+    "Missing old files do not stop the audit; manual reference values remain active.",
+    "This stage only reads old directories and writes outputs under Unknown-Key-Risk-Audit."
+  ]
+}

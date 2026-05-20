@@ -1,0 +1,22 @@
+{
+  "select_bits_G": 512,
+  "intra_overall_mean_flip_rate": 0.26961496472358704,
+  "inter_unknown_overall_mean_flip_rate": 0.4987797141075134,
+  "inter_stolen_overall_mean_flip_rate": 0.46727409958839417,
+  "intra_files": {
+    "matrix_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/intra_genuine_bit_flip_matrix_G512.npz",
+    "rate_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/intra_genuine_bit_flip_rate_G512.json",
+    "summary_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/intra_genuine_bit_flip_summary_G512.json"
+  },
+  "inter_unknown_files": {
+    "matrix_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_unknown_key_bit_flip_matrix_G512.npz",
+    "rate_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_unknown_key_bit_flip_rate_G512.json",
+    "summary_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_unknown_key_bit_flip_summary_G512.json"
+  },
+  "inter_stolen_files": {
+    "matrix_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_stolen_key_bit_flip_matrix_G512.npz",
+    "rate_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_stolen_key_bit_flip_rate_G512.json",
+    "summary_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/inter_stolen_key_bit_flip_summary_G512.json"
+  },
+  "reliability_file": "/root/autodl-tmp/cui/bio/results/EA_CTM/bit_reliability_G512.json"
+}

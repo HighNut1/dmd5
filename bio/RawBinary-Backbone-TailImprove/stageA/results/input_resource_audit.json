@@ -1,0 +1,62 @@
+{
+  "train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "test_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "npz_keys": {
+    "train": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ],
+    "test": [
+      "embeddings",
+      "norm_embeddings",
+      "labels",
+      "user_ids",
+      "impression_ids",
+      "variants",
+      "image_paths"
+    ]
+  },
+  "train_num_samples": 3360,
+  "test_num_samples": 240,
+  "train_num_users": 70,
+  "test_num_users": 30,
+  "embedding_dim": 1024,
+  "has_paths": {
+    "train": true,
+    "test": true
+  },
+  "has_user_ids": {
+    "train": true,
+    "test": true
+  },
+  "has_order": {
+    "train": true,
+    "test": true
+  },
+  "detected_keys": {
+    "train": {
+      "embedding": "embeddings",
+      "user": "user_ids",
+      "path": "image_paths",
+      "order": "impression_ids"
+    },
+    "test": {
+      "embedding": "embeddings",
+      "user": "user_ids",
+      "path": "image_paths",
+      "order": "impression_ids"
+    }
+  },
+  "sha256": {
+    "train": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+    "test": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f"
+  },
+  "load_status": "ok",
+  "stageA_valid": true,
+  "warnings": []
+}

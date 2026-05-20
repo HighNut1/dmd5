@@ -1,0 +1,113 @@
+{
+  "corrupt_image_count": 6083,
+  "current_fvc2004_test_count": 240,
+  "current_fvc2004_train_count": 3360,
+  "discovered_dataset_names": [
+    "FVC2002",
+    "FVC2004core",
+    "FVC2004enhance",
+    "FVC2004merge",
+    "FVC2006",
+    "NIST14",
+    "processed_test",
+    "processed_train",
+    "raw_FVC2004",
+    "raw_FVC2004merge"
+  ],
+  "external_data_safe_for_pretraining": true,
+  "external_identity_parseable_count": 7828,
+  "external_image_count": 16101,
+  "external_ssl_ready_count": 16101,
+  "external_supervised_ready_count": 7828,
+  "fvc2002_status": {
+    "found": true,
+    "identity_parseable": true,
+    "notes": "identity parsed from observed filenames/directories",
+    "recommended_roles": [
+      "cross_database_validation",
+      "external_pretrain_ssl",
+      "external_pretrain_supervised",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true,
+    "unique_fingers": 210,
+    "unique_subjects": 210
+  },
+  "fvc2004_status": {
+    "found": true,
+    "identity_parseable": true,
+    "notes": "identity parsed from observed filenames/directories",
+    "recommended_roles": [
+      "final_eval_forbidden",
+      "orientation_quality_pretrain"
+    ],
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true,
+    "unique_fingers": 100,
+    "unique_subjects": 100
+  },
+  "fvc2004_test_duplicate_found": true,
+  "fvc2004_test_near_duplicate_found": true,
+  "fvc2006_status": {
+    "found": true,
+    "identity_parseable": true,
+    "notes": "identity parsed from observed filenames/directories",
+    "recommended_roles": [
+      "cross_database_validation",
+      "external_pretrain_ssl",
+      "external_pretrain_supervised",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true,
+    "unique_fingers": 140,
+    "unique_subjects": 140
+  },
+  "manifest_counts": {
+    "excluded_or_unsafe_manifest": 10243,
+    "external_pretrain_manifest": 16101,
+    "external_ssl_manifest": 16101,
+    "external_supervised_manifest": 7047,
+    "external_validation_manifest": 781,
+    "fvc2004_current_test_manifest": 240,
+    "fvc2004_current_train_manifest": 3360
+  },
+  "manual_license_check_required": true,
+  "nist14_label_status": {
+    "found": true,
+    "identity_parseable": false,
+    "notes": "identity not reliable for supervised verification; NIST14 filenames are sequential records only in this scan",
+    "recommended_roles": [
+      "external_pretrain_ssl",
+      "not_recommended_until_label_fixed",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": false,
+    "unique_fingers": 0,
+    "unique_subjects": 0
+  },
+  "orientation_prior_generation_feasible": true,
+  "orientation_prior_risk_summary": {
+    "FVC2002": "medium",
+    "FVC2004core": "low",
+    "FVC2004enhance": "high",
+    "FVC2004merge": "low",
+    "FVC2006": "medium",
+    "NIST14": "medium",
+    "processed_test": "low",
+    "processed_train": "high",
+    "raw_FVC2004": "medium",
+    "raw_FVC2004merge": "low"
+  },
+  "readable_image_count": 23861,
+  "recommended_first_external_pretrain_set": "FVC2002",
+  "recommended_first_ofg_training_set": "current FVC2004 protocol train for fine-tune/eval; use external supervised pretrain first if license is cleared",
+  "recommended_first_ssl_set": "NIST14",
+  "recommended_next_experiment": "After manual license check, run SSL/pretraining on safe external manifests, then supervised pretrain on FVC2002/FVC2006 if labels remain parseable, and fine-tune/evaluate only through the current FVC2004 Final-D4/R0 protocol.",
+  "total_image_count": 29944
+}

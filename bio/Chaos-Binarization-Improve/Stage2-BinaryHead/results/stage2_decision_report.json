@@ -1,0 +1,44 @@
+{
+  "answers": {
+    "1_r0_reproduced": true,
+    "2_linear_residual_effective": false,
+    "3_mlp_residual_effective": false,
+    "4_chaos_binary_head_better_than_mlp": true,
+    "5_any_method_lowered_full1024_allpairs_eer": false,
+    "6_any_method_lowered_overlap_proxy": false,
+    "7_any_method_improved_impostor_p5": true,
+    "8_any_method_lowered_genuine_p95": true,
+    "9_any_frozen_d4_improvement": false,
+    "10_any_recomputed_d4_improvement": true,
+    "11_unknown_revocation_guardrail_kept": true,
+    "12_stage2_success": false,
+    "13_recommend_stage2_refine": true,
+    "14_recommend_stage3_key_conditioned": false,
+    "15_failure_mode_like": "raw embedding-level post-processing insufficient",
+    "16_next_step": "refine Stage2 loss weighting and residual regularization before moving to Stage3"
+  },
+  "decision_flags": {
+    "stage2_valid": true,
+    "r0_reproduced": true,
+    "r0_full1024_reproduced": true,
+    "r0_d4_reproduced": true,
+    "any_full1024_improvement": false,
+    "any_overlap_improvement": false,
+    "any_impostor_p5_improvement": true,
+    "any_frozen_d4_improvement": false,
+    "any_recomputed_d4_improvement": true,
+    "mlp_better_than_linear": true,
+    "chaos_better_than_mlp": true,
+    "best_candidate_available": false,
+    "recommend_stage2_refine": true,
+    "recommend_stage3_key_conditioned": false,
+    "recommend_backbone_tail_training": false,
+    "recommend_stop_binary_head_route": false
+  },
+  "best_candidate": {
+    "best_candidate_available": false,
+    "selected_group_name": null,
+    "selection_reason": "no candidate satisfied both guardrails and the minimum all-pairs/overlap/frozen-D4 criteria"
+  },
+  "recommendation_text": "Stage 2 先完成了 R0 full1024 与 frozen D4 门禁复现，因此本轮 residual binary head 结果具备可比性。 从 full1024 all-pairs 角度看，当前 residual head 路线没有形成稳定改善。 从 overlap_proxy、impostor p5 和 genuine p95 看，当前方法对 tail overlap 有一定缓解。 Frozen D4 与 recomputed D4 至少有一条口径出现提升。 普通 MLP 相对 linear residual 更有希望，Chaos Binary Head 相对普通 MLP 更优。 unknown-key 与 revocation guardrail 总体保持。 综合来看，建议继续做 Stage2 refine。"
+}

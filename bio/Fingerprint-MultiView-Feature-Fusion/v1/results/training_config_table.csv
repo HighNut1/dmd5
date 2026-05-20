@@ -1,0 +1,6 @@
+group_name,fusion_type,epochs,lambda_arc,lambda_supcon,lambda_bin,lambda_bal,lambda_aux,lambda_div,lambda_ctm,lambda_geo,lambda_stab,temperature,arcface_s,arcface_m,layer4_lr,hash_head_lr,arcface_head_lr,classifier_lr,patch_count,max_train_batches,global_layer4_lr,local_layer4_lr,fusion_head_lr,ctm_margin,geometry_eps,topk_positive,topk_negative
+F0_Global_SingleBranch_ArcFace_SupCon,global,5,1.0,0.2,0.05,0.01,0.0,0.0,0.0,0.0,0.0,0.07,30,0.3,1e-06,5e-06,5e-06,1e-06,0,4,,,,,,,
+F1_Concat_Fusion,concat,5,1.0,0.2,0.05,0.01,0.1,0.0,0.0,0.0,0.0,0.07,30,0.3,,3e-06,5e-06,1e-06,5,4,8e-07,1e-06,5e-06,,,,
+F2_Gated_Fusion,gated,5,1.0,0.2,0.05,0.01,0.1,0.0,0.0,0.0,0.0,0.07,30,0.3,,3e-06,5e-06,1e-06,5,4,8e-07,1e-06,5e-06,,,,
+F3_Gated_Fusion_Diversity,gated,5,1.0,0.2,0.05,0.01,0.1,0.001,0.0,0.0,0.0,0.07,30,0.3,,3e-06,5e-06,1e-06,5,4,8e-07,1e-06,5e-06,,,,
+F4_Gated_Fusion_Light_CTM,gated,3,1.0,0.2,0.05,0.01,0.1,0.001,0.0001,0.001,0.0,0.07,30,0.3,,2e-06,3e-06,1e-06,5,4,5e-07,5e-07,3e-06,0.1,0.005,16,32

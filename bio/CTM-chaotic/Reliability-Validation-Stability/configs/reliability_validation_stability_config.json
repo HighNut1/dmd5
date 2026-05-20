@@ -1,0 +1,16 @@
+{
+  "mode_line": "CTM-CHAOTIC-RELIABILITY-VALIDATION-STABILITY MODE: validate R7 deploy candidate stability; fixed rank fusion only; no training; raw embedding and raw binary will not be modified.",
+  "full1024_reference": 0.07816091954022988,
+  "strong_deploy_threshold": 0.0755,
+  "very_strong_threshold": 0.073,
+  "unknown_guardrail": 0.001,
+  "revocation_guardrail": 0.396,
+  "pair_sampling_seed": 20260504,
+  "random_control_seed_count": 52,
+  "shuffle_control_seed_count": 51,
+  "optional_skipped": [
+    "V6_optional_R7_small_weight_sensitivity",
+    "V4/V5 large_50 control sweeps skipped for speed; kept core_window + large_30.",
+    "V5 eta=0.05 full sweep skipped; kept special seeds 5 and 20260504."
+  ]
+}

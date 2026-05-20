@@ -1,0 +1,110 @@
+{
+  "group": "C2_m2_lr2e8",
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/checkpoints/M2_margin_mid_batch10.pth",
+  "train_cfg": {
+    "group_name": "C2_m2_lr2e8",
+    "lr": 2e-08,
+    "weight_decay": 1e-05,
+    "max_batches": 8,
+    "save_batches": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "num_workers": 2,
+    "seed": 20260520,
+    "beta": 1.0,
+    "freeze_mode": "none",
+    "bn_eval_mode": true,
+    "bn_affine_trainable": false,
+    "grad_clip_norm": 1.0,
+    "margin": 0.15,
+    "lambda_margin": 0.005
+  },
+  "freeze_info": {
+    "num_total_params": 21912484,
+    "num_trainable_params": 21895460,
+    "freeze_mode": "none",
+    "bn_eval_mode": true,
+    "freeze_bn": true,
+    "bn_module_count": 36,
+    "dropout_module_count": 0,
+    "bn_affine_trainable": false
+  },
+  "saved": {
+    "plus2": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus2.pth",
+    "plus4": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus4.pth",
+    "plus6": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus6.pth",
+    "plus8": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus8.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "C2_m2_lr2e8",
+      "tag": "plus2",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus2.pth",
+      "full1024_gate_eer": 0.07799671592775041,
+      "allpairs_eer": 0.09145114942528736,
+      "overlap_proxy": 0.0576171875,
+      "final_d4_eer": 0.07276190476190476,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4093356627225876,
+      "delta_final_d4": -0.0001313628899835828,
+      "deploy_candidate": true
+    },
+    {
+      "group": "C2_m2_lr2e8",
+      "tag": "plus4",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus4.pth",
+      "full1024_gate_eer": 0.07914614121510673,
+      "allpairs_eer": 0.09148706896551724,
+      "overlap_proxy": 0.0576171875,
+      "final_d4_eer": 0.07293596059113301,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4105786967277527,
+      "delta_final_d4": 4.269293924466511e-05,
+      "deploy_candidate": false
+    },
+    {
+      "group": "C2_m2_lr2e8",
+      "tag": "plus6",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus6.pth",
+      "full1024_gate_eer": 0.07898193760262726,
+      "allpairs_eer": 0.09148706896551724,
+      "overlap_proxy": 0.0576171875,
+      "final_d4_eer": 0.07261083743842364,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4100002592802048,
+      "delta_final_d4": -0.00028243021346470443,
+      "deploy_candidate": false
+    },
+    {
+      "group": "C2_m2_lr2e8",
+      "tag": "plus8",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus8.pth",
+      "full1024_gate_eer": 0.07898193760262726,
+      "allpairs_eer": 0.09148706896551724,
+      "overlap_proxy": 0.056689453124999956,
+      "final_d4_eer": 0.0730968801313629,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.41086935102939603,
+      "delta_final_d4": 0.0002036124794745492,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "C2_m2_lr2e8",
+    "tag": "plus6",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C2_m2_lr2e8_plus6.pth",
+    "full1024_gate_eer": 0.07898193760262726,
+    "allpairs_eer": 0.09148706896551724,
+    "overlap_proxy": 0.0576171875,
+    "final_d4_eer": 0.07261083743842364,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4100002592802048,
+    "delta_final_d4": -0.00028243021346470443,
+    "deploy_candidate": false
+  }
+}

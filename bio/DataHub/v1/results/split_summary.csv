@@ -1,0 +1,6 @@
+split_name,dataset_names,image_count,unique_global_fingers,supervised_ready_count,ssl_ready_count,final_eval_forbidden_count,notes
+external_supervised_train_split,"[""FVC2002"", ""FVC2006""]",6937,305,6937,6937,0,FVC2002/FVC2006 split by global_finger_id hash bucket 1-9
+external_supervised_val_split,"[""FVC2002"", ""FVC2006""]",992,45,992,992,0,FVC2002/FVC2006 split by global_finger_id hash bucket 0
+external_ssl_train_split,"[""FVC2002"", ""FVC2006"", ""NIST14""]",16101,350,7929,16101,0,"All safe external SSL-ready samples, including NIST14 without labels"
+fvc2004_current_finetune_train,"[""FVC2004train""]",3360,70,3360,0,0,Current FVC2004 Final-D4/R0 train only
+fvc2004_current_final_test,"[""FVC2004test""]",240,30,240,0,240,Current FVC2004 Final-D4/R0 final evaluation only

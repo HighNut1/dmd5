@@ -1,0 +1,13 @@
+comparison,baseline_config,candidate_config,baseline_eer,candidate_eer,delta_candidate_minus_baseline,candidate_better,random_eer_mean,random_eer_std,answer
+random single fixed-seed aggregate,random_single,B2_random_single_G768_seed20260521,0.08113026819923372,0.07733990147783251,nan,False,0.08113026819923372,0.0017830253406524855,random single 使用固定seed报告mean/std与best，不将随机best冒充主方法
+random multi fixed-seed aggregate,random_multimask,R1_random_multimask_K3_G512_seed20260521,0.0792008757525999,0.07602627257799671,nan,False,0.0792008757525999,0.0021830779535036474,random multi-mask 使用固定seed报告mean/std与best，quality-aware比较以同K/G/fusion为准
+FinalD4 single vs top-quality single,B0_FinalD4_single,Q2_top_quality_G768,0.07766830870279146,0.07586206896551724,-0.001806239737274215,True,,,quality single是否超过FinalD4重构single
+random single vs quality single,B2_random_single_G768_seed20260521,Q2_top_quality_G768,0.07733990147783251,0.07586206896551724,-0.001477832512315272,True,,,quality-aware是否比random single有效
+random multi-mask vs quality-aware multi-mask,R1_random_multimask_K3_G512_seed20260521,DQ2_quality_diverse_K5_G384_lambda0p2,0.07602627257799671,0.0748768472906404,-0.0011494252873563149,True,,,quality-aware multi-mask是否超过random multi-mask
+quality single vs quality diverse multi-mask,Q2_top_quality_G768,DQ2_quality_diverse_K5_G384_lambda0p2,0.07586206896551724,0.0748768472906404,-0.0009852216748768433,True,,,diversity是否带来额外提升
+mean vs weighted fusion,DQ1_quality_diverse_K3_G512_lambda0p2,DQ2_quality_diverse_K5_G384_lambda0p2,0.07569786535303777,0.0748768472906404,-0.0008210180623973717,True,,,weighted fusion是否优于mean fusion
+mean vs trimmed fusion,DQ1_quality_diverse_K3_G512_lambda0p2,DQ2_quality_diverse_K5_G384_lambda0p4,0.07569786535303777,0.07766830870279146,0.0019704433497536866,False,,,trimmed mean是否优于mean fusion
+K=3 vs K=5,DQ1_quality_diverse_K3_G512_lambda0p2,DQ2_quality_diverse_K5_G384_lambda0p2,0.07569786535303777,0.0748768472906404,-0.0008210180623973717,True,,,更大的K是否改善EER并带来安全成本
+G=384 vs G=512,DQ2_quality_diverse_K5_G384_lambda0p2,DQ1_quality_diverse_K3_G512_lambda0p2,0.0748768472906404,0.07569786535303777,0.0008210180623973717,False,,,G=512相对G=384的影响
+G=512 vs G=768,DQ1_quality_diverse_K3_G512_lambda0p2,Q2_top_quality_G768,0.07569786535303777,0.07586206896551724,0.00016420361247947157,False,,,G=768相对G=512的影响
+unweighted vs quality-weighted,DQ2_quality_diverse_K5_G384_lambda0p2,DQ2_quality_diverse_K5_G384_lambda0p2,0.0748768472906404,0.0748768472906404,0.0,False,,,quality weighted distance是否优于unweighted

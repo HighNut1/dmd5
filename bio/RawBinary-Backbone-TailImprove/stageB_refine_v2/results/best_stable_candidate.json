@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-05-07T03:23:22.216130+00:00",
+  "aligned_checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "stable_candidate_available": false,
+  "tail_ready_candidate_available": false,
+  "deploy_candidate_available": false,
+  "best_group_name": null,
+  "best_checkpoint_tag": null,
+  "candidate_status": null,
+  "best_candidate": null
+}

@@ -1,0 +1,2 @@
+candidate_name,method_name,full1024_EER,large_30,large_50,large_100,unknown_key_EER,revocation,prefix_mean_large100,prefix_alt1_large100,prefix_alt2_large100,prefix_alt3_large100,final_candidate_frozen,proceed_to_paper_results,paper_results_valid
+D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100,Ours / Final D4,0.07816091954022988,0.07294471811713191,0.07290311986863711,0.07289326765188835,0.0,0.4090328508615494,0.07300656814449918,0.07314121510673235,0.07299671592775041,0.07299507389162561,True,True,True

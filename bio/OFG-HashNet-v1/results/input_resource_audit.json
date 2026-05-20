@@ -1,0 +1,60 @@
+{
+  "datahub_root": "/root/autodl-tmp/cui/bio/DataHub/v1",
+  "datahub_root_found": true,
+  "train_manifest": {
+    "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "row_count": 3360,
+    "readable_standard_image_count": 3360,
+    "readable_prior_count": 3360,
+    "image_224_count": 3360,
+    "prior_keys_ok_count": 3360,
+    "prior_224_count": 3360,
+    "finite_prior_count": 3360,
+    "label_global_finger_id_present_count": 3360,
+    "dataset_name_distribution": {
+      "FVC2004train": 3360
+    },
+    "unique_global_fingers": 70,
+    "failures": []
+  },
+  "test_manifest": {
+    "manifest_path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+    "row_count": 240,
+    "readable_standard_image_count": 240,
+    "readable_prior_count": 240,
+    "image_224_count": 240,
+    "prior_keys_ok_count": 240,
+    "prior_224_count": 240,
+    "finite_prior_count": 240,
+    "label_global_finger_id_present_count": 240,
+    "dataset_name_distribution": {
+      "FVC2004test": 240
+    },
+    "unique_global_fingers": 30,
+    "failures": []
+  },
+  "adapters": {
+    "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/ofg_prior_dataset.py": true,
+    "/root/autodl-tmp/cui/bio/DataHub/v1/adapters/standard_rgb_dataset.py": true
+  },
+  "r0_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "r0_checkpoint_found": true,
+  "final_d4_resources": {
+    "final_d4_config_found": true,
+    "profile_cache_found": true,
+    "final_d4_config": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "profile_cache": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl"
+  },
+  "r0_anchors": {
+    "baseline_eer": 0.07289326765188835,
+    "r0_replay_eer": 0.0727224958949097,
+    "full1024_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494
+  },
+  "gate_passed": true,
+  "gate_failed": false,
+  "gate_reasons": []
+}

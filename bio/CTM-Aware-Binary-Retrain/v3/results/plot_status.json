@@ -1,0 +1,12 @@
+{
+  "plots_skipped": false,
+  "generated": [
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/tail_gap_vs_checkpoint.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/weighted_gap_vs_gate.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/overlap_vs_weighted_gap.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/guardrail_repair_tradeoff.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/v1_v2_v3_comparison.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/plots/guardrail_heatmap.png"
+  ],
+  "errors": []
+}

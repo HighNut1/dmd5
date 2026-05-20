@@ -1,0 +1,46 @@
+{
+  "project_root": "/root/autodl-tmp/cui/bio",
+  "experiment_root": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1",
+  "datahub_root": "/root/autodl-tmp/cui/bio/DataHub/v1",
+  "train_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+  "test_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+  "r0_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "final_d4_config": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+  "profile_cache": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+  "groups": ["G0_R0_replay", "G1_RGB_train_control", "G2_OFG_multichannel", "G3_OFG_dualstream_gate"],
+  "epochs": 1,
+  "batch_size": 64,
+  "eval_batch_size": 128,
+  "num_workers": 2,
+  "max_train_batches": 0,
+  "device": "cuda",
+  "seed": 20260520,
+  "eval_beta": 31.0,
+  "lambda_binary": 0.01,
+  "lambda_balance": 0.01,
+  "freeze_bn": true,
+  "freeze_layer1_to_layer3": true,
+  "train_layer4": true,
+  "lr_new_modules": 0.0001,
+  "lr_hash_head": 0.00001,
+  "lr_layer4": 0.000001,
+  "weight_decay": 0.00001,
+  "grad_clip_norm": 5.0,
+  "d4_num_seeds": 100,
+  "d4_seed_prefix": "stability",
+  "anchors": {
+    "baseline_eer": 0.07289326765188835,
+    "r0_replay_eer": 0.0727224958949097,
+    "full1024_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494
+  },
+  "tolerance": {
+    "full1024_eer": 0.002,
+    "allpairs_eer": 0.003,
+    "overlap_proxy": 0.01
+  }
+}
+

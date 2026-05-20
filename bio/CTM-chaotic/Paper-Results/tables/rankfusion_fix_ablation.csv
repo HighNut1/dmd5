@@ -1,0 +1,6 @@
+method,rank_mode,tie_mode,uses_bit_index_tie_break,selected_low_ratio,selected_high_ratio,stolen_key_EER,large_30,large_100,interpretation
+old constant-current,current,bit_index,True,0.3333333333333333,0.008227719907407408,0.07168308702791462,0.07171866447728517,NA,Hidden index bias concentrates on low indices and creates artificial gains.
+constant stable_fixed_rank,stable_fixed_rank,pure_chaos_when_constant_else_average_rank,False,0.25003761574074074,0.2498466435185185,0.07753284072249589,0.0773672687465791,0.07806732348111659,Constant reliability falls back to unbiased chaos and returns to A-best behavior.
+A-best pure chaos,pure_chaos,none,False,0.25003761574074074,0.2498466435185185,0.07806732348111659,0.0773672687465791,0.07806732348111659,Reference unbiased chaos selection.
+train-global fixed,stable_fixed_rank,average_rank,False,0.2541623263888889,0.24111400462962962,0.07595238095238095,0.07593869731800766,0.07595238095238095,Fix removes bias while preserving deployable train-only behavior.
+Final D4,stable_fixed_rank,average_rank with pure-chaos constant fallback,False,0.2578488498263889,0.24689149305555555,0.07289326765188835,0.07294471811713191,0.07289326765188835,Frozen final selector keeps the fix and does not use bit-index tie-break.

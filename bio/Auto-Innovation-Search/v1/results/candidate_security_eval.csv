@@ -1,0 +1,4 @@
+method_name,config_name,test_stolen_key_eer,test_unknown_key_eer,fixed_unknown_far,revocation,auc,union_coverage,mask_overlap,storage_multiplier,security_cost_level,security_guardrails_passed,guardrail_failed_reasons,candidate_role,candidate_status
+Exact-Final-D4,B0_main_CTM_exact_Final_D4,0.07289326765188835,0.0,0.0,0.409041745364666,0.976899695050434,0.75,0.0,1,low,True,,baseline,reference
+SEC-QEC-CTM,SEC_QEC_Gaux64_pool256_union0p75,0.0767832512315271,0.0,0.0,0.4069062384963036,0.9767158261005552,0.75,1.0,2,low,True,,no_gain,not_candidate
+SEC-QEC-CTM,SEC_QEC_Gaux64_pool384_union0p75,0.0767832512315271,0.0,0.0,0.4069062384963036,0.9767158261005552,0.75,1.0,2,low,True,,no_gain,not_candidate

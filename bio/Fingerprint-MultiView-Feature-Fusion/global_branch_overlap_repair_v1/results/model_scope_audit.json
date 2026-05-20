@@ -1,0 +1,14 @@
+{
+  "global_branch_only": true,
+  "fused_local_disabled_for_candidate": true,
+  "device": "cuda",
+  "beta": 3.0,
+  "trainable_scopes": {
+    "O0_start_audit": "hash_only",
+    "O1_hash_only_overlap_light": "hash_only",
+    "O2_hash_only_overlap_mid": "hash_only",
+    "O3_tiny_layer4_overlap_light": "tiny_layer4",
+    "O4_start_epoch2p5_overlap_light": "hash_only",
+    "O5_start_epoch4_overlap_light": "hash_only"
+  }
+}

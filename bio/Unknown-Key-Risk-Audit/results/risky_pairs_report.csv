@@ -1,0 +1,6 @@
+record_type,method_id,method_name,seed_id,key_id,enroll_user,probe_user,enroll_image,probe_image,label,score,tau_deploy,margin_to_threshold,risk_type,source_file,notes,num_accepted_unknown,num_near_threshold_unknown,num_unique_seed_with_risk,num_unique_key_with_risk,num_unique_user_pair_with_risk,risk_concentration_notes
+aggregate,main_reliability_chaotic_ctm,当前可靠性感知混沌CTM主方案,,,,,,,,NaN,0.14738588109612466,NaN,,,,0,0,0,0,0,no risky unknown pairs under fixed threshold
+aggregate,postprocess_correction_low_eer_unsafe,embedding后处理修正模块低EER点,,,,,,,,NaN,0.1423370586335659,NaN,,,,0,0,0,0,0,no risky unknown pairs under fixed threshold
+aggregate,postprocess_correction_safe_refine,embedding后处理修正模块保守修正点,,,,,,,,NaN,0.15202953577041625,NaN,,,,0,0,0,0,0,no risky unknown pairs under fixed threshold
+aggregate,freezebn_shortstep_best,freeze BN短步数微调点,,,,,,,,NaN,0.14717723935842514,NaN,,,,0,0,0,0,0,no risky unknown pairs under fixed threshold
+aggregate,light_rank_imp_tail_point,轻量排序与异类距离下限点,,,,,,,,NaN,0.14704253122210503,NaN,,,,0,0,0,0,0,no risky unknown pairs under fixed threshold

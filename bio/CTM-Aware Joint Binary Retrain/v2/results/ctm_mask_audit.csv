@@ -1,0 +1,2 @@
+mask_id,mask_source,selected_bits_available,weights_available,num_selected_bits,selected_bit_min,selected_bit_max,weight_min,weight_max,weight_mean,weight_std,notes
+cycle0_mask,Final-D4 fixed selected bits from BinaryHead-v3 per_bit_quality_target.csv,true,true,768,0,1023,0.40031275153160095,1.5996872186660767,1.0,0.34668073058128357,fixed Final-D4 mask reconstructed from v3 per-bit target for v2 real training

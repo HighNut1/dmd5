@@ -1,0 +1,4 @@
+split,num_rows,num_fingers,manifest,random_seed
+calibration,1680,35,/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv,20260520
+validation,1680,35,/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv,20260520
+final_test,240,30,/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv,20260520

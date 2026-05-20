@@ -1,0 +1,199 @@
+{
+  "scheme": "chaos_stable_confidence_hybrid_ctm",
+  "base_matcher": "stable_confidence_hybrid_ctm",
+  "description": "与旧 stable-confidence hybrid CTM 完全同 matcher，只把随机 key 换成 chaos key。",
+  "folder": "stable_confidence_hybrid",
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "version_id": "v1",
+  "master_key": "[hidden]",
+  "map_name": "logistic",
+  "burn_in": 256,
+  "preserve_key_order": false,
+  "ctm": {
+    "G384": {
+      "template_bits": 384,
+      "match_bits": 384,
+      "genuine": {
+        "mean": 0.18236815929412842,
+        "std": 0.07467754185199738,
+        "min": 0.03608773276209831,
+        "max": 0.4234704375267029,
+        "median": 0.1811065971851349,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.49870359897613525,
+        "std": 0.029206665232777596,
+        "min": 0.17096953094005585,
+        "max": 0.6026040315628052,
+        "median": 0.4990726709365845,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4714861512184143,
+        "std": 0.11880768090486526,
+        "min": 0.059592440724372864,
+        "max": 0.7366306185722351,
+        "median": 0.49132078886032104,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.004269293924466338,
+        "auc": 0.9998529986707326,
+        "eer_threshold": 0.4233001470565796
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.09753694581280788,
+        "auc": 0.9654961294862773,
+        "eer_threshold": 0.28996166586875916
+      }
+    },
+    "G512": {
+      "template_bits": 512,
+      "match_bits": 512,
+      "genuine": {
+        "mean": 0.18512050807476044,
+        "std": 0.0766981765627861,
+        "min": 0.038739338517189026,
+        "max": 0.411651074886322,
+        "median": 0.17320403456687927,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.49853676557540894,
+        "std": 0.025890810415148735,
+        "min": 0.30641084909439087,
+        "max": 0.5980883836746216,
+        "median": 0.4984520673751831,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4716271758079529,
+        "std": 0.11791156977415085,
+        "min": 0.0749034658074379,
+        "max": 0.7276645302772522,
+        "median": 0.49121806025505066,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.0008210180623973727,
+        "auc": 0.9999827977167879,
+        "eer_threshold": 0.411651074886322
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.10131362889983579,
+        "auc": 0.9648799749784972,
+        "eer_threshold": 0.2990776598453522
+      }
+    },
+    "G768": {
+      "template_bits": 768,
+      "match_bits": 768,
+      "genuine": {
+        "mean": 0.18268875777721405,
+        "std": 0.07464338093996048,
+        "min": 0.039844777435064316,
+        "max": 0.42218971252441406,
+        "median": 0.1791578233242035,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.4977565109729767,
+        "std": 0.023526376113295555,
+        "min": 0.10271040350198746,
+        "max": 0.5753598213195801,
+        "median": 0.49826693534851074,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4724220037460327,
+        "std": 0.11768914014101028,
+        "min": 0.05710935220122337,
+        "max": 0.7082377076148987,
+        "median": 0.4929015040397644,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.0016420361247947454,
+        "auc": 0.9998428336851982,
+        "eer_threshold": 0.42218971252441406
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.09490968801313629,
+        "auc": 0.9664117601063414,
+        "eer_threshold": 0.28820574283599854
+      }
+    },
+    "G1024": {
+      "template_bits": 1024,
+      "match_bits": 1024,
+      "genuine": {
+        "mean": 0.1822802573442459,
+        "std": 0.07485634088516235,
+        "min": 0.042215246707201004,
+        "max": 0.41804149746894836,
+        "median": 0.17741280794143677,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.47184744477272034,
+        "std": 0.11664985120296478,
+        "min": 0.06320034712553024,
+        "max": 0.7062907814979553,
+        "median": 0.4922634959220886,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.47184744477272034,
+        "std": 0.11664985120296478,
+        "min": 0.06320034712553024,
+        "max": 0.7062907814979553,
+        "median": 0.4922634959220886,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.08866995073891626,
+        "auc": 0.9672789115646258,
+        "eer_threshold": 0.28298595547676086
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.08866995073891626,
+        "auc": 0.9672789115646258,
+        "eer_threshold": 0.28298595547676086
+      }
+    }
+  },
+  "best_unknown_eer": {
+    "scheme": "chaos_stable_confidence_hybrid_ctm",
+    "base_matcher": "stable_confidence_hybrid_ctm",
+    "g_name": "G512",
+    "template_bits": 512,
+    "match_bits": 512,
+    "unknown_eer": 0.0008210180623973727,
+    "unknown_auc": 0.9999827977167879,
+    "stolen_eer": 0.10131362889983579,
+    "stolen_auc": 0.9648799749784972,
+    "genuine_mean": 0.18512050807476044,
+    "unknown_mean": 0.49853676557540894,
+    "stolen_mean": 0.4716271758079529
+  },
+  "best_stolen_eer": {
+    "scheme": "chaos_stable_confidence_hybrid_ctm",
+    "base_matcher": "stable_confidence_hybrid_ctm",
+    "g_name": "G1024",
+    "template_bits": 1024,
+    "match_bits": 1024,
+    "unknown_eer": 0.08866995073891626,
+    "unknown_auc": 0.9672789115646258,
+    "stolen_eer": 0.08866995073891626,
+    "stolen_auc": 0.9672789115646258,
+    "genuine_mean": 0.1822802573442459,
+    "unknown_mean": 0.47184744477272034,
+    "stolen_mean": 0.47184744477272034
+  },
+  "mean_unknown_eer": 0.02385057471264368,
+  "mean_stolen_eer": 0.09560755336617405
+}

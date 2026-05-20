@@ -1,0 +1,30 @@
+{
+  "scheme": "dual_resnet_gated",
+  "model_weights": "/root/autodl-tmp/cui/bio/new2/dual_resnet_gated/checkpoints/dual_resnet_gated_best.pth",
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "num_users": 2,
+  "num_records": 16,
+  "hash_bit": 1024,
+  "eval_beta": 50.0,
+  "raw_hash": {
+    "genuine": {
+      "mean": 0.02481515146791935,
+      "std": 0.010449311695992947,
+      "min": 0.0078125,
+      "max": 0.0537109375,
+      "median": 0.0244140625,
+      "num": 56
+    },
+    "impostor": {
+      "mean": 0.031341552734375,
+      "std": 0.012472359463572502,
+      "min": 0.0146484375,
+      "max": 0.060546875,
+      "median": 0.0263671875,
+      "num": 64
+    },
+    "eer": 0.453125,
+    "auc": 0.6301618303571428,
+    "eer_threshold": 0.0244140625
+  }
+}

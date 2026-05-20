@@ -1,0 +1,109 @@
+{
+  "group": "H2_datahub_score_strong",
+  "group_cfg": {
+    "name": "H2_datahub_score_strong",
+    "trainable_mode": "layer4_head",
+    "lr": 3e-07,
+    "weight_decay": 1e-05,
+    "max_batches": 30,
+    "save_steps": [
+      10,
+      20,
+      30
+    ],
+    "users_per_batch": 5,
+    "samples_per_user": 4,
+    "seed": 20260528,
+    "lambda_original": 0.55,
+    "lambda_score": 0.8,
+    "lambda_ofg_soft": 0.18,
+    "lambda_preserve": 0.08,
+    "lambda_high_conf": 0.04,
+    "lambda_compact": 0.04,
+    "max_pairs": 160
+  },
+  "start_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "trainable_info": {
+    "trainable_mode": "layer4_head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 13735012
+  },
+  "target_meta": {
+    "num_targets": 3360,
+    "dim": 1024,
+    "ofg_train_npz": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+    "base_r0_train_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+    "selected_info": {
+      "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "num_profile_rows": 1024,
+      "G": 768,
+      "eta": 0.04,
+      "order": 6,
+      "burn_in": 100,
+      "seed_prefix": "stability",
+      "seed_index": 0,
+      "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+    },
+    "ofg_abs_mean": 0.912316083908081,
+    "base_abs_mean": 0.7981706857681274
+  },
+  "saved": {
+    "step10": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step10.pth",
+    "step20": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step20.pth",
+    "step30": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step30.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "H2_datahub_score_strong",
+      "tag": "step10",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step10.pth",
+      "final_d4_eer": 0.07276518883415435,
+      "delta_final_d4": -0.00012807881773399532,
+      "full1024_gate_eer": 0.07881773399014778,
+      "allpairs_eer": 0.09188218390804598,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 6.568144499178982e-06,
+      "revocation": 0.40954269528388976,
+      "deploy_candidate": false
+    },
+    {
+      "group": "H2_datahub_score_strong",
+      "tag": "step20",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step20.pth",
+      "final_d4_eer": 0.07285385878489327,
+      "delta_final_d4": -3.940886699507762e-05,
+      "full1024_gate_eer": 0.08013136288998358,
+      "allpairs_eer": 0.09177442528735633,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.4102082121372223,
+      "deploy_candidate": false
+    },
+    {
+      "group": "H2_datahub_score_strong",
+      "tag": "step30",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step30.pth",
+      "final_d4_eer": 0.07303776683087028,
+      "delta_final_d4": 0.00014449917898193276,
+      "full1024_gate_eer": 0.07898193760262726,
+      "allpairs_eer": 0.0932830459770115,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4100390201807022,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "H2_datahub_score_strong",
+    "tag": "step10",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreDataHubDistill-v1/checkpoints/H2_datahub_score_strong_step10.pth",
+    "final_d4_eer": 0.07276518883415435,
+    "delta_final_d4": -0.00012807881773399532,
+    "full1024_gate_eer": 0.07881773399014778,
+    "allpairs_eer": 0.09188218390804598,
+    "overlap_proxy": 0.0576171875,
+    "unknown_key_eer": 6.568144499178982e-06,
+    "revocation": 0.40954269528388976,
+    "deploy_candidate": false
+  }
+}

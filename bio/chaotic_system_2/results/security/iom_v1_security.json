@@ -1,0 +1,109 @@
+{
+  "scheme": "iom",
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/test_embeddings.npz",
+  "version_id": "v1",
+  "revocation_version_id": "v2",
+  "map_name": "logistic",
+  "burn_in": 256,
+  "master_key_sha256": "205cebd79c7f894bf709f05493d5742892d2d33b3d0a8e8107a571d482487bc7",
+  "same_version_matching": {
+    "genuine": {
+      "mean": 0.768391489982605,
+      "std": 0.07122137397527695,
+      "min": 0.5354330539703369,
+      "max": 0.9212598204612732,
+      "median": 0.7795275449752808,
+      "num": 210
+    },
+    "impostor": {
+      "mean": 0.8755219578742981,
+      "std": 0.03435970097780228,
+      "min": 0.748031497001648,
+      "max": 0.9842519760131836,
+      "median": 0.874015748500824,
+      "num": 6090
+    },
+    "eer": 0.14302134646962233,
+    "auc": 0.9329103135507076,
+    "eer_threshold": 0.834645688533783,
+    "margin": 0.10713046789169312
+  },
+  "unknown_key": {
+    "attack": {
+      "mean": 0.8744915127754211,
+      "std": 0.03549984097480774,
+      "min": 0.7165354490280151,
+      "max": 0.9763779640197754,
+      "median": 0.874015748500824,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.1579638752052545,
+      "auc": 0.9285550082101807,
+      "eer_threshold": 0.834645688533783,
+      "margin": 0.10610002279281616
+    }
+  },
+  "stolen_key": {
+    "attack": {
+      "mean": 0.8677254915237427,
+      "std": 0.045778945088386536,
+      "min": 0.6299212574958801,
+      "max": 0.9842519760131836,
+      "median": 0.874015748500824,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.18883415435139572,
+      "auc": 0.8942935335053561,
+      "eer_threshold": 0.8267716765403748,
+      "margin": 0.0993340015411377
+    }
+  },
+  "revocation": {
+    "same_version_genuine": {
+      "mean": 0.768391489982605,
+      "std": 0.07122137397527695,
+      "min": 0.5354330539703369,
+      "max": 0.9212598204612732,
+      "median": 0.7795275449752808,
+      "num": 210
+    },
+    "mated_cross_version": {
+      "mean": 0.873378336429596,
+      "std": 0.03960791230201721,
+      "min": 0.7637795209884644,
+      "max": 0.960629940032959,
+      "median": 0.8818897604942322,
+      "num": 210
+    },
+    "non_mated_cross_version": {
+      "mean": 0.8757960796356201,
+      "std": 0.03417304903268814,
+      "min": 0.7322834730148315,
+      "max": 0.9763779640197754,
+      "median": 0.874015748500824,
+      "num": 6090
+    },
+    "cross_version_matchability": {
+      "eer": 0.5044334975369458,
+      "auc": 0.5118148408788803,
+      "eer_threshold": 0.874015748500824,
+      "margin": 0.00241774320602417
+    },
+    "revocation_shift": 0.10498684644699097
+  },
+  "lyapunov": {
+    "sample_user_id": "001",
+    "map_name": "logistic",
+    "parameter": 3.720935883583608,
+    "initial_state": 0.696497789555624,
+    "lyapunov_exponent": 0.36714029139486837,
+    "is_positive": true
+  },
+  "scheme_config": {
+    "window_size": 8,
+    "stride": 4,
+    "selector": "argmax"
+  }
+}

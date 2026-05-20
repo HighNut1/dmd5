@@ -1,0 +1,180 @@
+[
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "FVC2002",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "medium",
+    "recommended_roles": [
+      "cross_database_validation",
+      "external_pretrain_ssl",
+      "external_pretrain_supervised",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": true,
+    "dataset_name": "FVC2004core",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "low",
+    "recommended_roles": [
+      "final_eval_forbidden",
+      "orientation_quality_pretrain"
+    ],
+    "recommended_use_notes": "current FVC2004 test is reserved for final protocol evaluation; contains exact or near duplicate of current FVC2004 test; license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": true,
+    "dataset_name": "FVC2004enhance",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "high",
+    "recommended_roles": [
+      "current_protocol_finetune",
+      "final_eval_forbidden",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "contains exact or near duplicate of current FVC2004 test; license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "FVC2004merge",
+    "identity_parseable": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": false,
+    "orientation_prior_risk": "low",
+    "recommended_roles": [
+      "not_recommended_until_label_fixed"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge",
+    "ssl_pretraining_ready": false,
+    "supervised_verification_ready": false
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "FVC2006",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "medium",
+    "recommended_roles": [
+      "cross_database_validation",
+      "external_pretrain_ssl",
+      "external_pretrain_supervised",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "NIST14",
+    "identity_parseable": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "medium",
+    "recommended_roles": [
+      "external_pretrain_ssl",
+      "not_recommended_until_label_fixed",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": false
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": true,
+    "dataset_name": "processed_test",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "low",
+    "recommended_roles": [
+      "final_eval_forbidden",
+      "orientation_quality_pretrain"
+    ],
+    "recommended_use_notes": "contains exact or near duplicate of current FVC2004 test; license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/test",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": true,
+    "dataset_name": "processed_train",
+    "identity_parseable": true,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": true,
+    "orientation_prior_risk": "high",
+    "recommended_roles": [
+      "final_eval_forbidden",
+      "orientation_quality_pretrain",
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "contains exact or near duplicate of current FVC2004 test; license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/processed/train",
+    "ssl_pretraining_ready": true,
+    "supervised_verification_ready": true
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "raw_FVC2004",
+    "identity_parseable": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": false,
+    "orientation_prior_risk": "medium",
+    "recommended_roles": [
+      "robustness_pretrain"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004",
+    "ssl_pretraining_ready": false,
+    "supervised_verification_ready": false
+  },
+  {
+    "contains_fvc2004_test_duplicate_or_near_duplicate": false,
+    "dataset_name": "raw_FVC2004merge",
+    "identity_parseable": false,
+    "license_status": "unknown",
+    "manual_license_check_required": true,
+    "orientation_prior_generation_feasible": false,
+    "orientation_prior_risk": "low",
+    "recommended_roles": [
+      "not_recommended_until_label_fixed"
+    ],
+    "recommended_use_notes": "license or usage metadata not found under dataset root",
+    "root_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge",
+    "ssl_pretraining_ready": false,
+    "supervised_verification_ready": false
+  }
+]

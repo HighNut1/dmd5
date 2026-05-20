@@ -1,0 +1,82 @@
+{
+  "generated_utc": "2026-05-08T09:45:43.178805+00:00",
+  "pareto_analysis_valid": true,
+  "num_total_points": 15,
+  "num_safe_points": 13,
+  "num_auth_unknown_frontier": 2,
+  "num_auth_revocation_frontier": 5,
+  "num_overlap_ctm_frontier": 4,
+  "main_ctm_on_auth_unknown_frontier": false,
+  "unsafe_low_eer_point_detected": true,
+  "rawbinary_tradeoff_detected": true,
+  "overlap_ctm_mismatch_detected": true,
+  "auth_vs_unknown_frontier": [
+    "freezebn_shortstep_best",
+    "postprocess_correction_low_eer_unsafe"
+  ],
+  "auth_vs_revocation_frontier": [
+    "postprocess_correction_low_eer_unsafe",
+    "prng_ctm",
+    "pure_chaos_ctm",
+    "train_conf_stability_ctm",
+    "trainable_protected_template_module"
+  ],
+  "overlap_vs_ctm_frontier": [
+    "freezebn_shortstep_best",
+    "light_rank_imp_tail_point",
+    "main_reliability_chaotic_ctm",
+    "postprocess_correction_low_eer_unsafe"
+  ],
+  "plots_saved": [
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_revocation.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/overlap_vs_ctm.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_unknown.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_ctm.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/combined_pareto_overview.png"
+  ],
+  "plots_skipped": false,
+  "missing_sources": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results",
+      "reason": "paper_results_dir_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results/plots_data",
+      "reason": "paper_results_plots_dir_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results/tables",
+      "reason": "paper_results_tables_dir_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results/results",
+      "reason": "paper_results_results_dir_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage1-Threshold-Ranking/results/stage1_summary.csv",
+      "reason": "stage1_summary_csv_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage1-Threshold-Ranking/results/stage1_decision_report.json",
+      "reason": "stage1_decision_report_json_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage2-BinaryHead/results/stage2_summary.csv",
+      "reason": "stage2_summary_csv_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage2-BinaryHead/results/stage2_decision_report.json",
+      "reason": "stage2_decision_report_json_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage2-Refine/results/stage2_refine_summary.csv",
+      "reason": "stage2_refine_summary_csv_missing"
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/Stage2-Refine/results/stage2_refine_decision_report.json",
+      "reason": "stage2_refine_decision_report_json_missing"
+    }
+  ],
+  "recommendation": "当前任务已经不应再被表述为单目标 EER 最小化，而应明确写成 stolen-key 认证性能、unknown-key 安全性、revocation 和二值稳定性共同约束下的多目标优化问题。 当前纳入 Pareto 表的代表点共有 15 个，其中安全区域点共有 13 个，说明可行方案并不是空白，但真正能同时守住约束的改动仍然有限。 当前可靠性感知混沌 CTM 主方案仍然是安全区域中的均衡点，它并不是所有单指标都最极端，但在多目标图上保持了更稳定的综合位置。 低 EER 后处理点虽然把 stolen-key EER 压到 0.069599，但 unknown-key EER 也升到 0.002406，已经超过 0.001 阈值，因此不能直接作为最终方案。 RawBinary 微调已经暴露出清晰 tradeoff：例如 freeze BN 短步数点把 stolen-key EER 压到 0.072663，但 overlap 反而高于主 CTM；而 rank+imp 点把 overlap 降到 0.055762，却又让 stolen-key EER 回升到 0.072969。 因此，后续 checkpoint interpolation、继续微调和任何新保护头都应该先追加到 pareto_master_table，再判断它是否真正进入 safe-region Pareto frontier。 如果一个新点只是在单一 EER 上更低，却没有改善 frontier 位置或反而越过安全阈值，就不应该继续无限调参。"
+}

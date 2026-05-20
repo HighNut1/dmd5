@@ -1,0 +1,10 @@
+method_id,paper_name,unknown_pass,revocation_pass,bit_flip_pass,stolen_key_pass,gate_pass,allpairs_pass,overlap_pass,safe_feasible,deploy_feasible,failed_guardrails,guardrail_interpretation
+raw1024_baseline,Raw 1024-bit Hard-binary Baseline,pass,pass,pass,fail,pass,pass,pass,false,false,stolen_key|raw_reference_not_protected_method,未通过当前 BQ-CT 安全或部署门禁。
+reliability_aware_chaotic_ctm,Reliability-aware Chaotic CTM,pass,pass,pass,pass,pass,pass,pass,true,true,,通过当前完整 deploy guardrail。
+postprocess_correction_low_eer_unsafe,Low-EER Post-processing Variant,fail,pass,fail,pass,fail,fail,fail,false,false,unknown|bit_flip|gate|allpairs|overlap,未通过当前 BQ-CT 安全或部署门禁。
+freezebn_shortstep_best,Stable Freeze-BN Refinement,pass,pass,pass,pass,fail,pass,fail,true,false,gate|overlap,通过安全门禁，但仍未满足完整 deploy guardrail。
+light_rank_imp_tail_point,Light Tail-ranking Refinement,pass,pass,pass,fail,pass,fail,pass,true,false,stolen_key|allpairs,通过安全门禁，但仍未满足完整 deploy guardrail。
+tailv2_interp_interp_ab_coarse_a400,Interpolated Refinement Point α=0.4,pass,pass,pass,pass,fail,pass,fail,true,false,gate|overlap,通过安全门禁，但仍未满足完整 deploy guardrail。
+tailv2_interp_interp_ab_coarse_a500,Interpolated Refinement Point α=0.5,pass,pass,pass,pass,fail,fail,pass,true,false,gate|allpairs,通过安全门禁，但仍未满足完整 deploy guardrail。
+tailv2_micro_v2_t3_batch10,Ultra-light Tail Refinement,pass,pass,pass,pass,fail,pass,fail,true,false,gate|overlap,通过安全门禁，但仍未满足完整 deploy guardrail。
+trainable_protected_template_module,Trainable Protected Template Variant,pass,pass,pass,fail,fail,missing,missing,true,false,stolen_key|gate,通过安全门禁，但仍未满足完整 deploy guardrail。

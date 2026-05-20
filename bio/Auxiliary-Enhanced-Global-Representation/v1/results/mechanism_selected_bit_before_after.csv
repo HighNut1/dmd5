@@ -1,0 +1,2 @@
+r0_selected_genuine_distance,best_selected_genuine_distance,r0_selected_impostor_distance,best_selected_impostor_distance,r0_selected_gap,best_selected_gap,selected_gap_delta,selected_bit_gap_improved
+0.2512710988521576,0.25126567482948303,0.45361024141311646,0.4535216987133026,0.20233914256095886,0.20225602388381958,-8.311867713928223e-05,false

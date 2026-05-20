@@ -1,0 +1,2 @@
+group,tag,step,full1024_gate_eer,allpairs_eer,overlap_proxy,final_d4_eer,unknown_key_eer,revocation,delta_final_d4,deploy_candidate
+H4_continue_bqctv3_ultratiny,batch6,6,0.08292282430213464,0.09540229885057472,0.060595703124999956,0.08116584564860428,0.0,0.4103266236186027,0.008272577996715935,False

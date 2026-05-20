@@ -1,0 +1,21 @@
+{
+  "scheme": "rnlsh",
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/embeddings/test_embeddings.npz",
+  "output": "/root/autodl-tmp/cui/bio/chaotic_system_2/results/templates/rnlsh_test_templates_v1_p128_h64.npz",
+  "num_records": 240,
+  "template_shape": [
+    240,
+    16
+  ],
+  "bit_shape": [
+    240,
+    64
+  ],
+  "version_id": "v1",
+  "map_name": "logistic",
+  "burn_in": 256,
+  "projection_dim": 128,
+  "num_hyperplanes": 64,
+  "bucket_bits": 4,
+  "master_key_sha256": "205cebd79c7f894bf709f05493d5742892d2d33b3d0a8e8107a571d482487bc7"
+}

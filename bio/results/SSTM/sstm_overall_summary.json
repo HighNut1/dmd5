@@ -1,0 +1,70 @@
+{
+  "g_list": [
+    512
+  ],
+  "backend": "auto",
+  "require_true_rs": false,
+  "fallback_mode": "prefix",
+  "results": [
+    {
+      "select_bits_G": 512,
+      "k_symbols": 16,
+      "security_bits": 128,
+      "num_users": 30,
+      "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K16.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_summary_G512_K16.json",
+      "decoder_backends": [
+        "fallback"
+      ],
+      "all_true_rs": false
+    },
+    {
+      "select_bits_G": 512,
+      "k_symbols": 24,
+      "security_bits": 192,
+      "num_users": 30,
+      "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K24.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_summary_G512_K24.json",
+      "decoder_backends": [
+        "fallback"
+      ],
+      "all_true_rs": false
+    },
+    {
+      "select_bits_G": 512,
+      "k_symbols": 32,
+      "security_bits": 256,
+      "num_users": 30,
+      "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K32.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_summary_G512_K32.json",
+      "decoder_backends": [
+        "fallback"
+      ],
+      "all_true_rs": false
+    },
+    {
+      "select_bits_G": 512,
+      "k_symbols": 40,
+      "security_bits": 320,
+      "num_users": 30,
+      "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K40.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_summary_G512_K40.json",
+      "decoder_backends": [
+        "fallback"
+      ],
+      "all_true_rs": false
+    },
+    {
+      "select_bits_G": 512,
+      "k_symbols": 48,
+      "security_bits": 384,
+      "num_users": 30,
+      "db_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_db_G512_K48.npz",
+      "summary_path": "/root/autodl-tmp/cui/bio/results/SSTM/sstm_enrollment_summary_G512_K48.json",
+      "decoder_backends": [
+        "fallback"
+      ],
+      "all_true_rs": false
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+Scheme C: teacher pair-distance constraints for Scheme 3
+Date: 2026-04-26
+
+Scope
+- All files were written under:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1
+- The baseline folder was not modified:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3
+
+Purpose
+- Address the main weakness of the current Scheme 3 model:
+  genuine distances improve strongly, but stolen/impostor distances also become smaller.
+- Add a teacher pair-distance constraint:
+  for negative pairs, penalize the student if its distance becomes smaller than the frozen teacher distance minus a slack.
+
+Code change
+- train/train_hash_stolen_key.py now supports:
+  --lambda-teacher-neg
+  --lambda-teacher-pos
+  --teacher-neg-slack
+  --teacher-pos-slack
+  --teacher-neg-top-k
+- Teacher negative loss:
+  relu(teacher_negative_distance - slack - student_negative_distance)
+- Optional top-k mode focuses on the largest violations per batch row.
+
+Sweep script
+- pipeline/run_scheme3_teacher_distance_sweep.py
+
+Single-seed sweep outputs
+- results/v1_scheme3_teacher_distance_sweep_C.json
+- results/v1_scheme3_teacher_distance_sweep_C.csv
+
+Candidates tested
+- teacher_neg=0.25, slack=0.00, all negative pairs
+- teacher_neg=0.50, slack=0.00, all negative pairs
+- teacher_neg=1.00, slack=0.00, all negative pairs
+- teacher_neg=0.50, slack=0.02, all negative pairs
+- teacher_neg=0.50, slack=0.00, top8 violations
+- teacher_neg=1.00, slack=0.02, top8 violations
+
+Best single-seed rows
+- v1_scheme3_C_tneg050_s002_all, G=720, p=2:
+  Basic EER: 0.0072%
+  Unknown-key EER: 0.0000%
+  Same/stolen-key EER: 8.0788%
+  Same-key genuine mean: 0.072523
+  Stolen attack mean: 0.368124
+- v1_scheme3_C_tneg100_s002_top8, G=768, p=2:
+  Basic EER: 0.0144%
+  Unknown-key EER: 0.0000%
+  Same/stolen-key EER: 8.0788%
+  Same-key genuine mean: 0.074547
+  Stolen attack mean: 0.370929
+
+Interpretation of the single-seed sweep
+- The all-negative slack=0.02 variant ranked best by EER, but teacher_neg was nearly inactive because the slack removed most violations.
+- The top8 variant made teacher_neg active and raised stolen attack distance, but did not improve EER enough.
+
+10-seed stability checks
+- Current best before Scheme C:
+  v1_scheme3_pair_anchor_nocls + G=768 + p=2
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_stability.json
+  Basic EER: 0.0277%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2135%
+  Same-key genuine mean: 0.073689
+  Stolen attack mean: 0.369076
+  Unlinkability: 0.424215
+
+- Scheme C, all-negative slack variant:
+  v1_scheme3_C_tneg050_s002_all + G=768 + p=2
+  report: results/reports/v1_scheme3_C_tneg050_s002_all_G768_p2_stability.json
+  Basic EER: 0.0456%
+  Unknown-key EER: 0.0000%
+  Same/stolen-key EER: 8.1658%
+  Same-key genuine mean: 0.073476
+  Stolen attack mean: 0.367544
+  Unlinkability: 0.424425
+
+- Scheme C, active top8 teacher-neg variant:
+  v1_scheme3_C_tneg100_s002_top8 + G=768 + p=2
+  report: results/reports/v1_scheme3_C_tneg100_s002_top8_G768_p2_stability.json
+  Basic EER: 0.0600%
+  Unknown-key EER: 0.0000%
+  Same/stolen-key EER: 8.2562%
+  Same-key genuine mean: 0.074525
+  Stolen attack mean: 0.370747
+  Unlinkability: 0.423370
+
+20-seed comparison
+- Current best, G=768, p=2:
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_20seed_stability.json
+  Basic EER: 0.0506%
+  Unknown-key EER: 0.0131%
+  Same/stolen-key EER: 8.3309%
+  Same-key genuine mean: 0.073973
+  Stolen attack mean: 0.369459
+  Unlinkability: 0.423946
+
+- Scheme C, all-negative slack variant, G=768, p=2:
+  report: results/reports/v1_scheme3_C_tneg050_s002_all_G768_p2_20seed_stability.json
+  Basic EER: 0.0623%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2578%
+  Same-key genuine mean: 0.073786
+  Stolen attack mean: 0.367984
+  Unlinkability: 0.424082
+
+Conclusion
+- Scheme C produced a small same/stolen-key EER improvement in 20-seed comparison:
+  8.3309% -> 8.2578%
+- The improvement is not clean:
+  Basic EER increased from 0.0506% to 0.0623%, and stolen attack mean decreased from 0.369459 to 0.367984.
+- The active top8 teacher-neg version did raise stolen attack distance to 0.370747 in 10-seed validation, but EER worsened to 8.2562% and Basic EER worsened to 0.0600%.
+- Best current choices:
+  1. Conservative best overall trade-off:
+     v1_scheme3_pair_anchor_nocls + G=768 + p=2
+  2. Slightly lower stolen EER, with minor Basic/attack-distance trade-off:
+     v1_scheme3_C_tneg050_s002_all + G=768 + p=2
+- Recommended next direction:
+  use protocol-aware teacher constraints computed from cached embeddings or CTM/stolen-key pair lists rather than generic in-batch negative pairs.

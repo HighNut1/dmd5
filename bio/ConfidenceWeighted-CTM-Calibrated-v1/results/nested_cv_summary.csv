@@ -1,0 +1,2 @@
+nested_cv_mode,num_folds,nested_cv_mean_eer,nested_cv_std_eer,baseline_eer,nested_cv_mean_below_baseline,used_for_final_config_selection,diagnostic_only
+final_test_group_outer_inner_stability_diagnostic,5,0.06095238095238096,0.023599069892121655,0.07289326765188835,True,False,True

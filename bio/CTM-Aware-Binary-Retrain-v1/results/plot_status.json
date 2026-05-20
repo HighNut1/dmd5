@@ -1,0 +1,11 @@
+{
+  "plots_skipped": false,
+  "generated": [
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/plots/ctm_proxy_loss_vs_checkpoint.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/plots/weighted_gap_vs_checkpoint.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/plots/ctm_eer_vs_weighted_gap.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/plots/gate_vs_ctm_eer.png",
+    "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/plots/guardrail_heatmap.png"
+  ],
+  "errors": []
+}

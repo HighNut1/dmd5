@@ -1,0 +1,19 @@
+{
+  "dataset_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+  "num_images": 3360,
+  "num_test_images": 240,
+  "num_fingers": 70,
+  "num_classes": 100,
+  "image_shape_sample": [
+    3,
+    224,
+    224
+  ],
+  "channel_mode": "RGB converted from source image",
+  "transform_used": "PIL RGB -> ToTensor -> ImageNet Normalize; no resize because baseline files are 224x224",
+  "identity_balanced_sampler_available": true,
+  "num_batches": 8,
+  "p_identities": 16,
+  "k_images_per_identity": 4,
+  "notes": "Dataset is built from baseline NPZ image_paths, so ordering aligns with R0 arrays."
+}

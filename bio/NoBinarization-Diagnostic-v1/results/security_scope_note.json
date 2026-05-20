@@ -1,0 +1,13 @@
+{
+  "security_eval_mode": "reused_anchor_for_reference_only",
+  "continuous_representation_is_protected_binary_template": false,
+  "soft_or_continuous_deploy_candidate": false,
+  "unknown_revocation_binary_anchor_reusable_for_continuous": false,
+  "deploy_candidate": false,
+  "notes": [
+    "Continuous representation is not the original binary protected template.",
+    "Soft, continuous, weighted, and ternary results are diagnostic upper bounds only.",
+    "Unknown-key and revocation metrics cannot be inherited from hard binary CTM anchors.",
+    "Checkpoint-specific security would be required before any protected-template deployment claim."
+  ]
+}

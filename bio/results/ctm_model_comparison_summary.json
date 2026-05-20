@@ -1,0 +1,357 @@
+{
+  "basic_ctm_more": {
+    "128": {
+      "scenario": "basic_ctm",
+      "eer": 0.044360632183908046,
+      "auc": 0.9912427091885605,
+      "genuine_mean": 0.26794084906578064,
+      "other_mean": 0.5004169940948486
+    },
+    "256": {
+      "scenario": "basic_ctm",
+      "eer": 0.013362068965517242,
+      "auc": 0.9956046883552272,
+      "genuine_mean": 0.2693731486797333,
+      "other_mean": 0.49827924370765686
+    },
+    "512": {
+      "scenario": "basic_ctm",
+      "eer": 0.008620689655172414,
+      "auc": 0.9988596828817734,
+      "genuine_mean": 0.2666248083114624,
+      "other_mean": 0.49828848242759705
+    },
+    "768": {
+      "scenario": "basic_ctm",
+      "eer": 0.007507183908045977,
+      "auc": 0.9988666957443897,
+      "genuine_mean": 0.26666978001594543,
+      "other_mean": 0.497845858335495
+    },
+    "1024": {
+      "scenario": "basic_ctm",
+      "eer": 0.10061063218390805,
+      "auc": 0.9629678092501368,
+      "genuine_mean": 0.26647600531578064,
+      "other_mean": 0.4643031358718872
+    }
+  },
+  "optimized_models": {
+    "zero_margin": {
+      "raw_1024bit": {
+        "scenario": "raw_1024bit",
+        "eer": 0.11666666666666667,
+        "auc": 0.9500478285782704,
+        "genuine_mean": 0.2445068359375,
+        "other_mean": 0.40303876996040344
+      },
+      "G128_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.021839080459770115,
+        "auc": 0.9974345140354993,
+        "genuine_mean": 0.2549479305744171,
+        "other_mean": 0.49931368231773376
+      },
+      "G128_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.1651888341543514,
+        "auc": 0.9172378606615059,
+        "genuine_mean": 0.2549479305744171,
+        "other_mean": 0.4054623246192932
+      },
+      "G256_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.011658456486042693,
+        "auc": 0.9996493079990617,
+        "genuine_mean": 0.2503906190395355,
+        "other_mean": 0.4981674551963806
+      },
+      "G256_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.13825944170771756,
+        "auc": 0.9371096254593791,
+        "genuine_mean": 0.2503906190395355,
+        "other_mean": 0.4046746790409088
+      },
+      "G512_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.004761904761904762,
+        "auc": 0.9998131206505592,
+        "genuine_mean": 0.2523437440395355,
+        "other_mean": 0.49739229679107666
+      },
+      "G512_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11247947454844007,
+        "auc": 0.9458323559308781,
+        "genuine_mean": 0.2523437440395355,
+        "other_mean": 0.40296560525894165
+      },
+      "G768_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.0,
+        "auc": 1.0,
+        "genuine_mean": 0.25181668996810913,
+        "other_mean": 0.49561607837677
+      },
+      "G768_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11625615763546798,
+        "auc": 0.948436547032606,
+        "genuine_mean": 0.25181668996810913,
+        "other_mean": 0.4028671383857727
+      },
+      "G1024_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.11559934318555008,
+        "auc": 0.9486754241926655,
+        "genuine_mean": 0.25206008553504944,
+        "other_mean": 0.4032171964645386
+      },
+      "G1024_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11559934318555008,
+        "auc": 0.9486754241926655,
+        "genuine_mean": 0.25206008553504944,
+        "other_mean": 0.4032171964645386
+      }
+    },
+    "stage_annealing": {
+      "raw_1024bit": {
+        "scenario": "raw_1024bit",
+        "eer": 0.09529454022988505,
+        "auc": 0.9654579955186098,
+        "genuine_mean": 0.261323481798172,
+        "other_mean": 0.4646416902542114
+      },
+      "G128_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.04991789819376026,
+        "auc": 0.9882735163030729,
+        "genuine_mean": 0.27384671568870544,
+        "other_mean": 0.4981706738471985
+      },
+      "G128_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.1425287356321839,
+        "auc": 0.9360645867542419,
+        "genuine_mean": 0.27384671568870544,
+        "other_mean": 0.46442168951034546
+      },
+      "G256_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.019376026272577996,
+        "auc": 0.996060677144421,
+        "genuine_mean": 0.27542781829833984,
+        "other_mean": 0.49975624680519104
+      },
+      "G256_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.13251231527093596,
+        "auc": 0.9477680037532253,
+        "genuine_mean": 0.27542781829833984,
+        "other_mean": 0.46456730365753174
+      },
+      "G512_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.00935960591133005,
+        "auc": 0.9993252013449058,
+        "genuine_mean": 0.27121466398239136,
+        "other_mean": 0.49907922744750977
+      },
+      "G512_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.10492610837438424,
+        "auc": 0.9596927046680741,
+        "genuine_mean": 0.27121466398239136,
+        "other_mean": 0.4658094048500061
+      },
+      "G768_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.009688013136288998,
+        "auc": 0.9996133395887091,
+        "genuine_mean": 0.27278026938438416,
+        "other_mean": 0.4990391433238983
+      },
+      "G768_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.10952380952380952,
+        "auc": 0.9579017124091016,
+        "genuine_mean": 0.27278026938438416,
+        "other_mean": 0.4648565649986267
+      },
+      "G1024_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.11494252873563218,
+        "auc": 0.9568918601923528,
+        "genuine_mean": 0.27431175112724304,
+        "other_mean": 0.4648161828517914
+      },
+      "G1024_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11494252873563218,
+        "auc": 0.9568918601923528,
+        "genuine_mean": 0.27431175112724304,
+        "other_mean": 0.4648161828517914
+      }
+    },
+    "intra_consistency": {
+      "raw_1024bit": {
+        "scenario": "raw_1024bit",
+        "eer": 0.12399425287356322,
+        "auc": 0.9528875248015873,
+        "genuine_mean": 0.2348109632730484,
+        "other_mean": 0.45348691940307617
+      },
+      "G128_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.03793103448275862,
+        "auc": 0.9826354679802956,
+        "genuine_mean": 0.2395833283662796,
+        "other_mean": 0.4990776479244232
+      },
+      "G128_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.13924466338259442,
+        "auc": 0.9299824067558058,
+        "genuine_mean": 0.2395833283662796,
+        "other_mean": 0.4530788064002991
+      },
+      "G256_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.024302134646962233,
+        "auc": 0.9919778716084136,
+        "genuine_mean": 0.24588914215564728,
+        "other_mean": 0.49888136982917786
+      },
+      "G256_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.13382594417077176,
+        "auc": 0.9402099460473844,
+        "genuine_mean": 0.24588914215564728,
+        "other_mean": 0.4532122313976288
+      },
+      "G512_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.012807881773399015,
+        "auc": 0.9974020642739855,
+        "genuine_mean": 0.23942522704601288,
+        "other_mean": 0.4987312853336334
+      },
+      "G512_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11921182266009853,
+        "auc": 0.947911877394636,
+        "genuine_mean": 0.23942522704601288,
+        "other_mean": 0.45264649391174316
+      },
+      "G768_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.010180623973727421,
+        "auc": 0.9984549221987646,
+        "genuine_mean": 0.24301835894584656,
+        "other_mean": 0.4976487457752228
+      },
+      "G768_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.12331691297208539,
+        "auc": 0.9496661193212917,
+        "genuine_mean": 0.24301835894584656,
+        "other_mean": 0.4526668190956116
+      },
+      "G1024_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.12348111658456486,
+        "auc": 0.9489944483540542,
+        "genuine_mean": 0.24370814859867096,
+        "other_mean": 0.45323485136032104
+      },
+      "G1024_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.12348111658456486,
+        "auc": 0.9489944483540542,
+        "genuine_mean": 0.24370814859867096,
+        "other_mean": 0.45323485136032104
+      }
+    },
+    "intra_outer": {
+      "raw_1024bit": {
+        "scenario": "raw_1024bit",
+        "eer": 0.09744971264367816,
+        "auc": 0.9628192562944717,
+        "genuine_mean": 0.23892532289028168,
+        "other_mean": 0.47815215587615967
+      },
+      "G128_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.06551724137931035,
+        "auc": 0.984995699429197,
+        "genuine_mean": 0.24996279180049896,
+        "other_mean": 0.5002027153968811
+      },
+      "G128_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.13481116584564862,
+        "auc": 0.9402549065603253,
+        "genuine_mean": 0.24996279180049896,
+        "other_mean": 0.4754028022289276
+      },
+      "G256_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.04958949096880132,
+        "auc": 0.9805016029400266,
+        "genuine_mean": 0.2556919753551483,
+        "other_mean": 0.49891728162765503
+      },
+      "G256_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.12807881773399016,
+        "auc": 0.9402994761122839,
+        "genuine_mean": 0.2556919753551483,
+        "other_mean": 0.4786009192466736
+      },
+      "G512_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.011822660098522168,
+        "auc": 0.9987301587301588,
+        "genuine_mean": 0.24949777126312256,
+        "other_mean": 0.49942657351493835
+      },
+      "G512_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.12183908045977011,
+        "auc": 0.9570283055751037,
+        "genuine_mean": 0.24949777126312256,
+        "other_mean": 0.47788381576538086
+      },
+      "G768_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.017898193760262728,
+        "auc": 0.996668230510595,
+        "genuine_mean": 0.251054048538208,
+        "other_mean": 0.4991381764411926
+      },
+      "G768_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11412151067323481,
+        "auc": 0.9546633825944171,
+        "genuine_mean": 0.251054048538208,
+        "other_mean": 0.4779028296470642
+      },
+      "G1024_unknown": {
+        "scenario": "unknown_key",
+        "eer": 0.11412151067323481,
+        "auc": 0.9550152474783017,
+        "genuine_mean": 0.2513950765132904,
+        "other_mean": 0.47810736298561096
+      },
+      "G1024_stolen": {
+        "scenario": "stolen_key",
+        "eer": 0.11412151067323481,
+        "auc": 0.9550152474783017,
+        "genuine_mean": 0.2513950765132904,
+        "other_mean": 0.47810736298561096
+      }
+    }
+  }
+}

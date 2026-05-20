@@ -1,0 +1,328 @@
+{
+  "bit_index_correlations": {
+    "corr(bit_index, train_genuine_flip_rate)": 0.012935955688720791,
+    "corr(bit_index, test_genuine_flip_rate)": -0.037980465451247204,
+    "corr(bit_index, train_impostor_diff_rate)": -0.023092960806784316,
+    "corr(bit_index, test_impostor_diff_rate)": -0.013801685139775425,
+    "corr(bit_index, train_confidence_mean)": 0.014350849526442647,
+    "corr(bit_index, test_confidence_mean)": 0.02054627962844557,
+    "corr(bit_index, train_stable_discriminative_score)": -0.028117729761632217,
+    "corr(bit_index, test_stable_discriminative_score)": 0.02114364851975589,
+    "corr(bit_index, train_bit_balance_score)": -0.02997964757277487,
+    "corr(bit_index, test_bit_balance_score)": -0.009619582612104953
+  },
+  "score_correlations": {
+    "B3_constant_fixed_eta0p05": {
+      "corr(score, train_genuine_flip_rate)": null,
+      "corr(score, train_impostor_diff_rate)": null,
+      "corr(score, train_confidence_mean)": null,
+      "corr(score, train_bit_balance_score)": null,
+      "corr(score, test_genuine_flip_rate)": null,
+      "corr(score, test_impostor_diff_rate)": null
+    },
+    "B4_train_confidence_mean_reference_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.37077119425320065,
+      "corr(score, train_impostor_diff_rate)": -0.3351001948726182,
+      "corr(score, train_confidence_mean)": 0.66565900900405,
+      "corr(score, train_bit_balance_score)": -0.3886959052049964,
+      "corr(score, test_genuine_flip_rate)": -0.31041647045285675,
+      "corr(score, test_impostor_diff_rate)": -0.3118022577221301
+    },
+    "R1_confidence_median_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.4051709295180945,
+      "corr(score, train_impostor_diff_rate)": -0.3180913113889348,
+      "corr(score, train_confidence_mean)": 0.6276657572392921,
+      "corr(score, train_bit_balance_score)": -0.3570281167032829,
+      "corr(score, test_genuine_flip_rate)": -0.2971596081499027,
+      "corr(score, test_impostor_diff_rate)": -0.29463763520674174
+    },
+    "R2_genuine_stability_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.9655824124248762,
+      "corr(score, train_impostor_diff_rate)": -0.2695216386380688,
+      "corr(score, train_confidence_mean)": 0.3528504261514501,
+      "corr(score, train_bit_balance_score)": -0.25504186790924677,
+      "corr(score, test_genuine_flip_rate)": -0.21794489301471304,
+      "corr(score, test_impostor_diff_rate)": -0.23129447006607623
+    },
+    "R3_impostor_separation_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": 0.1336092997765001,
+      "corr(score, train_impostor_diff_rate)": 0.43163034827104463,
+      "corr(score, train_confidence_mean)": -0.3384968777643463,
+      "corr(score, train_bit_balance_score)": 0.6934623519605523,
+      "corr(score, test_genuine_flip_rate)": 0.2745896101287983,
+      "corr(score, test_impostor_diff_rate)": 0.4167631093598067
+    },
+    "R4_stable_discriminative_lambda0p5_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.42946603525905175,
+      "corr(score, train_impostor_diff_rate)": 0.4114786538463575,
+      "corr(score, train_confidence_mean)": -0.24191040060168442,
+      "corr(score, train_bit_balance_score)": 0.5879932965437297,
+      "corr(score, test_genuine_flip_rate)": 0.24863788648637009,
+      "corr(score, test_impostor_diff_rate)": 0.4114269595194381
+    },
+    "R4_stable_discriminative_lambda0p5_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.42946603525905175,
+      "corr(score, train_impostor_diff_rate)": 0.4114786538463575,
+      "corr(score, train_confidence_mean)": -0.24191040060168442,
+      "corr(score, train_bit_balance_score)": 0.5879932965437297,
+      "corr(score, test_genuine_flip_rate)": 0.24863788648637009,
+      "corr(score, test_impostor_diff_rate)": 0.4114269595194381
+    },
+    "R4_stable_discriminative_lambda1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.543563856084626,
+      "corr(score, train_impostor_diff_rate)": 0.3928612983216533,
+      "corr(score, train_confidence_mean)": -0.2101180807238909,
+      "corr(score, train_bit_balance_score)": 0.518268172077891,
+      "corr(score, test_genuine_flip_rate)": 0.2316986111470513,
+      "corr(score, test_impostor_diff_rate)": 0.3980407227353285
+    },
+    "R4_stable_discriminative_lambda1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.543563856084626,
+      "corr(score, train_impostor_diff_rate)": 0.3928612983216533,
+      "corr(score, train_confidence_mean)": -0.2101180807238909,
+      "corr(score, train_bit_balance_score)": 0.518268172077891,
+      "corr(score, test_genuine_flip_rate)": 0.2316986111470513,
+      "corr(score, test_impostor_diff_rate)": 0.3980407227353285
+    },
+    "R4_stable_discriminative_lambda2_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.631748773750122,
+      "corr(score, train_impostor_diff_rate)": 0.36426774174301596,
+      "corr(score, train_confidence_mean)": -0.17463413247939227,
+      "corr(score, train_bit_balance_score)": 0.4339752166459668,
+      "corr(score, test_genuine_flip_rate)": 0.20261375989035155,
+      "corr(score, test_impostor_diff_rate)": 0.3701221126929716
+    },
+    "R4_stable_discriminative_lambda2_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.631748773750122,
+      "corr(score, train_impostor_diff_rate)": 0.36426774174301596,
+      "corr(score, train_confidence_mean)": -0.17463413247939227,
+      "corr(score, train_bit_balance_score)": 0.4339752166459668,
+      "corr(score, test_genuine_flip_rate)": 0.20261375989035155,
+      "corr(score, test_impostor_diff_rate)": 0.3701221126929716
+    },
+    "R4_stable_discriminative_lambda3_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.6705616839477023,
+      "corr(score, train_impostor_diff_rate)": 0.3426171101845409,
+      "corr(score, train_confidence_mean)": -0.15306180429953595,
+      "corr(score, train_bit_balance_score)": 0.38115021679751004,
+      "corr(score, test_genuine_flip_rate)": 0.18168000069090337,
+      "corr(score, test_impostor_diff_rate)": 0.34738612082679554
+    },
+    "R4_stable_discriminative_lambda3_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6705616839477023,
+      "corr(score, train_impostor_diff_rate)": 0.3426171101845409,
+      "corr(score, train_confidence_mean)": -0.15306180429953595,
+      "corr(score, train_bit_balance_score)": 0.38115021679751004,
+      "corr(score, test_genuine_flip_rate)": 0.18168000069090337,
+      "corr(score, test_impostor_diff_rate)": 0.34738612082679554
+    },
+    "R5_stable_discriminative_ratio_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.7896631290722569,
+      "corr(score, train_impostor_diff_rate)": 0.1700421673386257,
+      "corr(score, train_confidence_mean)": -0.03490405999861052,
+      "corr(score, train_bit_balance_score)": 0.1540665756065727,
+      "corr(score, test_genuine_flip_rate)": 0.05510766247064504,
+      "corr(score, test_impostor_diff_rate)": 0.17150492271838647
+    },
+    "R5_stable_discriminative_ratio_clipped_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.7656082813395683,
+      "corr(score, train_impostor_diff_rate)": 0.2186426425634661,
+      "corr(score, train_confidence_mean)": -0.06391126939351859,
+      "corr(score, train_bit_balance_score)": 0.19485397024624404,
+      "corr(score, test_genuine_flip_rate)": 0.08570223898061985,
+      "corr(score, test_impostor_diff_rate)": 0.21597301833847624
+    },
+    "R6_balance_aware_stability_alpha0p1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.9571633626190943,
+      "corr(score, train_impostor_diff_rate)": -0.2337861557881544,
+      "corr(score, train_confidence_mean)": 0.32594182105511305,
+      "corr(score, train_bit_balance_score)": -0.19029496584686784,
+      "corr(score, test_genuine_flip_rate)": -0.19424763173550455,
+      "corr(score, test_impostor_diff_rate)": -0.19473385306112598
+    },
+    "R6_balance_aware_stability_alpha0p2_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.9373218330249539,
+      "corr(score, train_impostor_diff_rate)": -0.19222981941078524,
+      "corr(score, train_confidence_mean)": 0.29272880088776426,
+      "corr(score, train_bit_balance_score)": -0.12214547884579507,
+      "corr(score, test_genuine_flip_rate)": -0.166069105851308,
+      "corr(score, test_impostor_diff_rate)": -0.153965695090092
+    },
+    "R6_balance_aware_stability_alpha0p5_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.8326762704877305,
+      "corr(score, train_impostor_diff_rate)": -0.06502046997420735,
+      "corr(score, train_confidence_mean)": 0.18074651735293282,
+      "corr(score, train_bit_balance_score)": 0.07653546634018543,
+      "corr(score, test_genuine_flip_rate)": -0.07841738847498257,
+      "corr(score, test_impostor_diff_rate)": -0.031072137278127538
+    },
+    "R7_confidence_stability_hybrid_w0p5_0p5_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.7959149011625882,
+      "corr(score, train_impostor_diff_rate)": -0.31486776441124203,
+      "corr(score, train_confidence_mean)": 0.5766506182103026,
+      "corr(score, train_bit_balance_score)": -0.3458205152885339,
+      "corr(score, test_genuine_flip_rate)": -0.2898276874131574,
+      "corr(score, test_impostor_diff_rate)": -0.28471364910307784
+    },
+    "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.9129392333296045,
+      "corr(score, train_impostor_diff_rate)": -0.2977898721065131,
+      "corr(score, train_confidence_mean)": 0.4869721835432315,
+      "corr(score, train_bit_balance_score)": -0.30980736901747,
+      "corr(score, test_genuine_flip_rate)": -0.2625329370194541,
+      "corr(score, test_impostor_diff_rate)": -0.26359940174424157
+    },
+    "R7_confidence_stability_hybrid_w0p7_0p3_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6241360073398228,
+      "corr(score, train_impostor_diff_rate)": -0.3268704661303089,
+      "corr(score, train_confidence_mean)": 0.6365888166455137,
+      "corr(score, train_bit_balance_score)": -0.37167981899656816,
+      "corr(score, test_genuine_flip_rate)": -0.3069322811949653,
+      "corr(score, test_impostor_diff_rate)": -0.29939172896949257
+    },
+    "R8_confidence_discriminative_hybrid_w0p5_0p5_lambda1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.6473882877335534,
+      "corr(score, train_impostor_diff_rate)": 0.03876840463712802,
+      "corr(score, train_confidence_mean)": 0.3221514450559817,
+      "corr(score, train_bit_balance_score)": 0.08937210429857895,
+      "corr(score, test_genuine_flip_rate)": -0.05765744232135927,
+      "corr(score, test_impostor_diff_rate)": 0.05912524571999922
+    },
+    "R8_confidence_discriminative_hybrid_w0p5_0p5_lambda1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6473882877335534,
+      "corr(score, train_impostor_diff_rate)": 0.03876840463712802,
+      "corr(score, train_confidence_mean)": 0.3221514450559817,
+      "corr(score, train_bit_balance_score)": 0.08937210429857895,
+      "corr(score, test_genuine_flip_rate)": -0.05765744232135927,
+      "corr(score, test_impostor_diff_rate)": 0.05912524571999922
+    },
+    "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.6390623093157709,
+      "corr(score, train_impostor_diff_rate)": 0.24703123633995752,
+      "corr(score, train_confidence_mean)": 0.04971251999296235,
+      "corr(score, train_bit_balance_score)": 0.34059291248896745,
+      "corr(score, test_genuine_flip_rate)": 0.10353843304604038,
+      "corr(score, test_impostor_diff_rate)": 0.2599790837847257
+    },
+    "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6390623093157709,
+      "corr(score, train_impostor_diff_rate)": 0.24703123633995752,
+      "corr(score, train_confidence_mean)": 0.04971251999296235,
+      "corr(score, train_bit_balance_score)": 0.34059291248896745,
+      "corr(score, test_genuine_flip_rate)": 0.10353843304604038,
+      "corr(score, test_impostor_diff_rate)": 0.2599790837847257
+    },
+    "R8_confidence_discriminative_hybrid_w0p7_0p3_lambda1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.5546638592347221,
+      "corr(score, train_impostor_diff_rate)": -0.16738301174070022,
+      "corr(score, train_confidence_mean)": 0.540569837044386,
+      "corr(score, train_bit_balance_score)": -0.16789234674363915,
+      "corr(score, test_genuine_flip_rate)": -0.20352526261959725,
+      "corr(score, test_impostor_diff_rate)": -0.1414894105954357
+    },
+    "R8_confidence_discriminative_hybrid_w0p7_0p3_lambda1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.5546638592347221,
+      "corr(score, train_impostor_diff_rate)": -0.16738301174070022,
+      "corr(score, train_confidence_mean)": 0.540569837044386,
+      "corr(score, train_bit_balance_score)": -0.16789234674363915,
+      "corr(score, test_genuine_flip_rate)": -0.20352526261959725,
+      "corr(score, test_impostor_diff_rate)": -0.1414894105954357
+    },
+    "R8_confidence_discriminative_hybrid_w0p5_0p5_lambda2_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.6849700347929624,
+      "corr(score, train_impostor_diff_rate)": 0.01986086876609725,
+      "corr(score, train_confidence_mean)": 0.3347990888358338,
+      "corr(score, train_bit_balance_score)": 0.029497141464622227,
+      "corr(score, test_genuine_flip_rate)": -0.07354720292703407,
+      "corr(score, test_impostor_diff_rate)": 0.039243815706213186
+    },
+    "R8_confidence_discriminative_hybrid_w0p5_0p5_lambda2_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6849700347929624,
+      "corr(score, train_impostor_diff_rate)": 0.01986086876609725,
+      "corr(score, train_confidence_mean)": 0.3347990888358338,
+      "corr(score, train_bit_balance_score)": 0.029497141464622227,
+      "corr(score, test_genuine_flip_rate)": -0.07354720292703407,
+      "corr(score, test_impostor_diff_rate)": 0.039243815706213186
+    },
+    "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda2_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.7043506043535941,
+      "corr(score, train_impostor_diff_rate)": 0.21312047865233286,
+      "corr(score, train_confidence_mean)": 0.0828653704531639,
+      "corr(score, train_bit_balance_score)": 0.254044393608098,
+      "corr(score, test_genuine_flip_rate)": 0.07209008879131681,
+      "corr(score, test_impostor_diff_rate)": 0.22549269246230258
+    },
+    "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda2_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.7043506043535941,
+      "corr(score, train_impostor_diff_rate)": 0.21312047865233286,
+      "corr(score, train_confidence_mean)": 0.0828653704531639,
+      "corr(score, train_bit_balance_score)": 0.254044393608098,
+      "corr(score, test_genuine_flip_rate)": 0.07209008879131681,
+      "corr(score, test_impostor_diff_rate)": 0.22549269246230258
+    },
+    "R8_confidence_discriminative_hybrid_w0p7_0p3_lambda2_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.5748256924996065,
+      "corr(score, train_impostor_diff_rate)": -0.1712690917670913,
+      "corr(score, train_confidence_mean)": 0.5391928505575743,
+      "corr(score, train_bit_balance_score)": -0.1929057996574235,
+      "corr(score, test_genuine_flip_rate)": -0.20770320144405782,
+      "corr(score, test_impostor_diff_rate)": -0.14626872442281438
+    },
+    "R8_confidence_discriminative_hybrid_w0p7_0p3_lambda2_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.5748256924996065,
+      "corr(score, train_impostor_diff_rate)": -0.1712690917670913,
+      "corr(score, train_confidence_mean)": 0.5391928505575743,
+      "corr(score, train_bit_balance_score)": -0.1929057996574235,
+      "corr(score, test_genuine_flip_rate)": -0.20770320144405782,
+      "corr(score, test_impostor_diff_rate)": -0.14626872442281438
+    },
+    "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.4461147942639686,
+      "corr(score, train_impostor_diff_rate)": 0.12056382729963817,
+      "corr(score, train_confidence_mean)": 0.13653886520640532,
+      "corr(score, train_bit_balance_score)": 0.34779492856156974,
+      "corr(score, test_genuine_flip_rate)": 0.025392402698829735,
+      "corr(score, test_impostor_diff_rate)": 0.1394388776387
+    },
+    "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.4461147942639686,
+      "corr(score, train_impostor_diff_rate)": 0.12056382729963817,
+      "corr(score, train_confidence_mean)": 0.13653886520640532,
+      "corr(score, train_bit_balance_score)": 0.34779492856156974,
+      "corr(score, test_genuine_flip_rate)": 0.025392402698829735,
+      "corr(score, test_impostor_diff_rate)": 0.1394388776387
+    },
+    "R9_full_hybrid_w0p2_0p35_0p35_0p1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.6027216525675019,
+      "corr(score, train_impostor_diff_rate)": 0.05096159350717817,
+      "corr(score, train_confidence_mean)": 0.17962746606747632,
+      "corr(score, train_bit_balance_score)": 0.2515493867229894,
+      "corr(score, test_genuine_flip_rate)": -0.017057193082978987,
+      "corr(score, test_impostor_diff_rate)": 0.07537696343760927
+    },
+    "R9_full_hybrid_w0p2_0p35_0p35_0p1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.6027216525675019,
+      "corr(score, train_impostor_diff_rate)": 0.05096159350717817,
+      "corr(score, train_confidence_mean)": 0.17962746606747632,
+      "corr(score, train_bit_balance_score)": 0.2515493867229894,
+      "corr(score, test_genuine_flip_rate)": -0.017057193082978987,
+      "corr(score, test_impostor_diff_rate)": 0.07537696343760927
+    },
+    "R9_full_hybrid_w0p15_0p4_0p35_0p1_eta0p06": {
+      "corr(score, train_genuine_flip_rate)": -0.636012644181626,
+      "corr(score, train_impostor_diff_rate)": 0.05351399476928848,
+      "corr(score, train_confidence_mean)": 0.14921174997090092,
+      "corr(score, train_bit_balance_score)": 0.2525244349419067,
+      "corr(score, test_genuine_flip_rate)": -0.009266932284322144,
+      "corr(score, test_impostor_diff_rate)": 0.07882651176772297
+    },
+    "R9_full_hybrid_w0p15_0p4_0p35_0p1_eta0p08": {
+      "corr(score, train_genuine_flip_rate)": -0.636012644181626,
+      "corr(score, train_impostor_diff_rate)": 0.05351399476928848,
+      "corr(score, train_confidence_mean)": 0.14921174997090092,
+      "corr(score, train_bit_balance_score)": 0.2525244349419067,
+      "corr(score, test_genuine_flip_rate)": -0.009266932284322144,
+      "corr(score, test_impostor_diff_rate)": 0.07882651176772297
+    }
+  }
+}

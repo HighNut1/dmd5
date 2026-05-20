@@ -1,0 +1,48 @@
+{
+  "generated_utc": "2026-05-11T08:43:34.954076+00:00",
+  "pareto_v1_1_valid": true,
+  "unknown_audit_integrated": true,
+  "num_total_points": 15,
+  "num_safe_feasible_points": 4,
+  "num_deploy_feasible_points": 1,
+  "postlow_fixed_unknown_far": 0.0,
+  "postlow_unknown_eer_ci": [
+    0.001901375205254516,
+    0.002629741379310345
+  ],
+  "postlow_unknown_risk_status": "rejected",
+  "postlow_structural_drift_status": "fail",
+  "postlow_pareto_role": "informative_but_infeasible",
+  "main_ctm_safe_feasible": true,
+  "main_ctm_deploy_feasible": true,
+  "rawbinary_tradeoff_detected": true,
+  "safe_feasible_frontier_available": true,
+  "recommend_stageB_refine_tail_v2": true,
+  "recommendation_text": "Pareto V1.1 已整合 unknown-key 审计，并把 fixed-threshold FAR、bootstrap CI 与 unknown_risk_status 回填到主表中。 PostLow fixed FAR 为 0，但 unknown EER bootstrap 稳定超标且结构漂移明显，其 observed unknown-key EER 约为 0.002284。 因此 PostLow 保留为 informative but infeasible point，不作为最终候选。 当前主 CTM 是安全可行区域内的平衡方案，safe_feasible=true，deploy_feasible=true。 RawBinary 点显示 overlap 与 CTM EER 的 tradeoff，FreezeBN 与 Rank+Imp 分别位于不同折中方向上。 后续 Tail-v2 的新点应追加进入 V1.1 表，并判断是否进入 safe feasible frontier；如果只是局部改善而没有进入安全可行前沿，就应停止继续调参并写成 tradeoff 结论。",
+  "safe_feasible_frontier_points": [
+    "freezebn_shortstep_best"
+  ],
+  "deploy_feasible_frontier_points": [
+    "main_reliability_chaotic_ctm"
+  ],
+  "missing_sources": [],
+  "plots_saved": [
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown_v1_1.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown_feasible_v1_1.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_revocation_feasible_v1_1.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/overlap_vs_ctm_feasible_v1_1.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_ctm_v1_1.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/pareto_clean_overview_v1_1.png"
+  ],
+  "plots_skipped": [],
+  "source_paths": {
+    "v1_master_table_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table.csv",
+    "v1_decision_report_json": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_decision_report.json",
+    "v1_report_md": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report.md",
+    "unknown_audit_summary_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_summary.csv",
+    "fixed_threshold_audit_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/fixed_threshold_audit.csv",
+    "bootstrap_unknown_ci_csv": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/bootstrap_unknown_ci.csv",
+    "unknown_audit_decision_report_json": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_decision_report.json",
+    "unknown_audit_report_md": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/reports/unknown_key_audit_report.md"
+  }
+}

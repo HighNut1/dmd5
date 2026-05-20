@@ -1,0 +1,35 @@
+{
+  "protocol_name": "genuine",
+  "num_records": 210,
+  "num_bits": 512,
+  "overall_mean_flip_rate": 0.26961496472358704,
+  "bit_flip_rate_mean": 0.26961496472358704,
+  "bit_flip_rate_std": 0.053488172590732574,
+  "bit_flip_rate_min": 0.1190476194024086,
+  "bit_flip_rate_max": 0.4476190507411957,
+  "bit_flip_rate_median": 0.2666666805744171,
+  "top10_most_stable_bits": [
+    356,
+    8,
+    507,
+    368,
+    379,
+    280,
+    478,
+    509,
+    4,
+    385
+  ],
+  "top10_most_unstable_bits": [
+    23,
+    75,
+    180,
+    325,
+    117,
+    247,
+    135,
+    300,
+    11,
+    430
+  ]
+}

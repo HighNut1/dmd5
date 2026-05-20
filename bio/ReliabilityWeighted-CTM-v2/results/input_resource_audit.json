@@ -1,0 +1,186 @@
+{
+  "resources": {
+    "datahub_manifests": {
+      "fvc2004_current_finetune_train": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 2825397
+      },
+      "fvc2004_current_final_test": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 193177
+      }
+    },
+    "r0_embeddings": {
+      "train": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 25570922
+      },
+      "test": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 1837884
+      }
+    },
+    "ofg_g2_embeddings": {
+      "train": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 29555636
+      },
+      "test": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 2345238
+      },
+      "fallback_search_root": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings",
+      "fallback_hits": []
+    },
+    "final_d4_selected_resources": {
+      "preferred_search_roots": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+        "/root/autodl-tmp/cui/bio/CTM-Net-v1",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval"
+      ],
+      "configured_final_d4_config": {
+        "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 3105
+      },
+      "configured_profile_cache": {
+        "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 796718
+      },
+      "profile_cache_hits": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl"
+      ],
+      "selected_json_hits": [
+        "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/results/selected_bit_source.json",
+        "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/selected_bit_source.json",
+        "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/selected_bit_source.json",
+        "/root/autodl-tmp/cui/bio/Auto-Innovation-Search/v1/results/selected_method_design.json",
+        "/root/autodl-tmp/cui/bio/ConfidenceWeighted-CTM-Calibrated-v1/results/selected_frozen_config.json"
+      ],
+      "mask_json_hits": [],
+      "user_key_hits": [
+        "/root/autodl-tmp/cui/bio/results/ctm_eval/user_keys_768.json",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_128.json",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_256.json",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_512.json",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_768.json",
+        "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_1024.json",
+        "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_128.json",
+        "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_256.json",
+        "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_512.json",
+        "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_768.json",
+        "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_1024.json"
+      ],
+      "selected_available": true,
+      "selected_resource_mode": "profile_cache_seed0"
+    },
+    "anchors": {
+      "baseline_eer": 0.07289326765188835,
+      "r0_replay_eer": 0.0727224958949097,
+      "r0_hard_full1024_eer": 0.07816091954022988,
+      "allpairs_eer": 0.0927801724137931,
+      "overlap_proxy": 0.056689453124999956,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.4090328508615494,
+      "diagnostic_weighted_best": 0.06748768472906404,
+      "diagnostic_ternary_best": 0.07142857142857142,
+      "calibrated_weighted_final": 0.07717569786535304,
+      "r0_weighted_selected_diagnostic_eer": 0.0722495894909688,
+      "ofg_g2_hard_final_d4_eer": 0.0740952380952381
+    }
+  },
+  "embedding_sources": [
+    {
+      "source_id": "R0_DataHub_Replay",
+      "checkpoint": "DataHub/v1_experiment_readiness/r0_replay",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 25570922
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 1837884
+      },
+      "pair_available": true
+    },
+    {
+      "source_id": "OFGv1_G2_multichannel_epoch001",
+      "checkpoint": "OFG-HashNet-v1/G2_OFG_multichannel/epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 29555636
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "is_file": true,
+        "is_dir": false,
+        "size": 2345238
+      },
+      "pair_available": true
+    }
+  ],
+  "r0_embedding_available": true,
+  "ofg_g2_embedding_available": true,
+  "final_d4_selected_resources_available": true,
+  "selected_resource_mode": "profile_cache_seed0",
+  "actually_trained": false,
+  "model_modified": false,
+  "backbone_modified": false,
+  "checkpoint_modified": false,
+  "datahub_modified": false,
+  "ctm_selected_bit_loss_used": false,
+  "rab_hard_pair_used": false,
+  "nct_used": false,
+  "ssl_used": false,
+  "new_augmented_images_generated": false,
+  "downloads_performed": false,
+  "gate_passed": true,
+  "gate_failed": false,
+  "gate_reasons": []
+}

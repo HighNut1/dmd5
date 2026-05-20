@@ -1,0 +1,23 @@
+{
+  "bqct_margin_retrain_v1_valid": true,
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "num_groups_run": 5,
+  "num_checkpoints_evaluated": 22,
+  "deploy_candidate_available": false,
+  "safe_margin_quality_improvement_available": false,
+  "near_zero_reduction_observed": true,
+  "selected_bit_quality_improvement_observed": true,
+  "security_failure_observed": false,
+  "stability_failure_observed": false,
+  "best_candidate_group": "M5_margin_decorr_ablation",
+  "best_candidate_checkpoint": "batch5",
+  "best_candidate_role": "near_zero_only_not_candidate",
+  "recommend_margin_retrain_v2": true,
+  "recommend_stop_margin_retrain": false,
+  "recommend_back_to_loader_align": false,
+  "plots_skipped": false,
+  "py_compile_passed": true,
+  "recommendation_text": "R0 门禁通过，Z0 无训练导出门禁通过。本轮训练从 aligned checkpoint 初始化，没有使用旧 annealing checkpoint，也没有向旧目录写入结果。margin loss 观察到 near-zero 降低。M3/M4 selected-bit margin/quality 没有稳定改善 CTM compatibility；本轮轻微 selected-bit gap 改善主要来自其他组。deploy candidate 尚未出现。safe margin quality improvement 尚未出现。安全门禁方面没有观察到 unknown/revocation 失败。稳定性方面没有观察到超阈值 bit flip 风险。下一步建议继续 v2，围绕有效组做更细学习率和 lambda 扫描。",
+  "report_path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v1/reports/bqct_guided_margin_retrain_v1_report.md"
+}

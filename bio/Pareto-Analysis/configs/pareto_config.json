@@ -1,0 +1,97 @@
+{
+  "mode_line": "PARETO-ANALYSIS-V1 MODE: multi-objective frontier analysis for fingerprint cancelable binary template protection; no training; no old-directory writes.",
+  "output_root": "/root/autodl-tmp/cui/bio/Pareto-Analysis",
+  "source_candidates": {
+    "final_d4_results_json": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json"
+    ],
+    "final_d4_config_json": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json"
+    ],
+    "final_d4_manifest_json": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json"
+    ],
+    "frozen_d4_summary_json": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/frozen_d4_summary_for_paper.json"
+    ],
+    "final_d4_selected_bits_audit_csv": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv"
+    ],
+    "paper_results_dir": [
+      "/root/autodl-tmp/cui/bio/Paper-Results",
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results"
+    ],
+    "paper_results_plots_dir": [
+      "/root/autodl-tmp/cui/bio/Paper-Results/plots_data",
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/plots_data"
+    ],
+    "paper_results_tables_dir": [
+      "/root/autodl-tmp/cui/bio/Paper-Results/tables",
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables"
+    ],
+    "paper_results_results_dir": [
+      "/root/autodl-tmp/cui/bio/Paper-Results/results",
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/results"
+    ],
+    "ctm_main_results_csv": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/main_results.csv"
+    ],
+    "ctm_security_metrics_csv": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/security_metrics.csv"
+    ],
+    "kcnct_retest_ablation_csv": [
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/tables_for_paper/kcnct_retest_ablation.csv"
+    ],
+    "stage1_summary_csv": [
+      "/root/autodl-tmp/cui/bio/Stage1-Threshold-Ranking/results/stage1_summary.csv",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_summary.csv"
+    ],
+    "stage1_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/Stage1-Threshold-Ranking/results/stage1_decision_report.json",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage1-Threshold-Ranking/results/stage1_decision_report.json"
+    ],
+    "stage2_summary_csv": [
+      "/root/autodl-tmp/cui/bio/Stage2-BinaryHead/results/stage2_summary.csv",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/stage2_summary.csv"
+    ],
+    "stage2_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/Stage2-BinaryHead/results/stage2_decision_report.json",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-BinaryHead/results/stage2_decision_report.json"
+    ],
+    "stage2_refine_summary_csv": [
+      "/root/autodl-tmp/cui/bio/Stage2-Refine/results/stage2_refine_summary.csv",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/stage2_refine_summary.csv"
+    ],
+    "stage2_refine_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/Stage2-Refine/results/stage2_refine_decision_report.json",
+      "/root/autodl-tmp/cui/bio/Chaos-Binarization-Improve/Stage2-Refine/results/stage2_refine_decision_report.json"
+    ],
+    "stageA_summary_csv": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv"
+    ],
+    "stageA_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_decision_report.json"
+    ],
+    "stageB_freezebn_v3_summary_csv": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/stageB_freezebn_v3_summary.csv"
+    ],
+    "best_freezebn_candidate_json": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/best_freezebn_candidate.json"
+    ],
+    "stageB_freezebn_v3_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/stageB_freezebn_v3_decision_report.json"
+    ],
+    "stageB_refine_tail_summary_csv": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/stageB_refine_tail_summary.csv"
+    ],
+    "best_tail_candidate_json": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/best_tail_candidate.json"
+    ],
+    "stageB_refine_tail_decision_report_json": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/stageB_refine_tail_decision_report.json"
+    ],
+    "d4_selected_bit_drift_csv": [
+      "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/d4_selected_bit_drift.csv"
+    ]
+  }
+}

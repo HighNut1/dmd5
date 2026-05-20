@@ -1,0 +1,17 @@
+{
+  "mode": "quick",
+  "data_root": "/root/autodl-tmp/cui/bio/data",
+  "external_audit_results": "/root/autodl-tmp/cui/bio/OFG-ExternalDataAudit/results",
+  "ofg_data_audit_results": "/root/autodl-tmp/cui/bio/OFG-DataAudit/results",
+  "output_root": "/root/autodl-tmp/cui/bio/DataHub/v1",
+  "image_size": 224,
+  "preserve_fvc2004_protocol_pixels_when_224": true,
+  "foreground_crop_external": true,
+  "max_samples_per_dataset": 25,
+  "debug_prior_panels_per_dataset": 5,
+  "overwrite_outputs": true,
+  "compressed_priors": true,
+  "validation_sample_limit": 200,
+  "adapter_smoke_batch_size": 2
+}
+

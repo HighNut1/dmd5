@@ -1,0 +1,4055 @@
+{
+  "labels": [
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::001",
+      "global_label_int": 0,
+      "local_finger_id": "001",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::002",
+      "global_label_int": 1,
+      "local_finger_id": "002",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::003",
+      "global_label_int": 2,
+      "local_finger_id": "003",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::004",
+      "global_label_int": 3,
+      "local_finger_id": "004",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::005",
+      "global_label_int": 4,
+      "local_finger_id": "005",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::006",
+      "global_label_int": 5,
+      "local_finger_id": "006",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::007",
+      "global_label_int": 6,
+      "local_finger_id": "007",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::008",
+      "global_label_int": 7,
+      "local_finger_id": "008",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::009",
+      "global_label_int": 8,
+      "local_finger_id": "009",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::010",
+      "global_label_int": 9,
+      "local_finger_id": "010",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::011",
+      "global_label_int": 10,
+      "local_finger_id": "011",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::012",
+      "global_label_int": 11,
+      "local_finger_id": "012",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::013",
+      "global_label_int": 12,
+      "local_finger_id": "013",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::014",
+      "global_label_int": 13,
+      "local_finger_id": "014",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::015",
+      "global_label_int": 14,
+      "local_finger_id": "015",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::016",
+      "global_label_int": 15,
+      "local_finger_id": "016",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::017",
+      "global_label_int": 16,
+      "local_finger_id": "017",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::018",
+      "global_label_int": 17,
+      "local_finger_id": "018",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::019",
+      "global_label_int": 18,
+      "local_finger_id": "019",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::020",
+      "global_label_int": 19,
+      "local_finger_id": "020",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::021",
+      "global_label_int": 20,
+      "local_finger_id": "021",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::022",
+      "global_label_int": 21,
+      "local_finger_id": "022",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::023",
+      "global_label_int": 22,
+      "local_finger_id": "023",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::024",
+      "global_label_int": 23,
+      "local_finger_id": "024",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::025",
+      "global_label_int": 24,
+      "local_finger_id": "025",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::026",
+      "global_label_int": 25,
+      "local_finger_id": "026",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::027",
+      "global_label_int": 26,
+      "local_finger_id": "027",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::028",
+      "global_label_int": 27,
+      "local_finger_id": "028",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::029",
+      "global_label_int": 28,
+      "local_finger_id": "029",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::030",
+      "global_label_int": 29,
+      "local_finger_id": "030",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::031",
+      "global_label_int": 30,
+      "local_finger_id": "031",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::032",
+      "global_label_int": 31,
+      "local_finger_id": "032",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::033",
+      "global_label_int": 32,
+      "local_finger_id": "033",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::034",
+      "global_label_int": 33,
+      "local_finger_id": "034",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::035",
+      "global_label_int": 34,
+      "local_finger_id": "035",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::036",
+      "global_label_int": 35,
+      "local_finger_id": "036",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::037",
+      "global_label_int": 36,
+      "local_finger_id": "037",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::038",
+      "global_label_int": 37,
+      "local_finger_id": "038",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::039",
+      "global_label_int": 38,
+      "local_finger_id": "039",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::040",
+      "global_label_int": 39,
+      "local_finger_id": "040",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::041",
+      "global_label_int": 40,
+      "local_finger_id": "041",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::042",
+      "global_label_int": 41,
+      "local_finger_id": "042",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::043",
+      "global_label_int": 42,
+      "local_finger_id": "043",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::044",
+      "global_label_int": 43,
+      "local_finger_id": "044",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::045",
+      "global_label_int": 44,
+      "local_finger_id": "045",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::046",
+      "global_label_int": 45,
+      "local_finger_id": "046",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::047",
+      "global_label_int": 46,
+      "local_finger_id": "047",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::048",
+      "global_label_int": 47,
+      "local_finger_id": "048",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::049",
+      "global_label_int": 48,
+      "local_finger_id": "049",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::050",
+      "global_label_int": 49,
+      "local_finger_id": "050",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::051",
+      "global_label_int": 50,
+      "local_finger_id": "051",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::052",
+      "global_label_int": 51,
+      "local_finger_id": "052",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::053",
+      "global_label_int": 52,
+      "local_finger_id": "053",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::054",
+      "global_label_int": 53,
+      "local_finger_id": "054",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::055",
+      "global_label_int": 54,
+      "local_finger_id": "055",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::056",
+      "global_label_int": 55,
+      "local_finger_id": "056",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::057",
+      "global_label_int": 56,
+      "local_finger_id": "057",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::058",
+      "global_label_int": 57,
+      "local_finger_id": "058",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::059",
+      "global_label_int": 58,
+      "local_finger_id": "059",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::060",
+      "global_label_int": 59,
+      "local_finger_id": "060",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::061",
+      "global_label_int": 60,
+      "local_finger_id": "061",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::062",
+      "global_label_int": 61,
+      "local_finger_id": "062",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::063",
+      "global_label_int": 62,
+      "local_finger_id": "063",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::064",
+      "global_label_int": 63,
+      "local_finger_id": "064",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::065",
+      "global_label_int": 64,
+      "local_finger_id": "065",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::066",
+      "global_label_int": 65,
+      "local_finger_id": "066",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::067",
+      "global_label_int": 66,
+      "local_finger_id": "067",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::068",
+      "global_label_int": 67,
+      "local_finger_id": "068",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::069",
+      "global_label_int": 68,
+      "local_finger_id": "069",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::070",
+      "global_label_int": 69,
+      "local_finger_id": "070",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::071",
+      "global_label_int": 70,
+      "local_finger_id": "071",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::072",
+      "global_label_int": 71,
+      "local_finger_id": "072",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::073",
+      "global_label_int": 72,
+      "local_finger_id": "073",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::074",
+      "global_label_int": 73,
+      "local_finger_id": "074",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::075",
+      "global_label_int": 74,
+      "local_finger_id": "075",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::076",
+      "global_label_int": 75,
+      "local_finger_id": "076",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::077",
+      "global_label_int": 76,
+      "local_finger_id": "077",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::078",
+      "global_label_int": 77,
+      "local_finger_id": "078",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::079",
+      "global_label_int": 78,
+      "local_finger_id": "079",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::080",
+      "global_label_int": 79,
+      "local_finger_id": "080",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::081",
+      "global_label_int": 80,
+      "local_finger_id": "081",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::082",
+      "global_label_int": 81,
+      "local_finger_id": "082",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::083",
+      "global_label_int": 82,
+      "local_finger_id": "083",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::084",
+      "global_label_int": 83,
+      "local_finger_id": "084",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::085",
+      "global_label_int": 84,
+      "local_finger_id": "085",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::086",
+      "global_label_int": 85,
+      "local_finger_id": "086",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::087",
+      "global_label_int": 86,
+      "local_finger_id": "087",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::088",
+      "global_label_int": 87,
+      "local_finger_id": "088",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::089",
+      "global_label_int": 88,
+      "local_finger_id": "089",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::090",
+      "global_label_int": 89,
+      "local_finger_id": "090",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::091",
+      "global_label_int": 90,
+      "local_finger_id": "091",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::092",
+      "global_label_int": 91,
+      "local_finger_id": "092",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::093",
+      "global_label_int": 92,
+      "local_finger_id": "093",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::094",
+      "global_label_int": 93,
+      "local_finger_id": "094",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::095",
+      "global_label_int": 94,
+      "local_finger_id": "095",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::096",
+      "global_label_int": 95,
+      "local_finger_id": "096",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::097",
+      "global_label_int": 96,
+      "local_finger_id": "097",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::098",
+      "global_label_int": 97,
+      "local_finger_id": "098",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::099",
+      "global_label_int": 98,
+      "local_finger_id": "099",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2002::DB1_A::100",
+      "global_label_int": 99,
+      "local_finger_id": "100",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::101",
+      "global_label_int": 100,
+      "local_finger_id": "101",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::102",
+      "global_label_int": 101,
+      "local_finger_id": "102",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::103",
+      "global_label_int": 102,
+      "local_finger_id": "103",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::104",
+      "global_label_int": 103,
+      "local_finger_id": "104",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::105",
+      "global_label_int": 104,
+      "local_finger_id": "105",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::106",
+      "global_label_int": 105,
+      "local_finger_id": "106",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::107",
+      "global_label_int": 106,
+      "local_finger_id": "107",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::108",
+      "global_label_int": 107,
+      "local_finger_id": "108",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::109",
+      "global_label_int": 108,
+      "local_finger_id": "109",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB1_B",
+      "global_finger_id": "FVC2002::DB1_B::110",
+      "global_label_int": 109,
+      "local_finger_id": "110",
+      "num_images": 8,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::001",
+      "global_label_int": 110,
+      "local_finger_id": "001",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::002",
+      "global_label_int": 111,
+      "local_finger_id": "002",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::003",
+      "global_label_int": 112,
+      "local_finger_id": "003",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::004",
+      "global_label_int": 113,
+      "local_finger_id": "004",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::005",
+      "global_label_int": 114,
+      "local_finger_id": "005",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::006",
+      "global_label_int": 115,
+      "local_finger_id": "006",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::007",
+      "global_label_int": 116,
+      "local_finger_id": "007",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::008",
+      "global_label_int": 117,
+      "local_finger_id": "008",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::009",
+      "global_label_int": 118,
+      "local_finger_id": "009",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::010",
+      "global_label_int": 119,
+      "local_finger_id": "010",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::011",
+      "global_label_int": 120,
+      "local_finger_id": "011",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::012",
+      "global_label_int": 121,
+      "local_finger_id": "012",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::013",
+      "global_label_int": 122,
+      "local_finger_id": "013",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::014",
+      "global_label_int": 123,
+      "local_finger_id": "014",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::015",
+      "global_label_int": 124,
+      "local_finger_id": "015",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::016",
+      "global_label_int": 125,
+      "local_finger_id": "016",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::017",
+      "global_label_int": 126,
+      "local_finger_id": "017",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::018",
+      "global_label_int": 127,
+      "local_finger_id": "018",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::019",
+      "global_label_int": 128,
+      "local_finger_id": "019",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::020",
+      "global_label_int": 129,
+      "local_finger_id": "020",
+      "num_images": 29,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::021",
+      "global_label_int": 130,
+      "local_finger_id": "021",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::022",
+      "global_label_int": 131,
+      "local_finger_id": "022",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::023",
+      "global_label_int": 132,
+      "local_finger_id": "023",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::024",
+      "global_label_int": 133,
+      "local_finger_id": "024",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::025",
+      "global_label_int": 134,
+      "local_finger_id": "025",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::026",
+      "global_label_int": 135,
+      "local_finger_id": "026",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::027",
+      "global_label_int": 136,
+      "local_finger_id": "027",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::028",
+      "global_label_int": 137,
+      "local_finger_id": "028",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::029",
+      "global_label_int": 138,
+      "local_finger_id": "029",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::030",
+      "global_label_int": 139,
+      "local_finger_id": "030",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::031",
+      "global_label_int": 140,
+      "local_finger_id": "031",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::032",
+      "global_label_int": 141,
+      "local_finger_id": "032",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::033",
+      "global_label_int": 142,
+      "local_finger_id": "033",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::034",
+      "global_label_int": 143,
+      "local_finger_id": "034",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::035",
+      "global_label_int": 144,
+      "local_finger_id": "035",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::036",
+      "global_label_int": 145,
+      "local_finger_id": "036",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::037",
+      "global_label_int": 146,
+      "local_finger_id": "037",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::038",
+      "global_label_int": 147,
+      "local_finger_id": "038",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::039",
+      "global_label_int": 148,
+      "local_finger_id": "039",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::040",
+      "global_label_int": 149,
+      "local_finger_id": "040",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::041",
+      "global_label_int": 150,
+      "local_finger_id": "041",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::042",
+      "global_label_int": 151,
+      "local_finger_id": "042",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::043",
+      "global_label_int": 152,
+      "local_finger_id": "043",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::044",
+      "global_label_int": 153,
+      "local_finger_id": "044",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::045",
+      "global_label_int": 154,
+      "local_finger_id": "045",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::046",
+      "global_label_int": 155,
+      "local_finger_id": "046",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::047",
+      "global_label_int": 156,
+      "local_finger_id": "047",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::048",
+      "global_label_int": 157,
+      "local_finger_id": "048",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::049",
+      "global_label_int": 158,
+      "local_finger_id": "049",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::050",
+      "global_label_int": 159,
+      "local_finger_id": "050",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::051",
+      "global_label_int": 160,
+      "local_finger_id": "051",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::052",
+      "global_label_int": 161,
+      "local_finger_id": "052",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::053",
+      "global_label_int": 162,
+      "local_finger_id": "053",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::054",
+      "global_label_int": 163,
+      "local_finger_id": "054",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::055",
+      "global_label_int": 164,
+      "local_finger_id": "055",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::056",
+      "global_label_int": 165,
+      "local_finger_id": "056",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::057",
+      "global_label_int": 166,
+      "local_finger_id": "057",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::058",
+      "global_label_int": 167,
+      "local_finger_id": "058",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::059",
+      "global_label_int": 168,
+      "local_finger_id": "059",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::060",
+      "global_label_int": 169,
+      "local_finger_id": "060",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::061",
+      "global_label_int": 170,
+      "local_finger_id": "061",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::062",
+      "global_label_int": 171,
+      "local_finger_id": "062",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::063",
+      "global_label_int": 172,
+      "local_finger_id": "063",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::064",
+      "global_label_int": 173,
+      "local_finger_id": "064",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::065",
+      "global_label_int": 174,
+      "local_finger_id": "065",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::066",
+      "global_label_int": 175,
+      "local_finger_id": "066",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::067",
+      "global_label_int": 176,
+      "local_finger_id": "067",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::068",
+      "global_label_int": 177,
+      "local_finger_id": "068",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::069",
+      "global_label_int": 178,
+      "local_finger_id": "069",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::070",
+      "global_label_int": 179,
+      "local_finger_id": "070",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::071",
+      "global_label_int": 180,
+      "local_finger_id": "071",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::072",
+      "global_label_int": 181,
+      "local_finger_id": "072",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::073",
+      "global_label_int": 182,
+      "local_finger_id": "073",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::074",
+      "global_label_int": 183,
+      "local_finger_id": "074",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::075",
+      "global_label_int": 184,
+      "local_finger_id": "075",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::076",
+      "global_label_int": 185,
+      "local_finger_id": "076",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::077",
+      "global_label_int": 186,
+      "local_finger_id": "077",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::078",
+      "global_label_int": 187,
+      "local_finger_id": "078",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::079",
+      "global_label_int": 188,
+      "local_finger_id": "079",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::080",
+      "global_label_int": 189,
+      "local_finger_id": "080",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::081",
+      "global_label_int": 190,
+      "local_finger_id": "081",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::082",
+      "global_label_int": 191,
+      "local_finger_id": "082",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::083",
+      "global_label_int": 192,
+      "local_finger_id": "083",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::084",
+      "global_label_int": 193,
+      "local_finger_id": "084",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::085",
+      "global_label_int": 194,
+      "local_finger_id": "085",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::086",
+      "global_label_int": 195,
+      "local_finger_id": "086",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::087",
+      "global_label_int": 196,
+      "local_finger_id": "087",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::088",
+      "global_label_int": 197,
+      "local_finger_id": "088",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::089",
+      "global_label_int": 198,
+      "local_finger_id": "089",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::090",
+      "global_label_int": 199,
+      "local_finger_id": "090",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::091",
+      "global_label_int": 200,
+      "local_finger_id": "091",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::092",
+      "global_label_int": 201,
+      "local_finger_id": "092",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::093",
+      "global_label_int": 202,
+      "local_finger_id": "093",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::094",
+      "global_label_int": 203,
+      "local_finger_id": "094",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::095",
+      "global_label_int": 204,
+      "local_finger_id": "095",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::096",
+      "global_label_int": 205,
+      "local_finger_id": "096",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::097",
+      "global_label_int": 206,
+      "local_finger_id": "097",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::098",
+      "global_label_int": 207,
+      "local_finger_id": "098",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::099",
+      "global_label_int": 208,
+      "local_finger_id": "099",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2002",
+      "db_name": "DB2_A",
+      "global_finger_id": "FVC2002::DB2_A::100",
+      "global_label_int": 209,
+      "local_finger_id": "100",
+      "num_images": 32,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::001",
+      "global_label_int": 210,
+      "local_finger_id": "001",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::004",
+      "global_label_int": 211,
+      "local_finger_id": "004",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::005",
+      "global_label_int": 212,
+      "local_finger_id": "005",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::012",
+      "global_label_int": 213,
+      "local_finger_id": "012",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::014",
+      "global_label_int": 214,
+      "local_finger_id": "014",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::015",
+      "global_label_int": 215,
+      "local_finger_id": "015",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::018",
+      "global_label_int": 216,
+      "local_finger_id": "018",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::026",
+      "global_label_int": 217,
+      "local_finger_id": "026",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::028",
+      "global_label_int": 218,
+      "local_finger_id": "028",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::029",
+      "global_label_int": 219,
+      "local_finger_id": "029",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::030",
+      "global_label_int": 220,
+      "local_finger_id": "030",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::032",
+      "global_label_int": 221,
+      "local_finger_id": "032",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::036",
+      "global_label_int": 222,
+      "local_finger_id": "036",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::054",
+      "global_label_int": 223,
+      "local_finger_id": "054",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::055",
+      "global_label_int": 224,
+      "local_finger_id": "055",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::058",
+      "global_label_int": 225,
+      "local_finger_id": "058",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::065",
+      "global_label_int": 226,
+      "local_finger_id": "065",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::070",
+      "global_label_int": 227,
+      "local_finger_id": "070",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::072",
+      "global_label_int": 228,
+      "local_finger_id": "072",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::076",
+      "global_label_int": 229,
+      "local_finger_id": "076",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::078",
+      "global_label_int": 230,
+      "local_finger_id": "078",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::082",
+      "global_label_int": 231,
+      "local_finger_id": "082",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::085",
+      "global_label_int": 232,
+      "local_finger_id": "085",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::087",
+      "global_label_int": 233,
+      "local_finger_id": "087",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::089",
+      "global_label_int": 234,
+      "local_finger_id": "089",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::090",
+      "global_label_int": 235,
+      "local_finger_id": "090",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::094",
+      "global_label_int": 236,
+      "local_finger_id": "094",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::095",
+      "global_label_int": 237,
+      "local_finger_id": "095",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::096",
+      "global_label_int": 238,
+      "local_finger_id": "096",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004test",
+      "db_name": "test",
+      "global_finger_id": "FVC2004test::test::098",
+      "global_label_int": 239,
+      "local_finger_id": "098",
+      "num_images": 8,
+      "recommended_use": "final_eval_only"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::002",
+      "global_label_int": 240,
+      "local_finger_id": "002",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::003",
+      "global_label_int": 241,
+      "local_finger_id": "003",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::006",
+      "global_label_int": 242,
+      "local_finger_id": "006",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::007",
+      "global_label_int": 243,
+      "local_finger_id": "007",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::008",
+      "global_label_int": 244,
+      "local_finger_id": "008",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::009",
+      "global_label_int": 245,
+      "local_finger_id": "009",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::010",
+      "global_label_int": 246,
+      "local_finger_id": "010",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::011",
+      "global_label_int": 247,
+      "local_finger_id": "011",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::013",
+      "global_label_int": 248,
+      "local_finger_id": "013",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::016",
+      "global_label_int": 249,
+      "local_finger_id": "016",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::017",
+      "global_label_int": 250,
+      "local_finger_id": "017",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::019",
+      "global_label_int": 251,
+      "local_finger_id": "019",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::020",
+      "global_label_int": 252,
+      "local_finger_id": "020",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::021",
+      "global_label_int": 253,
+      "local_finger_id": "021",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::022",
+      "global_label_int": 254,
+      "local_finger_id": "022",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::023",
+      "global_label_int": 255,
+      "local_finger_id": "023",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::024",
+      "global_label_int": 256,
+      "local_finger_id": "024",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::025",
+      "global_label_int": 257,
+      "local_finger_id": "025",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::027",
+      "global_label_int": 258,
+      "local_finger_id": "027",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::031",
+      "global_label_int": 259,
+      "local_finger_id": "031",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::033",
+      "global_label_int": 260,
+      "local_finger_id": "033",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::034",
+      "global_label_int": 261,
+      "local_finger_id": "034",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::035",
+      "global_label_int": 262,
+      "local_finger_id": "035",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::037",
+      "global_label_int": 263,
+      "local_finger_id": "037",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::038",
+      "global_label_int": 264,
+      "local_finger_id": "038",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::039",
+      "global_label_int": 265,
+      "local_finger_id": "039",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::040",
+      "global_label_int": 266,
+      "local_finger_id": "040",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::041",
+      "global_label_int": 267,
+      "local_finger_id": "041",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::042",
+      "global_label_int": 268,
+      "local_finger_id": "042",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::043",
+      "global_label_int": 269,
+      "local_finger_id": "043",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::044",
+      "global_label_int": 270,
+      "local_finger_id": "044",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::045",
+      "global_label_int": 271,
+      "local_finger_id": "045",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::046",
+      "global_label_int": 272,
+      "local_finger_id": "046",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::047",
+      "global_label_int": 273,
+      "local_finger_id": "047",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::048",
+      "global_label_int": 274,
+      "local_finger_id": "048",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::049",
+      "global_label_int": 275,
+      "local_finger_id": "049",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::050",
+      "global_label_int": 276,
+      "local_finger_id": "050",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::051",
+      "global_label_int": 277,
+      "local_finger_id": "051",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::052",
+      "global_label_int": 278,
+      "local_finger_id": "052",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::053",
+      "global_label_int": 279,
+      "local_finger_id": "053",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::056",
+      "global_label_int": 280,
+      "local_finger_id": "056",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::057",
+      "global_label_int": 281,
+      "local_finger_id": "057",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::059",
+      "global_label_int": 282,
+      "local_finger_id": "059",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::060",
+      "global_label_int": 283,
+      "local_finger_id": "060",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::061",
+      "global_label_int": 284,
+      "local_finger_id": "061",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::062",
+      "global_label_int": 285,
+      "local_finger_id": "062",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::063",
+      "global_label_int": 286,
+      "local_finger_id": "063",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::064",
+      "global_label_int": 287,
+      "local_finger_id": "064",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::066",
+      "global_label_int": 288,
+      "local_finger_id": "066",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::067",
+      "global_label_int": 289,
+      "local_finger_id": "067",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::068",
+      "global_label_int": 290,
+      "local_finger_id": "068",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::069",
+      "global_label_int": 291,
+      "local_finger_id": "069",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::071",
+      "global_label_int": 292,
+      "local_finger_id": "071",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::073",
+      "global_label_int": 293,
+      "local_finger_id": "073",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::074",
+      "global_label_int": 294,
+      "local_finger_id": "074",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::075",
+      "global_label_int": 295,
+      "local_finger_id": "075",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::077",
+      "global_label_int": 296,
+      "local_finger_id": "077",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::079",
+      "global_label_int": 297,
+      "local_finger_id": "079",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::080",
+      "global_label_int": 298,
+      "local_finger_id": "080",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::081",
+      "global_label_int": 299,
+      "local_finger_id": "081",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::083",
+      "global_label_int": 300,
+      "local_finger_id": "083",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::084",
+      "global_label_int": 301,
+      "local_finger_id": "084",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::086",
+      "global_label_int": 302,
+      "local_finger_id": "086",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::088",
+      "global_label_int": 303,
+      "local_finger_id": "088",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::091",
+      "global_label_int": 304,
+      "local_finger_id": "091",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::092",
+      "global_label_int": 305,
+      "local_finger_id": "092",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::093",
+      "global_label_int": 306,
+      "local_finger_id": "093",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::097",
+      "global_label_int": 307,
+      "local_finger_id": "097",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::099",
+      "global_label_int": 308,
+      "local_finger_id": "099",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2004train",
+      "db_name": "train",
+      "global_finger_id": "FVC2004train::train::100",
+      "global_label_int": 309,
+      "local_finger_id": "100",
+      "num_images": 48,
+      "recommended_use": "current_protocol_finetune"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::001",
+      "global_label_int": 310,
+      "local_finger_id": "001",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::002",
+      "global_label_int": 311,
+      "local_finger_id": "002",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::003",
+      "global_label_int": 312,
+      "local_finger_id": "003",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::004",
+      "global_label_int": 313,
+      "local_finger_id": "004",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::005",
+      "global_label_int": 314,
+      "local_finger_id": "005",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::006",
+      "global_label_int": 315,
+      "local_finger_id": "006",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::007",
+      "global_label_int": 316,
+      "local_finger_id": "007",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::008",
+      "global_label_int": 317,
+      "local_finger_id": "008",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::009",
+      "global_label_int": 318,
+      "local_finger_id": "009",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::010",
+      "global_label_int": 319,
+      "local_finger_id": "010",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::011",
+      "global_label_int": 320,
+      "local_finger_id": "011",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::012",
+      "global_label_int": 321,
+      "local_finger_id": "012",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::013",
+      "global_label_int": 322,
+      "local_finger_id": "013",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::014",
+      "global_label_int": 323,
+      "local_finger_id": "014",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::015",
+      "global_label_int": 324,
+      "local_finger_id": "015",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::016",
+      "global_label_int": 325,
+      "local_finger_id": "016",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::017",
+      "global_label_int": 326,
+      "local_finger_id": "017",
+      "num_images": 37,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::018",
+      "global_label_int": 327,
+      "local_finger_id": "018",
+      "num_images": 38,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::019",
+      "global_label_int": 328,
+      "local_finger_id": "019",
+      "num_images": 41,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::020",
+      "global_label_int": 329,
+      "local_finger_id": "020",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::021",
+      "global_label_int": 330,
+      "local_finger_id": "021",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::022",
+      "global_label_int": 331,
+      "local_finger_id": "022",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::023",
+      "global_label_int": 332,
+      "local_finger_id": "023",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::024",
+      "global_label_int": 333,
+      "local_finger_id": "024",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::025",
+      "global_label_int": 334,
+      "local_finger_id": "025",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::026",
+      "global_label_int": 335,
+      "local_finger_id": "026",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::027",
+      "global_label_int": 336,
+      "local_finger_id": "027",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::028",
+      "global_label_int": 337,
+      "local_finger_id": "028",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::029",
+      "global_label_int": 338,
+      "local_finger_id": "029",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::030",
+      "global_label_int": 339,
+      "local_finger_id": "030",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::031",
+      "global_label_int": 340,
+      "local_finger_id": "031",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::032",
+      "global_label_int": 341,
+      "local_finger_id": "032",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::033",
+      "global_label_int": 342,
+      "local_finger_id": "033",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::034",
+      "global_label_int": 343,
+      "local_finger_id": "034",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::035",
+      "global_label_int": 344,
+      "local_finger_id": "035",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::036",
+      "global_label_int": 345,
+      "local_finger_id": "036",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::037",
+      "global_label_int": 346,
+      "local_finger_id": "037",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::038",
+      "global_label_int": 347,
+      "local_finger_id": "038",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::039",
+      "global_label_int": 348,
+      "local_finger_id": "039",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::040",
+      "global_label_int": 349,
+      "local_finger_id": "040",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::041",
+      "global_label_int": 350,
+      "local_finger_id": "041",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::042",
+      "global_label_int": 351,
+      "local_finger_id": "042",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::043",
+      "global_label_int": 352,
+      "local_finger_id": "043",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::044",
+      "global_label_int": 353,
+      "local_finger_id": "044",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::045",
+      "global_label_int": 354,
+      "local_finger_id": "045",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::046",
+      "global_label_int": 355,
+      "local_finger_id": "046",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::047",
+      "global_label_int": 356,
+      "local_finger_id": "047",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::048",
+      "global_label_int": 357,
+      "local_finger_id": "048",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::049",
+      "global_label_int": 358,
+      "local_finger_id": "049",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::050",
+      "global_label_int": 359,
+      "local_finger_id": "050",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::051",
+      "global_label_int": 360,
+      "local_finger_id": "051",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::052",
+      "global_label_int": 361,
+      "local_finger_id": "052",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::053",
+      "global_label_int": 362,
+      "local_finger_id": "053",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::054",
+      "global_label_int": 363,
+      "local_finger_id": "054",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::055",
+      "global_label_int": 364,
+      "local_finger_id": "055",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::056",
+      "global_label_int": 365,
+      "local_finger_id": "056",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::057",
+      "global_label_int": 366,
+      "local_finger_id": "057",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::058",
+      "global_label_int": 367,
+      "local_finger_id": "058",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::059",
+      "global_label_int": 368,
+      "local_finger_id": "059",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::060",
+      "global_label_int": 369,
+      "local_finger_id": "060",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::061",
+      "global_label_int": 370,
+      "local_finger_id": "061",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::062",
+      "global_label_int": 371,
+      "local_finger_id": "062",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::063",
+      "global_label_int": 372,
+      "local_finger_id": "063",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::064",
+      "global_label_int": 373,
+      "local_finger_id": "064",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::065",
+      "global_label_int": 374,
+      "local_finger_id": "065",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::066",
+      "global_label_int": 375,
+      "local_finger_id": "066",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::067",
+      "global_label_int": 376,
+      "local_finger_id": "067",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::068",
+      "global_label_int": 377,
+      "local_finger_id": "068",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::069",
+      "global_label_int": 378,
+      "local_finger_id": "069",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::070",
+      "global_label_int": 379,
+      "local_finger_id": "070",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::071",
+      "global_label_int": 380,
+      "local_finger_id": "071",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::072",
+      "global_label_int": 381,
+      "local_finger_id": "072",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::073",
+      "global_label_int": 382,
+      "local_finger_id": "073",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::074",
+      "global_label_int": 383,
+      "local_finger_id": "074",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::075",
+      "global_label_int": 384,
+      "local_finger_id": "075",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::076",
+      "global_label_int": 385,
+      "local_finger_id": "076",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::077",
+      "global_label_int": 386,
+      "local_finger_id": "077",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::078",
+      "global_label_int": 387,
+      "local_finger_id": "078",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::079",
+      "global_label_int": 388,
+      "local_finger_id": "079",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::080",
+      "global_label_int": 389,
+      "local_finger_id": "080",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::081",
+      "global_label_int": 390,
+      "local_finger_id": "081",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::082",
+      "global_label_int": 391,
+      "local_finger_id": "082",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::083",
+      "global_label_int": 392,
+      "local_finger_id": "083",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::084",
+      "global_label_int": 393,
+      "local_finger_id": "084",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::085",
+      "global_label_int": 394,
+      "local_finger_id": "085",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::086",
+      "global_label_int": 395,
+      "local_finger_id": "086",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::087",
+      "global_label_int": 396,
+      "local_finger_id": "087",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::088",
+      "global_label_int": 397,
+      "local_finger_id": "088",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::089",
+      "global_label_int": 398,
+      "local_finger_id": "089",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::090",
+      "global_label_int": 399,
+      "local_finger_id": "090",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::091",
+      "global_label_int": 400,
+      "local_finger_id": "091",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::092",
+      "global_label_int": 401,
+      "local_finger_id": "092",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::093",
+      "global_label_int": 402,
+      "local_finger_id": "093",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::094",
+      "global_label_int": 403,
+      "local_finger_id": "094",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::095",
+      "global_label_int": 404,
+      "local_finger_id": "095",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::096",
+      "global_label_int": 405,
+      "local_finger_id": "096",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::097",
+      "global_label_int": 406,
+      "local_finger_id": "097",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::098",
+      "global_label_int": 407,
+      "local_finger_id": "098",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::099",
+      "global_label_int": 408,
+      "local_finger_id": "099",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::100",
+      "global_label_int": 409,
+      "local_finger_id": "100",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::101",
+      "global_label_int": 410,
+      "local_finger_id": "101",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::102",
+      "global_label_int": 411,
+      "local_finger_id": "102",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::103",
+      "global_label_int": 412,
+      "local_finger_id": "103",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::104",
+      "global_label_int": 413,
+      "local_finger_id": "104",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::105",
+      "global_label_int": 414,
+      "local_finger_id": "105",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::106",
+      "global_label_int": 415,
+      "local_finger_id": "106",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::107",
+      "global_label_int": 416,
+      "local_finger_id": "107",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::108",
+      "global_label_int": 417,
+      "local_finger_id": "108",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::109",
+      "global_label_int": 418,
+      "local_finger_id": "109",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::110",
+      "global_label_int": 419,
+      "local_finger_id": "110",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::111",
+      "global_label_int": 420,
+      "local_finger_id": "111",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::112",
+      "global_label_int": 421,
+      "local_finger_id": "112",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::113",
+      "global_label_int": 422,
+      "local_finger_id": "113",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::114",
+      "global_label_int": 423,
+      "local_finger_id": "114",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::115",
+      "global_label_int": 424,
+      "local_finger_id": "115",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::116",
+      "global_label_int": 425,
+      "local_finger_id": "116",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::117",
+      "global_label_int": 426,
+      "local_finger_id": "117",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::118",
+      "global_label_int": 427,
+      "local_finger_id": "118",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::119",
+      "global_label_int": 428,
+      "local_finger_id": "119",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::120",
+      "global_label_int": 429,
+      "local_finger_id": "120",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::121",
+      "global_label_int": 430,
+      "local_finger_id": "121",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::122",
+      "global_label_int": 431,
+      "local_finger_id": "122",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::123",
+      "global_label_int": 432,
+      "local_finger_id": "123",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::124",
+      "global_label_int": 433,
+      "local_finger_id": "124",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::125",
+      "global_label_int": 434,
+      "local_finger_id": "125",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::126",
+      "global_label_int": 435,
+      "local_finger_id": "126",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::127",
+      "global_label_int": 436,
+      "local_finger_id": "127",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::128",
+      "global_label_int": 437,
+      "local_finger_id": "128",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::129",
+      "global_label_int": 438,
+      "local_finger_id": "129",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::130",
+      "global_label_int": 439,
+      "local_finger_id": "130",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::131",
+      "global_label_int": 440,
+      "local_finger_id": "131",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::132",
+      "global_label_int": 441,
+      "local_finger_id": "132",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::133",
+      "global_label_int": 442,
+      "local_finger_id": "133",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::134",
+      "global_label_int": 443,
+      "local_finger_id": "134",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::135",
+      "global_label_int": 444,
+      "local_finger_id": "135",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::136",
+      "global_label_int": 445,
+      "local_finger_id": "136",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::137",
+      "global_label_int": 446,
+      "local_finger_id": "137",
+      "num_images": 24,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::138",
+      "global_label_int": 447,
+      "local_finger_id": "138",
+      "num_images": 28,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::139",
+      "global_label_int": 448,
+      "local_finger_id": "139",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    },
+    {
+      "dataset_name": "FVC2006",
+      "db_name": "DB1_A",
+      "global_finger_id": "FVC2006::DB1_A::140",
+      "global_label_int": 449,
+      "local_finger_id": "140",
+      "num_images": 36,
+      "recommended_use": "external_pretrain_supervised"
+    }
+  ],
+  "num_labels": 450
+}

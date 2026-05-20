@@ -1,0 +1,9 @@
+Method,Role,Stolen-key EER (%),Unknown-key EER (%),Revocation,Gate EER (%),All-pairs EER (%),Overlap,Bit flip (%),Final decision,Paper usage
+Reliability-aware Chaotic CTM (Ours),Main method,7.289,0.000,0.409032850862,7.816,9.278,0.056689453125,0.000,main_method,main result
+Low-EER Post-processing Variant,Pareto counterexample,6.960,0.228,0.412305865586,8.144,9.716,0.06259765625,8.259,informative_but_infeasible,Pareto counterexample
+Stable Freeze-BN Refinement,RawBinary tradeoff evidence,7.266,0.000,0.409105341136,7.833,9.167,0.057666015625,0.909,rawbinary_safe_tradeoff,RawBinary tradeoff evidence
+Light Tail-ranking Refinement,RawBinary tradeoff evidence,7.297,0.000,0.409105847776,7.816,9.282,0.05576171875,1.002,rawbinary_safe_tradeoff,RawBinary tradeoff evidence
+Interpolated Refinement Point α=0.0,Best interpolation,7.266,0.000,0.409105341136,7.833,9.167,0.057666015625,0.909,rawbinary_safe_tradeoff,RawBinary tradeoff evidence
+Ultra-light Tail Refinement,Best microtrain,7.267,0.000,0.409104169011,7.849,9.159,0.057666015625,0.920,rawbinary_safe_tradeoff,RawBinary tradeoff evidence
+Raw 1024-bit Hard-binary Baseline,Baseline comparison,7.816,0.000,0.409027067125,7.816,9.278,0.056689453125,0.000,baseline,baseline comparison
+Trainable Protected Template Variant,Pareto counterexample,11.080,0.000,0.468790823221,10.936,N/A,N/A,N/A,not_selected,Pareto counterexample

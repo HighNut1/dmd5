@@ -1,0 +1,15 @@
+{
+  "mode_line": "CTM-CHAOTIC-PAPER-RESULTS MODE: collect frozen D4 and ablation results for paper/report; no training; no new evaluation; no old-directory writes.",
+  "final_candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+  "output_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results",
+  "project_root": "/root/autodl-tmp/cui",
+  "write_policy": "Paper-Results only",
+  "forbidden_actions": [
+    "no training",
+    "no embedding recompute",
+    "no parameter search",
+    "no old-directory writes",
+    "no selector redesign",
+    "no final-candidate redefinition"
+  ]
+}

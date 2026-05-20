@@ -1,0 +1,41 @@
+{
+  "mode_line": "RAWBINARY-BACKBONE-TAILIMPROVE-STAGEB-LOADER-ALIGN MODE: checkpoint/model-loader/extractor alignment only; no training; no tail loss; no Final-D4 changes; no old-directory writes.",
+  "input_paths": {
+    "baseline_embedding_dir": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6",
+    "baseline_train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+    "baseline_test_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+    "final_d4_results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "final_d4_config_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "final_d4_manifest_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "final_d4_selected_bits_audit_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+    "known_bad_checkpoint": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+    "checkpoint_search_root": "/root/autodl-tmp/cui/bio"
+  },
+  "targets": {
+    "full1024_gate_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956,
+    "frozen_d4_stolen_eer": 0.07289326765188835,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090270671248436
+  },
+  "runtime": {
+    "seed": 20260507,
+    "device": "auto",
+    "extract_batch_size": 64,
+    "extract_num_workers": 4,
+    "extract_beta": 31.0,
+    "resize": 224,
+    "candidate_evaluation_requested": 20,
+    "candidate_evaluation_limit": 8,
+    "max_d4_candidates": 5,
+    "max_train_extract_candidates": 3,
+    "max_extractor_variant_candidates": 3,
+    "loader_variants": [
+      "stageB_current_loader",
+      "raw_backbone_loader",
+      "kc_nct_improve_loader",
+      "state_dict_key_adaptive_loader"
+    ]
+  }
+}

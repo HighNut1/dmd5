@@ -1,0 +1,13 @@
+{
+  "group": "C5_m2_lr5e9_epoch21",
+  "tag": "plus4",
+  "checkpoint": "/root/autodl-tmp/cui/bio/newtry/M2GuardrailContinue-v1/checkpoints/C5_m2_lr5e9_epoch21_plus4.pth",
+  "full1024_gate_eer": 0.07914614121510673,
+  "allpairs_eer": 0.09145114942528736,
+  "overlap_proxy": 0.056689453124999956,
+  "final_d4_eer": 0.07274548440065681,
+  "unknown_key_eer": 9.852216748768473e-06,
+  "revocation": 0.40958113729953766,
+  "delta_final_d4": -0.00014778325123153413,
+  "deploy_candidate": false
+}

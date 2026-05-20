@@ -1,0 +1,128 @@
+{
+  "found_files": [
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_decision_report.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/best_rab_candidate.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_all_summary.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_region_diagnostics.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_block_eer.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_error_complementarity.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_global_plus_region_probe.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v2_quorum_fusion_grid.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v2_error_change_report.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v3_unknown_key_eval.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v3_revocation_eval.csv"
+  ],
+  "missing_files": [],
+  "fallback_used": true,
+  "pair_score_table_available": false,
+  "pair_score_table_rebuilt": true,
+  "final_d4_available": true,
+  "security_eval_available": true,
+  "evaluation_valid": true,
+  "baseline": {
+    "eer": 0.07289326765188835,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494
+  },
+  "old_rab_results_dir": {
+    "path": "/root/autodl-tmp/cui/bio/RAB-CTM/results",
+    "found": true,
+    "sha256": null
+  },
+  "final_d4": {
+    "mask": {
+      "path": "/root/autodl-tmp/cui/bio/Quality-Aware-MultiMask-CTM/v1/masks/B0_FinalD4_single.json",
+      "found": true,
+      "sha256": "36bf711f006d738795c73941903b795af8967225e257953ff2827b332b074d14"
+    },
+    "results": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "found": true,
+      "sha256": "e581575ea01203f4d015d5f80ffa2745d6f98bfd025a2ef8862cfcc0bce8535b"
+    },
+    "baseline_values": {
+      "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+      "short_name": "D4_hard_binary_CTM_final",
+      "base_embedding_name": "iter2_mix_embedding",
+      "binarization_type": "hard_sign",
+      "selector_type": "reliability_aware_chaotic_CTM_selector",
+      "matching_type": "confidence_weighted_hamming",
+      "w_conf": 0.3,
+      "w_stab": 0.7,
+      "eta": 0.04,
+      "G": 768,
+      "map_type": "chebyshev",
+      "order": 6,
+      "burn_in": 100,
+      "fix_mode": "stable_fixed_rank",
+      "confidence_power": 2.0,
+      "full1024_eer": 0.07816091954022988,
+      "stability_large30_stolen_key_eer": 0.07294471811713191,
+      "stability_large50_stolen_key_eer": 0.07290311986863711,
+      "stability_large100_stolen_key_eer": 0.07289326765188835,
+      "stability_unknown_key_eer": 0.0,
+      "stability_revocation_unlinkability": 0.4090328508615494,
+      "prefix_stability_large100": 0.07289326765188835,
+      "prefix_alt1_large100": 0.07314121510673235,
+      "prefix_alt2_large100": 0.07299671592775041,
+      "prefix_alt3_large100": 0.07299507389162561,
+      "prefix_mean_large100": 0.07300656814449918,
+      "prefix_std_large100": 8.831193306748772e-05,
+      "ctm_unweighted_eer": 0.07556978653530379,
+      "ctm_weighted_eer": 0.07289326765188835,
+      "ctm_weighted_genuine_mean": 0.06339632861316204,
+      "ctm_weighted_impostor_mean": 0.35253459483385086,
+      "ctm_weighted_gap": 0.28913826622068883,
+      "ctm_unweighted_genuine_mean": 0.25825930267572406,
+      "ctm_unweighted_impostor_mean": 0.465115949511528,
+      "ctm_unweighted_gap": 0.206856646835804,
+      "unknown_key_eer": 0.0,
+      "unknown_key_auc": 1.0,
+      "stolen_key_auc": 0.976899695050434,
+      "revocation_unlinkability": 0.4090328508615494,
+      "R7_original_large100": 0.07398357963875206,
+      "A_best_large100": 0.07806732348111659,
+      "train_confidence_mean_large100": 0.07595238095238095,
+      "random_ctm_core": 0.07935139573070607,
+      "PRNG_ctm_core": 0.0789367816091954,
+      "delta_vs_random_baseline": -0.006458128078817724,
+      "delta_vs_PRNG": -0.006043513957307053,
+      "delta_vs_A_best": -0.0051740558292282385,
+      "delta_vs_train_confidence_mean": -0.003059113300492605,
+      "delta_vs_R7_original": -0.0010903119868637123,
+      "delta_vs_full1024": -0.005267651888341537,
+      "guardrail_unknown_passed": true,
+      "guardrail_revocation_passed": true,
+      "full1024_unchanged": true,
+      "final_candidate_frozen": true,
+      "proceed_to_paper_results": true
+    },
+    "pair_scores": {
+      "found": false,
+      "path": "",
+      "fallback": "pair scores rebuilt from embeddings and selected bits"
+    },
+    "fa_fr_pair_list": {
+      "found": false,
+      "path": "",
+      "fallback": "FA/FR lists derived from rebuilt pair_level_scores.csv"
+    }
+  },
+  "embeddings": {
+    "train": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "found": true,
+      "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963"
+    },
+    "test": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "found": true,
+      "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f"
+    }
+  },
+  "protocol_expected_counts": {
+    "num_genuine": 210,
+    "num_impostor": 6090
+  },
+  "write_root": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion"
+}

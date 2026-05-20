@@ -1,0 +1,186 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+import torch
+
+from binary_head_model import CTMAwareBinaryHead
+from load_binary_head_resources import EMBEDDINGS_DIR, assert_inside_stage, ensure_dir
+from train_binary_head_v1 import build_initialized_head
+
+
+def _forward_all(
+    model: CTMAwareBinaryHead,
+    split_payload: dict[str, np.ndarray],
+    *,
+    batch_size: int,
+    device: torch.device,
+    tau_disabled: bool,
+    beta: float,
+) -> dict[str, np.ndarray]:
+    features = np.asarray(split_payload["features"], dtype=np.float32)
+    chunks: dict[str, list[np.ndarray]] = {
+        "z_raw": [],
+        "z_shifted": [],
+        "soft_binary": [],
+        "hard_binary": [],
+        "reliability": [],
+        "reliability_logits": [],
+    }
+    tau_np: np.ndarray | None = None
+    model.eval()
+    with torch.no_grad():
+        for start in range(0, int(features.shape[0]), int(batch_size)):
+            end = min(int(features.shape[0]), start + int(batch_size))
+            batch = torch.as_tensor(features[start:end], dtype=torch.float32, device=device)
+            outputs = model.forward_from_features(batch, beta=beta, tau_disabled=tau_disabled)
+            if tau_np is None:
+                tau_np = outputs["tau"].detach().cpu().numpy().astype(np.float32, copy=False)
+            for key in chunks:
+                chunks[key].append(outputs[key].detach().cpu().numpy().astype(np.float32, copy=False))
+    out = {key: np.concatenate(value, axis=0) for key, value in chunks.items()}
+    out["tau"] = np.asarray(tau_np if tau_np is not None else np.zeros((features.shape[1],), dtype=np.float32), dtype=np.float32)
+    return out
+
+
+def save_embedding_npz(
+    path: str | Path,
+    *,
+    split_payload: dict[str, np.ndarray],
+    outputs: dict[str, np.ndarray],
+    metadata: dict[str, Any],
+) -> None:
+    target = Path(path)
+    assert_inside_stage(target)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(
+        target,
+        embeddings=outputs["z_shifted"].astype(np.float32, copy=False),
+        z_raw=outputs["z_raw"].astype(np.float32, copy=False),
+        tau=outputs["tau"].astype(np.float32, copy=False),
+        z_shifted=outputs["z_shifted"].astype(np.float32, copy=False),
+        soft_binary=outputs["soft_binary"].astype(np.float32, copy=False),
+        hard_binary=outputs["hard_binary"].astype(np.int8, copy=False),
+        reliability=outputs["reliability"].astype(np.float32, copy=False),
+        reliability_logits=outputs["reliability_logits"].astype(np.float32, copy=False),
+        labels=np.asarray(split_payload["labels"], dtype=np.int64),
+        user_ids=np.asarray(split_payload["user_ids"]).astype(str),
+        paths=np.asarray(split_payload["image_paths"]).astype(str),
+        image_paths=np.asarray(split_payload["image_paths"]).astype(str),
+        impression_ids=np.asarray(split_payload["impression_ids"], dtype=np.int64),
+        variants=np.asarray(split_payload["variants"]).astype(str),
+        metadata=np.asarray(json.dumps(metadata, ensure_ascii=False, sort_keys=True)),
+    )
+
+
+def export_checkpoint_embeddings(
+    *,
+    checkpoint_path: str | Path | None,
+    group_name: str,
+    checkpoint_tag: str,
+    config: dict[str, Any],
+    base_model,
+    feature_cache: dict[str, dict[str, np.ndarray]],
+    q_prior: np.ndarray | None,
+    device: torch.device,
+    checkpoint_meta: dict[str, Any] | None = None,
+    tau_disabled: bool = False,
+) -> dict[str, Any]:
+    model, _ = build_initialized_head(base_model, config, q_prior, device=device, write_audit=False)
+    if checkpoint_path is not None:
+        payload = torch.load(Path(checkpoint_path), map_location=device)
+        state = payload.get("binary_head_state_dict", payload.get("model_state_dict", payload))
+        model.load_state_dict(state, strict=False)
+    out_dir = ensure_dir(EMBEDDINGS_DIR / f"{group_name}_{checkpoint_tag}")
+    metadata = {
+        "group_name": group_name,
+        "checkpoint_tag": checkpoint_tag,
+        "checkpoint_path": "" if checkpoint_path is None else str(checkpoint_path),
+        "tau_disabled": bool(tau_disabled),
+        "beta": float(config.get("model", {}).get("beta", 1.0)),
+        **(checkpoint_meta or {}),
+    }
+    paths: dict[str, str] = {}
+    for split_name in ("train", "test"):
+        outputs = _forward_all(
+            model,
+            feature_cache[split_name],
+            batch_size=int(config.get("runtime", {}).get("batch_size_export", 128)),
+            device=device,
+            tau_disabled=bool(tau_disabled),
+            beta=float(config.get("model", {}).get("beta", 1.0)),
+        )
+        npz_path = out_dir / f"{split_name}_embeddings.npz"
+        save_embedding_npz(npz_path, split_payload=feature_cache[split_name], outputs=outputs, metadata={**metadata, "split": split_name})
+        paths[f"{split_name}_embedding_path"] = str(npz_path)
+    return {
+        "group_name": group_name,
+        "checkpoint_tag": checkpoint_tag,
+        "checkpoint_path": "" if checkpoint_path is None else str(checkpoint_path),
+        "embedding_dir": str(out_dir),
+        **paths,
+        "tau_disabled": bool(tau_disabled),
+        "metadata": metadata,
+    }
+
+
+def export_all_checkpoints(
+    *,
+    training_reports: list[dict[str, Any]],
+    config: dict[str, Any],
+    base_model,
+    feature_cache: dict[str, dict[str, np.ndarray]],
+    q_prior: np.ndarray | None,
+    device: torch.device,
+    include_z0: bool = True,
+) -> list[dict[str, Any]]:
+    exports: list[dict[str, Any]] = []
+    if include_z0:
+        exports.append(
+            export_checkpoint_embeddings(
+                checkpoint_path=None,
+                group_name="B0_R0_Z0",
+                checkpoint_tag="Z0_no_train",
+                config=config,
+                base_model=base_model,
+                feature_cache=feature_cache,
+                q_prior=q_prior,
+                device=device,
+                checkpoint_meta={"batch_idx": 0, "loss_config": "no_train", "trainable_parts": "none"},
+                tau_disabled=False,
+            )
+        )
+    for report in training_reports:
+        group_cfg = report.get("group_config", {})
+        for checkpoint_tag, checkpoint_path in report.get("saved_checkpoint_paths", {}).items():
+            exports.append(
+                export_checkpoint_embeddings(
+                    checkpoint_path=checkpoint_path,
+                    group_name=str(report.get("group_name", "")),
+                    checkpoint_tag=str(checkpoint_tag),
+                    config=config,
+                    base_model=base_model,
+                    feature_cache=feature_cache,
+                    q_prior=q_prior,
+                    device=device,
+                    checkpoint_meta={
+                        "batch_idx": int(str(checkpoint_tag).replace("batch", "")) if str(checkpoint_tag).startswith("batch") else int(report.get("train_batches_run", 0)),
+                        "loss_config": group_cfg.get("loss_config", ""),
+                        "trainable_parts": group_cfg.get("trainable_parts", ""),
+                        "z_head_lr": group_cfg.get("z_head_lr", ""),
+                        "reliability_head_lr": group_cfg.get("reliability_head_lr", ""),
+                        "tau_lr": group_cfg.get("tau_lr", ""),
+                        "lambda_ctm": group_cfg.get("lambda_ctm", ""),
+                        "lambda_rel": group_cfg.get("lambda_rel", ""),
+                        "lambda_tau": group_cfg.get("lambda_tau", ""),
+                        "lambda_preserve": group_cfg.get("lambda_preserve", ""),
+                        "lambda_selected_preserve": group_cfg.get("lambda_selected_preserve", ""),
+                        "tau_max": config.get("model", {}).get("tau_max", 0.05),
+                    },
+                    tau_disabled=bool(group_cfg.get("tau_disabled", False)),
+                )
+            )
+    return exports

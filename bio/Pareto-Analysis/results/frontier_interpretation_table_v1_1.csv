@@ -1,0 +1,16 @@
+method_id,method_name,pareto_role,main_strength,main_weakness,safe_feasible,deploy_feasible,why_keep_or_reject,paper_usage
+freezebn_shortstep_best,freeze BN短步数微调点,rawbinary_tradeoff_point,"better CTM EER and all-pairs, low bit flip",overlap not improved; recomputed CTM worse,true,false,"keep as RawBinary tradeoff evidence, but not yet the final replacement",RawBinary tradeoff evidence
+light_rank_imp_tail_point,轻量排序与异类距离下限点,rawbinary_tradeoff_point,gate matched baseline and overlap improved,CTM EER slightly worse than main CTM,true,false,"keep as overlap-side tradeoff evidence, not as the main candidate",overlap-vs-CTM mismatch evidence
+light_rank_tail_point,轻量排序约束点,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+main_reliability_chaotic_ctm,当前可靠性感知混沌CTM主方案,main_safe_solution,balanced safe solution with unknown=0,not lowest possible EER,true,true,keep as the current balanced safe main solution,main method
+postprocess_correction_low_eer_unsafe,embedding后处理修正模块低EER点,informative_but_infeasible,lowest stolen-key EER,unknown-key EER CI above guardrail; structural drift,false,false,"keep as informative but infeasible Pareto point, reject as final candidate",security-performance tradeoff evidence
+postprocess_correction_safe_refine,embedding后处理修正模块保守修正点,safe_frontier_point,safe-feasible point on a frontier,not uniformly best across all objectives,true,false,keep as a feasible frontier comparison point,safe-feasible frontier evidence
+prng_ctm,伪随机CTM选位,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+pure_chaos_ctm,纯混沌CTM选位,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+random_ctm,随机CTM选位,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+raw_full1024_baseline,原始1024位hard-binary模板,reference_point,baseline reference for raw binary metrics,not the best protected authentication point,false,false,keep as the raw baseline anchor,reference baseline
+selected_bit_preserve_recomputed_point,CTM选中bit保护点,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+threshold_ranking_best_local,阈值优化局部最佳点,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+train_conf_stability_ctm,训练集置信度与稳定性CTM选位,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+train_confidence_ctm,训练集置信度CTM选位,dominated_point,useful local reference,dominated in current multi-objective view,false,false,"reject from main claim set, keep for context",context only
+trainable_protected_template_module,可训练保护模板生成模块,high_revocation_but_low_auth,high revocation,poor authentication,false,false,reject as final candidate because revocation alone is insufficient,revocation alone is insufficient evidence

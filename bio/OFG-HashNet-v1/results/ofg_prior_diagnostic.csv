@@ -1,0 +1,5 @@
+group,checkpoint_tag,prior_branch_active,gate_mean,gate_std,alpha_value,prior_feature_norm,gate_saturation_ratio
+G0_R0_replay,r0_replay,False,null,null,null,null,null
+G1_RGB_train_control,epoch001,False,null,null,null,null,null
+G2_OFG_multichannel,epoch001,True,null,null,null,1.1239742040634155,null
+G3_OFG_dualstream_gate,epoch001,True,0.4894302636384964,0.056097736582159996,0.09417657554149628,2.5367021560668945,0.0

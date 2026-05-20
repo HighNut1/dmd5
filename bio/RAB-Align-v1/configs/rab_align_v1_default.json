@@ -1,0 +1,29 @@
+{
+  "split_seed": 20260519,
+  "image_rebuild": {
+    "enabled": true,
+    "batch_size": 64,
+    "force_rebuild": false,
+    "shifts": [[-8, 0], [8, 0], [0, -8], [0, 8]]
+  },
+  "soft_region": {
+    "sigma": 0.85
+  },
+  "diagnosis": {
+    "max_overlap_regions": 96
+  },
+  "search": {
+    "region_subset_size": [1, 2, 3],
+    "alpha": [0.4, 0.5, 0.6],
+    "fusion_type": [
+      "global_plus_FA_penalized_region",
+      "global_plus_conservative_region"
+    ],
+    "FA_penalty_lambda": [4.0, 8.0],
+    "complexity_lambda": [0.002, 0.005]
+  },
+  "bootstrap": {
+    "num_bootstrap": 1000,
+    "bootstrap_seed": 20260519
+  }
+}

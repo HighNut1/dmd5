@@ -1,0 +1,3628 @@
+{
+  "current_fvc2004_test_image_count": 240,
+  "exact_duplicate_pair_count": 240,
+  "exact_pairs_first_200": [
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_5.bmp",
+      "sha256": "01738bb1fc413ebffba16695df7a53d2497da43b88b55da2fb62259b24b9ca50",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_8.bmp",
+      "sha256": "024e523c0ec08179a09b820d4aa475767b661676f9c15e69063987b2162bf469",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_6.bmp",
+      "sha256": "025d352e8f37af45bf1626bbc8b0a678385064519456eff9843e05837383a00c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_8.bmp",
+      "sha256": "02a7abfe29d4f5572b04c816af64834852949871c309283f8501564415b3c84e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_3.bmp",
+      "sha256": "04307b6c0a7c5651c2b4b9760f421e76083384e7dd9d134c42d6ed2e77e72a4d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_4.bmp",
+      "sha256": "0543e1c00ef6f4ed2b0526180b6d86ceccf5a37df6ae8f0e6c60ec36ce2d1d0b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_2.bmp",
+      "sha256": "05af139a645c324b5f966b0c653b96f2dc232ecdb01c949fe1b14712937050a0",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_8.bmp",
+      "sha256": "0616a2448a23e4f4f13072c730aea50eb074adf00f6843a0d3cdd0464335ddc0",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_4.bmp",
+      "sha256": "06e70622e1d1dda8657913dce20bae4caeeddd488dd6d26dfe0d7e937c86e24c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_4.bmp",
+      "sha256": "07627ebaf08a4e20dbdca6bea472735dbf2095651beab0b1cc1b0812f2581075",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_8.bmp",
+      "sha256": "082822058832803fb33245bdfc516b86649f0b956bf64e4e908fd6f35fd39185",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_4.bmp",
+      "sha256": "0c34a3219a41607d6466da44cb19d31dcf489a2af72f82704dd589d1e740ecc7",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_2.bmp",
+      "sha256": "0cbbd0b0b3811967773283a0e5f5617ed51a31de3a14be032340eee2b275b46d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_4.bmp",
+      "sha256": "0d22148ce9edbab475dd4efed00ae0a7078331ac9790b233eb5aa8dafee81ea5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_1.bmp",
+      "sha256": "0d96f540ede6b664f1ad95ad7a253fd61e521bffa98f50ebb56b6c5e5a79a334",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_3.bmp",
+      "sha256": "0dc9b62d9b9a016c5e2a3984c8e36a9051495e7f2b9967e37a6e05774ee153fe",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_3.bmp",
+      "sha256": "0e36b690176e1c969964697652aa933f6905592ba2db5c71944055488434e550",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_6.bmp",
+      "sha256": "0f281a24d24a5d65f0a13d923e6a7fbeb7f82d98dbd54a7edb92ab3dcb72967b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_3.bmp",
+      "sha256": "10ccd90f9f6527d7e459d5f1daa66757064064cb1d4f3a5580a20e0d0c8eaed2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_3.bmp",
+      "sha256": "111ee5ecea87ee59c7b529527e403b8284558d462c8378fd9b1dda422d75a26f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_2.bmp",
+      "sha256": "13ac1b2b7467265a02c0c13e7f28c31b1cef44c35e912446158b1cebb732605f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_8.bmp",
+      "sha256": "13b83a139117b224ab914a45abfcb1943a6602ffdecc058fd7a8436bbe810d22",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_1.bmp",
+      "sha256": "1446628a02a1e96f120ba97a72625d6e769e7d3e525051aa42d6d17195dcf8e5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_2.bmp",
+      "sha256": "14bb18008c80132f4102685586cfb455f024fab90597e0b5abb30d332905c433",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_7.bmp",
+      "sha256": "16c7076e490462139d7760b684279a44f47c6647ae26303656bf88ea8aa4b9ee",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_3.bmp",
+      "sha256": "1889a9b7336532c7a710aaf2fc456f37371d1d05794ffed74d52bf5e26f45d2c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_4.bmp",
+      "sha256": "18aa0dcafac847cc8a21fac9e1fcb3c3e27a31897b23c4a5edfd316d0aec6752",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_6.bmp",
+      "sha256": "18d4a851995eb2e12f5a13efd2850e71e5574f9a7172c5037b787d78829de10a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_6.bmp",
+      "sha256": "194e7c11a75e1cf9f84aab40a4fb5ea02796b6860e20154d0cdfa064016ce7c6",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_6.bmp",
+      "sha256": "1aff157a63016732ab5b59f187c2297e0e808ef07927dfd49c3979b46fa34acc",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_4.bmp",
+      "sha256": "1bb78f97197d18d2aedfd05d74d5fe4bfe81c8b33b9063fc0a57f1348dea1169",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_7.bmp",
+      "sha256": "1de5e1f7ab74236f7fecf2d92bb7f59e49a746028753ab29707f5cc3022aa631",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_4.bmp",
+      "sha256": "1dfd7dc3697a283319e293054c589e07a9684de1f8fd0270c1deecb67d5aeab4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_6.bmp",
+      "sha256": "1e3535f481c3f497a66de041305bf8f17d0e20622d011399087720540d3cd01a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_5.bmp",
+      "sha256": "1e465848cf0c788f2b1941bc9da5253e516b6e837690e085477681c684503e82",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_2.bmp",
+      "sha256": "1f1311635709518679c8c8bb6af29a5f95e6fe327f0e4bb6068b8b417d2b457c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_5.bmp",
+      "sha256": "200bc760351c43a23ad469c4a1f48e07807b89198a986ca187a83c24127aee53",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_1.bmp",
+      "sha256": "2185d33717661809f9584a8ccfa861230e3a7b26329b2aef1097ccc0739220d2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_7.bmp",
+      "sha256": "23348fafbb3677c4495d485b32dfe84595d59ffe631b04485bc3d26f75e233df",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_2.bmp",
+      "sha256": "24303424d754bdd85085084a8629d3c9f881369c9cb8be28b857f5541e1a568a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_7.bmp",
+      "sha256": "26104503588d78ad82ea5c5c3f97e1202ff3f99d6b85e57017b03921ed3fbc67",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_7.bmp",
+      "sha256": "2677a69a44858a519379a894e995b0af020b599fdbe9efe47b480a05891c25a5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_1.bmp",
+      "sha256": "268931841cba9381ae66897370442a6d9ff9d8bcc083adfc42a3df266825f7e0",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_1.bmp",
+      "sha256": "287bd1cbfafe3875b544b0a736e4c14cdc1d8fa66a66a9bc624bd7ff4b0622c3",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_5.bmp",
+      "sha256": "2b23dfa0b386c49a7a50e7015dbe0bb72d6150dddbf9697e833c7a0f56610a72",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_1.bmp",
+      "sha256": "2e47c5ab8e41e4c28aaac22bf38d830d09a1bd8364f136bfc2d0c0d45f418552",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_8.bmp",
+      "sha256": "2eca401202a26eb989ed4101827dee31e918a68748e66016c7920064c9d08d15",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_4.bmp",
+      "sha256": "2fe0c761fb1483cba0ab0dbccb0eb26452e9d99307e83dccc3504e0bdb36e7b5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_3.bmp",
+      "sha256": "301d3272253fdece936747169399c00c41a10c2d865627975a34a1f254f388cd",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_2.bmp",
+      "sha256": "303637e0801d008f6eb8c6c390484f11f02e74d901dbf97c1e662a2026fac1d5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_3.bmp",
+      "sha256": "3071ac657e8e16e2f193a8e5159e74a7a1cbe2bd08144118433c767789cfafae",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_5.bmp",
+      "sha256": "3146c342945f64663ccea92013d7d2569fd592aa1093e5d0138593af723f476d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_1.bmp",
+      "sha256": "32e93cfd38da10f8b4ba65edeba48d32c245f1b32619d29f57b08ac537b1c0d5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_8.bmp",
+      "sha256": "3379e8e2bf49ed27fe58d2cf65e7b352d4ecaebf0eb38e0f512ea55cf6f55f3d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_8.bmp",
+      "sha256": "33f10b0b0b6cab8aa67dcc7454f03a8baf57e546e5a7e06b27cdb8412e07b95b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_5.bmp",
+      "sha256": "3548b35e315341b274f6ed92ceb093275788c54d6e40a009ec907045165fff50",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_4.bmp",
+      "sha256": "35a795d6e36c3f341ca2f4887f18aae8db03f846ba6cd60da133d956d3ddb4fe",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_3.bmp",
+      "sha256": "35b9862c024b7721f8beb7d3ddec9c59b30822f7291e014518527d124ab6fcc7",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_7.bmp",
+      "sha256": "36c4bc607e0ddabe121def80aafa897a270fd015acc1433e9524f843400eaffe",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_4.bmp",
+      "sha256": "377f51a166d51111ca85c74bd887b452ad20901f0f8a9bf4d6c4a13a2805130e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_6.bmp",
+      "sha256": "3d0bb3c14c85d903be437d7c313b58a928af41b4fd707d2f1746919132def514",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_4.bmp",
+      "sha256": "3d3c5a4fb2ec2ca8edc41803b4d5c1c2b1ce8d099fbd362bdb528c7e69d4d6e7",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_7.bmp",
+      "sha256": "3de2d3d16804a691bba194f31ab78bf7317e0819157b080dea2155a66494c974",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_6.bmp",
+      "sha256": "3ef027e48a2afcda9480b6d7ac9a8a8d91ba56bb24ffd5427af045b5f3b2f743",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_8.bmp",
+      "sha256": "3f99237364a55d34a412780d079584255d3b78a3510072f7f3ae280dd4696c81",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_8.bmp",
+      "sha256": "3fd44632acfc58c2edd2404c553e900dd01cda4f95eb9f042e48c9b136adbf6a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_7.bmp",
+      "sha256": "41c32ec80252de81119ce4af7ddffa377ef0ebf59ec89837f0afbabe8d92ee13",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_7.bmp",
+      "sha256": "423094cea1a57ec7d22da243dd11a0779e369fbfa6444af128f133dd4e54f902",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_2.bmp",
+      "sha256": "42a87ecb4b2ee78b9dc3152b4b5e0a0a3b17fbe0a4a26e34f614d7aa09394a7e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_3.bmp",
+      "sha256": "42d52aa34dc20f12d9d0e2cc835ec95fc2fc5888d7fb285a8e595966c5d0394f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_8.bmp",
+      "sha256": "44573604e117db33854eb461fb24feb6e3158560a54133e4eb82141bf50e72e2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_2.bmp",
+      "sha256": "457f6ce43d50cf5e3b7543e781d52df2a93a56734515026ed4e601d73c98c2a4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_5.bmp",
+      "sha256": "46006169c050071b65f6958419cb8de97962e604fdb81f23181b11e1e87c2b92",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_8.bmp",
+      "sha256": "46b5d846d2bfeac44911ffb9b98b15e23324adb6e5f74babd00426f23fa80baa",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_5.bmp",
+      "sha256": "476e2b773901c67a0421989f0285bf6b20f64713d99d1d3fa55a7bee92ddc304",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_7.bmp",
+      "sha256": "4946b17a0e3b97c42101844df8e7a68454388a7640533465a7c0a26f67bc1ec4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_1.bmp",
+      "sha256": "4996726ea8e068ae6e3507896ee104d01663d29749b1b16ca56c8e90159984f8",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_3.bmp",
+      "sha256": "4a148f9a4cb094e3e25689f2bf6361a9420e47c0327b9ef4f77e81aa7d493d0e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_8.bmp",
+      "sha256": "4cbf6d4d4bfa9c078ca117024a9701c8eee565e348616eed21e4ab86e78a8341",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_6.bmp",
+      "sha256": "4d98ec180f893ae08c0fe7e449ce29c9551517140f58d2e4851ae1badcf9ca89",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_7.bmp",
+      "sha256": "4e9db962937e42bfc76f7b99d3d498eb882674d06719fc5c7d2ced6807d061a4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_8.bmp",
+      "sha256": "541b8fa579648ca6211d72a23255d4ef7f4da4c5d1b468a0dc185bea08fa752f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_5.bmp",
+      "sha256": "5584fbe762ac3ce6a0546e4666bc9df773fdb46340a80e735d4a3812cdb9ddbc",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_2.bmp",
+      "sha256": "559f9f1a740cf318f7942b5aeaea3558b7b81c02ab1c15f8ccd9c20f0d434c49",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_5.bmp",
+      "sha256": "5605e97dc7d5cc1b6cf3d435f09d513ae2abbe285c093c63cd5a4365cbf319f2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_3.bmp",
+      "sha256": "5b53b28cd0cf2ed58a205eef5807d5cd23cebaa1010539779c0846fa23a56f1d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_6.bmp",
+      "sha256": "5bfbd9216fe22a9107d428656c79f9ffe59c96b2115e26376dd7f317c2da0795",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_1.bmp",
+      "sha256": "5c2c41c13b293aee0795ae981733dbd6c408f361b07ce999a80059e27396f513",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_4.bmp",
+      "sha256": "5d8d546cac0f68ff5e4ca29f6500ccd14dce81993b1fc8e505bbeb97c98ba4cb",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_1.bmp",
+      "sha256": "5f60b50564aba3a0668c3bb3eac2b1ea0d92c195d6a305bc377d361cb6a5543f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_6.bmp",
+      "sha256": "5fc96fbef1f6eec03083c43bd100591284cad8b6b484dae4c411fa846b3fde1a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_4.bmp",
+      "sha256": "6081ae8c7a0db5e0fb5802abb1c1125b8c2ebde5eaa72a936afe3baa7aba32bf",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_2.bmp",
+      "sha256": "6108042168442ba6db9f6320a063baa0cf6e66c57dcf56c273706f9b776211ab",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_6.bmp",
+      "sha256": "618107de842857049c262cb6a2da913ff616a615534f5977d955b96f1e391816",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_2.bmp",
+      "sha256": "61e022cae3ee30eff13707c300b5cefa843e811fca5089d595a5291da41820e5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_4.bmp",
+      "sha256": "674ca2bb385496384aa345dbdeac87c8bf050abf03107aa89c572ce90e400502",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_1.bmp",
+      "sha256": "68b73e092541144820512dff7602ed3f1fd2c3c6f0c31bf6263de37e16e0ae90",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_1.bmp",
+      "sha256": "6955bfa7c1da89c96fbe5f2b877cbcd35065d3dd0601a655b265dde12b222da0",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_5.bmp",
+      "sha256": "6c8719f536078de9cf22afb8870d4a38067dfe3b24cc3751fdd0c1684a5d7697",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_8.bmp",
+      "sha256": "6ec866bb9ec1a48d958e5a1e576b9862cfe287c014dc8cd53b14a8cc305088d4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_1.bmp",
+      "sha256": "6f04668df2018ab9c676c6fc6f560a167ae94dee3074368c2447584f43f057f9",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_5.bmp",
+      "sha256": "6f517e770a054b1d456fc9c415b6b190bb2873e3a383427ee86117e468e37cb6",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_2.bmp",
+      "sha256": "710aaeb4fcc2a6ffcc472694aa31a46903b338ff9097c69a14b89e8bf530b00d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_5.bmp",
+      "sha256": "71596cdae8512c1b5b1c1f883926a811a972805c37af0428923aca8e73ab1c7e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_2.bmp",
+      "sha256": "7343fc3633478ad8f5d72eacfd4dc5bf1283836aacd5802102562efcd059ce73",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_3.bmp",
+      "sha256": "7441862ad46ee7e02ac8d1b98966708139b00b170edd580552cb13adec6d784b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_1.bmp",
+      "sha256": "751d90571b13d9fc5363d974d6aa39fc86cf828f548c644f105ab3efc0dd1b8f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_7.bmp",
+      "sha256": "7664b365fb05096332a6180e0e8afba7c9e6d409d835e65ad6443615a16c7766",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_4.bmp",
+      "sha256": "76e935b12f3a1c552becaf959e9a836d32c78b77e63de954d943930fce96168c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_1.bmp",
+      "sha256": "7712fd37f8d52ac1cf6e0690a9aa24998527d4f4f7d5bbce930676d4e1ad063b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_6.bmp",
+      "sha256": "77e543e464c4b458d817a1af5b5b2e24b8354d99ef5badf60ecbc5d38c87e021",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_2.bmp",
+      "sha256": "7870a21f7e76ef8810d5a79082e7da64603ccf688d55fae3933150d03a821320",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_6.bmp",
+      "sha256": "7c623bf8ce79cc69a8a9b6ca6a0367ad2aa90acf7c060823abd783bf71943f08",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_8.bmp",
+      "sha256": "7ce8032c54bb3d8cf86ee0d1d2d92ee0313500cc0a401efefbaeb0ae608d4eb8",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_4.bmp",
+      "sha256": "7cfff7ed81685dfd9820891b91f68d8d3e627141801c4263241ca122f1d92490",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_4.bmp",
+      "sha256": "7d3b9cf94f1900fff1c1b5c5c24edb268fd1d6be973d05bf5ef726104eb0d0bf",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_4.bmp",
+      "sha256": "8223c532cf7a3e3a9fb8f000124e6c6458c944a2f558951a1b2d6ab8728a8357",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_5.bmp",
+      "sha256": "830fa53146dfd18172d40a892be72792061784625f892c54d2ea57647e25deea",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_2.bmp",
+      "sha256": "831ba83af0cb7d7ad8e278d19c76823b6133337c0f519b0335c22b404f9e866e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_8.bmp",
+      "sha256": "83f46173f8e085f5569f9053e8a49e98b7e3345147c3e63f7645c968562636b9",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_5.bmp",
+      "sha256": "8746ad5ee335d760a72df2be1c6c8ec136a4618b19b6e4fddd0191782650396a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_5.bmp",
+      "sha256": "886261f76261b071cb5e42402d461db41ee9db683cc736b38a47984f868d4a15",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_4.bmp",
+      "sha256": "89224956a232bfe203bbd8388082cbe072505e1e3d5ce801d9959caa99b1739a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_7.bmp",
+      "sha256": "8a68a6021ffc4bd0f2ebae368c052f2a0fa360a20ab59d41272985314c2e15f7",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_8.bmp",
+      "sha256": "8a70c8c6b279186126076e608550962c6888eea5397bdf6b36c409a3b073113d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_5.bmp",
+      "sha256": "8ae446d96a2db2795370a15a161591cfb0a3be9a048a866d717c31d2cb95d572",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_1.bmp",
+      "sha256": "8c63b0cd0d711cd7a69d2dbb77bc471956a9af4f32a6dc33367c9d74e74e9c99",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_3.bmp",
+      "sha256": "8d4d4445c35a5106bc69068cacbd70fee552403c9540045c403872d45937d1be",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_3.bmp",
+      "sha256": "8e010995d5a4df4f32eba1d4cb345e779b981fe98e11c77ce78cb0a4b16f9148",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_5.bmp",
+      "sha256": "8fdba05ac51cd62a367b6bbf777f3b69756a4fd45b5ded12f31f84bdb4e8c943",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_2.bmp",
+      "sha256": "919eb3506efd0d19e8a29d09d8ddf5d04cc07809c878ddb4796401b6e34ef55d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_3.bmp",
+      "sha256": "91fd2215f99de183ef0ab9ff659b166b137891c0d71669a9b073a8fea21e96f4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_1.bmp",
+      "sha256": "921e295df35d07d1c3fa86f4372855cc6f6e708bd514711b3b2893371c792a8f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_5.bmp",
+      "sha256": "923353af5bf03796a96dc7207fe3c9af6f6ebe3af0a059a10bf2cb1f6a204644",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_1.bmp",
+      "sha256": "96f04f681197a5cf963964b0a8c8dc47d683da919375ad72a9830994aa74bbb5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_4.bmp",
+      "sha256": "974bb95f1765d1265fa8b6ec64bbd780b92fe7a03f3443c3f3ea9cd44e16caeb",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_6.bmp",
+      "sha256": "98a10bbd8e2d544d0c54a8f0f1b010a87e6e3bdb8cb7922de6bbe6917e7e48df",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_5.bmp",
+      "sha256": "9a95483c88d15622316d1b883d3f6eabc794d19824417e4ba9fdc37632960059",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_7.bmp",
+      "sha256": "9b2105b3e38e34edf99fbd4972a965da6e54419c26011048b12846478312d207",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_8.bmp",
+      "sha256": "9b320cbaf9a8a90dffb18fa8b89e3291559d416095a7b43f32fb8a23bd4943d0",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_1.bmp",
+      "sha256": "9c9f1200fe89aca518f37118d0036247646cf3842fd7ad3b91cf647b9c5860b2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_4.bmp",
+      "sha256": "9ca851abc69365d9be4064ba862822a7e0c39a364f736ea9d1b17cdc11976ed8",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_6.bmp",
+      "sha256": "9cee863cc27c2d12748c060bec4bd6572dd79a1979dd2b1ec039295d99613d97",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_6.bmp",
+      "sha256": "a035743c015a8182a64461ee0cf7a3b08c12461765fb5b4ac690702b6ca5b76e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_5.bmp",
+      "sha256": "a0bb476e5d2dc1e716aaab0df3aebd58aebb76f77ed09db57dbeebb733da1e0c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_6.bmp",
+      "sha256": "a0cdd1133829954682a94d939b9c79bf7254dac443d095c027f8f1240f30db7e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_3.bmp",
+      "sha256": "a0d477e0235965c6f5ba82ee6a9474777cee2e03964d96e1f4d4044524f2bce2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_5.bmp",
+      "sha256": "a20877fd95c40a5650eeac747b619a08226d4c8ab4d1b69b5b6c392014c22c8c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_5.bmp",
+      "sha256": "a438060c5dccf92257a7dc49fd5d9fc2dd2e76f5626aca1ecd16125579f07e54",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_1.bmp",
+      "sha256": "a48799b0e27af6a32dfd67074cedad599a7aef740e1a41ed203c4473e8f1c2f9",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_7.bmp",
+      "sha256": "a4f676ff6f75018f068e3d90aed84a567dc21b901e62f505a0b1e435318c782e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_6.bmp",
+      "sha256": "a52bb4b6f13c7a41b293794520bbbf8bc3c11cfb2fd5970767c61f162221c054",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_7.bmp",
+      "sha256": "a5e8ca9804562454600694603ee9964a842a52cb16138684bb4ec140b434eac8",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_6.bmp",
+      "sha256": "a6cf28085166f27f2f3c23155073da4879b9901191972b5016b088e007e5bad2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_4.bmp",
+      "sha256": "a73e84eef1c44ceffdbb16230138d1c2342c5708676753d4430abba4cd134465",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_7.bmp",
+      "sha256": "a7983826fba4406c3b1e97dcb2b41ccca026b53f72c3010715552734ee5fc5fc",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_2.bmp",
+      "sha256": "a799f3ccfee9d35f30366f8e048607ab2de76622cb13c2409952ccd625e9593e",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_2.bmp",
+      "sha256": "a8f3a4c377f4739db3e397763b92fd2d30c411d7dfc9fd9dc834d5bf01bdef64",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_2.bmp",
+      "sha256": "a999e3053018c652bc8b1d90ad3e79f558264e76ed0d3d32006ccd445f66761b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_3.bmp",
+      "sha256": "ac63f4b7b209b8ef5afb04592df2b7e88c8baafb04ab2297bf571f111a2d441d",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_3.bmp",
+      "sha256": "ad6ccfec4d04446818d14209b572638d3bae56174601ce7bfa485b12e17ee40a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_2.bmp",
+      "sha256": "af25448b98931a57b9f92d05960824fc9d958f9bde1b3c4579e556007f6602f2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_7.bmp",
+      "sha256": "af6a7de8ec4e37c9a28191ee9e8cca40030f4a5dcafdcb4600ffdbaacb17f622",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_4.bmp",
+      "sha256": "afafc989ca047bc57b7106011a6240f2bada3d29ab7f8929a6e9e66a98fd5f08",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_8.bmp",
+      "sha256": "b09daa56f4040f8ad6768ff93935f196805db323427dd8645f9d312d5fa4f54a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_7.bmp",
+      "sha256": "b27bb7cef10d871675de5bd937e8f2b4594cd135a0b4fb384cc7dbf1f0758983",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_7.bmp",
+      "sha256": "b2d68000bb367f96560a31074a9710d056fa6d0e35e290226edb1a3bd22c7b93",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_8.bmp",
+      "sha256": "b2ffddac9172222e3196da470af4adf5679b7b97a69de3ae4bb9d4be9d028266",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_8.bmp",
+      "sha256": "b36399cb107d7fda23793d04b22ba7d9860c5954ab517ccc116ed78c292a460c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_3.bmp",
+      "sha256": "b3dd59b1a1e6bf78633feada1aa6ed609c9f81c00b1ee990494ba9f7f787f9f4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_5.bmp",
+      "sha256": "b46f683726f0f1090ce47a6f52f1f88743ee16e3e4d0fe4cdb15d5b6c69313e5",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_2.bmp",
+      "sha256": "b7d61e18ce0244c3e00ec0b5149d64206e40c7bb218a0d85b4da46352125bc26",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_1.bmp",
+      "sha256": "b9178e1aa2a4fee16250a8fa4e4595934440682f39cfad57e0f2207af7b67d22",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_8.bmp",
+      "sha256": "b9c25f2f81f7473e3e0e83e77ec3e3b93437ca0b9271380a1090a4abcaf8bcd9",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_7.bmp",
+      "sha256": "b9fb5a9dae513059221fee1f90c632f2b22c2ef2eca0995c3eea08f62eec11a4",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_3.bmp",
+      "sha256": "bda26ca4e50c1a88834bf7238fc7da2c62e2ab607630026e3e56c23b931105db",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_2.bmp",
+      "sha256": "c03240fb14be75ccec4d8b527c5ee34a987202e7ddb81b27cdb283ba7137579c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_6.bmp",
+      "sha256": "c0488d4b7f0bd493869cc510d05771ba40500f84d6df6fcc606f27e6e610b9ac",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_8.bmp",
+      "sha256": "c0726b5f14d630cf5efe4b07e24fdfc01e8412ea1c11e1962f0a8a8f262e6773",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_4.bmp",
+      "sha256": "c1685a75a3dbed4de5ac8fe884c769432cf9f12a73a229eda3194f51d690c545",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_7.bmp",
+      "sha256": "c18af1b87f1771d72c11a8860ace9259635f8882fbf1a0baa1a6b6ab757e0e1c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_1.bmp",
+      "sha256": "c1c91dc228d8f835164e7ddd1c98eda56076935d0b32888d382498361e1f7d3f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_2.bmp",
+      "sha256": "c32467373291ad5b7a83c317ae79104120b25130edce5a5901523aa2aa9fa79a",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_5.bmp",
+      "sha256": "c3b0e8351c91517a0e4b2f931a0b68161e0a26e05f7582aef1de9845d2099e66",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_7.bmp",
+      "sha256": "c3e2e7262aa9a76fb0f6b7e14eb4157ef2e360d0675c718a958a69abdb7b3903",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_3.bmp",
+      "sha256": "c4892d7dc703a2b28500825df30a414b34c3fed1bedbac12a24a870e52f11df2",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_8.bmp",
+      "sha256": "c52d16354d84540b675bf9bc77194945d27ba4e38b20a3085ae68e0beb336912",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_7.bmp",
+      "sha256": "c59717b9027dfdbbf154e73fe849d16ed6825c6371e27d959154487766841efa",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_6.bmp",
+      "sha256": "c5a16987da42724f061ceb9269ca8505c5b78ee8485b1db2d0c58ef6d7ee8c7b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_6.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_2.bmp",
+      "sha256": "c6719d78b2e5c4af736a5b34d0fef4bbea681e64901918fc699fbc712c1adc01",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_8.bmp",
+      "sha256": "c6861a513f4cc503ed0b206c746c850843be642ab6a51c875ad2a3705eacf1ff",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_1.bmp",
+      "sha256": "c8b815cb0836d022ef6715d403984f4fc8fe348052b807b453d5da90f6f5b846",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_1.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_3.bmp",
+      "sha256": "ca1f3eaca9416e6e5bfaa6cb4de37f4026899d9dcc1372466609204b7e15f53f",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_3.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_2.bmp",
+      "sha256": "ca9a2315d7deba72791f89e7a0d8ab23d3ec23b0aa971d415c1d24690af207be",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_5.bmp",
+      "sha256": "cdc5bd71500aef5df83e365e10ee490a486f0da2ceb5623688705bb5d8166d28",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_5.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_2.bmp",
+      "sha256": "ce212cc0a290e66caa4ea6180f71cca50473c67ad1cadda663b756cf6403d7b9",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_2.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_8.bmp",
+      "sha256": "cecba0e602077e19d07cfea94b5e83b93a4f8ff4b26df07e7bf9c24abb89e94b",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_8.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_7.bmp",
+      "sha256": "d0c26b041ff8e1bff4d07b7fc944e54f90262afbfd25b4ea405d76664a9533ab",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_7.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_4.bmp",
+      "sha256": "d0d17090578822e959955e278f1ec937d4af0a818049a0f4c54dcb65a6c0584c",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_7.bmp",
+      "sha256": "d1f39d9c6177a88aad4df5225850547c997290a5d1d0c3ee5e34f68e40aa0554",
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_7.bmp"
+    }
+  ],
+  "external_data_safe_for_pretraining": true,
+  "fvc2004_test_duplicate_found": true,
+  "fvc2004_test_near_duplicate_found": true,
+  "near_duplicate_pair_count": 19,
+  "near_pairs_first_200": [
+    {
+      "candidate_dataset": "FVC2004core",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/019_8.bmp",
+      "candidate_phash": "e53816134f471b4f",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_5.bmp",
+      "test_phash": "e53816474b471b4f"
+    },
+    {
+      "candidate_dataset": "FVC2004enhance",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/019_8_orig.bmp",
+      "candidate_phash": "e53816134f471b4f",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_5.bmp",
+      "test_phash": "e53816474b471b4f"
+    },
+    {
+      "candidate_dataset": "processed_train",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/train/019_8_orig.bmp",
+      "candidate_phash": "e53816134f471b4f",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_5.bmp",
+      "test_phash": "e53816474b471b4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_8.bmp",
+      "candidate_phash": "b4301e434b4f4f4f",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_2.bmp",
+      "test_phash": "b4381e634b4f4747"
+    },
+    {
+      "candidate_dataset": "FVC2004core",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/060_3.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp",
+      "test_phash": "bc69d3074f164e1a"
+    },
+    {
+      "candidate_dataset": "FVC2004enhance",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/060_3_orig.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp",
+      "test_phash": "bc69d3074f164e1a"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_4.bmp",
+      "candidate_phash": "bc69c3074f1e4c1e",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp",
+      "test_phash": "bc69d3074f164e1a"
+    },
+    {
+      "candidate_dataset": "processed_train",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/train/060_3_orig.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp",
+      "test_phash": "bc69d3074f164e1a"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_2.bmp",
+      "candidate_phash": "b4381e634b4f4747",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_8.bmp",
+      "test_phash": "b4301e434b4f4f4f"
+    },
+    {
+      "candidate_dataset": "FVC2004core",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/060_3.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp",
+      "test_phash": "bc69c3074f1e4c1e"
+    },
+    {
+      "candidate_dataset": "FVC2004enhance",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/060_3_orig.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp",
+      "test_phash": "bc69c3074f1e4c1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_4.bmp",
+      "candidate_phash": "bc69d3074f164e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp",
+      "test_phash": "bc69c3074f1e4c1e"
+    },
+    {
+      "candidate_dataset": "processed_train",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/train/060_3_orig.bmp",
+      "candidate_phash": "bc61c3074f1e5e1a",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp",
+      "test_phash": "bc69c3074f1e4c1e"
+    },
+    {
+      "candidate_dataset": "FVC2004core",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/020_3.bmp",
+      "candidate_phash": "f869c3154f161e1e",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_4.bmp",
+      "test_phash": "f969c1151f161e1e"
+    },
+    {
+      "candidate_dataset": "FVC2004enhance",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/020_3_orig.bmp",
+      "candidate_phash": "f869c3154f161e1e",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_4.bmp",
+      "test_phash": "f969c1151f161e1e"
+    },
+    {
+      "candidate_dataset": "processed_train",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/train/020_3_orig.bmp",
+      "candidate_phash": "f869c3154f161e1e",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_4.bmp",
+      "test_phash": "f969c1151f161e1e"
+    },
+    {
+      "candidate_dataset": "FVC2004core",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train/034_3.bmp",
+      "candidate_phash": "b433c34b4f4c4d4d",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_4.bmp",
+      "test_phash": "b432c34b4f4d4c6d"
+    },
+    {
+      "candidate_dataset": "FVC2004enhance",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/034_3_orig.bmp",
+      "candidate_phash": "b433c34b4f4c4d4d",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_4.bmp",
+      "test_phash": "b432c34b4f4d4c6d"
+    },
+    {
+      "candidate_dataset": "processed_train",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/train/034_3_orig.bmp",
+      "candidate_phash": "b433c34b4f4c4d4d",
+      "duplicate_type": "near_phash",
+      "phash_hamming": 4,
+      "same_size": true,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_4.bmp",
+      "test_phash": "b432c34b4f4d4c6d"
+    }
+  ],
+  "new_external_exact_duplicate_with_test_count": 0,
+  "new_external_exact_duplicate_with_test_found": false,
+  "new_external_near_duplicate_with_test_count": 0,
+  "new_external_near_duplicate_with_test_found": false,
+  "pixel_duplicate_pair_count": 240,
+  "pixel_pairs_first_200": [
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_8.bmp",
+      "candidate_phash": "b467c71e4e181979",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_8.bmp",
+      "test_phash": "b467c71e4e181979"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_5.bmp",
+      "candidate_phash": "e869551d1f165e1c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_5.bmp",
+      "test_phash": "e869551d1f165e1c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_1.bmp",
+      "candidate_phash": "bd2f474743515954",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_1.bmp",
+      "test_phash": "bd2f474743515954"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_7.bmp",
+      "candidate_phash": "b067c71e1e58495d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_7.bmp",
+      "test_phash": "b067c71e1e58495d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_2.bmp",
+      "candidate_phash": "e532c34b4f4d1c6c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_2.bmp",
+      "test_phash": "e532c34b4f4d1c6c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_3.bmp",
+      "candidate_phash": "e969c5471358571e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_3.bmp",
+      "test_phash": "e969c5471358571e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_4.bmp",
+      "candidate_phash": "b161c7164f585c79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_4.bmp",
+      "test_phash": "b161c7164f585c79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_8.bmp",
+      "candidate_phash": "e136c3cb9e8998cc",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_8.bmp",
+      "test_phash": "e136c3cb9e8998cc"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_1.bmp",
+      "candidate_phash": "eb7a150d5345170f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_1.bmp",
+      "test_phash": "eb7a150d5345170f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_3.bmp",
+      "candidate_phash": "bc38976c5a254f52",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_3.bmp",
+      "test_phash": "bc38976c5a254f52"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_6.bmp",
+      "candidate_phash": "b1674e1a4f5c1959",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_6.bmp",
+      "test_phash": "b1674e1a4f5c1959"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_2.bmp",
+      "candidate_phash": "ed6d13351e125b43",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_2.bmp",
+      "test_phash": "ed6d13351e125b43"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_2.bmp",
+      "candidate_phash": "b03cc7431e435b5e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_2.bmp",
+      "test_phash": "b03cc7431e435b5e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_5.bmp",
+      "candidate_phash": "f165ce9e9c989898",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_5.bmp",
+      "test_phash": "f165ce9e9c989898"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_3.bmp",
+      "candidate_phash": "b83c96424b4b4f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_3.bmp",
+      "test_phash": "b83c96424b4b4f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_6.bmp",
+      "candidate_phash": "e41c1b634f4f1d4c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_6.bmp",
+      "test_phash": "e41c1b634f4f1d4c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_4.bmp",
+      "candidate_phash": "bc3cd3711b074e46",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_4.bmp",
+      "test_phash": "bc3cd3711b074e46"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_2.bmp",
+      "candidate_phash": "f166861a5b494d3d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_2.bmp",
+      "test_phash": "f166861a5b494d3d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_2.bmp",
+      "candidate_phash": "b067c3464f1e4d4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_2.bmp",
+      "test_phash": "b067c3464f1e4d4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_4.bmp",
+      "candidate_phash": "e165871e1e593b49",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_4.bmp",
+      "test_phash": "e165871e1e593b49"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_6.bmp",
+      "candidate_phash": "eb6945055e561f19",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_6.bmp",
+      "test_phash": "eb6945055e561f19"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_2.bmp",
+      "candidate_phash": "b164cc93c76c4d39",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_2.bmp",
+      "test_phash": "b164cc93c76c4d39"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_8.bmp",
+      "candidate_phash": "f436c34b4e4b1c4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_8.bmp",
+      "test_phash": "f436c34b4e4b1c4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_3.bmp",
+      "candidate_phash": "e5641c5b1e5e4359",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_3.bmp",
+      "test_phash": "e5641c5b1e5e4359"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_6.bmp",
+      "candidate_phash": "bf36c2580d4b5947",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_6.bmp",
+      "test_phash": "bf36c2580d4b5947"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_1.bmp",
+      "candidate_phash": "e1391a1e454f5b47",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_1.bmp",
+      "test_phash": "e1391a1e454f5b47"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_6.bmp",
+      "candidate_phash": "fc3dc55053431b4b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_6.bmp",
+      "test_phash": "fc3dc55053431b4b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_8.bmp",
+      "candidate_phash": "e4769b4f59194c19",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_8.bmp",
+      "test_phash": "e4769b4f59194c19"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_5.bmp",
+      "candidate_phash": "b93490434b4f4f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_5.bmp",
+      "test_phash": "b93490434b4f4f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_1.bmp",
+      "candidate_phash": "e5319e9a9a4d98cc",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_1.bmp",
+      "test_phash": "e5319e9a9a4d98cc"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_7.bmp",
+      "candidate_phash": "f4754e46595b181b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_7.bmp",
+      "test_phash": "f4754e46595b181b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_5.bmp",
+      "candidate_phash": "e03092c3cbcbcfc9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_5.bmp",
+      "test_phash": "e03092c3cbcbcfc9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_5.bmp",
+      "candidate_phash": "bc6952064f5b474e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_5.bmp",
+      "test_phash": "bc6952064f5b474e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_5.bmp",
+      "candidate_phash": "fd3d1540564b1e4b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_5.bmp",
+      "test_phash": "fd3d1540564b1e4b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_7.bmp",
+      "candidate_phash": "b97147360e495d4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_7.bmp",
+      "test_phash": "b97147360e495d4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_2.bmp",
+      "candidate_phash": "ee7c150747531359",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_2.bmp",
+      "test_phash": "ee7c150747531359"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_4.bmp",
+      "candidate_phash": "f969c1151f161e1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_4.bmp",
+      "test_phash": "f969c1151f161e1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_1.bmp",
+      "candidate_phash": "bf3f404e47151751",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_1.bmp",
+      "test_phash": "bf3f404e47151751"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_3.bmp",
+      "candidate_phash": "e53196165a4b1f4e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_3.bmp",
+      "test_phash": "e53196165a4b1f4e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_2.bmp",
+      "candidate_phash": "bf6bc21445555517",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_2.bmp",
+      "test_phash": "bf6bc21445555517"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_6.bmp",
+      "candidate_phash": "ec3c53414f165c5b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_6.bmp",
+      "test_phash": "ec3c53414f165c5b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_8.bmp",
+      "candidate_phash": "bc34d413434b4f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_8.bmp",
+      "test_phash": "bc34d413434b4f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_6.bmp",
+      "candidate_phash": "b136473e1c594c4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_6.bmp",
+      "test_phash": "b136473e1c594c4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_8.bmp",
+      "candidate_phash": "e565161e5b181b5b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_8.bmp",
+      "test_phash": "e565161e5b181b5b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_7.bmp",
+      "candidate_phash": "b17ccf434c1a165e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_7.bmp",
+      "test_phash": "b17ccf434c1a165e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_5.bmp",
+      "candidate_phash": "b86943174717565b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_5.bmp",
+      "test_phash": "b86943174717565b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_8.bmp",
+      "candidate_phash": "b83e9515534e4b4b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_8.bmp",
+      "test_phash": "b83e9515534e4b4b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_5.bmp",
+      "candidate_phash": "b4324f4d5b1a595c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_5.bmp",
+      "test_phash": "b4324f4d5b1a595c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_7.bmp",
+      "candidate_phash": "e56d1e3618125b5b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_7.bmp",
+      "test_phash": "e56d1e3618125b5b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_3.bmp",
+      "candidate_phash": "fc31c7561b49594c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_3.bmp",
+      "test_phash": "fc31c7561b49594c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_2.bmp",
+      "candidate_phash": "f6664d191b1b1959",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_2.bmp",
+      "test_phash": "f6664d191b1b1959"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_6.bmp",
+      "candidate_phash": "b07c45331a5b4f53",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_6.bmp",
+      "test_phash": "b07c45331a5b4f53"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_3.bmp",
+      "candidate_phash": "ed2c96431e1b1b1b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_3.bmp",
+      "test_phash": "ed2c96431e1b1b1b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_1.bmp",
+      "candidate_phash": "e8381f4715475756",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_1.bmp",
+      "test_phash": "e8381f4715475756"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_6.bmp",
+      "candidate_phash": "b04c47374f191b79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_6.bmp",
+      "test_phash": "b04c47374f191b79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_8.bmp",
+      "candidate_phash": "e916934b4f4f4c2c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_8.bmp",
+      "test_phash": "e916934b4f4f4c2c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_6.bmp",
+      "candidate_phash": "bc77434e1e191879",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_6.bmp",
+      "test_phash": "bc77434e1e191879"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_2.bmp",
+      "candidate_phash": "b466c3191e136d79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_2.bmp",
+      "test_phash": "b466c3191e136d79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_6.bmp",
+      "candidate_phash": "e1364e4b18594f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_6.bmp",
+      "test_phash": "e1364e4b18594f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_2.bmp",
+      "candidate_phash": "f96713174c184f63",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_2.bmp",
+      "test_phash": "f96713174c184f63"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_7.bmp",
+      "candidate_phash": "e6311847134f4f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_7.bmp",
+      "test_phash": "e6311847134f4f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_3.bmp",
+      "candidate_phash": "bed081075f5e4c1d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_3.bmp",
+      "test_phash": "bed081075f5e4c1d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_7.bmp",
+      "candidate_phash": "ef6b581d16145317",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_7.bmp",
+      "test_phash": "ef6b581d16145317"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_3.bmp",
+      "candidate_phash": "b91396494b4d5b65",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_3.bmp",
+      "test_phash": "b91396494b4d5b65"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_3.bmp",
+      "candidate_phash": "bf6fc0354c341713",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_3.bmp",
+      "test_phash": "bf6fc0354c341713"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_2.bmp",
+      "candidate_phash": "b03c47515e475d4e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_2.bmp",
+      "test_phash": "b03c47515e475d4e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_2.bmp",
+      "candidate_phash": "b063c786ce1ccd99",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_2.bmp",
+      "test_phash": "b063c786ce1ccd99"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_5.bmp",
+      "candidate_phash": "e53816474b471b4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_5.bmp",
+      "test_phash": "e53816474b471b4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_2.bmp",
+      "candidate_phash": "e134cecb9898cec9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_2.bmp",
+      "test_phash": "e134cecb9898cec9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_2.bmp",
+      "candidate_phash": "b30bccf2c369a51c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_2.bmp",
+      "test_phash": "b30bccf2c369a51c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_8.bmp",
+      "candidate_phash": "bf7ac00f0f5c4117",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_8.bmp",
+      "test_phash": "bf7ac00f0f5c4117"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_8.bmp",
+      "candidate_phash": "b861c7174f1a1e1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_8.bmp",
+      "test_phash": "b861c7174f1a1e1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_4.bmp",
+      "candidate_phash": "e139c7461a4e591f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_4.bmp",
+      "test_phash": "e139c7461a4e591f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_5.bmp",
+      "candidate_phash": "b41ec3691d63196e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_5.bmp",
+      "test_phash": "b41ec3691d63196e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_1.bmp",
+      "candidate_phash": "b16557324e1c5b53",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_1.bmp",
+      "test_phash": "b16557324e1c5b53"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_7.bmp",
+      "candidate_phash": "b1644f171e5b4d19",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_7.bmp",
+      "test_phash": "b1644f171e5b4d19"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_2.bmp",
+      "candidate_phash": "e1388ec7c91c8ecb",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_2.bmp",
+      "test_phash": "e1388ec7c91c8ecb"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_7.bmp",
+      "candidate_phash": "e74c1b664d330c3b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_7.bmp",
+      "test_phash": "e74c1b664d330c3b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_4.bmp",
+      "candidate_phash": "e565ce1e1819533b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_4.bmp",
+      "test_phash": "e565ce1e1819533b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_2.bmp",
+      "candidate_phash": "b1618793ca0d79d9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_2.bmp",
+      "test_phash": "b1618793ca0d79d9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_6.bmp",
+      "candidate_phash": "b6194f66193d4c4e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_6.bmp",
+      "test_phash": "b6194f66193d4c4e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_8.bmp",
+      "candidate_phash": "b064c7175b4e4d1b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_8.bmp",
+      "test_phash": "b064c7175b4e4d1b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_3.bmp",
+      "candidate_phash": "eb7895055556531b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_3.bmp",
+      "test_phash": "eb7895055556531b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_8.bmp",
+      "candidate_phash": "e530c6475e1f184f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_8.bmp",
+      "test_phash": "e530c6475e1f184f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_2.bmp",
+      "candidate_phash": "b1644f134e3b4e1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_2.bmp",
+      "test_phash": "b1644f134e3b4e1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_4.bmp",
+      "candidate_phash": "bc6192464f1f4f38",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_4.bmp",
+      "test_phash": "bc6192464f1f4f38"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_5.bmp",
+      "candidate_phash": "e53146475b4f1e1c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_5.bmp",
+      "test_phash": "e53146475b4f1e1c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_6.bmp",
+      "candidate_phash": "b038cbc4cc3de663",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_6.bmp",
+      "test_phash": "b038cbc4cc3de663"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_4.bmp",
+      "candidate_phash": "bc69d3074f164e1a",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_4.bmp",
+      "test_phash": "bc69d3074f164e1a"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_6.bmp",
+      "candidate_phash": "ec72171a4b4d4d4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_6.bmp",
+      "test_phash": "ec72171a4b4d4d4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_7.bmp",
+      "candidate_phash": "f1304e4f663c1c67",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_7.bmp",
+      "test_phash": "f1304e4f663c1c67"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_4.bmp",
+      "candidate_phash": "ed3c97504e434a4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_4.bmp",
+      "test_phash": "ed3c97504e434a4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_7.bmp",
+      "candidate_phash": "e4655b1b131e1f49",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_7.bmp",
+      "test_phash": "e4655b1b131e1f49"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_3.bmp",
+      "candidate_phash": "e439c3451e475b1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_3.bmp",
+      "test_phash": "e439c3451e475b1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_4.bmp",
+      "candidate_phash": "e569d3051b131f56",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_4.bmp",
+      "test_phash": "e569d3051b131f56"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_4.bmp",
+      "candidate_phash": "e961961e4a4b5b4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_4.bmp",
+      "test_phash": "e961961e4a4b5b4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_3.bmp",
+      "candidate_phash": "bf6cc06347471716",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_3.bmp",
+      "test_phash": "bf6cc06347471716"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_6.bmp",
+      "candidate_phash": "b038c6e399c5cdcc",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_6.bmp",
+      "test_phash": "b038c6e399c5cdcc"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_3.bmp",
+      "candidate_phash": "b939d3444d47471e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_3.bmp",
+      "test_phash": "b939d3444d47471e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_1.bmp",
+      "candidate_phash": "ee3b17455d50514d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_1.bmp",
+      "test_phash": "ee3b17455d50514d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_5.bmp",
+      "candidate_phash": "e963871e1e1e1c1b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_5.bmp",
+      "test_phash": "e963871e1e1e1c1b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_6.bmp",
+      "candidate_phash": "ebc295959e1cd81a",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_6.bmp",
+      "test_phash": "ebc295959e1cd81a"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_4.bmp",
+      "candidate_phash": "ec6493869e9a9a99",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_4.bmp",
+      "test_phash": "ec6493869e9a9a99"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/015_1.bmp",
+      "candidate_phash": "f83b4745514339bc",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/015_1.bmp",
+      "test_phash": "f83b4745514339bc"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_1.bmp",
+      "candidate_phash": "bf7f441910455d4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_1.bmp",
+      "test_phash": "bf7f441910455d4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_1.bmp",
+      "candidate_phash": "b23b4d050c45f9bb",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_1.bmp",
+      "test_phash": "b23b4d050c45f9bb"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_2.bmp",
+      "candidate_phash": "b33ccbce64313274",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_2.bmp",
+      "test_phash": "b33ccbce64313274"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_2.bmp",
+      "candidate_phash": "e1324e4f195c1c7d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_2.bmp",
+      "test_phash": "e1324e4f195c1c7d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_3.bmp",
+      "candidate_phash": "b930c6474b1f1e4e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_3.bmp",
+      "test_phash": "b930c6474b1f1e4e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/014_6.bmp",
+      "candidate_phash": "e4344b431f491f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/014_6.bmp",
+      "test_phash": "e4344b431f491f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_1.bmp",
+      "candidate_phash": "ba3b4444471719fb",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_1.bmp",
+      "test_phash": "ba3b4444471719fb"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_6.bmp",
+      "candidate_phash": "b43cd353161f584e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_6.bmp",
+      "test_phash": "b43cd353161f584e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_7.bmp",
+      "candidate_phash": "e56412424f1f5e5b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_7.bmp",
+      "test_phash": "e56412424f1f5e5b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_5.bmp",
+      "candidate_phash": "ed39174752161c1f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_5.bmp",
+      "test_phash": "ed39174752161c1f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_6.bmp",
+      "candidate_phash": "b8b1c7c68e9e8cc8",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_6.bmp",
+      "test_phash": "b8b1c7c68e9e8cc8"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_4.bmp",
+      "candidate_phash": "b164475e4f135c1b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_4.bmp",
+      "test_phash": "b164475e4f135c1b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_7.bmp",
+      "candidate_phash": "b03c4f53474f194b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_7.bmp",
+      "test_phash": "b03c4f53474f194b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_8.bmp",
+      "candidate_phash": "e5334e6c1b4e184f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_8.bmp",
+      "test_phash": "e5334e6c1b4e184f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_5.bmp",
+      "candidate_phash": "bc3cc74352475347",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_5.bmp",
+      "test_phash": "bc3cc74352475347"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_2.bmp",
+      "candidate_phash": "b1305e474b4f5d4c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_2.bmp",
+      "test_phash": "b1305e474b4f5d4c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_5.bmp",
+      "candidate_phash": "bb3d45461a4b4e3c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_5.bmp",
+      "test_phash": "bb3d45461a4b4e3c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_1.bmp",
+      "candidate_phash": "bf3b44450340f8bf",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_1.bmp",
+      "test_phash": "bf3b44450340f8bf"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_1.bmp",
+      "candidate_phash": "f0791b161c4e4f53",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_1.bmp",
+      "test_phash": "f0791b161c4e4f53"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_2.bmp",
+      "candidate_phash": "e4654b19333b4d47",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_2.bmp",
+      "test_phash": "e4654b19333b4d47"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_1.bmp",
+      "candidate_phash": "ed781b15475e1c64",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_1.bmp",
+      "test_phash": "ed781b15475e1c64"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_7.bmp",
+      "candidate_phash": "ed64c2969e989a99",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_7.bmp",
+      "test_phash": "ed64c2969e989a99"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_4.bmp",
+      "candidate_phash": "bc69c3074f1e4c1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_4.bmp",
+      "test_phash": "bc69c3074f1e4c1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_5.bmp",
+      "candidate_phash": "e861979dda9e9818",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_5.bmp",
+      "test_phash": "e861979dda9e9818"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_3.bmp",
+      "candidate_phash": "e934c152574b1e79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_3.bmp",
+      "test_phash": "e934c152574b1e79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_4.bmp",
+      "candidate_phash": "e1491a661e735b3c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_4.bmp",
+      "test_phash": "e1491a661e735b3c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_3.bmp",
+      "candidate_phash": "b067d31e4d184d79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_3.bmp",
+      "test_phash": "b067d31e4d184d79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_4.bmp",
+      "candidate_phash": "e924c3d29e9a9ac9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_4.bmp",
+      "test_phash": "e924c3d29e9a9ac9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_5.bmp",
+      "candidate_phash": "eab0959ecbc8cb0c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_5.bmp",
+      "test_phash": "eab0959ecbc8cb0c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_7.bmp",
+      "candidate_phash": "e53c93c20ccf6639",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_7.bmp",
+      "test_phash": "e53c93c20ccf6639"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_8.bmp",
+      "candidate_phash": "e432c7c79acc98c9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_8.bmp",
+      "test_phash": "e432c7c79acc98c9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_3.bmp",
+      "candidate_phash": "b164c61e5e535c1b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_3.bmp",
+      "test_phash": "b164c61e5e535c1b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_6.bmp",
+      "candidate_phash": "b036c3594d6f1c4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_6.bmp",
+      "test_phash": "b036c3594d6f1c4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_1.bmp",
+      "candidate_phash": "b96f46101cb6b0eb",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_1.bmp",
+      "test_phash": "b96f46101cb6b0eb"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/028_2.bmp",
+      "candidate_phash": "e86885979f969a98",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/028_2.bmp",
+      "test_phash": "e86885979f969a98"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_5.bmp",
+      "candidate_phash": "b964961b4b2e1e39",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_5.bmp",
+      "test_phash": "b964961b4b2e1e39"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_1.bmp",
+      "candidate_phash": "bc6e4b5c5d134750",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_1.bmp",
+      "test_phash": "bc6e4b5c5d134750"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_8.bmp",
+      "candidate_phash": "e53896635b4f1b06",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_8.bmp",
+      "test_phash": "e53896635b4f1b06"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_1.bmp",
+      "candidate_phash": "e4391b46474d1b57",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_1.bmp",
+      "test_phash": "e4391b46474d1b57"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_8.bmp",
+      "candidate_phash": "b167cf1e4d391930",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_8.bmp",
+      "test_phash": "b167cf1e4d391930"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_1.bmp",
+      "candidate_phash": "b96e42010d97f9f8",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_1.bmp",
+      "test_phash": "b96e42010d97f9f8"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_2.bmp",
+      "candidate_phash": "f33c1c434d674f0c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_2.bmp",
+      "test_phash": "f33c1c434d674f0c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_3.bmp",
+      "candidate_phash": "f969c3431e1c1e1e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_3.bmp",
+      "test_phash": "f969c3431e1c1e1e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_4.bmp",
+      "candidate_phash": "f93c964743431a4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_4.bmp",
+      "test_phash": "f93c964743431a4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_4.bmp",
+      "candidate_phash": "bc6c5367431c4f46",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_4.bmp",
+      "test_phash": "bc6c5367431c4f46"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/078_3.bmp",
+      "candidate_phash": "b96dc41447475747",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/078_3.bmp",
+      "test_phash": "b96dc41447475747"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_5.bmp",
+      "candidate_phash": "be7a4645151d1a5e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_5.bmp",
+      "test_phash": "be7a4645151d1a5e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_7.bmp",
+      "candidate_phash": "b01acf474d34366d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_7.bmp",
+      "test_phash": "b01acf474d34366d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_4.bmp",
+      "candidate_phash": "b467c69ecc389919",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_4.bmp",
+      "test_phash": "b467c69ecc389919"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/072_1.bmp",
+      "candidate_phash": "b83b4646c1b8bab6",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/072_1.bmp",
+      "test_phash": "b83b4646c1b8bab6"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_1.bmp",
+      "candidate_phash": "bb3e47515045595e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_1.bmp",
+      "test_phash": "bb3e47515045595e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_8.bmp",
+      "candidate_phash": "b4301e434b4f4f4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_8.bmp",
+      "test_phash": "b4301e434b4f4f4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_7.bmp",
+      "candidate_phash": "b13ccd131c5e434f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_7.bmp",
+      "test_phash": "b13ccd131c5e434f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_7.bmp",
+      "candidate_phash": "faa5c59296928ec9",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_7.bmp",
+      "test_phash": "faa5c59296928ec9"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/018_2.bmp",
+      "candidate_phash": "b4381e634b4f4747",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/018_2.bmp",
+      "test_phash": "b4381e634b4f4747"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_6.bmp",
+      "candidate_phash": "e131160e5e4b3b3e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_6.bmp",
+      "test_phash": "e131160e5e4b3b3e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_1.bmp",
+      "candidate_phash": "bf3b53644c45544e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_1.bmp",
+      "test_phash": "bf3b53644c45544e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/098_4.bmp",
+      "candidate_phash": "b432c34b4f4d4c6d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/098_4.bmp",
+      "test_phash": "b432c34b4f4d4c6d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_6.bmp",
+      "candidate_phash": "b41d4b62135b4d79",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_6.bmp",
+      "test_phash": "b41d4b62135b4d79"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_3.bmp",
+      "candidate_phash": "ed14d1474f181e6d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_3.bmp",
+      "test_phash": "ed14d1474f181e6d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_7.bmp",
+      "candidate_phash": "b176471b1b7b0c4c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_7.bmp",
+      "test_phash": "b176471b1b7b0c4c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_4.bmp",
+      "candidate_phash": "b447c71e1a38497b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_4.bmp",
+      "test_phash": "b447c71e1a38497b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_4.bmp",
+      "candidate_phash": "e965c3471e1e1e1c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_4.bmp",
+      "test_phash": "e965c3471e1e1e1c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_8.bmp",
+      "candidate_phash": "b032c3531f5e4f49",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_8.bmp",
+      "test_phash": "b032c3531f5e4f49"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/032_7.bmp",
+      "candidate_phash": "b03247434f4f5f4c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/032_7.bmp",
+      "test_phash": "b03247434f4f5f4c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_8.bmp",
+      "candidate_phash": "b83cc34347134f5b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_8.bmp",
+      "test_phash": "b83cc34347134f5b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/076_8.bmp",
+      "candidate_phash": "e51adb611a6d186d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/076_8.bmp",
+      "test_phash": "e51adb611a6d186d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_5.bmp",
+      "candidate_phash": "b063c7ce9b38986c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_5.bmp",
+      "test_phash": "b063c7ce9b38986c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_8.bmp",
+      "candidate_phash": "b043cf1c4d795936",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_8.bmp",
+      "test_phash": "b043cf1c4d795936"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/058_2.bmp",
+      "candidate_phash": "e83c87415a435e5f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/058_2.bmp",
+      "test_phash": "e83c87415a435e5f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_2.bmp",
+      "candidate_phash": "fd38c14446535f47",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_2.bmp",
+      "test_phash": "fd38c14446535f47"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/026_7.bmp",
+      "candidate_phash": "b165c3968e9e8c99",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/026_7.bmp",
+      "test_phash": "b165c3968e9e8c99"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/082_7.bmp",
+      "candidate_phash": "bc71c145171f4f0e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/082_7.bmp",
+      "test_phash": "bc71c145171f4f0e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/096_7.bmp",
+      "candidate_phash": "b44ccb13366e1967",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/096_7.bmp",
+      "test_phash": "b44ccb13366e1967"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/054_6.bmp",
+      "candidate_phash": "b0364b514f4d4f4b",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/054_6.bmp",
+      "test_phash": "b0364b514f4d4f4b"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_3.bmp",
+      "candidate_phash": "b46dcb141f164f1a",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_3.bmp",
+      "test_phash": "b46dcb141f164f1a"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_7.bmp",
+      "candidate_phash": "ec1953664d1e1b36",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_7.bmp",
+      "test_phash": "ec1953664d1e1b36"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/094_6.bmp",
+      "candidate_phash": "b934c2434f4b1e4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/094_6.bmp",
+      "test_phash": "b934c2434f4b1e4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_7.bmp",
+      "candidate_phash": "ef6b590c161b5651",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_7.bmp",
+      "test_phash": "ef6b590c161b5651"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/055_3.bmp",
+      "candidate_phash": "bd31d043474e5b4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/055_3.bmp",
+      "test_phash": "bd31d043474e5b4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_6.bmp",
+      "candidate_phash": "bb361e4a43495d4d",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_6.bmp",
+      "test_phash": "bb361e4a43495d4d"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/087_7.bmp",
+      "candidate_phash": "fa6a0d055576371c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/087_7.bmp",
+      "test_phash": "fa6a0d055576371c"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/029_8.bmp",
+      "candidate_phash": "b961c6174b1e4f58",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/029_8.bmp",
+      "test_phash": "b961c6174b1e4f58"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/070_1.bmp",
+      "candidate_phash": "ea7a1505079be8ba",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/070_1.bmp",
+      "test_phash": "ea7a1505079be8ba"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_7.bmp",
+      "candidate_phash": "e9391666425b4b4f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_7.bmp",
+      "test_phash": "e9391666425b4b4f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/036_8.bmp",
+      "candidate_phash": "e56796161e195959",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/036_8.bmp",
+      "test_phash": "e56796161e195959"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_4.bmp",
+      "candidate_phash": "e56946161f47531e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_4.bmp",
+      "test_phash": "e56946161f47531e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/030_6.bmp",
+      "candidate_phash": "be3085c79a9ac999",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/030_6.bmp",
+      "test_phash": "be3085c79a9ac999"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/085_8.bmp",
+      "candidate_phash": "bc3d955a52504f17",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/085_8.bmp",
+      "test_phash": "bc3d955a52504f17"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/089_1.bmp",
+      "candidate_phash": "bf3f54414345191f",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/089_1.bmp",
+      "test_phash": "bf3f54414345191f"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_3.bmp",
+      "candidate_phash": "bd43960f1c587939",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_3.bmp",
+      "test_phash": "bd43960f1c587939"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/065_6.bmp",
+      "candidate_phash": "bc7d434741534e4e",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/065_6.bmp",
+      "test_phash": "bc7d434741534e4e"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/012_1.bmp",
+      "candidate_phash": "bf3a404d13b4e8b6",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/012_1.bmp",
+      "test_phash": "bf3a404d13b4e8b6"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/005_8.bmp",
+      "candidate_phash": "e163c69e8e9ccc58",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/005_8.bmp",
+      "test_phash": "e163c69e8e9ccc58"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/090_8.bmp",
+      "candidate_phash": "b0329bcddd184d99",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/090_8.bmp",
+      "test_phash": "b0329bcddd184d99"
+    },
+    {
+      "candidate_dataset": "processed_test",
+      "candidate_is_new_external": false,
+      "candidate_path": "/root/autodl-tmp/cui/bio/data/processed/test/095_3.bmp",
+      "candidate_phash": "b83893534f4d4e6c",
+      "duplicate_type": "same_size_same_grayscale_pixels",
+      "phash_hamming": 0,
+      "test_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/095_3.bmp",
+      "test_phash": "b83893534f4d4e6c"
+    }
+  ]
+}

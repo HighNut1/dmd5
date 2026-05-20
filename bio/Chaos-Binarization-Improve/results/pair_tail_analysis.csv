@@ -1,0 +1,5 @@
+tail_type,num_pairs,distance_threshold,mean_distance,median_distance,bad_bit_overlap_mean,near_zero_overlap_mean,high_flip_overlap_mean,low_quality_overlap_mean,interpretation
+genuine_top_1_percent,9,0.439453125,0.4565972089767456,0.451171875,61.77777777777778,27.77777777777778,29.22222222222222,9.777777777777779,genuine high-tail mainly reflects flipped bits that overlap with high-flip / near-zero / low-quality sets
+genuine_top_5_percent,42,0.3916015625,0.4199683666229248,0.4140625,55.666666666666664,24.571428571428573,27.142857142857142,8.452380952380953,genuine high-tail mainly reflects flipped bits that overlap with high-flip / near-zero / low-quality sets
+impostor_bottom_1_percent,279,0.2587890625,0.2221137136220932,0.228515625,114.89964157706093,35.53405017921147,35.007168458781365,44.354838709677416,impostor low-tail mainly reflects many same bits on low-quality / low-impostor-diff coordinates
+impostor_bottom_5_percent,1392,0.333984375,0.2875569760799408,0.298828125,107.50790229885058,32.31824712643678,31.415948275862068,43.55172413793103,impostor low-tail mainly reflects many same bits on low-quality / low-impostor-diff coordinates

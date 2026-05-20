@@ -1,0 +1,104 @@
+file_name,loss_name,loss_formula_or_code_snippet,operates_on,target_bqct_metric,lambda_or_alpha_name,default_weight,default_margin,notes
+class_Consistency_Constraint.py,intra_class_consistency_loss,"def compute_intra_class_consistency_loss(hash_code: torch.Tensor, labels: torch.Tensor) -> torch.Tensor:
+    """"""
+    对一个 batch 内的同类样本，约束它们的 hash_code 更接近。
+
+    实现方式：
+        对每个 label:
+            如果该类在当前 batch 中样本数 >= 2，
+            就计算该类样本到类中心的均方偏差。",hash_code=tanh(beta*z_prebinary),Binary stability: genuine_flip_mean|Authentication discriminability: genuine_p95,ALPHA_4,0.05,NaN,Same-class compactness in hash space; it can lower within-class variance but does not directly optimize selected-bit quality or sign-margin on z_prebinary.
+inter_margin.py,intra_class_consistency_loss,"def compute_intra_class_consistency_loss(hash_code: torch.Tensor, labels: torch.Tensor):
+    unique_labels = torch.unique(labels)
+    intra_losses = []
+    class_centers = []
+    class_labels = []
+
+    for lbl in unique_labels:
+        mask = (labels == lbl)",hash_code=tanh(beta*z_prebinary),Binary stability: genuine_flip_mean|Authentication discriminability: genuine_p95,ALPHA_4,0.05,NaN,Same-class compactness in hash space; it can lower within-class variance but does not directly optimize selected-bit quality or sign-margin on z_prebinary.
+inter_margin.py,inter_margin_loss,"def compute_inter_class_separation_loss(class_centers: torch.Tensor, margin: float):
+    num_classes = class_centers.shape[0]
+
+    if num_classes < 2:
+        return torch.tensor(0.0, device=class_centers.device, dtype=class_centers.dtype)
+
+    penalties = []
+    margin_tensor = torch.tensor(margin, device=class_centers.device, dtype=class_centers.dtype)",class_centers derived from hash_code,Authentication discriminability: impostor_p5|stolen_key_eer,alpha_5|ALPHA_5|inter_margin,NaN,NaN,"Encourages inter-class center separation, usually in hash space. It can improve impostor separation but does not guarantee better CTM selected-bit quality or protected-template security."
+intra_outer.py,intra_class_consistency_loss,"def compute_intra_class_consistency_loss(hash_code: torch.Tensor, labels: torch.Tensor):
+    """"""
+    对 batch 内同类样本做聚合：
+        同一类样本离类中心越近越好
+
+    返回：
+        intra_loss, class_centers, class_labels
+    """"""",hash_code=tanh(beta*z_prebinary),Binary stability: genuine_flip_mean|Authentication discriminability: genuine_p95,ALPHA_4,0.05,NaN,Same-class compactness in hash space; it can lower within-class variance but does not directly optimize selected-bit quality or sign-margin on z_prebinary.
+intra_outer.py,inter_margin_loss,"def compute_inter_class_separation_loss(class_centers: torch.Tensor, margin: float = INTER_MARGIN):
+    """"""
+    对 batch 内不同类中心做分离：
+        不同类中心之间至少相距 margin
+
+    惩罚形式：
+        relu(margin - dist)^2",class_centers derived from hash_code,Authentication discriminability: impostor_p5|stolen_key_eer,alpha_5|ALPHA_5|inter_margin,1e-05,60.0,"Encourages inter-class center separation, usually in hash space. It can improve impostor separation but does not guarantee better CTM selected-bit quality or protected-template security."
+intra_outer_sweep.py,intra_class_consistency_loss,"def compute_intra_class_consistency_loss(hash_code: torch.Tensor, labels: torch.Tensor):
+    unique_labels = torch.unique(labels)
+    intra_losses = []
+    class_centers = []
+    class_labels = []
+
+    for lbl in unique_labels:
+        mask = (labels == lbl)",hash_code=tanh(beta*z_prebinary),Binary stability: genuine_flip_mean|Authentication discriminability: genuine_p95,ALPHA_4,0.05,NaN,Same-class compactness in hash space; it can lower within-class variance but does not directly optimize selected-bit quality or sign-margin on z_prebinary.
+intra_outer_sweep.py,inter_margin_loss,"def compute_inter_class_separation_loss(class_centers: torch.Tensor, margin: float):
+    num_classes = class_centers.shape[0]
+
+    if num_classes < 2:
+        return torch.tensor(0.0, device=class_centers.device, dtype=class_centers.dtype)
+
+    penalties = []
+    margin_tensor = torch.tensor(margin, device=class_centers.device, dtype=class_centers.dtype)",class_centers derived from hash_code,Authentication discriminability: impostor_p5|stolen_key_eer,alpha_5|ALPHA_5|inter_margin,NaN,NaN,"Encourages inter-class center separation, usually in hash space. It can improve impostor separation but does not guarantee better CTM selected-bit quality or protected-template security."
+stage_margin_decorr.py,classification_loss,"loss_e1 = self.criterion_cls(logits, labels)",logits,Authentication discriminability: full1024_gate_eer|allpairs_eer,,,,Original semantic classification term inside HashLoss.
+stage_margin_decorr.py,quantization_loss,loss_e2 = torch.mean((torch.abs(hash_code) - 1.0) ** 2),hash_code=tanh(beta*z_prebinary),Binary stability|Binarization confidence,alpha_2|ALPHA_2,0.01,,Acts on hash_code after tanh(beta z); it encourages saturation but is not the same as directly optimizing the sign-margin of z_prebinary.
+stage_margin_decorr.py,bit_balance_loss,loss_e3 = torch.mean(batch_mean ** 2),hash_code=tanh(beta*z_prebinary),Bit information quality: bit_balance_deviation_mean|bit_entropy_mean,alpha_3|ALPHA_3,0.05,,Batch-level balance regularizer in hash space; it can improve redundancy/entropy structure but does not directly enforce prebinary sign margins.
+stage_margin_decorr.py,hashloss_forward_context,"def forward(self, hash_code, logits, labels):
+        loss_e1 = self.criterion_cls(logits, labels)
+        loss_e2 = torch.mean((torch.abs(hash_code) - 1.0) ** 2)
+        batch_mean = torch.mean(hash_code, dim=0)
+        loss_e3 = torch.mean(batch_mean ** 2)
+        total_loss = loss_e1 + self.alpha_2 * loss_e2 + self.alpha_3 * loss_e3
+        return total_loss, loss_e1, loss_e2, loss_e3",hash_code + logits,Context row,,,,Context snippet retained to show the old three-part HashLoss structure.
+stage_margin_decorr.py,prebinary_margin_loss,"def compute_prebinary_margin_loss(z_prebinary: torch.Tensor, margin: float = PREBINARY_MARGIN):
+    penalty = torch.relu(margin - torch.abs(z_prebinary))
+    return torch.mean(penalty ** 2)",z_prebinary,Binarization confidence: near_zero_ratio_010|abs_z_mean|selected_bit_near_zero_ratio_010,ALPHA_4,0.05,0.3,This is the closest old loss to the current BQ-CT notion of margin-aware binarization because it acts directly on z_prebinary before tanh/sign.
+stage_margin_decorr.py,decorrelation_loss,"def compute_bit_decorrelation_loss(hash_code: torch.Tensor):
+    """"""
+    让 batch 内不同 bit 尽量去相关。
+    这里只惩罚协方差矩阵的非对角项，避免和 bit balance 完全重叠。
+    """"""
+    if hash_code.shape[0] < 2:
+        return torch.tensor(0.0, device=hash_code.device, dtype=hash_code.dtype)",hash_code=tanh(beta*z_prebinary),Bit information quality: bit_entropy_mean|effective_bit_count,ALPHA_5,0.02,NaN,Off-diagonal covariance penalty in hash space; it may reduce redundancy but can also perturb stability if over-weighted.
+stage_margin_decorr_v2.py,classification_loss,"loss_e1 = self.criterion_cls(logits, labels)",logits,Authentication discriminability: full1024_gate_eer|allpairs_eer,,,,Original semantic classification term inside HashLoss.
+stage_margin_decorr_v2.py,quantization_loss,loss_e2 = torch.mean((torch.abs(hash_code) - 1.0) ** 2),hash_code=tanh(beta*z_prebinary),Binary stability|Binarization confidence,alpha_2|ALPHA_2,0.01,,Acts on hash_code after tanh(beta z); it encourages saturation but is not the same as directly optimizing the sign-margin of z_prebinary.
+stage_margin_decorr_v2.py,bit_balance_loss,loss_e3 = torch.mean(batch_mean ** 2),hash_code=tanh(beta*z_prebinary),Bit information quality: bit_balance_deviation_mean|bit_entropy_mean,alpha_3|ALPHA_3,0.05,,Batch-level balance regularizer in hash space; it can improve redundancy/entropy structure but does not directly enforce prebinary sign margins.
+stage_margin_decorr_v2.py,hashloss_forward_context,"def forward(self, hash_code, logits, labels):
+        loss_e1 = self.criterion_cls(logits, labels)
+        loss_e2 = torch.mean((torch.abs(hash_code) - 1.0) ** 2)
+        batch_mean = torch.mean(hash_code, dim=0)
+        loss_e3 = torch.mean(batch_mean ** 2)
+        total_loss = loss_e1 + self.alpha_2 * loss_e2 + self.alpha_3 * loss_e3
+        return total_loss, loss_e1, loss_e2, loss_e3",hash_code + logits,Context row,,,,Context snippet retained to show the old three-part HashLoss structure.
+stage_margin_decorr_v2.py,prebinary_margin_loss,"def compute_prebinary_margin_loss(z_prebinary: torch.Tensor, margin: float = PREBINARY_MARGIN):
+    penalty = torch.relu(margin - torch.abs(z_prebinary))
+    return torch.mean(penalty ** 2)",z_prebinary,Binarization confidence: near_zero_ratio_010|abs_z_mean|selected_bit_near_zero_ratio_010,ALPHA_4,0.01,0.15,This is the closest old loss to the current BQ-CT notion of margin-aware binarization because it acts directly on z_prebinary before tanh/sign.
+stage_margin_decorr_v2.py,decorrelation_loss,"def compute_bit_decorrelation_loss(hash_code: torch.Tensor):
+    if hash_code.shape[0] < 2:
+        return torch.tensor(0.0, device=hash_code.device, dtype=hash_code.dtype)
+    centered = hash_code - torch.mean(hash_code, dim=0, keepdim=True)
+    cov = centered.T @ centered / (hash_code.shape[0] - 1)
+    eye = torch.eye(cov.shape[0], device=cov.device, dtype=cov.dtype)
+    off_diag = cov * (1.0 - eye)
+    return torch.mean(off_diag ** 2)",hash_code=tanh(beta*z_prebinary),Bit information quality: bit_entropy_mean|effective_bit_count,ALPHA_5,0.001,NaN,Off-diagonal covariance penalty in hash space; it may reduce redundancy but can also perturb stability if over-weighted.
+zero.py,zero_margin_penalty,"def compute_zero_margin_penalty(hash_code: torch.Tensor, margin: float = ZERO_MARGIN) -> torch.Tensor:
+    """"""
+    远离 0 的约束：
+    对 abs(hash_code) < margin 的部分施加惩罚
+
+    hash_code:
+        一般是模型当前输出的软二值码，范围通常在 [-1, 1]",hash_code=tanh(beta*z_prebinary),Binarization confidence: near_zero_ratio_010|Binary stability: genuine_flip_mean,ALPHA_4,0.02,0.5,"Penalty is applied after tanh(beta z), so it is an indirect proxy for margin-aware binarization and can be strongly beta-dependent."

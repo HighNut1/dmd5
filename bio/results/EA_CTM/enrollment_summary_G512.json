@@ -1,0 +1,18 @@
+{
+  "hash_bit": 1024,
+  "select_bits_G": 512,
+  "num_users": 30,
+  "enroll_index": 0,
+  "test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+  "key_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_keys_G512.json",
+  "db_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/enrollment_db_G512.npz",
+  "template_shape": [
+    30,
+    512
+  ],
+  "binary_code_shape": [
+    30,
+    1024
+  ]
+}

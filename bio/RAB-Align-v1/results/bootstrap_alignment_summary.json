@@ -1,0 +1,203 @@
+{
+  "best_variant": "original_hard_grid",
+  "best": {
+    "variant": "original_hard_grid",
+    "num_bootstrap": 1000,
+    "bootstrap_mean_improvement": 0.007415270935960592,
+    "bootstrap_ci95": [
+      -0.0051765188834154985,
+      0.024893267651888328
+    ],
+    "bootstrap_p_improve": 0.838,
+    "improvement_statistically_stable": false,
+    "consensus_config": {
+      "variant": "original_hard_grid",
+      "regions": [
+        7
+      ],
+      "alpha": 0.4,
+      "fusion_type": "global_plus_FA_penalized_region",
+      "FA_penalty_lambda": 4.0,
+      "complexity_lambda": 0.002,
+      "threshold": 0.298889571428299
+    }
+  },
+  "per_variant": {
+    "original_hard_grid": {
+      "variant": "original_hard_grid",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.007415270935960592,
+      "bootstrap_ci95": [
+        -0.0051765188834154985,
+        0.024893267651888328
+      ],
+      "bootstrap_p_improve": 0.838,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "original_hard_grid",
+        "regions": [
+          7
+        ],
+        "alpha": 0.4,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.298889571428299
+      }
+    },
+    "foreground_centered_grid": {
+      "variant": "foreground_centered_grid",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.004315024630541873,
+      "bootstrap_ci95": [
+        -0.009279556650246297,
+        0.021430623973727442
+      ],
+      "bootstrap_p_improve": 0.712,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "foreground_centered_grid",
+        "regions": [
+          7
+        ],
+        "alpha": 0.4,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.2962727427482605
+      }
+    },
+    "shifted_4x4_grid_dx-8_dy0": {
+      "variant": "shifted_4x4_grid_dx-8_dy0",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.010039408866995074,
+      "bootstrap_ci95": [
+        -0.0027175697865353026,
+        0.026440886699507393
+      ],
+      "bootstrap_p_improve": 0.95,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "shifted_4x4_grid_dx-8_dy0",
+        "regions": [
+          7
+        ],
+        "alpha": 0.5,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.29253787398338316
+      }
+    },
+    "shifted_4x4_grid_dx8_dy0": {
+      "variant": "shifted_4x4_grid_dx8_dy0",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.005556239737274222,
+      "bootstrap_ci95": [
+        -0.009542282430213484,
+        0.02832717569786536
+      ],
+      "bootstrap_p_improve": 0.709,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "shifted_4x4_grid_dx8_dy0",
+        "regions": [
+          7
+        ],
+        "alpha": 0.4,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.29760039448738096
+      }
+    },
+    "shifted_4x4_grid_dx0_dy-8": {
+      "variant": "shifted_4x4_grid_dx0_dy-8",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.0006721674876847286,
+      "bootstrap_ci95": [
+        -0.010182676518883438,
+        0.014285714285714264
+      ],
+      "bootstrap_p_improve": 0.503,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "shifted_4x4_grid_dx0_dy-8",
+        "regions": [
+          7
+        ],
+        "alpha": 0.4,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.28971670269966127
+      }
+    },
+    "shifted_4x4_grid_dx0_dy8": {
+      "variant": "shifted_4x4_grid_dx0_dy8",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.0034879310344827575,
+      "bootstrap_ci95": [
+        -0.010344827586206869,
+        0.01937602627257802
+      ],
+      "bootstrap_p_improve": 0.643,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "shifted_4x4_grid_dx0_dy8",
+        "regions": [
+          7
+        ],
+        "alpha": 0.5,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.29414724707603457
+      }
+    },
+    "soft_region_pooling_probe": {
+      "variant": "soft_region_pooling_probe",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": -0.00023070607553366207,
+      "bootstrap_ci95": [
+        -0.008622742200328383,
+        0.008624794745484428
+      ],
+      "bootstrap_p_improve": 0.413,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "soft_region_pooling_probe",
+        "regions": [
+          2
+        ],
+        "alpha": 0.5,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.29044799208641053
+      }
+    },
+    "multi_grid_ensemble": {
+      "variant": "multi_grid_ensemble",
+      "num_bootstrap": 1000,
+      "bootstrap_mean_improvement": 0.005476765188834156,
+      "bootstrap_ci95": [
+        -0.009525862068965552,
+        0.027588259441707716
+      ],
+      "bootstrap_p_improve": 0.707,
+      "improvement_statistically_stable": false,
+      "consensus_config": {
+        "variant": "multi_grid_ensemble",
+        "regions": [
+          48
+        ],
+        "alpha": 0.4,
+        "fusion_type": "global_plus_FA_penalized_region",
+        "FA_penalty_lambda": 4.0,
+        "complexity_lambda": 0.002,
+        "threshold": 0.29771233201026914
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "baseline_name": "B0_main_CTM_exact_Final_D4",
+  "exact_baseline_reproduced": true,
+  "target_main_ctm_eer": 0.07289326765188835,
+  "reproduced_stolen_key_eer": 0.07289326765188835,
+  "reproduced_auc": 0.976899695050434,
+  "reproduced_unknown_key_eer": 0.0,
+  "reproduced_revocation": 0.409041745364666,
+  "reproduced_genuine_mean": 0.06339632861316204,
+  "reproduced_impostor_mean": 0.35253459483385086,
+  "num_seeds": 100,
+  "num_genuine_pairs_per_seed": 210,
+  "num_impostor_pairs_per_seed": 6090,
+  "selected_bits_different": false,
+  "weights_different": false,
+  "pair_protocol_different": false,
+  "threshold_eer_calculation_different": false,
+  "key_mask_different": false,
+  "frozen_recomputed_ctm_processing_different": false,
+  "reproduction_notes": "Exact selector and score protocol reproduce the frozen large_100 value by averaging per-seed EER over seeds 0..99.",
+  "reliability_audit": {
+    "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_rows": 1024,
+    "pair_audit": {
+      "num_train_samples": 3360,
+      "num_train_users": 70,
+      "num_genuine_pairs_used": 78960,
+      "num_impostor_pairs_used": 200000,
+      "pair_sampling_seed": 20260504
+    },
+    "formula": "rank_percentile(0.3*rank(confidence_mean)+0.7*rank(genuine_stability))"
+  }
+}

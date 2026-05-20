@@ -1,0 +1,9 @@
+manifest,row_count
+datahub_master_manifest.csv,29944
+excluded_or_unsafe_manifest.csv,10243
+external_orientation_quality_pretrain_manifest.csv,16101
+external_ssl_pretrain_manifest.csv,16101
+external_supervised_pretrain_manifest.csv,7929
+external_validation_manifest.csv,992
+fvc2004_current_test_manifest.csv,240
+fvc2004_current_train_manifest.csv,3360

@@ -1,0 +1,2 @@
+selected_candidate,final_test_eer,final_test_auc,final_allpairs_eer,final_allpairs_auc,calibration_threshold,FAR_at_threshold,FRR_at_threshold,FA_count,FR_count,sub7_final_eer,deploy_candidate
+0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel,0.06683087027914614,0.9773711783564001,0.09102011494252873,0.968984375,-3.942713499069214,0.00016420361247947455,0.9619047619047619,1,202,True,False

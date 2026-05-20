@@ -1,0 +1,13 @@
+method_name,stolen_key_EER_percent,category,deploy_allowed
+Random CTM baseline,7.933497536945813,baseline,False
+PRNG CTM control,7.869622331691298,baseline,False
+A-best pure chaos CTM,7.806732348111659,baseline,False
+Train confidence_mean CTM,7.595238095238095,deployable_baseline,True
+R7 confidence+stability,7.398357963875206,deployable_baseline,True
+Ours / Final D4,7.289326765188835,final,True
+KC-NCT + CTM,11.080459770114942,ablation,False
+Full hard binary,7.816091954022989,full_matching,False
+Best full continuous,7.6190476190476195,full_matching,False
+Best full soft-binary,7.471264367816093,full_matching,False
+D4 continuous CTM,7.485878489326765,binarization_ablation,True
+D4 soft-binary CTM,7.464367816091954,binarization_ablation,False

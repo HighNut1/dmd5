@@ -1,0 +1,2 @@
+mask_id,mask_source,selected_bits_available,weights_available,num_selected_bits,selected_bit_min,selected_bit_max,weight_min,weight_max,weight_mean,weight_std,notes
+FinalD4_G768_fixed,/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v3/results/per_bit_quality_target.csv,true,true,768,0,1023,0.40031275153160095,1.5996872186660767,1.0,0.34668073058128357,Fixed G=768 CTM mask used for light CTM loss and selected-bit evaluation.

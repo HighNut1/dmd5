@@ -1,0 +1,104 @@
+Scheme 3: model-side pair-anchor fine-tuning
+Date: 2026-04-26
+
+Scope
+- All training, embeddings, sweeps, and reports were written under:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1
+- The baseline folder was not modified:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3
+
+Goal
+- Move beyond selector-only changes.
+- Fine-tune the raw hash model so the raw sign bits improve same/stolen-key separation.
+- Preserve the original best_hash behavior with a teacher anchor loss to avoid damaging normal matching.
+
+Code change
+- Updated train/train_hash_stolen_key.py with an optional teacher anchor loss:
+  --lambda-anchor
+- The teacher is the source best_hash model, kept frozen.
+- Anchor loss is MSE between the student and teacher tanh hash code at the current beta.
+
+Variant A: classifier + pair + anchor
+- Experiment:
+  checkpoints/v1_scheme3_anchor_diff_conservative/
+- Training:
+  epochs=8, lr=1e-5, batch_size=64
+  lambda_cls=0.7, lambda_same=0.8, lambda_diff=0.35, lambda_anchor=0.25
+- Result:
+  raw EER worsened to 14.3021%
+  CTM same/stolen-key EER worsened to 13.78%
+- Conclusion:
+  discard this variant. The classifier head was reset from 70 to 100 classes, and classification loss caused too much drift.
+
+Variant B: pair-only + strong anchor
+- Experiment:
+  checkpoints/v1_scheme3_pair_anchor_nocls/
+- Training:
+  epochs=4, lr=5e-6, batch_size=64
+  beta=31 fixed
+  lambda_cls=0.0, lambda_same=0.3, lambda_diff=0.7, lambda_anchor=1.0
+  margin_diff=0.50
+- Embeddings:
+  results/embeddings_v1_scheme3_pair_anchor_nocls/
+- Raw embedding comparison:
+  baseline best_hash raw EER: 8.6371%
+  scheme3 raw EER: 8.1117%
+  baseline raw Hamming EER: 8.4893%
+  scheme3 raw Hamming EER: 8.2266%
+  baseline raw intra flip: 0.269262
+  scheme3 raw intra flip: 0.267090
+
+Random CTM sweep for Variant B
+- Sweep report:
+  results/v1_scheme3_pair_anchor_nocls_random_sweep.json
+  results/v1_scheme3_pair_anchor_nocls_random_sweep.csv
+- Best single-seed point:
+  G=720, confidence_power=2.0
+  Basic EER: 0.0216%
+  Same/stolen-key EER: 7.4877%
+
+10-seed stability comparison
+- Baseline final config:
+  embeddings_best_hash, random CTM, G=736, confidence_power=1.25
+  report: results/reports/v1_baseline_besthash_G736_p1p25_stability.json
+- Baseline 10-seed mean:
+  Basic EER: 0.2658%
+  Unknown-key EER: 0.0706%
+  Same/stolen-key EER: 8.7947%
+  Same-key genuine mean: 0.121346
+  Stolen attack mean: 0.411403
+  Revocation mated mean: 0.497435
+  Revocation unlinkability: 0.376089
+
+- Scheme3 candidate 1:
+  pair-anchor embeddings, random CTM, G=720, confidence_power=2.0
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G720_p2_stability.json
+- Scheme3 G720/p2 10-seed mean:
+  Basic EER: 0.0654%
+  Unknown-key EER: 0.0230%
+  Same/stolen-key EER: 8.3448%
+  Same-key genuine mean: 0.073876
+  Stolen attack mean: 0.369758
+  Revocation mated mean: 0.497937
+  Revocation unlinkability: 0.424061
+
+- Scheme3 candidate 2:
+  pair-anchor embeddings, random CTM, G=768, confidence_power=2.0
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_stability.json
+- Scheme3 G768/p2 10-seed mean:
+  Basic EER: 0.0277%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2135%
+  Same-key genuine mean: 0.073689
+  Stolen attack mean: 0.369076
+  Revocation mated mean: 0.497904
+  Revocation unlinkability: 0.424215
+
+Conclusion
+- Scheme3 is worth continuing.
+- The pair-only + strong-anchor variant is the first v1 attempt that improves the 10-seed average in the right direction:
+  lower Basic EER, lower Unknown-key EER, lower Same/stolen-key EER, lower genuine distance, and higher unlinkability than the same 10-seed baseline comparison.
+- Best current candidate:
+  v1_scheme3_pair_anchor_nocls + random CTM + G=768 + confidence_power=2.0
+- Next recommended step:
+  refine Variant B with a small grid over lambda_anchor/lambda_diff and epochs, then validate the top 2 candidates with 20 or 30 CTM seeds.

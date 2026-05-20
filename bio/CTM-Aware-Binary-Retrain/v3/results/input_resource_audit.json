@@ -1,0 +1,406 @@
+{
+  "generated_utc": "2026-05-13T18:19:57.855098+00:00",
+  "mode_line": "CTM-AWARE-BINARY-RETRAIN-V3 MODE: guardrail repair for hard-tail CTM-aware binarization; preserve weighted-gap gain while restoring gate/allpairs/overlap; no old-directory writes.",
+  "stage_root": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3",
+  "loaded_resources": [
+    "aligned_checkpoint",
+    "baseline_train_embeddings",
+    "baseline_test_embeddings",
+    "training_data_dir",
+    "final_d4_dir",
+    "final_d4_config_json",
+    "final_d4_manifest_json",
+    "final_d4_results_json",
+    "final_d4_selected_bits_audit_csv",
+    "bqct_extended_master_table_csv",
+    "bqct_guardrail_table_csv",
+    "bqct_role_table_csv",
+    "bqct_extended_decision_report_json",
+    "baseline_bqct_metrics_csv",
+    "best_ctm_bqct_metrics_csv",
+    "global_vs_selected_bit_quality_csv",
+    "baseline_vs_best_decision_report_json",
+    "v3_decision_report_json",
+    "v3_best_candidate_json",
+    "v3_summary_csv",
+    "v3_replication_summary_csv",
+    "v3_bootstrap_ci_csv",
+    "v3_report_md",
+    "stageA_summary_csv",
+    "stageA_full1024_eval_csv",
+    "stageA_allpairs_eval_csv",
+    "stageA_per_bit_quality_csv",
+    "stageA_frozen_d4_eval_csv",
+    "stageA_recomputed_d4_eval_csv",
+    "ctm_aware_v1_decision_report_json",
+    "ctm_aware_v1_best_candidate_json",
+    "ctm_aware_v1_summary_csv",
+    "ctm_aware_v1_selected_bit_pair_metrics_csv",
+    "ctm_aware_v1_proxy_loss_trace_csv",
+    "ctm_aware_v1_mask_audit_csv",
+    "ctm_aware_v1_report_md",
+    "ctm_aware_v2_decision_report_json",
+    "ctm_aware_v2_best_candidate_json",
+    "ctm_aware_v2_summary_csv",
+    "ctm_aware_v2_hard_pair_stats_csv",
+    "ctm_aware_v2_tail_gap_trace_csv",
+    "ctm_aware_v2_selected_bit_pair_metrics_csv",
+    "ctm_aware_v2_mask_audit_csv",
+    "ctm_aware_v2_report_md"
+  ],
+  "missing_sources": [],
+  "resource_status": [
+    {
+      "resource_id": "aligned_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "required": true,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "training_data_dir",
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "required": false,
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "required": false,
+      "exists": true,
+      "kind": "dir",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_config_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_manifest_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_results_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_d4_selected_bits_audit_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_extended_master_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_guardrail_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_role_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bqct_extended_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "best_ctm_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "global_vs_selected_bit_quality_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/v3_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_best_candidate_json",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/v3_best_candidate.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/v3_margin_retrain_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_replication_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/v3_replication_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_bootstrap_ci_csv",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/v3_bootstrap_ci.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "v3_report_md",
+      "path": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/reports/bqct_guided_margin_retrain_v3_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_full1024_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_allpairs_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_per_bit_quality_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_frozen_d4_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageA_recomputed_d4_eval_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/ctm_aware_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_best_candidate_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/best_ctm_aware_candidate.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/ctm_aware_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_selected_bit_pair_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/selected_bit_pair_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_proxy_loss_trace_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/ctm_proxy_loss_trace.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_mask_audit_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/ctm_mask_audit.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v1_report_md",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/reports/ctm_aware_binary_retrain_v1_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/ctm_aware_v2_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_best_candidate_json",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/best_ctm_aware_v2_candidate.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/ctm_aware_v2_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_hard_pair_stats_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/hard_pair_stats.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_tail_gap_trace_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/tail_gap_trace.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_selected_bit_pair_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/selected_bit_pair_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_mask_audit_csv",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/ctm_mask_audit.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "ctm_aware_v2_report_md",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/reports/ctm_aware_binary_retrain_v2_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    }
+  ]
+}

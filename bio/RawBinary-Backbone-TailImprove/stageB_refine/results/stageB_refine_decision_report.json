@@ -1,0 +1,37 @@
+{
+  "generated_utc": "2026-05-06T20:07:57.942233+00:00",
+  "answers": {
+    "1_r0_eval_reproduced": true,
+    "2_z0_load_extract_no_train_reproduced": false,
+    "3_loader_export_causes_failure": true,
+    "4_low_lr_improves_stability": false,
+    "5_freeze_bn_improves_stability": false,
+    "6_freeze_backbone_improves_stability": false,
+    "7_embedding_preserve_improves_stability": false,
+    "8_high_conf_sign_preserve_improves_stability": false,
+    "9_stable_candidate_available": false,
+    "10_strong_stable_candidate_available": false,
+    "11_deploy_candidate_available": false,
+    "12_next_step": "repair_loader"
+  },
+  "decision_flags": {
+    "stageB_refine_valid": false,
+    "r0_reproduced": true,
+    "z0_no_train_reproduced": false,
+    "loader_export_ok": false,
+    "any_lr_stable": false,
+    "freeze_bn_helped": false,
+    "freeze_backbone_helped": false,
+    "preserve_helped": false,
+    "sign_preserve_helped": false,
+    "stable_candidate_available": false,
+    "strong_stable_candidate_available": false,
+    "deploy_candidate_available": false,
+    "recommend_stageB_refine_tail": false,
+    "recommend_stageC_full_training": false,
+    "need_manual_loader_fix": true,
+    "need_manual_training_fix": false,
+    "stageB_tail_ready": false
+  },
+  "recommendation_text": "StageB-Refine 在 Z0_load_extract_no_train 门禁就没有复现成功。 这说明当前的问题更像出在 checkpoint 来源、model loader、embedding export 口径，或者训练/测试样本顺序对齐上。 在这种情况下，继续做低学习率、freeze BN 或 preservation 训练都没有意义，因为训练前基线已经不一致。 建议下一步先回到 loader / extractor 层面，确认当前 best_hashing_model.pth 是否真的是 Stage A baseline embeddings 的来源。 同时要确认导出的表示是否应使用 raw z，而不是 tanh 后的 soft binary。 只有当 Z0 可以稳定复现 R0 后，后续的 fine-tuning stability repair 才有诊断价值。 因此当前不建议进入 StageB-Refine-Tail，也不建议进入 Stage C full training。"
+}

@@ -1,0 +1,436 @@
+{
+  "mode_line": "CTM-AWARE-BINARY-HEAD-V3 MODE: moderate-free feature-level binary head; enlarge residual/tau/hash-head freedom under security and stability guardrails; no old-directory writes.",
+  "runtime": {
+    "seed": 20260514,
+    "device": "cuda_if_available",
+    "batch_size_export": 128,
+    "num_workers": 0,
+    "num_ctm_seeds": 100
+  },
+  "inputs": {
+    "aligned_checkpoint": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "required": true
+    },
+    "baseline_train_embeddings": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "required": true
+    },
+    "baseline_test_embeddings": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "required": true
+    },
+    "preferred_train_data_dir": {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "required": true
+    },
+    "binary_head_v2_decision_report": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/binary_head_v2_decision_report.json",
+      "required": false
+    },
+    "binary_head_v2_best_candidate": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/best_binary_head_v2_candidate.json",
+      "required": false
+    },
+    "binary_head_v2_summary": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/ctm_aware_binary_head_v2_summary.csv",
+      "required": false
+    },
+    "binary_head_v2_delta_z_metrics": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/delta_z_metrics.csv",
+      "required": false
+    },
+    "binary_head_v2_tau_metrics": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/tau_metrics.csv",
+      "required": false
+    },
+    "binary_head_v2_reliability_metrics": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/results/reliability_metrics.csv",
+      "required": false
+    },
+    "binary_head_v2_report": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v2/reports/ctm_aware_binary_head_v2_report.md",
+      "required": false
+    },
+    "binary_head_v1_decision_report": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/binary_head_v1_decision_report.json",
+      "required": false
+    },
+    "binary_head_v1_best_candidate": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/best_binary_head_candidate.json",
+      "required": false
+    },
+    "binary_head_v1_summary": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Head/v1/results/ctm_aware_binary_head_v1_summary.csv",
+      "required": false
+    },
+    "ctm_aware_v3_decision_report": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_decision_report.json",
+      "required": false
+    },
+    "ctm_aware_v3_best_candidate": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/best_ctm_aware_v3_candidate.json",
+      "required": false
+    },
+    "ctm_aware_v3_summary": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v3/results/ctm_aware_v3_summary.csv",
+      "required": false
+    },
+    "ctm_aware_v2_mask_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain/v2/results/ctm_mask_audit.csv",
+      "required": false
+    },
+    "ctm_aware_v1_mask_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-Aware-Binary-Retrain-v1/results/ctm_mask_audit.csv",
+      "required": false
+    },
+    "final_d4_dir": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "required": true
+    },
+    "final_d4_config_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "required": true
+    },
+    "final_d4_selected_bits_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "required": false
+    },
+    "bqct_extended_master_table": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "required": false
+    },
+    "bqct_guardrail_table": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "required": false
+    },
+    "bqct_role_table": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_role_table.csv",
+      "required": false
+    },
+    "baseline_bqct_metrics": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "required": false
+    },
+    "best_ctm_bqct_metrics": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "required": false
+    },
+    "global_vs_selected_bit_quality": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "required": false
+    },
+    "stageA_summary": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "required": false
+    },
+    "stageA_full1024_eval": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "required": false
+    },
+    "stageA_allpairs_eval": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "required": false
+    },
+    "stageA_per_bit_quality": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "required": false
+    },
+    "stageA_frozen_d4_eval": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "required": false
+    },
+    "stageA_recomputed_d4_eval": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "required": false
+    }
+  },
+  "model": {
+    "hash_dim": 1024,
+    "feature_dim": 512,
+    "head_input_source": "backbone_feature_moderate_free",
+    "alpha_mode": "scalar",
+    "alpha_init": 0.03,
+    "tau_max": 0.1,
+    "tau_init": 0.0,
+    "beta": 1.0,
+    "configured_delta_guardrail": 0.03,
+    "sample_specific_tau": false,
+    "per_bit_beta": false
+  },
+  "ctm_proxy": {
+    "topK_genuine": 16,
+    "topK_impostor": 32,
+    "m_gap": 0.1,
+    "high_conf_threshold": 0.2,
+    "selected_high_conf_min": 16
+  },
+  "guardrails": {
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "binary_head_v1_best_ctm_eer": 0.07283743842364532,
+    "binary_head_v2_best_ctm_eer": 0.07283743842364532,
+    "ctm_aware_v3_deploy_repair_ctm_eer": 0.0726912972085385,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "r0_selected_bit_quality_gap": 0.43661274332468797,
+    "r0_weighted_hamming_gap": 0.28913826828261524,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015
+  },
+  "groups": [
+    {
+      "group_name": "G1_strong_residual",
+      "loss_config": "strong_residual",
+      "trainable_parts": "residual_adapter,alpha,reliability_head",
+      "residual_adapter_trainable": true,
+      "alpha_trainable": true,
+      "reliability_head_trainable": true,
+      "tau_trainable": false,
+      "hash_head_trainable": false,
+      "tau_disabled": true,
+      "delta_disabled": false,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": true,
+      "alpha_init": 0.03,
+      "tau_max": 0.1,
+      "hash_head_lr": 1e-07,
+      "residual_adapter_lr": 1e-06,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 5e-05,
+      "lambda_ctm": 0.0005,
+      "lambda_rel": 0.0001,
+      "lambda_tau": 0.0,
+      "lambda_delta": 0.003,
+      "lambda_preserve": 0.001,
+      "lambda_selected_preserve": 0.001,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    },
+    {
+      "group_name": "G2_strong_residual_tau",
+      "loss_config": "strong_residual_tau",
+      "trainable_parts": "residual_adapter,alpha,reliability_head,tau_param",
+      "residual_adapter_trainable": true,
+      "alpha_trainable": true,
+      "reliability_head_trainable": true,
+      "tau_trainable": true,
+      "hash_head_trainable": false,
+      "tau_disabled": false,
+      "delta_disabled": false,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": true,
+      "alpha_init": 0.03,
+      "tau_max": 0.1,
+      "hash_head_lr": 1e-07,
+      "residual_adapter_lr": 1e-06,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 5e-05,
+      "lambda_ctm": 0.0005,
+      "lambda_rel": 0.0001,
+      "lambda_tau": 0.0005,
+      "lambda_delta": 0.003,
+      "lambda_preserve": 0.001,
+      "lambda_selected_preserve": 0.001,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    },
+    {
+      "group_name": "G3_hash_head_last_layer",
+      "loss_config": "hash_head_last_layer",
+      "trainable_parts": "original_hash_head,reliability_head",
+      "residual_adapter_trainable": false,
+      "alpha_trainable": false,
+      "reliability_head_trainable": true,
+      "tau_trainable": false,
+      "hash_head_trainable": true,
+      "tau_disabled": true,
+      "delta_disabled": true,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": true,
+      "alpha_init": 0.03,
+      "tau_max": 0.1,
+      "hash_head_lr": 1e-07,
+      "residual_adapter_lr": 0.0,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 5e-05,
+      "lambda_ctm": 0.0005,
+      "lambda_rel": 0.0001,
+      "lambda_tau": 0.0,
+      "lambda_delta": 0.0,
+      "lambda_preserve": 0.001,
+      "lambda_selected_preserve": 0.001,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    },
+    {
+      "group_name": "G4_hash_head_residual_tau",
+      "loss_config": "hash_head_residual_tau",
+      "trainable_parts": "original_hash_head,residual_adapter,alpha,reliability_head,tau_param",
+      "residual_adapter_trainable": true,
+      "alpha_trainable": true,
+      "reliability_head_trainable": true,
+      "tau_trainable": true,
+      "hash_head_trainable": true,
+      "tau_disabled": false,
+      "delta_disabled": false,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": true,
+      "alpha_init": 0.03,
+      "tau_max": 0.1,
+      "hash_head_lr": 1e-07,
+      "residual_adapter_lr": 5e-07,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 5e-05,
+      "lambda_ctm": 0.0005,
+      "lambda_rel": 0.0001,
+      "lambda_tau": 0.0005,
+      "lambda_delta": 0.003,
+      "lambda_preserve": 0.001,
+      "lambda_selected_preserve": 0.001,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    },
+    {
+      "group_name": "G5_no_reliability_supervision",
+      "loss_config": "no_reliability_supervision",
+      "trainable_parts": "residual_adapter,alpha,reliability_head",
+      "residual_adapter_trainable": true,
+      "alpha_trainable": true,
+      "reliability_head_trainable": true,
+      "tau_trainable": false,
+      "hash_head_trainable": false,
+      "tau_disabled": true,
+      "delta_disabled": false,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": false,
+      "alpha_init": 0.03,
+      "tau_max": 0.1,
+      "hash_head_lr": 1e-07,
+      "residual_adapter_lr": 1e-06,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 5e-05,
+      "lambda_ctm": 0.001,
+      "lambda_rel": 0.0,
+      "lambda_tau": 0.0,
+      "lambda_delta": 0.003,
+      "lambda_preserve": 0.001,
+      "lambda_selected_preserve": 0.001,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    },
+    {
+      "group_name": "G6_aggressive_diagnostic",
+      "loss_config": "aggressive_diagnostic",
+      "trainable_parts": "original_hash_head,residual_adapter,alpha,reliability_head,tau_param",
+      "residual_adapter_trainable": true,
+      "alpha_trainable": true,
+      "reliability_head_trainable": true,
+      "tau_trainable": true,
+      "hash_head_trainable": true,
+      "tau_disabled": false,
+      "delta_disabled": false,
+      "use_z_base_anchor": false,
+      "use_original": true,
+      "use_ctm": true,
+      "use_reliability_loss": false,
+      "alpha_init": 0.05,
+      "tau_max": 0.2,
+      "hash_head_lr": 5e-07,
+      "residual_adapter_lr": 1e-06,
+      "alpha_lr": 1e-05,
+      "reliability_head_lr": 1e-06,
+      "tau_lr": 0.0001,
+      "lambda_ctm": 0.001,
+      "lambda_rel": 0.0,
+      "lambda_tau": 0.0003,
+      "lambda_delta": 0.001,
+      "lambda_preserve": 0.0005,
+      "lambda_selected_preserve": 0.0005,
+      "max_batches": 30,
+      "save_batches": [
+        3,
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "users_per_batch": 4,
+      "samples_per_user": 4
+    }
+  ]
+}

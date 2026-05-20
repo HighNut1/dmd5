@@ -1,0 +1,26 @@
+{
+  "baseline_eer": 0.07289326765188835,
+  "cv_mean_eer": 0.05904761904761905,
+  "cv_std_eer": 0.031780140406597296,
+  "num_folds_beating_baseline": 4,
+  "best_fold_eer": 0.002380952380952381,
+  "worst_fold_eer": 0.09761904761904762,
+  "mean_corrected_FA": 1.4,
+  "mean_new_FA": 2.4,
+  "mean_net_error_change": 0.8,
+  "selected_regions_frequency": {
+    "5": 1,
+    "7": 2,
+    "1": 2,
+    "3": 2,
+    "10": 1
+  },
+  "selected_alpha_frequency": {
+    "0.3": 1,
+    "0.7": 2,
+    "0.4": 2
+  },
+  "selected_fusion_type_frequency": {
+    "global_plus_FA_penalized_region": 5
+  }
+}

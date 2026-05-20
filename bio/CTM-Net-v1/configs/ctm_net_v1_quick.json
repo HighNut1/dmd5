@@ -1,0 +1,220 @@
+{
+  "source": "CTM-Net-v1 Phase 1 quick config",
+  "experiment_name": "ctm_net_v1_quick",
+  "phase": 1,
+  "profile": "quick",
+  "project_root": "/root/autodl-tmp/cui/bio",
+  "write_root": "/root/autodl-tmp/cui/bio/CTM-Net-v1",
+  "no_training": true,
+  "model": {
+    "backbone": "resnet34",
+    "hash_bits": 1024,
+    "model_definition_keywords": [
+      "FingerprintHashNet",
+      "ResNet34",
+      "resnet34",
+      "TanhHashLayer"
+    ],
+    "fallback_checkpoint": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth"
+  },
+  "head": {
+    "default_variant": "ctm_native_bank_head",
+    "h0": {
+      "variant": "original_hash_head_replay",
+      "in_features": 512,
+      "hash_bits": 1024,
+      "num_classes": 5,
+      "use_ste": true
+    },
+    "h1": {
+      "variant": "ctm_native_bank_head",
+      "in_features": 512,
+      "hash_bits": 1024,
+      "num_classes": 5,
+      "projection_dim": 256,
+      "dropout": 0.0,
+      "use_ste": true,
+      "bank_bits": {
+        "stable_bank": 256,
+        "discriminative_bank": 512,
+        "guard_bank": 256
+      }
+    }
+  },
+  "selector": {
+    "main_selector": "fixed_final_d4_selector",
+    "probe_selector": "soft_ctm_selector_probe",
+    "hash_bits": 1024,
+    "top_k": 768,
+    "smoke_top_k": 128,
+    "temperature": 1.0,
+    "ste_topk": true,
+    "selected_bits_source": "/root/autodl-tmp/cui/bio/CTM-Net-v1/results/input_resource_audit.json"
+  },
+  "pair_sampler": {
+    "normal_ratio": 0.7,
+    "current_hard_ratio": 0.2,
+    "rab_hardpair_ratio": 0.1,
+    "ablation": "none",
+    "supported_ablations": [
+      "no_rab_hardpairs",
+      "rab_hardpairs_10",
+      "rab_hardpairs_20"
+    ],
+    "seed": 42
+  },
+  "loss": {
+    "lambda_cls": 1.0,
+    "lambda_binary": 0.01,
+    "lambda_balance": 0.01,
+    "lambda_selected_same": 0.2,
+    "lambda_selected_impostor": 0.2,
+    "lambda_soft_hamming": 0.1,
+    "lambda_full_guard": 0.5,
+    "lambda_bank_decor": 0.05,
+    "lambda_mask_diversity": 0.01,
+    "positive_target": 0.18,
+    "negative_target": 0.36
+  },
+  "smoke": {
+    "batch_size": 8,
+    "feature_dim": 512,
+    "pair_batch_size": 12,
+    "beta": 2.0,
+    "seed": 123
+  },
+  "r0_replay": {
+    "baseline_eer": 0.07289326765188835,
+    "valid_abs_eer_tolerance": 0.002,
+    "eval_beta": 31.0,
+    "batch_size": 64,
+    "num_workers": 0,
+    "use_embedding_cache": true,
+    "near_zero_threshold": 0.05
+  },
+  "candidate_eval": {
+    "batch_size": 64,
+    "num_workers": 0,
+    "num_seeds": 5,
+    "quick_num_seeds": 5,
+    "guardrail_tolerance": 0.002
+  },
+  "training": {
+    "seed": 20260519,
+    "device": "cuda",
+    "projection_dim": 512,
+    "use_layernorm": false,
+    "projection_activation": "identity",
+    "common": {
+      "beta": 31.0,
+      "batch_size": 8,
+      "identities_per_batch": 4,
+      "samples_per_identity": 2,
+      "pair_batch_size": 8,
+      "num_workers": 0,
+      "weight_decay": 0.00001,
+      "grad_clip_norm": 5.0
+    },
+    "default": {
+      "max_steps": 2
+    },
+    "e1": {
+      "max_steps": 2,
+      "lr_head": 0.00002,
+      "lr_layer4": 0.0
+    },
+    "e2": {
+      "max_steps": 2,
+      "lr_head": 0.00001,
+      "lr_layer4": 0.000002
+    },
+    "e3": {
+      "max_steps": 2,
+      "lr_head": 0.00001,
+      "lr_layer4": 0.000002
+    },
+    "quick": {
+      "max_steps": 2,
+      "max_train_samples": 128,
+      "batch_size": 8,
+      "identities_per_batch": 4,
+      "samples_per_identity": 2,
+      "pair_batch_size": 8,
+      "num_workers": 0,
+      "lr_head": 0.00002,
+      "lr_layer4": 0.0
+    }
+  },
+  "dataset": {
+    "current_train_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+    "current_test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+    "core_train_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train",
+    "core_test_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+    "snapshot_lists": {
+      "core_train": "/root/autodl-tmp/cui/bio/snapshots/data_v1/core_train_list.txt",
+      "core_test": "/root/autodl-tmp/cui/bio/snapshots/data_v1/core_test_list.txt",
+      "enhanced_train": "/root/autodl-tmp/cui/bio/snapshots/data_v1/enhanced_train_list.txt"
+    }
+  },
+  "final_d4": {
+    "expected_stolen_key_eer": 0.07289326765188835,
+    "expected_unknown_key_eer": 0.0,
+    "expected_revocation_unlinkability": 0.4090328508615494,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "r0_replay_num_seeds": 100,
+    "freeze_dir": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+    "results_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+    "results_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.csv",
+    "manifest_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+    "config_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+    "selected_bits_audit_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+    "embedding_meta_json": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/meta.json",
+    "preferred_checkpoint_hint": "v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+    "referenced_mask_json": "/root/autodl-tmp/cui/bio/Quality-Aware-MultiMask-CTM/v1/masks/B0_FinalD4_single.json"
+  },
+  "rab": {
+    "optional_pair_scores_csv": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_scores.csv",
+    "pair_level_score_audit_json": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_score_audit.json",
+    "nested_cv_alignment_summary_json": "/root/autodl-tmp/cui/bio/RAB-Align-v1/results/nested_cv_alignment_summary.json",
+    "bootstrap_alignment_summary_json": "/root/autodl-tmp/cui/bio/RAB-Align-v1/results/bootstrap_alignment_summary.json",
+    "region_disagreement_min_range": 0.28,
+    "global_block_disagreement_min_abs": 0.24,
+    "max_example_pairs_per_bucket": 10
+  },
+  "audit": {
+    "filename_keywords": [
+      "selected",
+      "mask",
+      "final_d4",
+      "threshold",
+      "eval",
+      "split",
+      "train",
+      "test",
+      "best",
+      "checkpoint",
+      "pair",
+      "scores",
+      "summary"
+    ],
+    "readonly_scan_paths": [
+      "/root/autodl-tmp/cui/bio/Final-D4-Freeze*",
+      "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "/root/autodl-tmp/cui/bio/models",
+      "/root/autodl-tmp/cui/bio/checkpoints",
+      "/root/autodl-tmp/cui/bio/chaotic_system_cui_3*",
+      "/root/autodl-tmp/cui/bio/RAB-CTM*",
+      "/root/autodl-tmp/cui/bio/RAB-Align-v1",
+      "/root/autodl-tmp/cui/bio/data",
+      "/root/autodl-tmp/cui/bio/snapshots/data_v1"
+    ],
+    "max_keyword_candidates": 80,
+    "max_checkpoint_candidates": 30,
+    "include_full_selected_bits": true,
+    "include_full_image_paths": false
+  }
+}

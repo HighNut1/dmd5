@@ -1,0 +1,188 @@
+{
+  "resources": {
+    "r0_train_npz": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+      "exists": true,
+      "readable": true,
+      "size": 25570922
+    },
+    "r0_test_npz": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+      "exists": true,
+      "readable": true,
+      "size": 1837884
+    },
+    "ofg_embedding_root": {
+      "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings",
+      "exists": true,
+      "readable": true,
+      "size": null
+    },
+    "external_embedding_root": {
+      "path": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1/embeddings",
+      "exists": true,
+      "readable": true,
+      "size": null
+    },
+    "r0_checkpoint": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "exists": true,
+      "readable": true,
+      "size": 263224535
+    },
+    "fvc2004_train_manifest": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+      "exists": true,
+      "readable": true,
+      "size": 2825397
+    },
+    "fvc2004_test_manifest": {
+      "path": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+      "exists": true,
+      "readable": true,
+      "size": 193177
+    },
+    "final_d4_config": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true,
+      "readable": true,
+      "size": 3105
+    },
+    "profile_cache": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+      "exists": true,
+      "readable": true,
+      "size": 796718
+    }
+  },
+  "embedding_sources": [
+    {
+      "method_id": "R0_DataHub_Replay",
+      "source_experiment": "DataHub/v1_experiment_readiness",
+      "source_family": "r0",
+      "checkpoint_tag": "r0_replay",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 25570922
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 1837884
+      },
+      "pair_available": true
+    },
+    {
+      "method_id": "OFGv1_G2_multichannel_epoch001",
+      "source_experiment": "OFG-HashNet-v1",
+      "source_family": "ofg_v1",
+      "checkpoint_tag": "G2_OFG_multichannel/epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 29555636
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G2_OFG_multichannel/epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 2345238
+      },
+      "pair_available": true
+    },
+    {
+      "method_id": "OFGv1_G3_dualstream_epoch001",
+      "source_experiment": "OFG-HashNet-v1",
+      "source_family": "ofg_v1",
+      "checkpoint_tag": "G3_OFG_dualstream_gate/epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G3_OFG_dualstream_gate/epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 29614935
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G3_OFG_dualstream_gate/epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 2366995
+      },
+      "pair_available": true
+    },
+    {
+      "method_id": "OFGv1_G1_RGB_epoch001",
+      "source_experiment": "OFG-HashNet-v1",
+      "source_family": "ofg_v1",
+      "checkpoint_tag": "G1_RGB_train_control/epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G1_RGB_train_control/epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 29606744
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-HashNet-v1/embeddings/G1_RGB_train_control/epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 2366343
+      },
+      "pair_available": true
+    },
+    {
+      "method_id": "ExternalV1_G2_RGB_finetune_epoch001",
+      "source_experiment": "OFG-ExternalPretrain-v1",
+      "source_family": "external_v1",
+      "checkpoint_tag": "G2_RGB_External_Pretrain_FVC2004_Finetune/finetune_epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1/embeddings/G2_RGB_External_Pretrain_FVC2004_Finetune/finetune_epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 29912895
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1/embeddings/G2_RGB_External_Pretrain_FVC2004_Finetune/finetune_epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 2209855
+      },
+      "pair_available": true
+    },
+    {
+      "method_id": "ExternalV1_G3_OFG_finetune_epoch001",
+      "source_experiment": "OFG-ExternalPretrain-v1",
+      "source_family": "external_v1",
+      "checkpoint_tag": "G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune/finetune_epoch001",
+      "train_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1/embeddings/G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune/finetune_epoch001/train_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 30055380
+      },
+      "test_npz": {
+        "path": "/root/autodl-tmp/cui/bio/OFG-ExternalPretrain-v1/embeddings/G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune/finetune_epoch001/test_embeddings.npz",
+        "exists": true,
+        "readable": true,
+        "size": 2225967
+      },
+      "pair_available": true
+    }
+  ],
+  "r0_embedding_available": true,
+  "ofg_embeddings_available": true,
+  "external_embeddings_available": true,
+  "final_d4_selected_resources_available": true,
+  "selected_resource_mode": "profile_cache_seed0",
+  "actually_trained": false,
+  "ssl_used": false,
+  "ctm_selected_bit_loss_used": false,
+  "rab_hard_pair_used": false,
+  "nct_used": false,
+  "new_augmented_images_generated": false,
+  "gate_passed": true,
+  "gate_failed": false,
+  "gate_reasons": []
+}

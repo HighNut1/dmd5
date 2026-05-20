@@ -1,0 +1,7 @@
+{
+  "mode_line": "AUTO-INNOVATION-SEARCH-V1 MODE: autonomous method discovery for deploy-feasible CTM-compatible fingerprint template protection; inspect prior failures, propose bounded new method, implement, evaluate, report; no old-directory writes.",
+  "method_preference": "no-training template-level score-level",
+  "selected_default_method": "SEC-QEC-CTM",
+  "no_old_directory_writes": true,
+  "test_fitting": false
+}

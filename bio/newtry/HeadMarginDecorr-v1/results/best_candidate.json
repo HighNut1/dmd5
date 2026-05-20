@@ -1,0 +1,14 @@
+{
+  "group": "BQCTv3_stageB_loader_zero",
+  "tag": "no_train_reexport",
+  "step": 0,
+  "full1024_gate_eer": 0.07816091954022988,
+  "allpairs_eer": 0.09163074712643678,
+  "overlap_proxy": 0.056689453124999956,
+  "final_d4_eer": 0.07274712643678162,
+  "unknown_key_eer": 0.0,
+  "revocation": 0.40953975677490234,
+  "delta_final_d4": -0.0001461412151067265,
+  "deploy_candidate": true,
+  "note": "Best valid candidate in HeadMarginDecorr-v1 summary; generated run_report best was overwritten by the last single-group run."
+}

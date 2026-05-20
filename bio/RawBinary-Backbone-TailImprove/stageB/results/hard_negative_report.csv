@@ -1,0 +1,7 @@
+group_name,hard_negative_enabled,topk,hard_negative_prob,num_users_with_hard_pool,hard_negative_distance_mean,hard_negative_distance_p5,random_negative_distance_mean,random_negative_distance_p5,notes
+R0_eval,False,10,0.0,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances
+R1_original_smoke,False,10,0.0,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances
+T1_genuine_rank,False,10,0.0,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances
+T2_imp_floor,False,10,0.0,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances
+T3_nearzero,False,10,0.0,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances
+T4_hardneg,True,10,0.5,70,0.41753840855189733,0.384368896484375,0.4856305367606027,0.41407623291015627,user-level hard negative pool built from sampled train all-pairs hard-binary distances

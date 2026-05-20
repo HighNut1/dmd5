@@ -1,0 +1,50 @@
+% Auto-generated from comparison_ctm_summary.json
+\begin{table}[t]
+\centering
+\caption{Best CTM result for each scheme, ranked by stolen-key EER.}
+\label{tab:ctm-best-per-scheme}
+\begin{tabular}{lcccccc}
+\hline
+Scheme & Best $G$ & Match Bits & Unknown EER & Stolen EER & Unknown AUC & Stolen AUC\\
+\hline
+Confidence-Weighted CTM & 1024 & 1024 & 8.867\% & 8.867\% & 0.967274 & 0.967274\\
+Stable-Confidence Hybrid CTM & 1024 & 1024 & 8.867\% & 8.867\% & 0.967279 & 0.967279\\
+Stable-Confidence Top-K CTM & 768 & 288 & 0.558\% & 9.557\% & 0.999966 & 0.966775\\
+Raw Hamming CTM & 512 & 512 & 0.131\% & 9.639\% & 0.999987 & 0.964215\\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Distance statistics of the best result for each CTM scheme.}
+\label{tab:ctm-distance-stats}
+\begin{tabular}{lccccccc}
+\hline
+Scheme & Best $G$ & Match Bits & Genuine Mean & Unknown Mean & Stolen Mean & Unknown-Genuine Gap & Stolen-Genuine Gap\\
+\hline
+Confidence-Weighted CTM & 1024 & 1024 & 0.182140 & 0.471248 & 0.471248 & 0.289108 & 0.289108\\
+Stable-Confidence Hybrid CTM & 1024 & 1024 & 0.182280 & 0.471847 & 0.471847 & 0.289567 & 0.289567\\
+Stable-Confidence Top-K CTM & 768 & 288 & 0.176647 & 0.499239 & 0.485456 & 0.322592 & 0.308809\\
+Raw Hamming CTM & 512 & 512 & 0.259905 & 0.499389 & 0.479918 & 0.239484 & 0.220013\\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Best CTM method under each template length $G$.}
+\label{tab:ctm-best-per-g}
+\begin{tabular}{cccccc}
+\hline
+$G$ & Best by stolen EER & Stolen EER & Unknown EER & Best by unknown EER & Unknown EER\\
+\hline
+384 & Raw Hamming CTM & 9.951\% & 0.411\% & Confidence-Weighted CTM & 0.115\%\\
+512 & Confidence-Weighted CTM & 9.015\% & 0.000\% & Confidence-Weighted CTM & 0.000\%\\
+768 & Stable-Confidence Hybrid CTM & 9.294\% & 0.033\% & Stable-Confidence Hybrid CTM & 0.033\%\\
+1024 & Confidence-Weighted CTM & 8.867\% & 8.867\% & Confidence-Weighted CTM & 8.867\%\\
+\hline
+\end{tabular}
+\end{table}
+
+% Note: G=1024 degenerates to selecting all bits, so unknown-key and stolen-key become equivalent in this pipeline.

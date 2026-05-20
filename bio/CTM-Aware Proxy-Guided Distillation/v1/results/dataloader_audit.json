@@ -1,0 +1,19 @@
+{
+  "dataset_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+  "num_train_images": 3360,
+  "num_test_images": 240,
+  "num_fingers": 70,
+  "num_classes": 100,
+  "image_shape_sample": [
+    3,
+    224,
+    224
+  ],
+  "channel_mode": "RGB converted from source image",
+  "transform_used": "PIL RGB -> ToTensor -> ImageNet Normalize; no resize",
+  "teacher_alignment_coverage_train": 1.0,
+  "teacher_alignment_coverage_test": 1.0,
+  "identity_balanced_sampler_available": true,
+  "num_batches": 8,
+  "notes": "Every dataset item carries z_ref, z_teacher, and hard_teacher targets aligned by image path."
+}

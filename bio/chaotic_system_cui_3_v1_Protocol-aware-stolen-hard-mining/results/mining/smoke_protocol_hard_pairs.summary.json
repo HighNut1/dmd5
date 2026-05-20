@@ -1,0 +1,29 @@
+{
+  "output": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/smoke_protocol_hard_pairs.npz",
+  "source_train_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_pair_anchor_nocls/train_embeddings.npz",
+  "num_records": 3360,
+  "num_users": 70,
+  "num_pairs": 280,
+  "num_ctm_seeds": 1,
+  "top_per_target": 4,
+  "select_bits": 768,
+  "confidence_power": 2.0,
+  "version_id": "v1",
+  "ctm_master_key_base": "chaotic_system_cui_3_v1_kc_nct_v1::ctm",
+  "seed_prefix": "hardmine",
+  "reference_distance": {
+    "num": 280,
+    "mean": 0.17772075533866882,
+    "std": 0.02936664968729019,
+    "min": 0.09409866482019424,
+    "p01": 0.11162832729518414,
+    "p05": 0.12624005898833274,
+    "p10": 0.1381726160645485,
+    "median": 0.1807713359594345,
+    "p90": 0.21372784078121185,
+    "max": 0.2514669597148895
+  },
+  "unique_enroll_images": 70,
+  "unique_attack_images": 270,
+  "unique_attack_users": 63
+}

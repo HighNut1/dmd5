@@ -1,0 +1,186 @@
+{
+  "mode_line": "CTM-AWARE-PROXY-GUIDED-DISTILLATION-V1 MODE: real image-level model learns V1 proxy binary representation teacher; layer4/head distillation plus CTM hard-tail and guardrails; no old-directory writes.",
+  "groups": [
+    {
+      "name": "D1_head_only_distill",
+      "scope": "head",
+      "cfg": {
+        "lambda_distill": 1.0,
+        "lambda_dir": 0.2,
+        "lambda_sign": 0.2,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.0005,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_key": 0.0,
+        "head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        [
+          1,
+          1.0
+        ],
+        [
+          2,
+          5.0
+        ],
+        [
+          3,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "D2_layer4_head_distill",
+      "scope": "layer4",
+      "cfg": {
+        "lambda_distill": 1.0,
+        "lambda_dir": 0.2,
+        "lambda_sign": 0.2,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.0005,
+        "lambda_ctm": 0.0,
+        "lambda_geo": 0.0,
+        "lambda_key": 0.0,
+        "layer4_lr": 1e-06,
+        "head_lr": 5e-06,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        [
+          1,
+          1.0
+        ],
+        [
+          2,
+          5.0
+        ],
+        [
+          3,
+          10.0
+        ],
+        [
+          4,
+          10.0
+        ],
+        [
+          5,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "D3_layer4_head_distill_ctm_geo",
+      "scope": "layer4",
+      "cfg": {
+        "lambda_distill": 0.7,
+        "lambda_dir": 0.2,
+        "lambda_sign": 0.2,
+        "lambda_ctm": 0.0008,
+        "lambda_geo": 0.001,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "lambda_stab": 0.001,
+        "lambda_key": 0.0,
+        "layer4_lr": 5e-07,
+        "head_lr": 3e-06,
+        "classifier_lr": 1e-06
+      },
+      "schedule": [
+        [
+          1,
+          1.0
+        ],
+        [
+          2,
+          5.0
+        ],
+        [
+          3,
+          10.0
+        ],
+        [
+          4,
+          10.0
+        ],
+        [
+          5,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "D4_security_guardrail_finetune",
+      "scope": "layer4",
+      "cfg": {
+        "lambda_distill": 0.5,
+        "lambda_dir": 0.0,
+        "lambda_sign": 0.0,
+        "lambda_ctm": 0.0005,
+        "lambda_geo": 0.001,
+        "lambda_stab": 0.001,
+        "lambda_key": 0.0002,
+        "m_key": 0.3,
+        "lambda_bin": 0.1,
+        "lambda_bal": 0.01,
+        "layer4_lr": 3e-07,
+        "head_lr": 2e-06,
+        "classifier_lr": 5e-07
+      },
+      "schedule": [
+        [
+          1,
+          5.0
+        ],
+        [
+          2,
+          10.0
+        ]
+      ]
+    }
+  ],
+  "guardrails": {
+    "main_ctm_stolen_key_eer": 0.07289326765188835,
+    "ctm_aware_retrain_v3_eer": 0.0726912972085385,
+    "binary_head_v3_recomputed_eer": 0.07275862068965516,
+    "joint_v1_proxy_best_eer": 0.06543277914614123,
+    "joint_v2_real_best_eer": 0.07281061850027366,
+    "raw_full1024_gate_eer": 0.07816091954022988,
+    "raw_allpairs_eer": 0.0927801724137931,
+    "raw_overlap_proxy": 0.056689453124999956,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "bit_flip_guardrail": 0.015
+  },
+  "max_train_batches": 8,
+  "teacher": {
+    "teacher_loaded": true,
+    "teacher_group": "J2_layer4_fixed_mask",
+    "teacher_checkpoint": "epoch4",
+    "teacher_train_path": "/root/autodl-tmp/cui/bio/CTM-Aware Joint Binary Retrain/v1/embeddings/J2_layer4_fixed_mask_epoch4/train_embeddings.npz",
+    "teacher_test_path": "/root/autodl-tmp/cui/bio/CTM-Aware Joint Binary Retrain/v1/embeddings/J2_layer4_fixed_mask_epoch4/test_embeddings.npz",
+    "teacher_has_z": true,
+    "teacher_has_hard_binary": true,
+    "teacher_num_train": 3360,
+    "teacher_num_test": 240,
+    "alignment_key": "path",
+    "alignment_pass": true,
+    "teacher_sample_alignment_pass": true,
+    "teacher_alignment_coverage_train": 1.0,
+    "teacher_alignment_coverage_test": 1.0,
+    "teacher_ctm_eer_from_v1": 0.06543277914614123,
+    "teacher_gate": 0.07750410509031198,
+    "teacher_allpairs": 0.09195402298850575,
+    "teacher_overlap": 0.05576171874999991,
+    "teacher_unknown": 0.0,
+    "teacher_revocation": 0.4083509929060936,
+    "teacher_bit_flip": 0.004931640625,
+    "teacher_selected_quality_gap": 0.20629017055034637,
+    "teacher_weighted_hamming_gap": 0.20365118980407715,
+    "distillation_normalization": "clamp z_model/z_teacher to [-3,3] for MSE; delta direction uses selected-bit cosine",
+    "notes": "teacher is V1 aligned-embedding proxy output; used only as read-only z/sign target, not as model initialization"
+  }
+}

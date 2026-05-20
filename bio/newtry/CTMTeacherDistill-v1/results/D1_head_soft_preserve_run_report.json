@@ -1,0 +1,98 @@
+{
+  "group": "D1_head_soft_preserve",
+  "group_cfg": {
+    "name": "D1_head_soft_preserve",
+    "trainable_mode": "head",
+    "lr": 1e-06,
+    "weight_decay": 1e-05,
+    "max_batches": 20,
+    "save_steps": [
+      5,
+      10,
+      20
+    ],
+    "users_per_batch": 4,
+    "samples_per_user": 4,
+    "sampler_epoch": 1,
+    "seed": 20260520,
+    "beta": 1.0,
+    "teacher_beta": 1.0,
+    "lambda_original": 1.0,
+    "lambda_selected_z": 0.02,
+    "lambda_selected_soft": 0.02,
+    "lambda_global_preserve": 0.05,
+    "lambda_high_conf": 0.01,
+    "lambda_pair": 0.0
+  },
+  "target_meta": {
+    "num_train_targets": 3360,
+    "dim": 1024,
+    "selected_count": 768,
+    "teacher_selected_abs_delta_mean": 0.007886415347456932,
+    "teacher_sign_flip_vs_base": 0.00123291015625
+  },
+  "trainable_info": {
+    "trainable_mode": "head",
+    "num_total_params": 21912484,
+    "num_trainable_params": 627812
+  },
+  "saved": {
+    "step5": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step5.pth",
+    "step10": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step10.pth",
+    "step20": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step20.pth"
+  },
+  "eval_rows": [
+    {
+      "group": "D1_head_soft_preserve",
+      "tag": "step5",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step5.pth",
+      "final_d4_eer": 0.07316912972085386,
+      "delta_final_d4": 0.00027586206896551557,
+      "full1024_gate_eer": 0.07783251231527094,
+      "allpairs_eer": 0.09313936781609196,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 1.6420361247947458e-05,
+      "revocation": 0.4091025346517563,
+      "deploy_candidate": false
+    },
+    {
+      "group": "D1_head_soft_preserve",
+      "tag": "step10",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step10.pth",
+      "final_d4_eer": 0.07319211822660099,
+      "delta_final_d4": 0.00029885057471264187,
+      "full1024_gate_eer": 0.07816091954022988,
+      "allpairs_eer": 0.09170258620689656,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 3.284072249589491e-06,
+      "revocation": 0.40979884505271913,
+      "deploy_candidate": false
+    },
+    {
+      "group": "D1_head_soft_preserve",
+      "tag": "step20",
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step20.pth",
+      "final_d4_eer": 0.07341215106732348,
+      "delta_final_d4": 0.0005188834154351285,
+      "full1024_gate_eer": 0.07816091954022988,
+      "allpairs_eer": 0.09148706896551724,
+      "overlap_proxy": 0.0576171875,
+      "unknown_key_eer": 1.6420361247947458e-05,
+      "revocation": 0.4108664846420288,
+      "deploy_candidate": false
+    }
+  ],
+  "best": {
+    "group": "D1_head_soft_preserve",
+    "tag": "step5",
+    "checkpoint": "/root/autodl-tmp/cui/bio/newtry/CTMTeacherDistill-v1/checkpoints/D1_head_soft_preserve_step5.pth",
+    "final_d4_eer": 0.07316912972085386,
+    "delta_final_d4": 0.00027586206896551557,
+    "full1024_gate_eer": 0.07783251231527094,
+    "allpairs_eer": 0.09313936781609196,
+    "overlap_proxy": 0.0576171875,
+    "unknown_key_eer": 1.6420361247947458e-05,
+    "revocation": 0.4091025346517563,
+    "deploy_candidate": false
+  }
+}

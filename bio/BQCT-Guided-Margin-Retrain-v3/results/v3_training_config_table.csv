@@ -1,0 +1,10 @@
+group_name,seed,enabled,loss_config,lr,margin,lambda_margin,lambda_decorr,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+V3_R_exact_replication_seed20260508,20260508,true,exact_v2b_margin_decorr,2e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_R_exact_replication_seed20260509,20260509,true,exact_v2b_margin_decorr,2e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_R_exact_replication_seed20260510,20260510,true,exact_v2b_margin_decorr,2e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S1_exact,20260508,true,exact_v2b_margin_decorr,2e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S2_lower_lr,20260508,true,lower_lr_v2b_margin_decorr,1e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S3_higher_lr,20260508,true,higher_lr_v2b_margin_decorr,3e-08,0.1,0.001,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S4_weaker_margin,20260508,true,weaker_margin_decorr,2e-08,0.1,0.0005,5e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S5_weaker_decorr,20260508,true,weaker_decorr_margin,2e-08,0.1,0.001,2e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1
+V3_S6_stronger_decorr,20260508,true,stronger_decorr_margin,2e-08,0.1,0.001,8e-05,12,"[6, 7, 8, 9, 10, 12]",true,true,1.0,fixed1

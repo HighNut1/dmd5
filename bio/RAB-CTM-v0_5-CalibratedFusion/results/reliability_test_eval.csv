@@ -1,0 +1,2 @@
+a,b,c,d,e,f,alpha,K,w_max,selected_blocks,max_block_weight,reliability_collapse,threshold,validation_operating_error,validation_oracle_eer,validation_new_FA_count,validation_corrected_FA_count,test_operating_error,test_oracle_eer,test_FA_count,test_FR_count
+0.5,0.0,0.0,0.5,1.0,0.5,0.3,8,0.1,10|15|12|3|5|9|7|6,0.10206567496061325,True,0.2250136435031891,0.1,0.10952380952380954,1,1,0.05238095238095238,0.05952380952380955,17,1

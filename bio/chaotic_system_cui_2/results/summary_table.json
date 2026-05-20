@@ -1,0 +1,47 @@
+[
+  {
+    "method": "raw_embedding",
+    "raw_eer": 0.11904761904761904,
+    "same_key_eer": 0.11904761904761904,
+    "unknown_key_eer": NaN,
+    "stolen_key_eer": NaN,
+    "revocation_score": NaN,
+    "lyapunov_mean": NaN
+  },
+  {
+    "method": "kc_nct_final",
+    "raw_eer": 0.11904761904761904,
+    "same_key_eer": 0.23940886699507388,
+    "unknown_key_eer": 0.013464696223316914,
+    "stolen_key_eer": 0.23940886699507388,
+    "revocation_score": 0.3908105790615082,
+    "lyapunov_mean": 2.6512465476989746
+  },
+  {
+    "method": "kc_nct_stage1",
+    "raw_eer": 0.11904761904761904,
+    "same_key_eer": 0.21658456486042693,
+    "unknown_key_eer": 0.004105090311986864,
+    "stolen_key_eer": 0.21658456486042693,
+    "revocation_score": 0.40050721168518066,
+    "lyapunov_mean": 2.6526386737823486
+  },
+  {
+    "method": "kc_nct_stage2",
+    "raw_eer": 0.11904761904761904,
+    "same_key_eer": 0.23234811165845648,
+    "unknown_key_eer": 0.008538587848932676,
+    "stolen_key_eer": 0.23234811165845648,
+    "revocation_score": 0.3910333216190338,
+    "lyapunov_mean": 2.651135206222534
+  },
+  {
+    "method": "kc_nct_stage3",
+    "raw_eer": 0.11904761904761904,
+    "same_key_eer": 0.23940886699507388,
+    "unknown_key_eer": 0.013464696223316914,
+    "stolen_key_eer": 0.23940886699507388,
+    "revocation_score": 0.3908105790615082,
+    "lyapunov_mean": 2.6512465476989746
+  }
+]

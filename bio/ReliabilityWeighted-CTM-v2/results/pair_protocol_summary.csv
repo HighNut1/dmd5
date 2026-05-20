@@ -1,0 +1,10 @@
+split,num_pairs,num_genuine,num_impostor,num_images,num_fingers,impostor_sampling,impostor_per_genuine,orig_orig_pairs,orig_aug_pairs,aug_aug_pairs,unknown_kind_pairs,difficulty_mean
+calibration_random,236880,39480,197400,1680,35,fixed_seed_sampled_all_genuine,5,6361,66251,164268,0,0.41132688522338867
+validation_random,236880,39480,197400,1680,35,fixed_seed_sampled_all_genuine,5,6418,65690,164772,0,0.4107392430305481
+calibration_hard_top10,23688,3948,19740,1680,35,r0_full1024_hamming_topk,,612,6495,16581,0,0.3523924946784973
+validation_hard_top10,23688,3948,19740,1680,35,r0_full1024_hamming_topk,,654,6479,16555,0,0.3476766049861908
+calibration_hard_top20,47376,7896,39480,1680,35,r0_full1024_hamming_topk,,1203,12930,33243,0,0.3635249435901642
+validation_hard_top20,47376,7896,39480,1680,35,r0_full1024_hamming_topk,,1285,12972,33119,0,0.36083701252937317
+calibration_hard_top30,71064,11844,59220,1680,35,r0_full1024_hamming_topk,,1798,19484,49782,0,0.37201979756355286
+validation_hard_top30,71064,11844,59220,1680,35,r0_full1024_hamming_topk,,1918,19491,49655,0,0.3700389564037323
+final_test,6300,210,6090,240,30,fvc2004_enroll_probe_protocol,,6300,0,0,0,0.0

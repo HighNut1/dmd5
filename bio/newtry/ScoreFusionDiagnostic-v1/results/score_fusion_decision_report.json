@@ -1,0 +1,26 @@
+{
+  "best_component": {
+    "component": "ofg_g2_w2_sel",
+    "source": "ofg_g2",
+    "EER": 0.06748768472906404,
+    "AUC": 0.9771014152787552,
+    "allpairs_eer": 0.08922413793103448,
+    "overlap_proxy": 0.08360084965825076
+  },
+  "best_fusion": {
+    "fusion": "0.60*ofg_g2_w05_full+0.40*ofg_g2_soft_b10_sel",
+    "component_a": "ofg_g2_w05_full",
+    "component_b": "ofg_g2_soft_b10_sel",
+    "alpha": 0.6,
+    "normalization": "robust",
+    "EER": 0.06403940886699508,
+    "AUC": 0.9768949878802095,
+    "allpairs_eer": 0.09076867816091955,
+    "overlap_proxy": 0.6182076215744017,
+    "diagnostic_only": true,
+    "deploy_candidate": false
+  },
+  "sub7_available": true,
+  "diagnostic_only": true,
+  "reason": "fusion weights/components are selected on final protocol distances"
+}

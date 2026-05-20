@@ -1,0 +1,9 @@
+experiment,data_manifest,adapter,purpose,image_count,unique_global_fingers,num_classes_needed,ready,blocking_or_required_action
+current_final_d4_eval,manifests/splits/fvc2004_current_final_test.csv,standard_rgb_dataset,final eval only,240,30,240,True,ready
+current_fvc2004_finetune,manifests/splits/fvc2004_current_finetune_train.csv,standard_rgb_dataset or ofg_prior_dataset,current protocol fine-tune,3360,70,310,True,ready
+ofg_v1_clean_ablation,fvc2004_current_finetune_train + fvc2004_current_final_test,ofg_prior_dataset,validate prior injection,3600,100,310,True,ready
+external_supervised_pretrain,external_supervised_train_split + external_supervised_val_split,standard_rgb_dataset or ofg_prior_dataset,FVC2002/FVC2006 supervised pretrain,7929,350,450,True,Use computed num_classes/remap; final-test leakage is clear.
+external_ssl_pretrain,external_ssl_train_split.csv,ssl_pair_dataset,"SSL/prior pretrain, includes NIST14",16101,350,0,True,ready; prior is disabled for augmented SSL views
+nist14_supervised,none,none,should not run,0,0,0,False,forbidden: NIST14 identity/finger metadata is not reliable in this audit.
+old_rawbinary_experiment_with_datahub,fvc2004_current_finetune_train or external_supervised_train_split,standard_rgb_dataset,RawBinary/ResNet34/hash-head integration,3360,70,310,False,Resolve hardcoded path/num_classes/parser findings before old-code integration.
+old_ctm_eval_with_datahub,fvc2004_current_final_test.csv,standard_rgb_dataset or exported embeddings npz,CTM / Final-D4 evaluation,240,30,0,False,R0 replay must pass; old CTM configs also contain hardcoded paths/config assumptions.

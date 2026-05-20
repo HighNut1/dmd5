@@ -1,0 +1,2 @@
+candidate_name,baseline_FA_count,baseline_FR_count,candidate_FA_count,candidate_FR_count,corrected_FA_count,corrected_FR_count,new_FA_count,new_FR_count,net_error_change,new_FA_minus_corrected_FA,corrected_FA_pair_ids,new_FA_pair_ids,corrected_FR_pair_ids,new_FR_pair_ids
+protocol_A_best,15,2,14,3,3,1,2,2,0,-1,i::030::80->194::2269|i::055::112->27::2970|i::055::112->30::2973,i::012::24->117::732|i::012::24->118::733,g::096::224->227::5882,g::089::192->194::5041|g::089::192->198::5045

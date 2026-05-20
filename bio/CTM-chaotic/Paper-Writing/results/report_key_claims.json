@@ -1,0 +1,66 @@
+{
+  "claims": [
+    {
+      "claim_id": "final_scheme",
+      "claim": "Final D4 是当前 final。",
+      "value": "Ours / Final D4",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/main_results.csv"
+      ]
+    },
+    {
+      "claim_id": "final_stolen_key_eer",
+      "claim": "Final D4 stolen-key EER = 7.29%。",
+      "value": "0.072893267651888",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/method_evolution.csv"
+      ]
+    },
+    {
+      "claim_id": "final_unknown_key_eer",
+      "claim": "unknown-key EER = 0.00%。",
+      "value": "0.000000",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/security_metrics.csv"
+      ]
+    },
+    {
+      "claim_id": "final_revocation",
+      "claim": "revocation = 0.409。",
+      "value": "0.409032850861549",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/security_metrics.csv"
+      ]
+    },
+    {
+      "claim_id": "hard_binary_kept",
+      "claim": "hard-binary CTM kept。",
+      "value": "hard_binary_CTM",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/binarization_ablation.csv",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/latex/table_binarization_ablation.tex"
+      ]
+    },
+    {
+      "claim_id": "kcnct_not_main",
+      "claim": "KC-NCT not kept as main。",
+      "value": "11.08%",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/kcnct_retest_ablation.csv",
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results/tables/main_results.csv"
+      ]
+    },
+    {
+      "claim_id": "next_work",
+      "claim": "next work = RawBinary/SoftBinary TailImprove。",
+      "value": "RawBinary-TailImprove | SoftBinary-TailImprove",
+      "evidence": [
+        "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/draft_report_zh.md"
+      ]
+    }
+  ]
+}

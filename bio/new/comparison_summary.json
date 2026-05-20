@@ -1,0 +1,165 @@
+{
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "num_train_samples": 3360,
+  "num_test_samples": 240,
+  "results": [
+    {
+      "scheme": "stable_confidence_top384",
+      "description": "每对样本只比较稳定度分数和置信度乘积最高的 384 个 bit，形成 top-k 置信度裁剪汉明距离。",
+      "folder": "stable_confidence_top384",
+      "distance_name": "stability_confidence_topk_hamming",
+      "effective_bits": 384,
+      "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+      "eval_beta": 31.0,
+      "hash_bit": 1024,
+      "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+      "genuine": {
+        "mean": 0.062081728130578995,
+        "std": 0.07620740681886673,
+        "min": 0.0,
+        "max": 0.5421591401100159,
+        "median": 0.03566714748740196,
+        "num": 840
+      },
+      "impostor": {
+        "mean": 0.46418437361717224,
+        "std": 0.1767081767320633,
+        "min": 0.0,
+        "max": 0.872498631477356,
+        "median": 0.5025266408920288,
+        "num": 27840
+      },
+      "eer": 0.08670977011494253,
+      "auc": 0.9693652931718666,
+      "eer_threshold": 0.1686442494392395,
+      "margin": 0.40210264921188354
+    },
+    {
+      "scheme": "stable_confidence_hybrid",
+      "description": "将训练集 bit 稳定度分数与测试时 pairwise 置信度相乘，得到稳定度感知的加权汉明距离。",
+      "folder": "stable_confidence_hybrid",
+      "distance_name": "stability_confidence_weighted_hamming",
+      "effective_bits": 1024,
+      "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+      "eval_beta": 31.0,
+      "hash_bit": 1024,
+      "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+      "genuine": {
+        "mean": 0.16438619792461395,
+        "std": 0.07564996182918549,
+        "min": 0.01846737414598465,
+        "max": 0.5336065292358398,
+        "median": 0.15161877870559692,
+        "num": 840
+      },
+      "impostor": {
+        "mean": 0.4734930694103241,
+        "std": 0.12234504520893097,
+        "min": 0.05299488455057144,
+        "max": 0.7513903379440308,
+        "median": 0.5015458464622498,
+        "num": 27840
+      },
+      "eer": 0.08735632183908046,
+      "auc": 0.9699624341475098,
+      "eer_threshold": 0.2729005813598633,
+      "margin": 0.30910688638687134
+    },
+    {
+      "scheme": "confidence_weighted_hamming",
+      "description": "对每对样本按 bit 置信度最小值加权，弱化临界 bit 的 mismatch 惩罚。",
+      "folder": "confidence_weighted_hamming",
+      "distance_name": "confidence_weighted_hamming",
+      "effective_bits": 1024,
+      "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+      "eval_beta": 31.0,
+      "hash_bit": 1024,
+      "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+      "genuine": {
+        "mean": 0.16424702107906342,
+        "std": 0.07557696849107742,
+        "min": 0.018409790471196175,
+        "max": 0.5330888032913208,
+        "median": 0.15152360498905182,
+        "num": 840
+      },
+      "impostor": {
+        "mean": 0.4729069471359253,
+        "std": 0.12216493487358093,
+        "min": 0.05295359715819359,
+        "max": 0.7506906986236572,
+        "median": 0.5008878111839294,
+        "num": 27840
+      },
+      "eer": 0.08764367816091954,
+      "auc": 0.9699561268472907,
+      "eer_threshold": 0.27286097407341003,
+      "margin": 0.3086599111557007
+    },
+    {
+      "scheme": "raw_hamming_1024",
+      "description": "直接使用 local_expansion_v2 的原始 1024-bit 二值码，按标准归一化汉明距离评测。",
+      "folder": "raw_hamming_1024",
+      "distance_name": "normalized_hamming",
+      "effective_bits": 1024,
+      "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+      "eval_beta": 31.0,
+      "hash_bit": 1024,
+      "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+      "genuine": {
+        "mean": 0.24265602231025696,
+        "std": 0.0680520236492157,
+        "min": 0.068359375,
+        "max": 0.521484375,
+        "median": 0.2373046875,
+        "num": 840
+      },
+      "impostor": {
+        "mean": 0.48020684719085693,
+        "std": 0.09010311961174011,
+        "min": 0.1142578125,
+        "max": 0.6962890625,
+        "median": 0.5009765625,
+        "num": 27840
+      },
+      "eer": 0.09026580459770114,
+      "auc": 0.9685231296182266,
+      "eer_threshold": 0.337890625,
+      "margin": 0.23755082488059998
+    }
+  ],
+  "best_scheme": {
+    "scheme": "stable_confidence_top384",
+    "description": "每对样本只比较稳定度分数和置信度乘积最高的 384 个 bit，形成 top-k 置信度裁剪汉明距离。",
+    "folder": "stable_confidence_top384",
+    "distance_name": "stability_confidence_topk_hamming",
+    "effective_bits": 384,
+    "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+    "eval_beta": 31.0,
+    "hash_bit": 1024,
+    "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+    "genuine": {
+      "mean": 0.062081728130578995,
+      "std": 0.07620740681886673,
+      "min": 0.0,
+      "max": 0.5421591401100159,
+      "median": 0.03566714748740196,
+      "num": 840
+    },
+    "impostor": {
+      "mean": 0.46418437361717224,
+      "std": 0.1767081767320633,
+      "min": 0.0,
+      "max": 0.872498631477356,
+      "median": 0.5025266408920288,
+      "num": 27840
+    },
+    "eer": 0.08670977011494253,
+    "auc": 0.9693652931718666,
+    "eer_threshold": 0.1686442494392395,
+    "margin": 0.40210264921188354
+  }
+}

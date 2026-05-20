@@ -1,0 +1,17 @@
+{
+  "dataloader_available": true,
+  "num_train_images": 3360,
+  "num_test_images": 240,
+  "num_fingers_train": 70,
+  "num_fingers_test": 30,
+  "image_shape_sample": [
+    3,
+    224,
+    224
+  ],
+  "identity_balanced_sampler_available": true,
+  "p_identities": 8,
+  "images_per_identity": 4,
+  "num_batches": 4,
+  "missing_path_examples": []
+}

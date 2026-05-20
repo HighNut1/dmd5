@@ -1,0 +1,18 @@
+{
+  "history_audit_valid": true,
+  "num_annealing_files": 19,
+  "num_margin_related_files": 13,
+  "num_experiments_found": 11,
+  "old_margin_aware_attempt_found": true,
+  "prebinary_margin_loss_found": true,
+  "zero_margin_penalty_found": true,
+  "inter_margin_search_found": true,
+  "stage_margin_decorr_found": true,
+  "old_evaluation_bqct_complete": false,
+  "main_reason_previous_direction_was_inconclusive": "旧 annealing 线同时混合了 hash-space saturation 约束、class-center margin 和少量真正作用于 z_prebinary 的 margin loss，但 checkpoint 选择大多依赖 total_loss、selection_score、near_zero 或局部 CTM EER，缺少 unknown-key、fixed FAR、revocation、overlap、bit_flip、selected-bit quality 和 weighted Hamming gap 这套 BQ-CT 判据。",
+  "recommended_next_step": "BQCT-Guided-Margin-Retrain-v1",
+  "reuse_prebinary_margin_loss": true,
+  "reuse_inter_margin_search": true,
+  "need_bqct_re_evaluation": true,
+  "recommendation_text": "这次只读历史审计表明，旧 annealing 方向并不是空白，而是已经做过 zero-margin、stage annealing、intra consistency、inter-margin、intra+outer，以及 stage-margin-decorr 这几条线。 其中最接近今天 BQ-CT-guided margin-aware binarization 的，其实是 stage_margin_decorr 里的 prebinary_margin_loss，因为它直接作用在 z_prebinary 上。 相比之下，zero_margin 更像是在 hash_code=tanh(beta z) 上做间接饱和约束，因此不能简单等同于真正的 sign-margin 优化。 旧结果之所以不能直接判定 margin-aware 无效，核心原因不是“完全没做过”，而是旧评价主要围绕 loss、selection_score、near_zero 和局部 CTM EER，没有形成完整 BQ-CT 判据。 这意味着旧实验最多只能说明当时那套评价下收益不稳定，不能说明 margin-aware binarization 这个方向本身无效。 从可复用性看，prebinary_margin_loss、stage-wise beta schedule 和 search 框架都值得保留，但必须搬到新目录并接上 BQ-CT gate。 旧测试脚本和旧结果汇总脚本不能直接复用，因为它们没有把 unknown-key、revocation、bit_flip、selected-bit quality gap 和 weighted Hamming gap 纳入判断。 因此下一步更合理的动作不是盲目重训，而是先做 BQCT-Guided-Margin-Retrain-v1，并让每个 checkpoint 都和 raw baseline、best CTM、PostLow、FreezeBN、Rank+Imp 做统一 BQ-CT 对比。"
+}

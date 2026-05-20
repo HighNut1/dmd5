@@ -1,0 +1,53 @@
+{
+  "num_train_classes": 70,
+  "expected_num_train_classes": 70,
+  "label_min": 0,
+  "label_max": 69,
+  "labels_contiguous": true,
+  "source_manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+  "ce_label_source": "split-local stable remap from global_finger_id",
+  "global_label_int_used_for_ce": false,
+  "examples": [
+    {
+      "global_finger_id": "FVC2004train::train::002",
+      "local_label": 0,
+      "num_images": 48,
+      "dataset_name": "FVC2004train",
+      "local_finger_id": "002",
+      "global_label_int": "240"
+    },
+    {
+      "global_finger_id": "FVC2004train::train::003",
+      "local_label": 1,
+      "num_images": 48,
+      "dataset_name": "FVC2004train",
+      "local_finger_id": "003",
+      "global_label_int": "241"
+    },
+    {
+      "global_finger_id": "FVC2004train::train::006",
+      "local_label": 2,
+      "num_images": 48,
+      "dataset_name": "FVC2004train",
+      "local_finger_id": "006",
+      "global_label_int": "242"
+    },
+    {
+      "global_finger_id": "FVC2004train::train::007",
+      "local_label": 3,
+      "num_images": 48,
+      "dataset_name": "FVC2004train",
+      "local_finger_id": "007",
+      "global_label_int": "243"
+    },
+    {
+      "global_finger_id": "FVC2004train::train::008",
+      "local_label": 4,
+      "num_images": 48,
+      "dataset_name": "FVC2004train",
+      "local_finger_id": "008",
+      "global_label_int": "244"
+    }
+  ],
+  "gate_passed": true
+}

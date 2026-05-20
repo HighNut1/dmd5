@@ -1,0 +1,16 @@
+{
+  "main_ctm_eer": 0.07289326765188835,
+  "ctm_aware_v3_eer": 0.0726912972085385,
+  "representation_v1_best": 0.0721264367816092,
+  "global_replication_best_diagnostic": 0.07120279146141215,
+  "overlap_repair_best_diagnostic": 0.07124384236453202,
+  "aux_global_best_diagnostic": 0.07175697865353037,
+  "multimask_v1_best_diagnostic": 0.0748768472906404,
+  "dominant_failure_modes": [
+    "raw_overlap_or_allpairs_failure_when_ctm_eer_improves",
+    "revocation_drop_when_union_coverage_too_high",
+    "fused_template_bit_flip_instability",
+    "single_global_training_near_pareto_boundary"
+  ],
+  "recommended_search_bias": "template-level or security-limited CTM construction preferred over more model fine-tuning"
+}

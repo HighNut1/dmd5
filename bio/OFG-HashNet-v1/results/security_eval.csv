@@ -1,0 +1,5 @@
+group,checkpoint_tag,security_eval_mode,unknown_key_eer,revocation,deploy_candidate_allowed,notes
+G0_R0_replay,r0_replay,reused_anchor,0.0,0.4090328508615494,False,Checkpoint-specific unknown/revocation evaluation was not run in OFG-v1 clean ablation; anchor security is reused only for context.
+G1_RGB_train_control,epoch001,reused_anchor,0.0,0.4090328508615494,False,Checkpoint-specific unknown/revocation evaluation was not run in OFG-v1 clean ablation; anchor security is reused only for context.
+G2_OFG_multichannel,epoch001,reused_anchor,0.0,0.4090328508615494,False,Checkpoint-specific unknown/revocation evaluation was not run in OFG-v1 clean ablation; anchor security is reused only for context.
+G3_OFG_dualstream_gate,epoch001,reused_anchor,0.0,0.4090328508615494,False,Checkpoint-specific unknown/revocation evaluation was not run in OFG-v1 clean ablation; anchor security is reused only for context.

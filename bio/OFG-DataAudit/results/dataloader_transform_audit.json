@@ -1,0 +1,1203 @@
+{
+  "audit_scope": "/root/autodl-tmp/cui/bio",
+  "audited_file_count_with_transform_hits": 25,
+  "audited_files": [
+    {
+      "hit_count": 257,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+      "relative_path": "Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py"
+    },
+    {
+      "hit_count": 29,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/real_image_dataset_builder_repr.py",
+      "relative_path": "CTM-Compatible-Representation-Learning/v1/real_image_dataset_builder_repr.py"
+    },
+    {
+      "hit_count": 29,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v2/real_image_dataset_builder_repr_v2.py",
+      "relative_path": "CTM-Compatible-Representation-Learning/v2/real_image_dataset_builder_repr_v2.py"
+    },
+    {
+      "hit_count": 29,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v3/real_image_dataset_builder_repr_v3.py",
+      "relative_path": "CTM-Compatible-Representation-Learning/v3/real_image_dataset_builder_repr_v3.py"
+    },
+    {
+      "hit_count": 30,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/model_loader.py",
+      "relative_path": "CTM-Net-v1/src/model_loader.py"
+    },
+    {
+      "hit_count": 105,
+      "literal_assignments": {},
+      "operations": [
+        "numpy_execution",
+        "pil_execution",
+        "torch_execution"
+      ],
+      "parameters": {},
+      "path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/train_ctm_net.py",
+      "relative_path": "CTM-Net-v1/src/train_ctm_net.py"
+    },
+    {
+      "hit_count": 30,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/real_image_dataset_builder_fusion.py",
+      "relative_path": "Fingerprint-MultiView-Feature-Fusion/v1/real_image_dataset_builder_fusion.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_A_ranking_lambda_schedule/train/train_protocol_hardmine.py",
+      "relative_path": "KC-NCT-v5.3-improve/v6_1_A_ranking_lambda_schedule/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_B_light_positive_tail_repair/train/train_protocol_hardmine.py",
+      "relative_path": "KC-NCT-v5.3-improve/v6_1_B_light_positive_tail_repair/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 11,
+      "literal_assignments": {
+        "TEST_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test\")",
+        "TRAIN_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train\")"
+      },
+      "operations": [
+        "normalize",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB/dataset_adapter.py",
+      "relative_path": "RawBinary-Backbone-TailImprove/stageB/dataset_adapter.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test\")",
+        "TRAIN_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train\")"
+      },
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/dataset_adapter_aligned.py",
+      "relative_path": "RawBinary-Backbone-TailImprove/stageB_freezebn_v3/dataset_adapter_aligned.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test\")",
+        "TRAIN_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train\")"
+      },
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/dataset_adapter_aligned.py",
+      "relative_path": "RawBinary-Backbone-TailImprove/stageB_refine_tail/dataset_adapter_aligned.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test\")",
+        "TRAIN_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train\")"
+      },
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/dataset_adapter_aligned.py",
+      "relative_path": "RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/dataset_adapter_aligned.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test\")",
+        "TRAIN_DIR": "Path(\"/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train\")"
+      },
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_v2/dataset_adapter_aligned.py",
+      "relative_path": "RawBinary-Backbone-TailImprove/stageB_refine_v2/dataset_adapter_aligned.py"
+    },
+    {
+      "hit_count": 2,
+      "literal_assignments": {},
+      "operations": [
+        "pil_execution",
+        "torch_execution"
+      ],
+      "parameters": {},
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_2/data/dataset.py",
+      "relative_path": "chaotic_system_2/data/dataset.py"
+    },
+    {
+      "hit_count": 18,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "resize",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "resize_tuple": [
+          "Resize((image_size, image_size)",
+          "Resize((image_size, image_size)"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_2/data/transforms.py",
+      "relative_path": "chaotic_system_2/data/transforms.py"
+    },
+    {
+      "hit_count": 2,
+      "literal_assignments": {},
+      "operations": [
+        "pil_execution",
+        "torch_execution"
+      ],
+      "parameters": {},
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_3/data/loaders.py",
+      "relative_path": "chaotic_system_3/data/loaders.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/train/train_protocol_hardmine.py",
+      "relative_path": "chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/train/train_protocol_hardmine.py",
+      "relative_path": "chaotic_system_cui_3_v2_KC-NCT-improve/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v4_from_original/train/train_protocol_hardmine.py",
+      "relative_path": "chaotic_system_cui_3_v4_from_original/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 69,
+      "literal_assignments": {},
+      "operations": [
+        "normalize",
+        "numpy_execution",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v6_1_adaptive_tail_rank/train/train_protocol_hardmine.py",
+      "relative_path": "chaotic_system_cui_3_v6_1_adaptive_tail_rank/train/train_protocol_hardmine.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"test\")",
+        "TRAIN_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+      },
+      "operations": [
+        "normalize",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/dataProject/dataset.py",
+      "relative_path": "dataProject/dataset.py"
+    },
+    {
+      "hit_count": 31,
+      "literal_assignments": {
+        "INPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"train\")",
+        "N_AUGMENTATIONS": 5,
+        "OUTPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+      },
+      "operations": [
+        "brightness_contrast_noise_blur",
+        "elastic_transform",
+        "numpy_execution",
+        "random_affine",
+        "random_rotation"
+      ],
+      "parameters": {
+        "alpha_range": [
+          "random.uniform(20.0, 40.0)",
+          "random.uniform(5.0, 8.0)"
+        ],
+        "max_angle": [
+          "max_angle=15.0",
+          "max_angle=15.0"
+        ],
+        "max_trans": [
+          "max_trans=10.0",
+          "max_trans=10.0"
+        ],
+        "sigma_range": [
+          "random.uniform(20.0, 40.0)",
+          "random.uniform(5.0, 8.0)"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+      "relative_path": "dataProject/enhance.py"
+    },
+    {
+      "hit_count": 16,
+      "literal_assignments": {
+        "TEST_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"test\")",
+        "TRAIN_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+      },
+      "operations": [
+        "normalize",
+        "pil_execution",
+        "to_tensor",
+        "torch_execution"
+      ],
+      "parameters": {
+        "normalize_mean": [
+          "Normalize(mean=[0.485, 0.456, 0.406]"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/v1/dataProject/dataset.py",
+      "relative_path": "v1/dataProject/dataset.py"
+    },
+    {
+      "hit_count": 31,
+      "literal_assignments": {
+        "INPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"train\")",
+        "N_AUGMENTATIONS": 5,
+        "OUTPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+      },
+      "operations": [
+        "brightness_contrast_noise_blur",
+        "elastic_transform",
+        "numpy_execution",
+        "random_affine",
+        "random_rotation"
+      ],
+      "parameters": {
+        "alpha_range": [
+          "random.uniform(20.0, 40.0)",
+          "random.uniform(5.0, 8.0)"
+        ],
+        "max_angle": [
+          "max_angle=15.0",
+          "max_angle=15.0"
+        ],
+        "max_trans": [
+          "max_trans=10.0",
+          "max_trans=10.0"
+        ],
+        "sigma_range": [
+          "random.uniform(20.0, 40.0)",
+          "random.uniform(5.0, 8.0)"
+        ]
+      },
+      "path": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+      "relative_path": "v1/dataProject/enhance.py"
+    }
+  ],
+  "augmentation_geometry_risk": "high",
+  "candidate_file_count": 193,
+  "current_pipeline": {
+    "dataset_assignments": {
+      "TEST_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"test\")",
+      "TRAIN_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+    },
+    "enhance_assignments": {
+      "INPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004core\", \"train\")",
+      "N_AUGMENTATIONS": 5,
+      "OUTPUT_DIR": "os.path.join(PROJECT_ROOT, \"data\", \"processed\", \"FVC2004enhance\", \"train\")"
+    },
+    "offline_augmentation": "For each core train image, save _orig and five _augN variants; each variant uses random rotation/translation followed by elastic deformation.",
+    "offline_augmentation_parameters": {
+      "elastic_transform": "alpha=random.uniform(20.0, 40.0), sigma=random.uniform(5.0, 8.0)",
+      "n_augmentations": 5,
+      "spatial_transform": "max_angle=15.0 degrees, max_trans=10.0 pixels"
+    },
+    "offline_train_data_source": "FVC2004enhance/train is generated from FVC2004core/train by dataProject/enhance.py.",
+    "online_test_transform": "Same transform object as train in dataProject/dataset.py",
+    "online_train_test_transform_diff": "No online transform difference detected; train/test differ by source directory.",
+    "online_train_transform": "Image.open(...).convert('RGB') -> transforms.ToTensor -> ImageNet Normalize",
+    "primary_dataset_file": "/root/autodl-tmp/cui/bio/dataProject/dataset.py",
+    "primary_dataset_file_exists": true,
+    "primary_enhance_file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+    "primary_enhance_file_exists": true,
+    "transform_execution_locations": {
+      "PIL": "Dataset __getitem__ opens images with PIL and converts to RGB before torchvision transforms.",
+      "numpy_cv2": "Offline enhancement uses cv2/numpy before files are written to FVC2004enhance/train.",
+      "torch_dataloader": "torch.utils.data.DataLoader wraps FingerprintDataset.",
+      "torchvision": "Online dataset transform uses torchvision.transforms.Compose."
+    }
+  },
+  "elastic_transform_detected": true,
+  "first_stage_recommendation": "Use core images or _orig-only enhanced images for OFG-v0/v1 first checks, disable elastic and random affine/rotation, and add joint image+prior transforms before re-enabling geometry.",
+  "ofg_orientation_cache_warning": "Cached orientation/quality maps will be geometrically inconsistent with offline random rotation/translation/elastic variants unless priors are generated after augmentation or the same transform is applied jointly to image and prior.",
+  "operation_summary": {
+    "brightness_contrast_noise_blur": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 37,
+          "operation": "brightness_contrast_noise_blur",
+          "text": "dx = cv2.GaussianBlur(dx, (ksize, ksize), sigma) * alpha"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 38,
+          "operation": "brightness_contrast_noise_blur",
+          "text": "dy = cv2.GaussianBlur(dy, (ksize, ksize), sigma) * alpha"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 37,
+          "operation": "brightness_contrast_noise_blur",
+          "text": "dx = cv2.GaussianBlur(dx, (ksize, ksize), sigma) * alpha"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 38,
+          "operation": "brightness_contrast_noise_blur",
+          "text": "dy = cv2.GaussianBlur(dy, (ksize, ksize), sigma) * alpha"
+        }
+      ],
+      "hit_count": 4
+    },
+    "crop": {
+      "detected": false,
+      "evidence": [],
+      "hit_count": 0
+    },
+    "cutout_random_erasing": {
+      "detected": false,
+      "evidence": [],
+      "hit_count": 0
+    },
+    "elastic_transform": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 22,
+          "operation": "elastic_transform",
+          "text": "def elastic_transform(image, alpha, sigma):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 37,
+          "operation": "elastic_transform",
+          "text": "dx = cv2.GaussianBlur(dx, (ksize, ksize), sigma) * alpha"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 48,
+          "operation": "elastic_transform",
+          "text": "distorted = cv2.remap(image, map_x, map_y, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 114,
+          "operation": "elastic_transform",
+          "text": "rand_alpha = random.uniform(20.0, 40.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 115,
+          "operation": "elastic_transform",
+          "text": "rand_sigma = random.uniform(5.0, 8.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 116,
+          "operation": "elastic_transform",
+          "text": "aug_img = elastic_transform(aug_img, alpha=rand_alpha, sigma=rand_sigma)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 22,
+          "operation": "elastic_transform",
+          "text": "def elastic_transform(image, alpha, sigma):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 37,
+          "operation": "elastic_transform",
+          "text": "dx = cv2.GaussianBlur(dx, (ksize, ksize), sigma) * alpha"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 48,
+          "operation": "elastic_transform",
+          "text": "distorted = cv2.remap(image, map_x, map_y, interpolation=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 114,
+          "operation": "elastic_transform",
+          "text": "rand_alpha = random.uniform(20.0, 40.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 115,
+          "operation": "elastic_transform",
+          "text": "rand_sigma = random.uniform(5.0, 8.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 116,
+          "operation": "elastic_transform",
+          "text": "aug_img = elastic_transform(aug_img, alpha=rand_alpha, sigma=rand_sigma)"
+        }
+      ],
+      "hit_count": 12
+    },
+    "horizontal_flip": {
+      "detected": false,
+      "evidence": [],
+      "hit_count": 0
+    },
+    "normalize": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 394,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/real_image_dataset_builder_repr.py",
+          "line": 43,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v2/real_image_dataset_builder_repr_v2.py",
+          "line": 43,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v3/real_image_dataset_builder_repr_v3.py",
+          "line": 43,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/model_loader.py",
+          "line": 384,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/real_image_dataset_builder_fusion.py",
+          "line": 40,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_A_ranking_lambda_schedule/train/train_protocol_hardmine.py",
+          "line": 67,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_B_light_positive_tail_repair/train/train_protocol_hardmine.py",
+          "line": 67,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB/dataset_adapter.py",
+          "line": 21,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/dataset_adapter_aligned.py",
+          "line": 34,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/dataset_adapter_aligned.py",
+          "line": 34,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/dataset_adapter_aligned.py",
+          "line": 34,
+          "operation": "normalize",
+          "text": "transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),"
+        }
+      ],
+      "hit_count": 22
+    },
+    "numpy_execution": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 17,
+          "operation": "numpy_execution",
+          "text": "import numpy as np"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 228,
+          "operation": "numpy_execution",
+          "text": "z: np.ndarray"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 229,
+          "operation": "numpy_execution",
+          "text": "labels: np.ndarray"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 230,
+          "operation": "numpy_execution",
+          "text": "finger_ids: np.ndarray"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 231,
+          "operation": "numpy_execution",
+          "text": "paths: np.ndarray"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 232,
+          "operation": "numpy_execution",
+          "text": "order_ids: np.ndarray"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 265,
+          "operation": "numpy_execution",
+          "text": "if isinstance(value, np.ndarray):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 267,
+          "operation": "numpy_execution",
+          "text": "if isinstance(value, (np.integer,)):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 269,
+          "operation": "numpy_execution",
+          "text": "if isinstance(value, (np.floating,)):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 336,
+          "operation": "numpy_execution",
+          "text": "np.random.seed(seed)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 343,
+          "operation": "numpy_execution",
+          "text": "data = np.load(path, allow_pickle=True)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 344,
+          "operation": "numpy_execution",
+          "text": "z = np.asarray(data.get(\"embeddings\", data.get(\"z_prebinary\", data.get(\"z_global\"))), dtype=np.float32)"
+        }
+      ],
+      "hit_count": 421
+    },
+    "pil_execution": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 403,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/real_image_dataset_builder_repr.py",
+          "line": 58,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v2/real_image_dataset_builder_repr_v2.py",
+          "line": 58,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v3/real_image_dataset_builder_repr_v3.py",
+          "line": 58,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/model_loader.py",
+          "line": 420,
+          "operation": "pil_execution",
+          "text": "image = Image.open(image_path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/train_ctm_net.py",
+          "line": 1001,
+          "operation": "pil_execution",
+          "text": "images.append(transform(Image.open(str(sample_a)).convert(\"RGB\")))"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/train_ctm_net.py",
+          "line": 1002,
+          "operation": "pil_execution",
+          "text": "images.append(transform(Image.open(str(sample_b)).convert(\"RGB\")))"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/real_image_dataset_builder_fusion.py",
+          "line": 55,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_A_ranking_lambda_schedule/train/train_protocol_hardmine.py",
+          "line": 97,
+          "operation": "pil_execution",
+          "text": "image = Image.open(str(path)).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_B_light_positive_tail_repair/train/train_protocol_hardmine.py",
+          "line": 97,
+          "operation": "pil_execution",
+          "text": "image = Image.open(str(path)).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB/dataset_adapter.py",
+          "line": 51,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/dataset_adapter_aligned.py",
+          "line": 105,
+          "operation": "pil_execution",
+          "text": "image = Image.open(path).convert(\"RGB\")"
+        }
+      ],
+      "hit_count": 23
+    },
+    "random_affine": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 52,
+          "operation": "random_affine",
+          "text": "def spatial_transform(image, max_angle=15.0, max_trans=10.0):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 61,
+          "operation": "random_affine",
+          "text": "tx = random.uniform(-max_trans, max_trans)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 62,
+          "operation": "random_affine",
+          "text": "ty = random.uniform(-max_trans, max_trans)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 72,
+          "operation": "random_affine",
+          "text": "transformed = cv2.warpAffine(image, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 110,
+          "operation": "random_affine",
+          "text": "aug_img = spatial_transform(aug_img, max_angle=15.0, max_trans=10.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 52,
+          "operation": "random_affine",
+          "text": "def spatial_transform(image, max_angle=15.0, max_trans=10.0):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 61,
+          "operation": "random_affine",
+          "text": "tx = random.uniform(-max_trans, max_trans)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 62,
+          "operation": "random_affine",
+          "text": "ty = random.uniform(-max_trans, max_trans)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 72,
+          "operation": "random_affine",
+          "text": "transformed = cv2.warpAffine(image, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 110,
+          "operation": "random_affine",
+          "text": "aug_img = spatial_transform(aug_img, max_angle=15.0, max_trans=10.0)"
+        }
+      ],
+      "hit_count": 10
+    },
+    "random_rotation": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 52,
+          "operation": "random_rotation",
+          "text": "def spatial_transform(image, max_angle=15.0, max_trans=10.0):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 60,
+          "operation": "random_rotation",
+          "text": "angle = random.uniform(-max_angle, max_angle)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 65,
+          "operation": "random_rotation",
+          "text": "M = cv2.getRotationMatrix2D(center, angle, 1.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+          "line": 110,
+          "operation": "random_rotation",
+          "text": "aug_img = spatial_transform(aug_img, max_angle=15.0, max_trans=10.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 52,
+          "operation": "random_rotation",
+          "text": "def spatial_transform(image, max_angle=15.0, max_trans=10.0):"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 60,
+          "operation": "random_rotation",
+          "text": "angle = random.uniform(-max_angle, max_angle)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 65,
+          "operation": "random_rotation",
+          "text": "M = cv2.getRotationMatrix2D(center, angle, 1.0)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/v1/dataProject/enhance.py",
+          "line": 110,
+          "operation": "random_rotation",
+          "text": "aug_img = spatial_transform(aug_img, max_angle=15.0, max_trans=10.0)"
+        }
+      ],
+      "hit_count": 8
+    },
+    "resize": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/chaotic_system_2/data/transforms.py",
+          "line": 11,
+          "operation": "resize",
+          "text": "transforms.Resize((image_size, image_size)),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/chaotic_system_2/data/transforms.py",
+          "line": 21,
+          "operation": "resize",
+          "text": "transforms.Resize((image_size, image_size)),"
+        }
+      ],
+      "hit_count": 2
+    },
+    "to_tensor": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 393,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/real_image_dataset_builder_repr.py",
+          "line": 42,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v2/real_image_dataset_builder_repr_v2.py",
+          "line": 42,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v3/real_image_dataset_builder_repr_v3.py",
+          "line": 42,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/model_loader.py",
+          "line": 383,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/real_image_dataset_builder_fusion.py",
+          "line": 39,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_A_ranking_lambda_schedule/train/train_protocol_hardmine.py",
+          "line": 66,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/KC-NCT-v5.3-improve/v6_1_B_light_positive_tail_repair/train/train_protocol_hardmine.py",
+          "line": 66,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB/dataset_adapter.py",
+          "line": 20,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/dataset_adapter_aligned.py",
+          "line": 33,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/dataset_adapter_aligned.py",
+          "line": 33,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/dataset_adapter_aligned.py",
+          "line": 33,
+          "operation": "to_tensor",
+          "text": "transforms.ToTensor(),"
+        }
+      ],
+      "hit_count": 21
+    },
+    "torch_execution": {
+      "detected": true,
+      "evidence": [
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 23,
+          "operation": "torch_execution",
+          "text": "import torch"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 24,
+          "operation": "torch_execution",
+          "text": "import torch.nn as nn"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 25,
+          "operation": "torch_execution",
+          "text": "import torch.nn.functional as F"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 27,
+          "operation": "torch_execution",
+          "text": "from torch.utils.data import DataLoader, Dataset, Sampler"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 28,
+          "operation": "torch_execution",
+          "text": "from torchvision import transforms"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 30,
+          "operation": "torch_execution",
+          "text": "torch = None"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 31,
+          "operation": "torch_execution",
+          "text": "TORCH_IMPORT_ERROR = repr(exc)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 33,
+          "operation": "torch_execution",
+          "text": "TORCH_IMPORT_ERROR = None"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 337,
+          "operation": "torch_execution",
+          "text": "torch.manual_seed(seed)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 338,
+          "operation": "torch_execution",
+          "text": "if torch.cuda.is_available():"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 339,
+          "operation": "torch_execution",
+          "text": "torch.cuda.manual_seed_all(seed)"
+        },
+        {
+          "file": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/run_auxiliary_enhanced_global_v1.py",
+          "line": 391,
+          "operation": "torch_execution",
+          "text": "self.transform = transforms.Compose("
+        }
+      ],
+      "hit_count": 591
+    },
+    "vertical_flip": {
+      "detected": false,
+      "evidence": [],
+      "hit_count": 0
+    }
+  },
+  "primary_findings": [
+    {
+      "file": "/root/autodl-tmp/cui/bio/dataProject/dataset.py",
+      "finding": "Current online train/test transform is PIL RGB conversion, ToTensor, and ImageNet Normalize."
+    },
+    {
+      "file": "/root/autodl-tmp/cui/bio/dataProject/enhance.py",
+      "finding": "Current enhanced train set is produced offline with random rotation/translation and elastic deformation."
+    },
+    {
+      "file": "/root/autodl-tmp/cui/bio/CTM-Net-v1/src/model_loader.py",
+      "finding": "CTM-Net-v1 R0 replay uses the same eval transform style: ToTensor plus ImageNet Normalize."
+    }
+  ],
+  "random_transform_detected": true,
+  "train_test_transform_difference": {
+    "online_transform_differs": false,
+    "source_directory_differs": true,
+    "test_source": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+    "train_source": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train"
+  }
+}

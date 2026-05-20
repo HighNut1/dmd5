@@ -1,0 +1,16 @@
+{
+  "g_list": [
+    512,
+    768
+  ],
+  "single_paths": [
+    "/root/autodl-tmp/cui/bio/results/EA_CTM/visual_distance_G512.png",
+    "/root/autodl-tmp/cui/bio/results/EA_CTM/visual_distance_G768.png"
+  ],
+  "multi_path": "/root/autodl-tmp/cui/bio/results/EA_CTM/visual_distance_multi_G.png",
+  "x_min": 0.0,
+  "x_max": 0.7,
+  "bins": 300,
+  "kernel_size": 31,
+  "sigma": 3.0
+}

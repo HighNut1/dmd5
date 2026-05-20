@@ -1,0 +1,7 @@
+method,template_type,uses_binarization,uses_soft_binary,uses_continuous,uses_CTM,distance,EER_or_stolen_EER,unknown_key_EER,revocation,guardrail_passed,recommendation
+full hard binary,full_embedding,True,False,False,False,hamming,0.07816091954022988,NA,NA,False,hard-binary full matcher.
+best full continuous,full_embedding,False,False,True,False,l1,0.0761904761904762,NA,NA,False,Best full continuous matcher.
+best full soft-binary,full_embedding,True,True,False,False,weighted_l1,0.07471264367816093,NA,NA,False,Best full soft-binary matcher.
+D4 hard-binary CTM,selected_bits,True,False,False,True,weighted_hamming,0.07289326765188835,0.0,0.4090328508615494,True,Final protected-template recommendation.
+D4 continuous CTM,selected_dims,False,False,True,True,cosine,0.07485878489326765,0.0,0.6580574750900269,True,Continuous protected-template alternative.
+D4 soft-binary CTM,selected_dims,True,True,False,True,l1,0.07464367816091955,0.0010706075533661737,0.44930212676525116,False,Soft protected-template alternative.

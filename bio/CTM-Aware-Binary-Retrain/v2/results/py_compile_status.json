@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "command": "/root/miniconda3/bin/python -m py_compile run_ctm_aware_binary_retrain_v2.py load_ctm_aware_v2_resources.py ctm_mask_loader_v2.py ctm_soft_hamming_v2.py hard_pair_sampler_v2.py tail_aware_losses_v2.py preservation_losses_v2.py train_ctm_aware_v2.py export_ctm_aware_v2_embeddings.py evaluate_ctm_aware_v2_checkpoints.py evaluate_ctm_aware_v2_security.py select_ctm_aware_v2_candidate.py plot_ctm_aware_v2.py summarize_ctm_aware_v2.py",
+  "output": "",
+  "returncode": 0
+}

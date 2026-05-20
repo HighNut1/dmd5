@@ -1,0 +1,9 @@
+{
+  "duplicate_or_near_duplicate_in_external": false,
+  "final_test_identity_overlap_with_train": [],
+  "fvc2004_test_in_external_ssl": false,
+  "fvc2004_test_in_external_train": false,
+  "fvc2004_test_in_external_val": false,
+  "leakage_free": true,
+  "train_val_identity_overlap": []
+}

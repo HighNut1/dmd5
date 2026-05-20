@@ -1,0 +1,132 @@
+{
+  "mode_line": "BASELINE-VS-BEST-BQCT MODE: evaluate Raw 1024-bit baseline and Reliability-aware Chaotic CTM under BQ-CT metrics; generate metric tables and explanatory report; no training; no model modification; no old-directory writes.",
+  "base_dir": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct",
+  "methods": {
+    "baseline": {
+      "method_id": "raw1024_baseline",
+      "method_name": "Raw 1024-bit Hard-binary Baseline"
+    },
+    "best_ctm": {
+      "method_id": "reliability_aware_chaotic_ctm",
+      "method_name": "Reliability-aware Chaotic CTM"
+    }
+  },
+  "metric_policy": {
+    "global_confidence_split": "test",
+    "global_info_split": "test",
+    "selector_quality_split": "train",
+    "selector_frequency_user_split": "test",
+    "seed_prefix": "stability",
+    "num_ctm_seeds": 100,
+    "selected_bits": 768,
+    "unknown_guardrail": 0.001,
+    "revocation_guardrail": 0.396,
+    "high_conf_abs_z_threshold": 0.2
+  },
+  "inputs": {
+    "train_embeddings_npz": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "required": true
+    },
+    "test_embeddings_npz": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "required": true
+    },
+    "stageA_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "required": false
+    },
+    "stageA_full1024_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "required": false
+    },
+    "stageA_allpairs_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "required": false
+    },
+    "stageA_per_bit_quality_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/per_bit_quality.csv",
+      "required": false
+    },
+    "stageA_frozen_d4_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "required": false
+    },
+    "stageA_recomputed_d4_eval_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "required": false
+    },
+    "final_d4_root": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "required": true
+    },
+    "final_d4_results_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.csv",
+      "required": false
+    },
+    "final_d4_results_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "required": false
+    },
+    "final_d4_manifest_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "required": false
+    },
+    "final_d4_selected_bits_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "required": false
+    },
+    "pareto_master_table_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_2.csv",
+      "required": false
+    },
+    "final_candidate_table_v12_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/final_candidate_table_v1_2.csv",
+      "required": false
+    },
+    "pareto_v12_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_v1_2_decision_report.json",
+      "required": false
+    },
+    "pareto_report_v12_md": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report_v1_2.md",
+      "required": false
+    },
+    "unknown_audit_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_summary.csv",
+      "required": false
+    },
+    "fixed_threshold_audit_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/fixed_threshold_audit.csv",
+      "required": false
+    },
+    "bootstrap_unknown_ci_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/bootstrap_unknown_ci.csv",
+      "required": false
+    },
+    "paper_final_candidate_table_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_candidate_table.csv",
+      "required": false
+    },
+    "paper_final_master_results_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_master_results.csv",
+      "required": false
+    },
+    "paper_main_ctm_comparison_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/main_ctm_comparison_table.csv",
+      "required": false
+    },
+    "baseline_audit_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_raw1024_audit/results/baseline_bqct_summary.csv",
+      "required": false
+    },
+    "baseline_audit_per_bit_quality_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_raw1024_audit/results/per_bit_quality.csv",
+      "required": false
+    },
+    "baseline_audit_selected_bit_quality_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_raw1024_audit/results/selected_bit_quality.csv",
+      "required": false
+    }
+  }
+}

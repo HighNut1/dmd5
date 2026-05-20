@@ -1,0 +1,13 @@
+{
+  "bootstrap_mode": "pair",
+  "iterations_requested": 500,
+  "iterations_valid": 500,
+  "mean_improvement": -0.00012017846008005061,
+  "ci95_low": -0.011173937494073236,
+  "ci95_high": 0.010919334691600576,
+  "p_improve": 0.52,
+  "statistically_stable": false,
+  "candidate_score_csv": "/root/autodl-tmp/cui/bio/ConfidenceWeighted-CTM-Calibrated-v1/cache/scores_final_test_R0_DataHub_Replay__confidence_weighted_hamming__w0p5__selected_finald4.csv",
+  "baseline_score_csv": "/root/autodl-tmp/cui/bio/ConfidenceWeighted-CTM-Calibrated-v1/cache/scores_final_test_R0_DataHub_Replay__hard_hamming_selected__wnone__selected_finald4.csv",
+  "diagnostic_only": true
+}

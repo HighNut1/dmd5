@@ -1,0 +1,4 @@
+group_name,seed,best_checkpoint_in_batch6_12,deploy_candidate_available,best_frozen_ctm_eer,best_gate_eer,best_allpairs_eer,best_overlap,best_unknown,best_revocation,best_bit_flip,num_deploy_checkpoints,num_safe_checkpoints,stable_window_batches,interpretation
+V3_R_exact_replication_seed20260508,20260508,batch6,true,0.07281609195402299,0.07816091954022988,0.09170258620689656,0.056689453124999956,0.0,0.4090349838137627,0.00017496744791666667,5,7,"6,7,8,9,10",stable window detected for this seed
+V3_R_exact_replication_seed20260509,20260509,batch12,false,0.07277011494252873,0.07832512315270936,0.09166666666666666,0.057666015624999956,0.0,0.4090356835722923,0.00021158854166666667,0,7,"6,7,8,9,10",stable window detected for this seed
+V3_R_exact_replication_seed20260510,20260510,batch12,true,0.07283251231527092,0.07816091954022988,0.09163074712643678,0.056689453124999956,0.0,0.4090296217799187,0.00020751953125,4,7,"6,7,9,10",stable window detected for this seed

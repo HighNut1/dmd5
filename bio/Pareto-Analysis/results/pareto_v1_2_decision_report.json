@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-05-11T10:09:38.015888+00:00",
+  "pareto_v1_2_valid": true,
+  "tail_v2_integrated": true,
+  "num_v1_1_points": 15,
+  "num_tail_v2_points_added": 23,
+  "num_total_points": 38,
+  "num_safe_feasible_points": 27,
+  "num_deploy_feasible_points": 1,
+  "new_deploy_candidate_from_tail_v2": false,
+  "new_near_deploy_candidate_from_tail_v2": false,
+  "best_tail_v2_method_id": "tailv2_interp_interp_ab_coarse_a000",
+  "best_tail_v2_status": "safe_frontier_candidate",
+  "main_ctm_still_final": true,
+  "rawbinary_tradeoff_confirmed": true,
+  "recommend_stop_tail_refine": true,
+  "recommend_paper_results_finalization": true,
+  "recommend_ctm_aware_retrain_as_future_work": true,
+  "recommendation_text": "Tail-v2 新点已经并入 Pareto V1.2 主表，并与 V1.1 原有点统一重算了安全可行性与 Pareto 前沿。 本轮没有新增 deploy candidate，也没有新增 near-deploy candidate。 FreezeBN/A 仍是 RawBinary 线上最强的 safe frontier 点之一；当前并入后的最佳 Tail-v2 新点是 Mix0。 Rank+Imp/B 改善了 overlap，但 CTM EER 略差于主 CTM，因此依旧只构成 tradeoff 证据。 从完整 deploy 判据看，插值轨迹没有进入 deploy 区域；即便 Mix40/Mix50 在 overlap-CTM 二维投影上进入了有利象限，gate 仍未过 baseline guardrail。 因此建议停止 Tail refine，不再进入 Tail-v3，并把 Tail-v2 作为 RawBinary 分析线的最终收尾。 下一步应进入 Paper-Results-Finalization；如果还想追求更大提升，应另开 CTM-aware retraining 作为未来工作，而不是继续做局部 Tail refine。",
+  "duplicate_skipped": [],
+  "missing_sources": [],
+  "plots_saved": [
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/auth_vs_unknown_v1_2.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/overlap_vs_ctm_v1_2.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/rawbinary_tail_tradeoff_v1_2.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/bitflip_vs_ctm_v1_2.png",
+    "/root/autodl-tmp/cui/bio/Pareto-Analysis/plots/pareto_clean_overview_v1_2.png"
+  ],
+  "plots_skipped": [],
+  "source_paths": {
+    "v1_1_master_table_csv": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_1.csv",
+    "v1_1_decision_report_json": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_v1_1_decision_report.json",
+    "v1_1_report_md": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report_v1_1.md",
+    "tail_v2_append_csv": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/pareto_append_v1_1.csv",
+    "tail_v2_summary_csv": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/stageB_refine_tail_v2_summary.csv",
+    "tail_v2_decision_report_json": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/stageB_refine_tail_v2_decision_report.json",
+    "tail_v2_report_md": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/reports/stageB_refine_tail_v2_report.md"
+  }
+}

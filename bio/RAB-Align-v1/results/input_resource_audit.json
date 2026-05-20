@@ -1,0 +1,54 @@
+{
+  "pair_scores_available": true,
+  "sample_paths_available": true,
+  "can_rebuild_region_scores": true,
+  "num_pairs": 6300,
+  "num_genuine": 210,
+  "num_impostor": 6090,
+  "baseline_eer": 0.07289326765188835,
+  "previous_nested_cv_mean": 0.05904761904761905,
+  "previous_nested_cv_std": 0.031780140406597296,
+  "previous_best_regions": [
+    7,
+    9,
+    10
+  ],
+  "evaluation_valid": true,
+  "found_files": [
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_scores.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/stable_region_scores.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/nested_cv_fold_results.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/nested_cv_summary.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/block7_stability_report.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/region_error_overlap_matrix.csv",
+    "/root/autodl-tmp/cui/bio/RAB-CTM-v0_6-StableRegionFusion/results/bootstrap_summary.json",
+    "/root/autodl-tmp/cui/bio/RAB-CTM/results/rab_v0_block_eer.csv"
+  ],
+  "missing_files": [],
+  "resources": {
+    "pair_level_scores": {
+      "path": "/root/autodl-tmp/cui/bio/RAB-CTM-v0_5-CalibratedFusion/results/pair_level_scores.csv",
+      "found": true,
+      "sha256": "d33af0951af81c87205ab7318c0f0c7c35c4d5f4f4ee6d9ce726fac7c0e542b9"
+    },
+    "checkpoint": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "found": true,
+      "sha256": "38ab5c61549122181452f8cf36cac1f5b6b9b2df7b64f0b2fee6ad2f93f4c57d"
+    },
+    "model_py": {
+      "path": "/root/autodl-tmp/cui/bio/models/backbone/resnet34/model.py",
+      "found": true,
+      "sha256": "b352914711093e629d796b29436fed6b256394e168acf8840544498821a54dd5"
+    },
+    "source_embedding_npz": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "found": true,
+      "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f"
+    },
+    "num_unique_sample_paths": 240,
+    "missing_sample_paths_preview": []
+  },
+  "config_path": "configs/rab_align_v1_default.json",
+  "write_root": "/root/autodl-tmp/cui/bio/RAB-Align-v1"
+}

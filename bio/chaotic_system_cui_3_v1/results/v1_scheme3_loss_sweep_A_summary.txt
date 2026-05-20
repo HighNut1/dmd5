@@ -1,0 +1,98 @@
+Scheme A: focused loss-weight sweep for Scheme 3
+Date: 2026-04-26
+
+Scope
+- All files were written under:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1
+- The baseline folder was not modified:
+  /root/autodl-tmp/cui/bio/chaotic_system_cui_3
+
+Purpose
+- Refine the current Scheme 3 pair-only + strong-anchor training recipe.
+- Search around the previous best:
+  lambda_cls=0.0, lambda_same=0.3, lambda_diff=0.7, lambda_anchor=1.0,
+  lr=5e-6, epochs=4, beta=31.
+
+Sweep script
+- pipeline/run_scheme3_loss_sweep.py
+
+Single-seed sweep outputs
+- results/v1_scheme3_loss_sweep_A.json
+- results/v1_scheme3_loss_sweep_A.csv
+
+Candidates tested
+- anchor=0.75, diff=0.7, same=0.3
+- anchor=1.25, diff=0.7, same=0.3
+- anchor=1.50, diff=0.7, same=0.3
+- anchor=1.00, diff=1.0, same=0.3
+- anchor=1.25, diff=1.0, same=0.3
+- anchor=1.25, diff=1.3, same=0.2
+- anchor=1.00, diff=1.0, same=0.3, lr=2e-6
+
+Protocol points used for quick screening
+- random CTM, raw_xor_key_mask, confidence_hamming
+- G=720 and G=768
+- confidence_power=2.0
+
+Best single-seed result in this sweep
+- Candidate: v1_scheme3_A_anchor100_diff10_same03
+- Loss weights:
+  lambda_same=0.3, lambda_diff=1.0, lambda_anchor=1.0
+- Protocol:
+  G=720, confidence_power=2.0
+- Single-seed metrics:
+  Basic EER: 0.0323%
+  Unknown-key EER: 0.0164%
+  Same/stolen-key EER: 7.5041%
+  Same-key genuine mean: 0.072899
+  Stolen attack mean: 0.370412
+
+10-seed stability for best new candidate, G=720/p2
+- Report:
+  results/reports/v1_scheme3_A_anchor100_diff10_same03_G720_p2_stability.json
+- Basic EER mean/std: 0.0722% / 0.0692%
+- Unknown-key EER mean/std: 0.0246% / 0.0314%
+- Same/stolen-key EER mean/std: 8.3366% / 0.3041%
+- Same-key genuine mean/std: 0.074051 / 0.000436
+- Stolen attack mean/std: 0.370503 / 0.002374
+- Revocation mated mean/std: 0.497934 / 0.003034
+- Revocation unlinkability mean/std: 0.423883 / 0.002772
+
+10-seed stability for best new candidate, G=768/p2
+- Report:
+  results/reports/v1_scheme3_A_anchor100_diff10_same03_G768_p2_stability.json
+- Basic EER mean/std: 0.0295% / 0.0251%
+- Unknown-key EER mean/std: 0.0033% / 0.0066%
+- Same/stolen-key EER mean/std: 8.2184% / 0.3224%
+- Same-key genuine mean/std: 0.073866 / 0.000780
+- Stolen attack mean/std: 0.369825 / 0.001698
+- Revocation mated mean/std: 0.497904 / 0.006465
+- Revocation unlinkability mean/std: 0.424038 / 0.006753
+
+Comparison to previous best Scheme 3
+- Previous best:
+  v1_scheme3_pair_anchor_nocls, G=768, confidence_power=2.0
+  report: results/reports/v1_scheme3_pair_anchor_nocls_G768_p2_stability.json
+- Previous best 10-seed:
+  Basic EER: 0.0277%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2135%
+  Same-key genuine mean: 0.073689
+  Stolen attack mean: 0.369076
+  Revocation unlinkability: 0.424215
+- New best 10-seed, G=768/p2:
+  Basic EER: 0.0295%
+  Unknown-key EER: 0.0033%
+  Same/stolen-key EER: 8.2184%
+  Same-key genuine mean: 0.073866
+  Stolen attack mean: 0.369825
+  Revocation unlinkability: 0.424038
+
+Conclusion
+- Scheme A did not improve the current best.
+- Increasing lambda_diff from 0.7 to 1.0 gives nearly identical behavior but does not beat the previous best after 10-seed validation.
+- Stronger anchor values, lower learning rate, or diff=1.3 did not help in this focused sweep.
+- Current best remains:
+  v1_scheme3_pair_anchor_nocls + random CTM + G=768 + confidence_power=2.0
+- Recommended next direction:
+  move to hard-negative mining or teacher pair-distance constraints, because simple global loss-weight tuning appears to be near a local plateau.

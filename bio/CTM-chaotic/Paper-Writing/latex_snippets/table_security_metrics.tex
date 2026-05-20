@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Security metrics and guardrail checks for protected-template methods.}
+\label{tab:security\_metrics}
+\begin{tabular}{lrrrrll}
+\hline
+Method & Stolen & Unknown & Unknown AUC & Revocation & U Pass & R Pass \\
+\hline
+Random CTM & 7.93\% & 0.11\% & 1.0000 & 0.397 & No & Yes \\
+A-best & 7.81\% & 0.02\% & 1.0000 & 0.429 & Yes & Yes \\
+Train confidence\_mean & 7.60\% & 0.00\% & 1.0000 & 0.417 & Yes & Yes \\
+R7 & 7.40\% & 0.00\% & 1.0000 & 0.421 & Yes & Yes \\
+Final D4 & 7.29\% & 0.00\% & 1.0000 & 0.409 & Yes & Yes \\
+KC-NCT & 11.08\% & 0.00\% & 1.0000 & 0.469 & Yes & Yes \\
+D4 continuous & 7.49\% & 0.00\% & 1.0000 & 0.658 & Yes & Yes \\
+D4 soft-binary & 7.46\% & 0.11\% & 1.0000 & 0.449 & No & Yes \\
+\hline
+\end{tabular}
+\end{table}

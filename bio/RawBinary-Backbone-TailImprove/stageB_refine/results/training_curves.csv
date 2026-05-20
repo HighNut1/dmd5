@@ -1,0 +1,1 @@
+group_name,epoch,batch_index,global_step,loss_total,loss_original,loss_cls,loss_quant,loss_balance,loss_preserve,loss_cos,loss_sign,loss_scale,loss_genuine,loss_imp,loss_rank,d_ap_mean,d_an_mean,beta,lr,num_pairs,num_triplets,num_positive_pairs,num_negative_pairs,num_users_seen,sampler_status,hard_negative_fraction,freeze_mode,bn_eval_mode

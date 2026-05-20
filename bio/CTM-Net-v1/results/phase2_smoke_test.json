@@ -1,0 +1,308 @@
+{
+  "actually_evaluated": false,
+  "actually_trained": false,
+  "checkpoint": null,
+  "checks": {
+    "h0_forward": {
+      "bank_slices": {
+        "full_hash_head": {
+          "bits": 1024,
+          "end": 1024,
+          "start": 0
+        }
+      },
+      "hard_binary_shape": [
+        8,
+        1024
+      ],
+      "head_variant": "original_hash_head_replay",
+      "logits_shape": [
+        8,
+        5
+      ],
+      "passed": true,
+      "prebinary_shape": [
+        8,
+        1024
+      ],
+      "soft_binary_shape": [
+        8,
+        1024
+      ]
+    },
+    "h1_forward": {
+      "bank_slices": {
+        "discriminative_bank": {
+          "bits": 512,
+          "end": 768,
+          "start": 256
+        },
+        "guard_bank": {
+          "bits": 256,
+          "end": 1024,
+          "start": 768
+        },
+        "stable_bank": {
+          "bits": 256,
+          "end": 256,
+          "start": 0
+        }
+      },
+      "hard_binary_shape": [
+        8,
+        1024
+      ],
+      "head_variant": "ctm_native_bank_head",
+      "logits_shape": [
+        8,
+        5
+      ],
+      "passed": true,
+      "prebinary_shape": [
+        8,
+        1024
+      ],
+      "soft_binary_shape": [
+        8,
+        1024
+      ]
+    },
+    "loss_s0": {
+      "component_weights": {
+        "bank_decorrelation": 0.05,
+        "binary_approx": 0.01,
+        "bit_balance": 0.01,
+        "cls": 1.0,
+        "full1024_guard": 0.5,
+        "selected_genuine": 0.2,
+        "selected_impostor": 0.2,
+        "selector_diversity": 0.01,
+        "soft_hamming_tail": 0.1
+      },
+      "components": {
+        "bank_decorrelation": 0.008753967471420765,
+        "binary_approx": 0.34716564416885376,
+        "bit_balance": 0.09223341196775436,
+        "cls": 1.7083067893981934,
+        "full1024_guard": null,
+        "selected_genuine": 0.07996132969856262,
+        "selected_impostor": 0.0,
+        "selector_diversity": null,
+        "soft_hamming_tail": 0.04542126879096031
+      },
+      "diagnostics": {
+        "full_bits": 1024,
+        "num_pairs": 10,
+        "selected_bits": 768
+      },
+      "skipped": [
+        {
+          "name": "full1024_guard",
+          "reason": "R0/reference full1024 pair distances unavailable; skipped without fabricating guard target."
+        },
+        {
+          "name": "selector_diversity",
+          "reason": "selector diversity applies only to soft_ctm_selector_probe"
+        }
+      ],
+      "source": "CTM-Net-v1 CTMNativeLoss.forward",
+      "total_loss": 1.733672857284546,
+      "unavailable": [
+        {
+          "metric": "full1024_guard",
+          "reason": "R0/reference full1024 pair distances unavailable; skipped without fabricating guard target.",
+          "value": null
+        },
+        {
+          "metric": "selector_diversity",
+          "reason": "selector diversity applies only to soft_ctm_selector_probe",
+          "value": null
+        }
+      ],
+      "weighted_components": {
+        "bank_decorrelation": 0.00043769838521257043,
+        "binary_approx": 0.003471656469628215,
+        "bit_balance": 0.00092233408940956,
+        "cls": 1.7083067893981934,
+        "full1024_guard": null,
+        "selected_genuine": 0.015992267057299614,
+        "selected_impostor": 0.0,
+        "selector_diversity": null,
+        "soft_hamming_tail": 0.004542126785963774
+      }
+    },
+    "loss_s1": {
+      "component_weights": {
+        "bank_decorrelation": 0.05,
+        "binary_approx": 0.01,
+        "bit_balance": 0.01,
+        "cls": 1.0,
+        "full1024_guard": 0.5,
+        "selected_genuine": 0.2,
+        "selected_impostor": 0.2,
+        "selector_diversity": 0.01,
+        "soft_hamming_tail": 0.1
+      },
+      "components": {
+        "bank_decorrelation": 0.008753967471420765,
+        "binary_approx": 0.34716564416885376,
+        "bit_balance": 0.09374653548002243,
+        "cls": 1.7083067893981934,
+        "full1024_guard": null,
+        "selected_genuine": 0.08621048927307129,
+        "selected_impostor": 0.0,
+        "selector_diversity": 0.0024985154159367085,
+        "soft_hamming_tail": 0.04447121173143387
+      },
+      "diagnostics": {
+        "full_bits": 1024,
+        "num_pairs": 10,
+        "selected_bits": 128
+      },
+      "skipped": [
+        {
+          "name": "full1024_guard",
+          "reason": "R0/reference full1024 pair distances unavailable; skipped without fabricating guard target."
+        }
+      ],
+      "source": "CTM-Net-v1 CTMNativeLoss.forward",
+      "total_loss": 1.734867811203003,
+      "unavailable": [
+        {
+          "metric": "full1024_guard",
+          "reason": "R0/reference full1024 pair distances unavailable; skipped without fabricating guard target.",
+          "value": null
+        }
+      ],
+      "weighted_components": {
+        "bank_decorrelation": 0.00043769838521257043,
+        "binary_approx": 0.003471656469628215,
+        "bit_balance": 0.0009374653454869986,
+        "cls": 1.7083067893981934,
+        "full1024_guard": null,
+        "selected_genuine": 0.017242098227143288,
+        "selected_impostor": 0.0,
+        "selector_diversity": 2.4985152776935138e-05,
+        "soft_hamming_tail": 0.004447121173143387
+      }
+    },
+    "pair_sampler": {
+      "counts_actual": {
+        "current_hard_pairs": 2,
+        "normal_pairs": 8,
+        "rab_pair_records": 0,
+        "tensor_pairs": 10
+      },
+      "counts_requested": {
+        "current_hard": 2,
+        "normal": 8,
+        "rab_hardpair": 2
+      },
+      "empty_hardpair_bank_ok": true,
+      "fallback_log": [
+        "Optional RAB hard-pair bank unavailable; rab_hardpair slots are metadata-only empty."
+      ],
+      "pair_indices_shape": [
+        10,
+        2
+      ],
+      "pair_labels_shape": [
+        10
+      ],
+      "pair_types_preview": [
+        "normal_genuine_pair",
+        "normal_genuine_pair",
+        "normal_genuine_pair",
+        "normal_genuine_pair",
+        "normal_impostor_pair",
+        "normal_impostor_pair",
+        "normal_impostor_pair",
+        "normal_impostor_pair",
+        "genuine_high_tail",
+        "impostor_low_tail"
+      ]
+    },
+    "s0_selector": {
+      "mask_overlap_stats": {
+        "intersection_count": null,
+        "jaccard": null,
+        "overlap_ratio_reference": null,
+        "overlap_ratio_selected": null,
+        "reference_available": false,
+        "reference_count": null,
+        "selected_count": 768,
+        "source": "ctm_selector.overlap_stats"
+      },
+      "selected_count": 768,
+      "selected_hard_shape": [
+        8,
+        768
+      ],
+      "selected_soft_shape": [
+        8,
+        768
+      ]
+    },
+    "s1_selector_probe": {
+      "mask_overlap_stats": {
+        "intersection_count": 128,
+        "jaccard": 0.1666666716337204,
+        "overlap_ratio_reference": 0.1666666716337204,
+        "overlap_ratio_selected": 1.0,
+        "reference_available": true,
+        "reference_count": 768,
+        "selected_count": 128,
+        "source": "ctm_selector.overlap_stats"
+      },
+      "selected_count": 128,
+      "selected_hard_shape": [
+        8,
+        128
+      ],
+      "selected_soft_shape": [
+        8,
+        128
+      ],
+      "selection_is_deterministic": false
+    },
+    "triplet_sampler": {
+      "fallback_log": [],
+      "triplet_indices_shape": [
+        4,
+        3
+      ]
+    }
+  },
+  "config_path": "/root/autodl-tmp/cui/bio/CTM-Net-v1/configs/ctm_net_v1_quick.json",
+  "config_source": "CTM-Net-v1 Phase 1 quick config",
+  "created_utc": "2026-05-19T03:51:34.646246+00:00",
+  "dummy_only": true,
+  "fallback_log": [],
+  "implemented": [
+    "H0 original_hash_head_replay",
+    "H1 ctm_native_bank_head",
+    "S0 fixed_final_d4_selector",
+    "S1 soft_ctm_selector_probe",
+    "CTMPairSampler mixed pair/triplet framework",
+    "CTMNativeLoss component dictionary with skipped full1024 guard"
+  ],
+  "no_real_eval": true,
+  "no_real_training": true,
+  "real_eval_pairs": 0,
+  "real_training_steps": 0,
+  "smoke_config": {
+    "batch_size": 8,
+    "beta": 2.0,
+    "feature_dim": 512,
+    "seed": 123,
+    "selected_bits_source": "/root/autodl-tmp/cui/bio/CTM-Net-v1/results/input_resource_audit.json"
+  },
+  "source": "CTM-Net-v1 Phase 2 dummy smoke test",
+  "unavailable_or_fallback": [
+    {
+      "name": "full1024_guard",
+      "reason": "R0/reference full1024 pair distances are not part of dummy smoke input.",
+      "value": null
+    }
+  ]
+}

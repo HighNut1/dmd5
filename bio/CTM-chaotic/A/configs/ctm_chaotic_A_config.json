@@ -1,0 +1,95 @@
+{
+  "mode_line": "CTM-CHAOTIC-A MODE: chaos-guided bit selection only; raw embedding and raw binary will not be modified.",
+  "input_embeddings": [
+    {
+      "name": "E3_current_raw_embedding",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_softsame_E3_l060_proto030_anchor008_g22to28_lr1e7/test_embeddings.npz"
+    },
+    {
+      "name": "iter2_mix_embedding",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz"
+    }
+  ],
+  "num_configs_per_embedding": 96,
+  "groups": {
+    "A0_baseline_random": {
+      "G": [
+        512,
+        768,
+        1024
+      ],
+      "num_ctm_seeds": 10
+    },
+    "A1_logistic_selector": {
+      "G": [
+        512,
+        768,
+        1024
+      ],
+      "r": [
+        3.9,
+        3.95,
+        3.99
+      ],
+      "burn_in": [
+        100,
+        200,
+        500
+      ]
+    },
+    "A2_tent_selector": {
+      "G": [
+        512,
+        768,
+        1024
+      ],
+      "mu": [
+        1.9,
+        1.99,
+        1.999
+      ],
+      "burn_in": [
+        100,
+        200,
+        500
+      ]
+    },
+    "A3_chebyshev_selector": {
+      "G": [
+        512,
+        768,
+        1024
+      ],
+      "order": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "burn_in": [
+        100,
+        200,
+        500
+      ]
+    },
+    "A4_prng_control": {
+      "G": [
+        512,
+        768,
+        1024
+      ],
+      "num_ctm_seeds": 10
+    }
+  },
+  "forbidden": [
+    "training",
+    "raw embedding modification",
+    "raw binary modification",
+    "KC-NCT",
+    "KeyEncoder",
+    "NeuralChaosBlock",
+    "confidence gate",
+    "trainable chaos block",
+    "overwriting old results"
+  ]
+}

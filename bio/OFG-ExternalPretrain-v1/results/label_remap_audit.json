@@ -1,0 +1,40 @@
+{
+  "external": {
+    "name": "external_supervised",
+    "num_classes": 350,
+    "expected_num_classes": [
+      340,
+      360
+    ],
+    "label_min": 0,
+    "label_max": 349,
+    "labels_contiguous": true,
+    "expected_class_count_ok": true,
+    "ce_label_source": "split-local remap from global_finger_id",
+    "global_label_int_used_for_ce": false
+  },
+  "fvc2004": {
+    "name": "fvc2004_finetune",
+    "num_classes": 70,
+    "expected_num_classes": 70,
+    "label_min": 0,
+    "label_max": 69,
+    "labels_contiguous": true,
+    "expected_class_count_ok": true,
+    "ce_label_source": "split-local remap from global_finger_id",
+    "global_label_int_used_for_ce": false
+  },
+  "external_train_num_classes": 305,
+  "external_val_num_classes": 45,
+  "external_train_val_shared_label_map": true,
+  "external_train_val_class_overlap": 0,
+  "metadata_preserved_fields": [
+    "global_label_int",
+    "global_finger_id",
+    "local_finger_id",
+    "dataset_name"
+  ],
+  "ce_uses_local_labels_only": true,
+  "global_label_int_used_for_ce": false,
+  "gate_passed": true
+}

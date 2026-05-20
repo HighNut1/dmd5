@@ -1,0 +1,10 @@
+method_id,paper_name,bqct_role,safe_feasible,deploy_feasible,role_reason,bqct_interpretation
+raw1024_baseline,Raw 1024-bit Hard-binary Baseline,raw_reference_baseline,false,false,它是 raw sign(z) 参照，不承担最终 protected-template 部署角色。,原始 1024-bit 硬二值模板是所有后续 BQ-CT 比较的参考坐标。
+reliability_aware_chaotic_ctm,Reliability-aware Chaotic CTM,deploy_quality,true,true,它在当前 guardrail 下同时通过 authentication、security、stability 和 deploy 约束。,主 CTM 是当前唯一 deploy-feasible 的平衡主方案。
+postprocess_correction_low_eer_unsafe,Low-EER Post-processing Variant,low_eer_but_unstable,false,false,它虽然 stolen-key EER 最低，但 unknown-key 风险超 guardrail 且 bit flip 很高。,PostLow 是低 EER 但不可部署的结构漂移反例。
+freezebn_shortstep_best,Stable Freeze-BN Refinement,ctm_favorable_safe_frontier,true,false,它在 safe frontier 上更偏 CTM 一侧，但 overlap 或 gate 仍未满足完整 deploy。,FreezeBN/A 代表 CTM-favorable 的安全前沿点。
+light_rank_imp_tail_point,Light Tail-ranking Refinement,overlap_favorable_safe_frontier,true,false,它在 safe frontier 上更偏 overlap 一侧，但 CTM EER 或 all-pairs 未达到完整 deploy。,Rank+Imp/B 代表 overlap-favorable 的安全前沿点。
+tailv2_interp_interp_ab_coarse_a400,Interpolated Refinement Point α=0.4,interpolation_tradeoff,true,false,它说明二维投影改善并不等于完整 deploy，alpha=0.4 仍被 gate 挡住。,Mix40 是 interpolation tradeoff 证据点。
+tailv2_interp_interp_ab_coarse_a500,Interpolated Refinement Point α=0.5,interpolation_tradeoff,true,false,它说明 overlap 与 all-pairs 的改善不等于最终 deploy，alpha=0.5 仍未过完整 gate guardrail。,Mix50 是 interpolation tradeoff 证据点。
+tailv2_micro_v2_t3_batch10,Ultra-light Tail Refinement,ctm_favorable_tradeoff,true,false,它把 CTM EER 压得更低，但 overlap 仍未回到 deploy 区域。,Ultra-light Tail 是 CTM-favorable 但仍非 deploy 的 tradeoff 点。
+trainable_protected_template_module,Trainable Protected Template Variant,high_revocation_low_auth,true,false,它 revocation 高，但 stolen-key 与 gate 认证明显退化。,Trainable 模块说明高 revocation 不能替代认证质量。

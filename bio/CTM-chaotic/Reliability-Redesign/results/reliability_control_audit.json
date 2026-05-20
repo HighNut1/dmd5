@@ -1,0 +1,122 @@
+[
+  {
+    "candidate_group_name": "B4_train_confidence_mean_reference_eta0p08",
+    "candidate_source": "B4_train_confidence_mean_reference_eta0p08",
+    "candidate_core_mean": 0.07584975369458127,
+    "candidate_large30": 0.07593869731800766,
+    "control_type": "inverted",
+    "control_group_name": "B4_train_confidence_mean_reference_eta0p08_inverted",
+    "control_core_mean": 0.08078817733990148,
+    "control_large30": 0.08078270388615216,
+    "delta_control_minus_candidate": 0.004938423645320211,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "B4_train_confidence_mean_reference_eta0p08",
+    "candidate_source": "B4_train_confidence_mean_reference_eta0p08",
+    "candidate_core_mean": 0.07584975369458127,
+    "candidate_large30": 0.07593869731800766,
+    "control_type": "shuffled_mean",
+    "control_group_name": "B4_train_confidence_mean_reference_eta0p08_shuffled_seed0_eta0p08,B4_train_confidence_mean_reference_eta0p08_shuffled_seed20_eta0p08,B4_train_confidence_mean_reference_eta0p08_shuffled_seed50_eta0p08",
+    "control_core_mean": 0.0763711001642036,
+    "control_large30": null,
+    "delta_control_minus_candidate": 0.000521346469622333,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R4_stable_discriminative_lambda3_eta0p08",
+    "candidate_source": "R4_stable_discriminative_lambda3_eta0p08",
+    "candidate_core_mean": 0.0748768472906404,
+    "candidate_large30": 0.0750519978106185,
+    "control_type": "inverted",
+    "control_group_name": "R4_stable_discriminative_lambda3_eta0p08_inverted",
+    "control_core_mean": 0.08253284072249589,
+    "control_large30": 0.08264915161466886,
+    "delta_control_minus_candidate": 0.007655993431855496,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R4_stable_discriminative_lambda3_eta0p08",
+    "candidate_source": "R4_stable_discriminative_lambda3_eta0p08",
+    "candidate_core_mean": 0.0748768472906404,
+    "candidate_large30": 0.0750519978106185,
+    "control_type": "shuffled_mean",
+    "control_group_name": "R4_stable_discriminative_lambda3_eta0p08_shuffled_seed0_eta0p08,R4_stable_discriminative_lambda3_eta0p08_shuffled_seed20_eta0p08,R4_stable_discriminative_lambda3_eta0p08_shuffled_seed50_eta0p08",
+    "control_core_mean": 0.0793007662835249,
+    "control_large30": null,
+    "delta_control_minus_candidate": 0.00442391899288451,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06",
+    "candidate_source": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06",
+    "candidate_core_mean": 0.0742487684729064,
+    "candidate_large30": 0.0740831964969896,
+    "control_type": "inverted",
+    "control_group_name": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06_inverted",
+    "control_core_mean": 0.07996305418719211,
+    "control_large30": 0.0801696770662288,
+    "delta_control_minus_candidate": 0.005714285714285713,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06",
+    "candidate_source": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06",
+    "candidate_core_mean": 0.0742487684729064,
+    "candidate_large30": 0.0740831964969896,
+    "control_type": "shuffled_mean",
+    "control_group_name": "R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06_shuffled_seed0_eta0p06,R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06_shuffled_seed20_eta0p06,R8_confidence_discriminative_hybrid_w0p3_0p7_lambda1_eta0p06_shuffled_seed50_eta0p06",
+    "control_core_mean": 0.08133962780514505,
+    "control_large30": null,
+    "delta_control_minus_candidate": 0.007090859332238644,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06",
+    "candidate_source": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06",
+    "candidate_core_mean": 0.07751231527093597,
+    "candidate_large30": 0.07755336617405582,
+    "control_type": "inverted",
+    "control_group_name": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06_inverted",
+    "control_core_mean": 0.07590311986863711,
+    "control_large30": 0.0759824849480022,
+    "delta_control_minus_candidate": -0.0016091954022988547,
+    "pass": false
+  },
+  {
+    "candidate_group_name": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06",
+    "candidate_source": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06",
+    "candidate_core_mean": 0.07751231527093597,
+    "candidate_large30": 0.07755336617405582,
+    "control_type": "shuffled_mean",
+    "control_group_name": "R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06_shuffled_seed0_eta0p06,R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06_shuffled_seed20_eta0p06,R9_full_hybrid_w0p25_0p25_0p25_0p25_eta0p06_shuffled_seed50_eta0p06",
+    "control_core_mean": 0.07694307608100712,
+    "control_large30": null,
+    "delta_control_minus_candidate": -0.0005692391899288496,
+    "pass": false
+  },
+  {
+    "candidate_group_name": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08",
+    "candidate_source": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08",
+    "candidate_core_mean": 0.07401067323481117,
+    "candidate_large30": 0.0740831964969896,
+    "control_type": "inverted",
+    "control_group_name": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08_inverted",
+    "control_core_mean": 0.08169129720853859,
+    "control_large30": 0.08160919540229886,
+    "delta_control_minus_candidate": 0.007680623973727416,
+    "pass": true
+  },
+  {
+    "candidate_group_name": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08",
+    "candidate_source": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08",
+    "candidate_core_mean": 0.07401067323481117,
+    "candidate_large30": 0.0740831964969896,
+    "control_type": "shuffled_mean",
+    "control_group_name": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08_shuffled_seed0_eta0p08,R7_confidence_stability_hybrid_w0p3_0p7_eta0p08_shuffled_seed20_eta0p08,R7_confidence_stability_hybrid_w0p3_0p7_eta0p08_shuffled_seed50_eta0p08",
+    "control_core_mean": 0.07780103995621236,
+    "control_large30": null,
+    "delta_control_minus_candidate": 0.003790366721401192,
+    "pass": true
+  }
+]

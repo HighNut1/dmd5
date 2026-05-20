@@ -1,0 +1,145 @@
+{
+  "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3/checkpoints/smoke_kc_nct_ctm1024_stage1_best.pth",
+  "stage": "stage1",
+  "epoch": 2,
+  "best_metric": 0.11156462585034013,
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3/results/embeddings/test_embeddings.npz",
+  "num_records": 240,
+  "num_users": 30,
+  "template_dim": 1024,
+  "select_bits": 512,
+  "chaos_master_key": "chaotic_system_cui_3_kc_nct_v1",
+  "ctm_master_key": "chaotic_system_cui_3_kc_nct_v1::ctm",
+  "ctm": {
+    "same_key": {
+      "positive": {
+        "mean": 0.21215587854385376,
+        "std": 0.05426958203315735,
+        "min": 0.08984375,
+        "max": 0.35546875,
+        "median": 0.2099609375,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.34789612889289856,
+        "std": 0.0578337088227272,
+        "min": 0.119140625,
+        "max": 0.486328125,
+        "median": 0.357421875,
+        "num": 6090
+      },
+      "eer": 0.13201970443349753,
+      "auc": 0.945948862303542,
+      "eer_threshold": 0.279296875,
+      "margin": 0.1357402503490448
+    },
+    "unknown_key": {
+      "positive": {
+        "mean": 0.21215587854385376,
+        "std": 0.05426958203315735,
+        "min": 0.08984375,
+        "max": 0.35546875,
+        "median": 0.2099609375,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.49903595447540283,
+        "std": 0.023075919598340988,
+        "min": 0.404296875,
+        "max": 0.578125,
+        "median": 0.5,
+        "num": 6090
+      },
+      "eer": 0.0,
+      "auc": 1.0,
+      "eer_threshold": 0.35546875,
+      "margin": 0.2868800759315491
+    },
+    "stolen_key": {
+      "positive": {
+        "mean": 0.21215587854385376,
+        "std": 0.05426958203315735,
+        "min": 0.08984375,
+        "max": 0.35546875,
+        "median": 0.2099609375,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.34789612889289856,
+        "std": 0.0578337088227272,
+        "min": 0.119140625,
+        "max": 0.486328125,
+        "median": 0.357421875,
+        "num": 6090
+      },
+      "eer": 0.13201970443349753,
+      "auc": 0.945948862303542,
+      "eer_threshold": 0.279296875,
+      "margin": 0.1357402503490448
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.21215587854385376,
+        "std": 0.05426958203315735,
+        "min": 0.08984375,
+        "max": 0.35546875,
+        "median": 0.2099609375,
+        "num": 210
+      },
+      "mated_cross_version": {
+        "mean": 0.49724701046943665,
+        "std": 0.02046537585556507,
+        "min": 0.455078125,
+        "max": 0.57421875,
+        "median": 0.494140625,
+        "num": 210
+      },
+      "non_mated_cross_version": {
+        "mean": 0.49910905957221985,
+        "std": 0.02200426533818245,
+        "min": 0.41796875,
+        "max": 0.56640625,
+        "median": 0.5,
+        "num": 6090
+      },
+      "cross_version_eer": 0.45845648604269296,
+      "cross_version_auc": 0.5384592227695676,
+      "unlinkability_score": 0.2850911319255829
+    }
+  },
+  "distance_note": "KC-NCT binary_template followed by CTM user/version-specific bit selection and normalized Hamming matching.",
+  "distance_summary": {
+    "same_key_genuine": {
+      "mean": 0.21215587854385376,
+      "std": 0.05426958203315735,
+      "min": 0.08984375,
+      "max": 0.35546875,
+      "median": 0.2099609375,
+      "num": 210
+    },
+    "same_key_impostor": {
+      "mean": 0.34789612889289856,
+      "std": 0.0578337088227272,
+      "min": 0.119140625,
+      "max": 0.486328125,
+      "median": 0.357421875,
+      "num": 6090
+    },
+    "unknown_attack": {
+      "mean": 0.49903595447540283,
+      "std": 0.023075919598340988,
+      "min": 0.404296875,
+      "max": 0.578125,
+      "median": 0.5,
+      "num": 6090
+    },
+    "stolen_attack": {
+      "mean": 0.34789612889289856,
+      "std": 0.0578337088227272,
+      "min": 0.119140625,
+      "max": 0.486328125,
+      "median": 0.357421875,
+      "num": 6090
+    }
+  }
+}

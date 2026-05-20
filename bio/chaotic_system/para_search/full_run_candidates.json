@@ -1,0 +1,34 @@
+{
+  "experiment_name": "full_run_v1",
+  "description": "Candidates selected from para_search_v1 for full training and evaluation.",
+  "default_train_epochs": 50,
+  "default_batch_size": 16,
+  "default_learning_rate": 0.0001,
+  "default_weight_decay": 0.00001,
+  "candidates": [
+    {
+      "name": "cand_01_user_lam010_r399_dis200_b30",
+      "tau_mode": "user",
+      "tau_lambda": 0.10,
+      "chaos_r": 3.99,
+      "chaos_discard": 200,
+      "beta_end": 30.0
+    },
+    {
+      "name": "cand_02_user_lam008_r397_dis200_b50",
+      "tau_mode": "user",
+      "tau_lambda": 0.08,
+      "chaos_r": 3.97,
+      "chaos_discard": 200,
+      "beta_end": 50.0
+    },
+    {
+      "name": "cand_03_user_lam003_r399_dis200_b30",
+      "tau_mode": "user",
+      "tau_lambda": 0.03,
+      "chaos_r": 3.99,
+      "chaos_discard": 200,
+      "beta_end": 30.0
+    }
+  ]
+}

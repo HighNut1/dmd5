@@ -1,0 +1,4 @@
+group,checkpoint_tag,FA_count,FR_count,corrected_FA_count,new_FA_count,corrected_FR_count,new_FR_count,net_error_change
+G0_R0_DataHub_Replay,r0_replay,609.33,182.82,0.0,0.0,0.0,0.0,0.0
+G2_RGB_External_Pretrain_FVC2004_Finetune,finetune_epoch001,783.38,179.23,164.76,743.94,1.0,140.22,718.4000000000001
+G3_OFG_Multichannel_External_Pretrain_FVC2004_Finetune,finetune_epoch001,753.58,176.54,225.53,707.25,3.55,149.75,627.9200000000001

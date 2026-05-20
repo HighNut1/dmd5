@@ -1,0 +1,6 @@
+group_name,seed,enabled,loss_config,lr,lambda_g,lambda_i,lambda_gap,lambda_margin,lambda_preserve,m_imp,m_gap,margin,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+C1_ctm_genuine_light,20260508,true,ctm_genuine_light,2e-08,0.001,0.0,0.0,0.0,0.003,0.45,0.1,0.1,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+C2_ctm_genuine_impostor_light,20260508,true,ctm_genuine_impostor_light,2e-08,0.001,0.001,0.0,0.0,0.003,0.45,0.1,0.1,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+C3_ctm_gap_light,20260508,true,ctm_gap_light,2e-08,0.0,0.0,0.001,0.0,0.003,0.45,0.1,0.1,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+C4_ctm_pair_margin_preserve,20260508,true,ctm_pair_margin_preserve,2e-08,0.001,0.001,0.0,0.0005,0.003,0.45,0.1,0.1,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+C5_ctm_pair_no_preserve_diagnostic,20260508,true,ctm_pair_no_preserve_diagnostic,2e-08,0.001,0.001,0.0,0.0,0.0,0.45,0.1,0.1,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1

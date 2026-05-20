@@ -1,0 +1,107 @@
+KC-NCT + CTM v1 optimization summary
+
+Scope
+
+- Baseline directory bio/chaotic_system_cui_3 was not modified.
+- All new code, reports, selector scores, and smoke checkpoints were written under:
+  bio/chaotic_system_cui_3_v1
+
+Code isolation
+
+- v1 Python imports now point to bio.chaotic_system_cui_3_v1.
+- v1 runtime outputs use bio/chaotic_system_cui_3_v1/checkpoints and bio/chaotic_system_cui_3_v1/results.
+
+New optimization tools
+
+1. eval/ctm_hybrid.py
+
+- Added selector score kind: discriminability.
+- Added selector modes:
+  - discriminative_pool
+  - discriminative_weighted
+- Discriminability score directly targets same-key / stolen-key separation:
+  score ~= max(impostor_flip - genuine_flip, 0) with confidence and bit-balance factors.
+
+2. pipeline/run_selector_sweep.py
+
+- Sweeps G, distance mode, selector mode, pool factor, and confidence power.
+- Writes ranked JSON/CSV summaries sorted by stolen-key EER first.
+
+3. pipeline/run_eval_ctm_stability.py
+
+- Evaluates a CTM configuration over multiple CTM master-key seeds.
+- Reports mean/std/min/max for Basic, same-key, unknown-key, stolen-key, and revocation metrics.
+
+4. train/train_hash_stolen_key.py
+
+- Adds a v1-only raw hash backbone fine-tune entry point.
+- Starts from bio/checkpoints/best_hashing_model.pth.
+- Uses classification, same-label soft-Hamming compactness, different-label soft-Hamming margin, quantization, balance, and prebinary margin losses.
+- If classifier class count differs from the current global label mapping, the classifier head is reset while backbone/hash weights are loaded.
+
+Best low-cost v1 selector result so far
+
+Source:
+bio/chaotic_system_cui_3_v1/results/v1_selector_sweep_hamming_focused.json
+
+Configuration:
+
+- template_mode          : raw_xor_key_mask
+- distance_mode          : hamming
+- selector_mode          : discriminative_pool
+- selector_score_kind    : discriminability
+- G                      : 672
+- selector_pool_factor   : 1.1
+- confidence_power       : 1.0
+
+Single-seed result:
+
+- Basic CTM EER          : 0.9662%
+- Unknown-key EER        : 1.0016%
+- Stolen-key EER         : 7.7340%
+- same-key genuine mean  : 0.277459
+- same-key impostor mean : 0.487975
+- revocation mated mean  : 0.496988
+
+Stability check
+
+Source:
+bio/chaotic_system_cui_3_v1/results/reports/v1_best_hamming_disc_pool_G672_stability.json
+
+10 CTM seeds:
+
+- Mean Basic CTM EER     : 1.0345%
+- Mean Unknown-key EER   : 0.5928%
+- Mean Stolen-key EER    : 8.0525%
+- Stolen-key EER std     : 0.1870%
+- Stolen-key EER range   : 7.7011% - 8.3251%
+
+Random Hamming reference
+
+Source:
+bio/chaotic_system_cui_3_v1/results/reports/v1_random_hamming_G768_stability.json
+
+10 CTM seeds:
+
+- Mean Basic CTM EER     : 0.7762%
+- Mean Unknown-key EER   : 0.4532%
+- Mean Stolen-key EER    : 8.2906%
+
+Interpretation
+
+- Confidence-weighted Hamming remains strongest for Basic CTM EER.
+- Plain Hamming is better for stolen-key / same-key impostor separation.
+- Discriminative pool improves mean stolen-key EER over random Hamming, but costs some Basic CTM EER.
+- The next high-upside direction is raw hash backbone fine-tuning, then re-exporting embeddings and rerunning the selector/stability sweeps.
+
+Suggested next command
+
+python -m bio.chaotic_system_cui_3_v1.train.train_hash_stolen_key \
+  --experiment-name hash_stolen_key_v1 \
+  --epochs 12 \
+  --batch-size 32 \
+  --learning-rate 3e-5
+
+After training, export embeddings from the new checkpoint and run:
+
+python -m bio.chaotic_system_cui_3_v1.pipeline.run_selector_sweep

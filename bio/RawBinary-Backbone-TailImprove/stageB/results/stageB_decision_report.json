@@ -1,0 +1,33 @@
+{
+  "generated_utc": "2026-05-06T19:35:45.281270+00:00",
+  "answers": {
+    "1_r0_eval_reproduced": true,
+    "2_original_smoke_stable": true,
+    "3_t1_improves_genuine_tail": false,
+    "4_t2_improves_impostor_p5": true,
+    "5_t3_reduces_near_zero": true,
+    "6_t4_hard_negative_improves_low_tail": true,
+    "7_deployable_candidate_available": false,
+    "8_diagnostic_candidate_available": false,
+    "9_recommend_stageC": false,
+    "10_failure_likely_reason": "need longer training"
+  },
+  "decision_flags": {
+    "stageB_valid": true,
+    "r0_reproduced": true,
+    "original_smoke_success": true,
+    "any_full1024_improvement": false,
+    "any_allpairs_improvement": false,
+    "any_overlap_improvement": false,
+    "any_impostor_p5_improvement": true,
+    "any_nearzero_improvement": true,
+    "any_d4_improvement": false,
+    "best_candidate_available": false,
+    "diagnostic_candidate_available": false,
+    "recommend_stageC_full_training": false,
+    "recommend_stageB_refine": true,
+    "recommend_stop_tailimprove": false,
+    "need_manual_training_fix": false
+  },
+  "recommendation_text": "Stage B 已经完成 R0 门禁复现，并在新的 stageB 目录里跑通了 tail-aware smoke training。 当前结果说明训练闭环、embedding 提取和 frozen / recomputed D4 评估都已经接上。 本轮还没有出现 deployable candidate，因此不建议直接进入 Stage C full training。 不过 T2/T3/T4 已经在 impostor p5、near-zero 或 hard-negative low-tail 上给出方向性信号，说明 tail-aware 设计并非完全失配。 更合理的下一步是继续 refine Stage B，例如延长训练、优化 checkpoint 选择，或温和下调学习率。 后续仍应坚持不改 Final D4、不改旧目录，并持续联合观察 all-pairs、overlap_proxy、unknown-key EER 和 revocation。 如果 refine 后这些 tail 指标开始同步改善，再考虑进入 Stage C 做更长训练。"
+}

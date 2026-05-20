@@ -1,0 +1,33 @@
+{
+  "paper_results_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Results",
+  "output_root": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing",
+  "generated_figures": {
+    "fig1_main_stolen_eer_bar": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig1_main_stolen_eer_bar.pdf"
+    },
+    "fig2_method_evolution": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig2_method_evolution.pdf"
+    },
+    "fig3_security_metrics": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig3_security_metrics.pdf"
+    },
+    "fig4_prefix_stability": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig4_prefix_stability.pdf"
+    },
+    "fig5_binarization_ablation": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig5_binarization_ablation.pdf"
+    },
+    "fig6_rankfusion_fix": {
+      "png": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.png",
+      "pdf": "/root/autodl-tmp/cui/bio/CTM-chaotic/Paper-Writing/figures_for_paper/fig6_rankfusion_fix.pdf"
+    }
+  },
+  "skipped_figures": [],
+  "warnings": [],
+  "figures_generated": 6
+}

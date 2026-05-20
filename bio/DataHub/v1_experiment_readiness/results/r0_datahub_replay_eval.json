@@ -1,0 +1,64 @@
+{
+  "r0_datahub_replay_attempted": true,
+  "r0_datahub_replay_passed": true,
+  "ofg_training_blocked": false,
+  "block_reason": null,
+  "device": "cuda",
+  "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "model_info": {
+    "checkpoint_keys": [
+      "epoch",
+      "model_state_dict",
+      "optimizer_state_dict",
+      "best_loss",
+      "config",
+      "source_checkpoint_payload_keys",
+      "history"
+    ],
+    "hash_bit": 1024,
+    "num_classes": 100
+  },
+  "train_embeddings_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+  "test_embeddings_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+  "train_embedding_info": {
+    "manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "output_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/train_embeddings.npz",
+    "image_count": 3360,
+    "unique_users": 70,
+    "embedding_dim": 1024,
+    "embedding_mean": -0.020529549568891525,
+    "embedding_std": 0.9723154902458191
+  },
+  "test_embedding_info": {
+    "manifest": "/root/autodl-tmp/cui/bio/DataHub/v1/manifests/splits/fvc2004_current_final_test.csv",
+    "output_npz": "/root/autodl-tmp/cui/bio/DataHub/v1_experiment_readiness/cache/r0_datahub_replay/test_embeddings.npz",
+    "image_count": 240,
+    "unique_users": 30,
+    "embedding_dim": 1024,
+    "embedding_mean": -0.013382994569838047,
+    "embedding_std": 0.45653441548347473
+  },
+  "datahub_r0_frozen_d4_eer": 0.0727224958949097,
+  "datahub_r0_full1024_eer": 0.07816091954022988,
+  "datahub_r0_allpairs_eer": 0.0927801724137931,
+  "datahub_r0_overlap_proxy": 0.056689453124999956,
+  "anchor_metrics": {
+    "source_baseline_eer": 0.07289326765188835,
+    "r0_replay_frozen_d4_eer": 0.0727224958949097,
+    "full1024_eer": 0.07816091954022988,
+    "allpairs_eer": 0.0927801724137931,
+    "overlap_proxy": 0.056689453124999956
+  },
+  "metric_pass": {
+    "frozen_d4_eer_within_0_002": true,
+    "full1024_eer_within_0_01": true,
+    "allpairs_eer_within_0_02": true,
+    "overlap_proxy_within_0_03": true
+  },
+  "metric_deltas": {
+    "frozen_d4_eer_delta": 0.0,
+    "full1024_eer_delta": 0.0,
+    "allpairs_eer_delta": 0.0,
+    "overlap_proxy_delta": 0.0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "decision_flags": {
+    "stage0_valid": true,
+    "full1024_reproduced": true,
+    "final_d4_loaded": true,
+    "pair_protocol_valid": true,
+    "per_bit_quality_generated": true,
+    "tail_analysis_generated": true,
+    "d4_selected_quality_generated": true,
+    "recommend_stage1_training": true,
+    "recommend_adaptive_threshold": true,
+    "recommend_chaos_binary_head": false,
+    "recommend_pair_ranking": true,
+    "recommend_quantization_loss": true,
+    "recommend_impostor_floor": true
+  },
+  "tail_problem": "impostor_low_tail",
+  "near_zero_prominent": true,
+  "high_genuine_flip_concentrated": true,
+  "selected_better_rate_genuine_flip": 1.0,
+  "selected_better_rate_impostor_diff": 0.0,
+  "selected_better_rate_near_zero": 1.0,
+  "selected_better_rate_quality_score": 0.9975,
+  "recommended_next_route": "adaptive_threshold + pair_ranking_loss + impostor_floor_loss",
+  "recommendation_text": "full1024 hard-binary 已按 frozen protocol 复现，因此可以把本轮诊断作为后续训练的可靠起点。 当前 tail 问题判断为 `impostor_low_tail`，其中 overlap_proxy=0.056689。 近零位占比并不小，说明部分 bit 的 sign 在 0 附近不稳定，优先级较高。 高 genuine flip bits 有明显集中现象，说明可以考虑更直接的 tail-aware / pair-aware 约束。 D4 selected bits 虽然更稳定，但对 impostor_diff 的帮助明显不足，说明后续还需要显式拉高类间分离下限。 D4 selected bits 的质量优势率约为 0.998，可作为“当前 D4 是否已避开坏 bit”的参考。 因此后续优先路线建议为 `adaptive_threshold + pair_ranking_loss + impostor_floor_loss`。"
+}

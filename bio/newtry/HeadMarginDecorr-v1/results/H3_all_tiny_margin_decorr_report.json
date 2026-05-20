@@ -1,0 +1,64 @@
+{
+  "group": "H3_all_tiny_margin_decorr",
+  "config": {
+    "name": "H3_all_tiny_margin_decorr",
+    "enabled": true,
+    "freeze_mode": "none",
+    "lr": 2e-08,
+    "weight_decay": 1e-05,
+    "lambda_original": 1.0,
+    "lambda_margin": 0.001,
+    "lambda_decorr": 5e-05,
+    "lambda_same": 0.0,
+    "lambda_impostor": 0.0,
+    "lambda_tail": 0.0,
+    "lambda_preserve": 0.0,
+    "prebinary_margin": 0.1,
+    "impostor_margin": 0.34,
+    "tail_margin": 0.1,
+    "decor_gamma": 1.0,
+    "preserve_threshold": 0.2
+  },
+  "freeze_info": {
+    "freeze_mode": "none",
+    "num_total_params": 21912484,
+    "num_trainable_params": 21895460
+  },
+  "saved_checkpoints": {
+    "batch12": "/root/autodl-tmp/cui/bio/newtry/HeadMarginDecorr-v1/checkpoints/H3_all_tiny_margin_decorr_batch12.pth"
+  },
+  "num_curve_rows": 12,
+  "last_loss": {
+    "group": "H3_all_tiny_margin_decorr",
+    "step": 12,
+    "loss_total": 4.705866813659668,
+    "loss_original": 4.705860137939453,
+    "loss_cls": 4.702296733856201,
+    "loss_quant": 0.32749950885772705,
+    "loss_balance": 0.028836863115429878,
+    "loss_margin": 0.0003070867678616196,
+    "loss_decorr": 0.12271711230278015,
+    "loss_same": 0.16699671745300293,
+    "loss_impostor": 0.0,
+    "loss_tail": 0.0,
+    "loss_preserve": 0.2022942751646042,
+    "same_mean": 0.16699671745300293,
+    "impostor_mean": 0.5171846151351929,
+    "tail_gap": 0.2909296154975891
+  },
+  "eval_rows": [
+    {
+      "group": "H3_all_tiny_margin_decorr",
+      "tag": "batch12",
+      "step": 12,
+      "full1024_gate_eer": 0.0755336617405583,
+      "allpairs_eer": 0.09012212643678161,
+      "overlap_proxy": 0.0625,
+      "final_d4_eer": 0.07742364532019705,
+      "unknown_key_eer": 0.0,
+      "revocation": 0.41316303044557573,
+      "delta_final_d4": 0.004530377668308702,
+      "deploy_candidate": false
+    }
+  ]
+}

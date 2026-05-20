@@ -1,0 +1,15 @@
+{
+  "method_name": "Ours / Final D4",
+  "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+  "template_type": "hard_binary_CTM",
+  "uses_binarization": true,
+  "uses_CTM": true,
+  "uses_KC_NCT": false,
+  "uses_test_global": false,
+  "stolen_key_EER_large100": 0.07289326765188835,
+  "unknown_key_EER": 0.0,
+  "revocation": 0.4090328508615494,
+  "full1024_EER": 0.07816091954022988,
+  "main_parameters": "w_conf=0.3; w_stab=0.7; eta=0.04; G=768; Chebyshev order=6; burn_in=100; stable_fixed_rank; hard_sign; confidence_weighted_hamming",
+  "one_sentence_conclusion": "Final D4 uses train-only confidence and genuine-stability reliability with Chebyshev chaotic CTM selection over hard-binary templates, achieving stable stolen-key EER around 7.29% while keeping unknown-key EER at 0 and revocation above the guardrail."
+}

@@ -1,0 +1,41 @@
+{
+  "baseline_eer": 0.07289326765188835,
+  "rab_v0_diagnostic_eer": 0.06592775041050902,
+  "best_calibrated_test_eer": 0.06904761904761905,
+  "best_cv_mean_eer": 0.07476190476190477,
+  "best_cv_std_eer": 0.013265131692556307,
+  "best_config": {
+    "fusion_type": "global_plus_FA_penalized_region",
+    "region_subset_size": 1,
+    "selected_regions": [
+      7
+    ],
+    "alpha": 0.5,
+    "K": 0,
+    "max_drop": 0,
+    "w_max": 0.1,
+    "FA_penalty_lambda": 4.0,
+    "FR_penalty_lambda": 0.0,
+    "complexity_lambda": 0.0
+  },
+  "test_leakage_detected": false,
+  "split_protocol": "Protocol A group holdout + Protocol B 5-fold group CV",
+  "unknown_key_eer": null,
+  "revocation": null,
+  "security_eval_available": false,
+  "corrected_FA_count": 3,
+  "corrected_FR_count": 1,
+  "new_FA_count": 2,
+  "new_FR_count": 2,
+  "net_error_change": 0,
+  "deploy_candidate": false,
+  "strong_candidate": false,
+  "diagnostic_candidate": true,
+  "invalid_candidate": false,
+  "recommend_continue_rab": true,
+  "recommend_region_alignment": true,
+  "recommend_reliability_calibration": true,
+  "recommend_rab_v1_5_aligned_blocks": true,
+  "recommend_rab_v4_nct": false,
+  "stop_reason": "diagnostic only: calibrated fusion improves or probes region complementarity, but security guardrail is unavailable or FA/security guardrail is not satisfied"
+}

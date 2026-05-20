@@ -1,0 +1,114 @@
+{
+  "scheme": "dual_threshold",
+  "version_id": "v1",
+  "revocation_version_id": "v2",
+  "map_name": "logistic",
+  "burn_in": 200,
+  "same_version_matching": {
+    "genuine": {
+      "mean": 0.37310653924942017,
+      "std": 0.0663718730211258,
+      "min": 0.2068965584039688,
+      "max": 0.5446927547454834,
+      "median": 0.37795406579971313,
+      "num": 210
+    },
+    "impostor": {
+      "mean": 0.49963343143463135,
+      "std": 0.025927221402525902,
+      "min": 0.39944905042648315,
+      "max": 0.5919540524482727,
+      "median": 0.5,
+      "num": 6090
+    },
+    "eer": 0.09540229885057472,
+    "auc": 0.9665435139573071,
+    "eer_threshold": 0.46560847759246826,
+    "margin": 0.12652689218521118
+  },
+  "unknown_key": {
+    "attack": {
+      "mean": 0.5011491179466248,
+      "std": 0.02630985714495182,
+      "min": 0.40871936082839966,
+      "max": 0.5885558724403381,
+      "median": 0.5014045238494873,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.09523809523809523,
+      "auc": 0.9680917194463993,
+      "eer_threshold": 0.46630728244781494,
+      "margin": 0.1280425786972046
+    }
+  },
+  "stolen_key": {
+    "attack": {
+      "mean": 0.49798184633255005,
+      "std": 0.049245744943618774,
+      "min": 0.24396783113479614,
+      "max": 0.6791443824768066,
+      "median": 0.5027173757553101,
+      "num": 6090
+    },
+    "comparison": {
+      "eer": 0.13316912972085385,
+      "auc": 0.9344663382594417,
+      "eer_threshold": 0.44619423151016235,
+      "margin": 0.12487530708312988
+    }
+  },
+  "revocation": {
+    "same_version_genuine": {
+      "mean": 0.37310653924942017,
+      "std": 0.0663718730211258,
+      "min": 0.2068965584039688,
+      "max": 0.5446927547454834,
+      "median": 0.37795406579971313,
+      "num": 210
+    },
+    "mated_cross_version": {
+      "mean": 0.5009436011314392,
+      "std": 0.025114750489592552,
+      "min": 0.4401114284992218,
+      "max": 0.5604395866394043,
+      "median": 0.49936386942863464,
+      "num": 210
+    },
+    "non_mated_cross_version": {
+      "mean": 0.5013312101364136,
+      "std": 0.025907622650265694,
+      "min": 0.3712737262248993,
+      "max": 0.5933147668838501,
+      "median": 0.5013774037361145,
+      "num": 6090
+    },
+    "cross_version_matchability": {
+      "eer": 0.49064039408866994,
+      "auc": 0.5059406521229182,
+      "eer_threshold": 0.5013192892074585,
+      "margin": 0.00038760900497436523
+    },
+    "revocation_shift": 0.12783706188201904
+  },
+  "embeddings_path": "bio/chaotic_system_3/results/embeddings/test_embeddings.npz",
+  "weighted_match": false,
+  "scheme_config": {
+    "output_mode": "ternary",
+    "uncertain_value": 0
+  },
+  "dual_threshold": {
+    "num_records": 3360,
+    "embedding_dim": 512,
+    "threshold_stat": "median",
+    "delta_scale": 0.25,
+    "use_normalized_embedding": true,
+    "tau_mean": 0.00033302983501926064,
+    "tau_std": 0.005798276048153639,
+    "delta_mean": 0.008748387917876244,
+    "delta_std": 0.0006036744453012943,
+    "delta_min": 0.006987925618886948,
+    "delta_max": 0.010402167215943336
+  },
+  "note": "Computed directly from saved full templates plus protocol-consistent attack regeneration."
+}

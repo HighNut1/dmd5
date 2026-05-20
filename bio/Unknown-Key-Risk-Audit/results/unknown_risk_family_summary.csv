@@ -1,0 +1,4 @@
+method_family,num_methods,num_safe,num_borderline,num_unsafe,num_rejected,best_unknown_key_eer,best_fixed_unknown_far,mean_bit_flip_vs_R0,interpretation
+Embedding post-processing,2,1,0,0,1,4.679802955665025e-05,0.0,0.06559651692708333,Embedding post-processing has 2 audited points and 1 safe points.
+RawBinary refinement,2,2,0,0,0,0.0,0.0,0.009554036458333333,RawBinary refinement has 2 audited points and 2 safe points.
+Reliability-aware chaotic CTM,1,1,0,0,0,0.0,0.0,0.0,Reliability-aware chaotic CTM has 1 audited points and 1 safe points.

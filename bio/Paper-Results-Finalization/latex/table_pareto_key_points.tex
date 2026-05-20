@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Key points in the final Pareto analysis.}
+\label{tab:pareto-key-points}
+\begin{tabular}{lcccccc}
+\toprule
+Method & Main strength & Main weakness & Safe feasible & Deploy feasible & Final decision & Paper usage \\
+\midrule
+Reliability-aware Chaotic CTM (Ours) & Balanced safe deploy solution & Not the absolute lowest EER point & Yes & Yes & main\_method & main result \\
+Low-EER Post-processing Variant & Lowest stolen-key EER & Unknown-key CI and structural drift fail & No & No & informative\_but\_infeasible & Pareto counterexample \\
+Stable Freeze-BN Refinement & Lower CTM EER and low bit flip & Overlap remains worse than the raw baseline & Yes & No & rawbinary\_safe\_tradeoff & RawBinary tradeoff evidence \\
+Light Tail-ranking Refinement & Better overlap and matched gate baseline & CTM EER is slightly worse than the main CTM & Yes & No & rawbinary\_safe\_tradeoff & RawBinary tradeoff evidence \\
+Interpolated Refinement Point $\alpha$=0.4 & Overlap reaches the baseline-side boundary & Gate guardrail still fails & Yes & No & rawbinary\_safe\_tradeoff & RawBinary interpolation evidence \\
+Interpolated Refinement Point $\alpha$=0.5 & Overlap improves and all-pairs ties the baseline & Gate guardrail still fails & Yes & No & rawbinary\_safe\_tradeoff & RawBinary interpolation evidence \\
+Trainable Protected Template Variant & High revocation & Authentication is much worse than the main method & No & No & not\_selected & Pareto counterexample \\
+Raw 1024-bit Hard-binary Baseline & Reference raw-binary baseline & No protected-template discriminability gain & No & No & baseline & baseline comparison \\
+\bottomrule
+\end{tabular}
+\end{table}

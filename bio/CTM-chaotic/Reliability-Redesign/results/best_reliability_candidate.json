@@ -1,0 +1,10 @@
+{
+  "group_name": "R7_confidence_stability_hybrid_w0p3_0p7_eta0p08",
+  "core_mean_stolen": 0.07401067323481117,
+  "core_std_stolen": 0.00036668821178309654,
+  "large_30_stolen": 0.0740831964969896,
+  "large_50_stolen": null,
+  "unknown_key_eer": 0.0,
+  "revocation_unlinkability": 0.4200125008821487,
+  "full1024_eer": 0.07816091954022988
+}

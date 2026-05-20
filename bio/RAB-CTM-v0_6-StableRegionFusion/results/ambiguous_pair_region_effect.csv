@@ -1,0 +1,9 @@
+category,num_pairs,corrected_FA,new_FA,corrected_FR,new_FR,net_error_change,average_score_movement
+ambiguous_genuine,9,0,0,1,0,-1,0.04265539348125458
+ambiguous_impostor,449,0,42,0,0,42,0.037177521735429764
+hard_genuine,2,0,0,0,0,0,-0.0010042190551757812
+hard_impostor,633,2,132,0,0,130,0.050764236599206924
+mid_genuine,12,0,0,3,0,-3,0.04795398190617561
+mid_impostor,513,0,0,0,0,0,0.025061557069420815
+very_safe_genuine,187,0,0,0,0,0,0.05361337587237358
+very_safe_impostor,4495,0,0,0,0,0,-0.010913350619375706

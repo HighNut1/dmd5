@@ -1,0 +1,6 @@
+group_name,enabled,loss_config,lr,margin,selected_margin,lambda_margin,lambda_sel_margin,lambda_decorr,lambda_preserve,high_conf_threshold,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+V2_A_m5_weaker,true,weak_m5_margin_decorr,5e-08,0.1,0.08,0.001,0.0,5e-05,0.0,0.2,10,"[1, 2, 3, 5, 8, 10]",true,true,1.0,fixed1
+V2_B_m5_ultralow_lr,true,ultralow_lr_weak_m5_margin_decorr,2e-08,0.1,0.08,0.001,0.0,5e-05,0.0,0.2,10,"[1, 2, 3, 5, 8, 10]",true,true,1.0,fixed1
+V2_C_margin_preserve,true,weak_margin_high_conf_preserve,5e-08,0.08,0.08,0.001,0.0,0.0,0.003,0.2,10,"[1, 2, 3, 5, 8, 10]",true,true,1.0,fixed1
+V2_D_margin_decorr_preserve,true,weak_m5_margin_decorr_high_conf_preserve,5e-08,0.08,0.08,0.001,0.0,2e-05,0.003,0.2,10,"[1, 2, 3, 5, 8, 10]",true,true,1.0,fixed1
+V2_E_selected_margin_weak,true,weak_selected_margin_high_conf_preserve,5e-08,0.08,0.08,0.0,0.0005,0.0,0.003,0.2,10,"[1, 2, 3, 5, 8, 10]",true,true,1.0,fixed1

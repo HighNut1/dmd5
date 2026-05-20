@@ -1,0 +1,24 @@
+{
+  "aligned_candidate_available": true,
+  "alignment_level": "aligned_strong",
+  "best_checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "best_loader_name": "kc_nct_improve_loader",
+  "best_extractor_variant": "baseline_prebinary_export",
+  "best_dataset_root": "/root/autodl-tmp/cui/bio/data/processed",
+  "path_order_match": true,
+  "full1024_gate_eer": 0.07816091954022988,
+  "allpairs_eer": 0.0927801724137931,
+  "overlap_proxy": 0.056689453124999956,
+  "frozen_d4_eer": 0.07289326765188835,
+  "recomputed_d4_eer": 0.07289326765188835,
+  "unknown_key_eer": 0.0,
+  "revocation": 0.4090270671248436,
+  "bit_flip_vs_R0": 0.0,
+  "high_conf_bit_flip_020_vs_R0": 0.0,
+  "z_cosine_mean_vs_R0": 1.0,
+  "abs_z_mean_ratio_vs_R0": 0.9999999715755125,
+  "recommended_next_step": "回到 StageB-Refine-v2，并把 checkpoint 固定到 iter2_mix baseline 来源，同时保持 prebinary export 与 baseline path 顺序。",
+  "notes": [
+    "KC-NCT export-style strict=False loader used"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "decision_flags": {
+    "baseline_reproduced": true,
+    "full_binary_reproduced": true,
+    "D4_binary_reproduced": true,
+    "full_continuous_beats_full_binary": true,
+    "full_soft_binary_beats_full_binary": true,
+    "D4_continuous_beats_D4_binary": false,
+    "D4_soft_binary_beats_D4_binary": false,
+    "continuous_security_guardrail_passed": true,
+    "soft_binary_security_guardrail_passed": false,
+    "hard_binary_still_recommended": true,
+    "soft_binary_recommended": false,
+    "continuous_template_recommended": false,
+    "recommend_paper_results": true,
+    "recommend_raw_binary_tail_improve": true,
+    "recommend_soft_binary_tail_improve": false
+  },
+  "key_findings": [
+    "Full-template winner: G3_full_soft_tanh_b5_weighted_l1_abs with EER=0.074713.",
+    "The best continuous full matcher beats hard sign, so hard sign loses full-template information.",
+    "CTM winner among D4 binary/continuous/soft: G4_D4_binary_CTM with stolen-key EER=0.072893.",
+    "D4's current advantage is still tied to hard-binary CTM.",
+    "Best D4 continuous unknown-key EER: 0.000000.",
+    "Best D4 continuous revocation unlinkability: 0.658057.",
+    "Soft-binary did not justify replacing hard binary in this run.",
+    "Current final main scheme remains D4 binary CTM.",
+    "Next step: Paper-Results plus RawBinary-TailImprove."
+  ],
+  "recommendation": "keep_D4_binary_CTM_and_continue_Paper_Results",
+  "one_sentence_conclusion": "Hard-binary D4 CTM remains the recommended protected-template scheme."
+}

@@ -1,0 +1,43 @@
+{
+  "train_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+  "test_embeddings": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+  "final_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+  "raw_checkpoint": "/root/autodl-tmp/cui/bio/checkpoints/best_hashing_model.pth",
+  "train_image_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+  "test_image_dir": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+  "device": "auto",
+  "grid_size": 4,
+  "block_bits": 64,
+  "block_select_bits": 32,
+  "hidden_dim": 256,
+  "batch_size": 64,
+  "eval_batch_size": 96,
+  "beta": 4.0,
+  "triplet_margin": 0.08,
+  "loss": {
+    "ce": 1.0,
+    "binary": 0.02,
+    "balance": 0.02,
+    "block_same": 0.2,
+    "block_triplet": 0.2,
+    "block_decor": 0.03
+  },
+  "v1": {
+    "epochs_head_only": 1,
+    "epochs_layer4": 1,
+    "lr_head": 0.0001,
+    "lr_layer4": 0.00002,
+    "weight_decay": 0.0001
+  },
+  "v2": {
+    "epochs_reliability": 1,
+    "lr_reliability": 0.0001,
+    "K_values": [10, 12],
+    "max_drop": 4,
+    "w_max": 0.15
+  },
+  "v3": {
+    "master_key": "RAB-CTM-master-key-v3"
+  }
+}
+

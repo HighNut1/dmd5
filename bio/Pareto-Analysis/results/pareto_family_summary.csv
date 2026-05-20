@@ -1,0 +1,9 @@
+method_family,num_points,num_safe_points,best_stolen_key_eer,best_unknown_key_eer,best_revocation,num_auth_unknown_frontier,num_auth_revocation_frontier,num_overlap_ctm_frontier,interpretation
+CTM baseline,3,2,0.07806732348111659,0.0001839080459770115,0.4287549299001694,0,2,0,CTM baseline 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。
+Embedding post-processing,2,1,0.06959934318555008,9.35960591133005e-05,0.412305865585804,1,1,1,Embedding post-processing 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。
+Raw baseline,1,1,0.07816091954022988,0.0,0.4090270671248436,0,0,0,Raw baseline 目前更像单点参考，不宜按单一指标继续放大解释。
+RawBinary refinement,4,4,0.07266338259441707,0.0,0.4091081032156944,1,0,2,RawBinary refinement 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。
+Reliability-aware CTM,2,2,0.07398357963875206,0.0,0.4205725651979446,0,1,0,Reliability-aware CTM 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。
+Reliability-aware chaotic CTM,1,1,0.07289326765188835,0.0,0.4090328508615494,0,0,1,Reliability-aware chaotic CTM 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。
+Threshold optimization,1,1,0.07381609195402299,0.0,0.41024187982082366,0,0,0,Threshold optimization 目前更像单点参考，不宜按单一指标继续放大解释。
+Trainable protected transform,1,1,0.11080459770114942,0.0,0.4687908232212067,0,1,0,Trainable protected transform 在安全区域内仍有 Pareto 竞争力，说明该路线存在可比较折中点。

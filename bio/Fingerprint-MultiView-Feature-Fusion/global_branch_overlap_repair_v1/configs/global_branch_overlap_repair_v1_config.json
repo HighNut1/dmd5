@@ -1,0 +1,156 @@
+{
+  "mode_line": "GLOBAL-BRANCH-OVERLAP-REPAIR-V1 MODE: repair raw overlap from strong global CTM checkpoint; global branch only; fused/local disabled for candidate; ultra-light short-run guardrail repair; no old-directory writes.",
+  "beta": 3.0,
+  "max_train_batches": 4,
+  "d4_fast_num_seeds": 8,
+  "guardrails": {
+    "main_ctm": 0.07289326765188835,
+    "ctm_aware_v3": 0.0726912972085385,
+    "representation_v1_best": 0.0721264367816092,
+    "replication_v2_best": 0.07120279146141215,
+    "raw_gate": 0.07816091954022988,
+    "raw_allpairs": 0.0927801724137931,
+    "raw_overlap": 0.056689453124999956,
+    "unknown": 0.001,
+    "revocation": 0.396,
+    "bit_flip": 0.015
+  },
+  "selected_mask_audit": {
+    "ctm_mask_source": "train_reliability_proxy_for_loss_and_stability_metrics",
+    "true_ctm_eval_source": "RawBinary-Backbone-TailImprove/stageA d4_eval_adapter with Final-D4 settings",
+    "num_selected_bits": 768,
+    "selected_index_mean": 505.1302083333333,
+    "selected_index_std": 298.2567602334549,
+    "weight_mean": 1.0,
+    "weight_std": 0.3076850473880768
+  },
+  "groups": [
+    {
+      "group_name": "O0_start_audit",
+      "start_name": "S0_epoch3.5_main_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+      "train_scope": "hash_only",
+      "num_steps": 0,
+      "no_train": true,
+      "config": {
+        "hash_head_lr": 5e-07,
+        "lambda_overlap": 0.001,
+        "lambda_imp": 0.0005,
+        "lambda_ctm_keep": 0.0001,
+        "lambda_anchor": 0.005,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    },
+    {
+      "group_name": "O1_hash_only_overlap_light",
+      "start_name": "S0_epoch3.5_main_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+      "train_scope": "hash_only",
+      "num_steps": 4,
+      "no_train": false,
+      "config": {
+        "hash_head_lr": 5e-07,
+        "lambda_overlap": 0.001,
+        "lambda_imp": 0.0005,
+        "lambda_ctm_keep": 0.0001,
+        "lambda_anchor": 0.005,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    },
+    {
+      "group_name": "O2_hash_only_overlap_mid",
+      "start_name": "S0_epoch3.5_main_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+      "train_scope": "hash_only",
+      "num_steps": 4,
+      "no_train": false,
+      "config": {
+        "hash_head_lr": 8e-07,
+        "lambda_overlap": 0.002,
+        "lambda_imp": 0.001,
+        "lambda_ctm_keep": 0.0002,
+        "lambda_anchor": 0.003,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    },
+    {
+      "group_name": "O3_tiny_layer4_overlap_light",
+      "start_name": "S0_epoch3.5_main_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch3.5.pth",
+      "train_scope": "tiny_layer4",
+      "num_steps": 3,
+      "no_train": false,
+      "config": {
+        "layer4_lr": 1e-07,
+        "hash_head_lr": 5e-07,
+        "lambda_overlap": 0.001,
+        "lambda_imp": 0.0005,
+        "lambda_ctm_keep": 0.0002,
+        "lambda_anchor": 0.005,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    },
+    {
+      "group_name": "O4_start_epoch2p5_overlap_light",
+      "start_name": "S1_epoch2.5_aux_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch2.5.pth",
+      "train_scope": "hash_only",
+      "num_steps": 4,
+      "no_train": false,
+      "config": {
+        "hash_head_lr": 5e-07,
+        "lambda_overlap": 0.001,
+        "lambda_imp": 0.0005,
+        "lambda_ctm_keep": 0.0001,
+        "lambda_anchor": 0.005,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    },
+    {
+      "group_name": "O5_start_epoch4_overlap_light",
+      "start_name": "S2_epoch4_aux_start",
+      "start_checkpoint": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/checkpoints/R1_F4_exact_replication_seed20260520_epoch4.pth",
+      "train_scope": "hash_only",
+      "num_steps": 4,
+      "no_train": false,
+      "config": {
+        "hash_head_lr": 5e-07,
+        "lambda_overlap": 0.001,
+        "lambda_imp": 0.0005,
+        "lambda_ctm_keep": 0.0001,
+        "lambda_anchor": 0.005,
+        "lambda_stab": 0.001,
+        "lambda_bin": 0.02,
+        "lambda_bal": 0.005,
+        "m_overlap": 0.02,
+        "m_imp": 0.34,
+        "m_ctm": 0.35
+      }
+    }
+  ]
+}

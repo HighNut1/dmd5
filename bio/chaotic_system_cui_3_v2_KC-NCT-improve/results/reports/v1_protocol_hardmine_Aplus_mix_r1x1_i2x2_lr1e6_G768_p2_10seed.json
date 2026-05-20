@@ -1,0 +1,263 @@
+{
+  "name": "v1_protocol_hardmine_Aplus_mix_r1x1_i2x2_lr1e6",
+  "ctm_checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth",
+  "embeddings_path": "bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_Aplus_mix_r1x1_i2x2_lr1e6/test_embeddings.npz",
+  "num_seeds": 10,
+  "template_mode": "raw_xor_key_mask",
+  "distance_mode": "confidence_hamming",
+  "selector_mode": "random",
+  "select_bits": 768,
+  "confidence_power": 2.0,
+  "aggregate": {
+    "basic_eer": {
+      "mean": 0.00035919540229885057,
+      "std": 0.0007464007859768838,
+      "min": 0.0,
+      "max": 0.002334770114942529
+    },
+    "basic_auc": {
+      "mean": 0.9999879584017515,
+      "std": 9.362065772744813e-06,
+      "min": 0.9999722478790367,
+      "max": 0.9999985888752052
+    },
+    "basic_genuine_mean": {
+      "mean": 0.07109142243862152,
+      "std": 0.0006809825645558137,
+      "min": 0.06973335891962051,
+      "max": 0.07205117493867874
+    },
+    "basic_impostor_mean": {
+      "mean": 0.5000622421503067,
+      "std": 0.0009195733381729862,
+      "min": 0.49857258796691895,
+      "max": 0.5018712282180786
+    },
+    "same_key_eer": {
+      "mean": 0.07950738916256157,
+      "std": 0.0034489013429125047,
+      "min": 0.07471264367816093,
+      "max": 0.08850574712643679
+    },
+    "same_key_genuine_mean": {
+      "mean": 0.07115778774023056,
+      "std": 0.0006749624169486043,
+      "min": 0.06975800544023514,
+      "max": 0.07233185321092606
+    },
+    "same_key_impostor_mean": {
+      "mean": 0.3712635338306427,
+      "std": 0.0018670442758156474,
+      "min": 0.36768192052841187,
+      "max": 0.37351274490356445
+    },
+    "unknown_key_eer": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "unknown_attack_mean": {
+      "mean": 0.4996946156024933,
+      "std": 0.003244734961532569,
+      "min": 0.4939095079898834,
+      "max": 0.5039910078048706
+    },
+    "stolen_key_eer": {
+      "mean": 0.07950738916256157,
+      "std": 0.0034489013429125047,
+      "min": 0.07471264367816093,
+      "max": 0.08850574712643679
+    },
+    "stolen_attack_mean": {
+      "mean": 0.3712635338306427,
+      "std": 0.0018670442758156474,
+      "min": 0.36768192052841187,
+      "max": 0.37351274490356445
+    },
+    "revocation_mated_mean": {
+      "mean": 0.500739797949791,
+      "std": 0.003661378090588156,
+      "min": 0.493303507566452,
+      "max": 0.5065919160842896
+    },
+    "revocation_unlinkability": {
+      "mean": 0.4295820087194443,
+      "std": 0.0035234278398360297,
+      "min": 0.4222867488861084,
+      "max": 0.43601617217063904
+    }
+  },
+  "rows": [
+    {
+      "seed_index": 0,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999906352627258,
+      "basic_genuine_mean": 0.07155337929725647,
+      "basic_impostor_mean": 0.5018712282180786,
+      "same_key_eer": 0.07701149425287357,
+      "same_key_genuine_mean": 0.07105287909507751,
+      "same_key_impostor_mean": 0.3710062503814697,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.49983644485473633,
+      "stolen_key_eer": 0.07701149425287357,
+      "stolen_attack_mean": 0.3710062503814697,
+      "revocation_mated_mean": 0.499818354845047,
+      "revocation_unlinkability": 0.4287654757499695
+    },
+    {
+      "seed_index": 1,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_001",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999939278872468,
+      "basic_genuine_mean": 0.0702655166387558,
+      "basic_impostor_mean": 0.500344455242157,
+      "same_key_eer": 0.07717569786535304,
+      "same_key_genuine_mean": 0.07101675868034363,
+      "same_key_impostor_mean": 0.37087002396583557,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.5014678239822388,
+      "stolen_key_eer": 0.07717569786535304,
+      "stolen_attack_mean": 0.37087002396583557,
+      "revocation_mated_mean": 0.493303507566452,
+      "revocation_unlinkability": 0.4222867488861084
+    },
+    {
+      "seed_index": 2,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_002",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999799449233716,
+      "basic_genuine_mean": 0.07076413184404373,
+      "basic_impostor_mean": 0.5006223320960999,
+      "same_key_eer": 0.08850574712643679,
+      "same_key_genuine_mean": 0.0710330605506897,
+      "same_key_impostor_mean": 0.36812493205070496,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.5039910078048706,
+      "stolen_key_eer": 0.08850574712643679,
+      "stolen_attack_mean": 0.36812493205070496,
+      "revocation_mated_mean": 0.49898311495780945,
+      "revocation_unlinkability": 0.42795005440711975
+    },
+    {
+      "seed_index": 3,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_003",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999773364805693,
+      "basic_genuine_mean": 0.07083400338888168,
+      "basic_impostor_mean": 0.49857258796691895,
+      "same_key_eer": 0.0799671592775041,
+      "same_key_genuine_mean": 0.07057574391365051,
+      "same_key_impostor_mean": 0.37322479486465454,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.4939095079898834,
+      "stolen_key_eer": 0.0799671592775041,
+      "stolen_attack_mean": 0.37322479486465454,
+      "revocation_mated_mean": 0.5065919160842896,
+      "revocation_unlinkability": 0.43601617217063904
+    },
+    {
+      "seed_index": 4,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_004",
+      "basic_eer": 7.183908045977011e-05,
+      "basic_auc": 0.9999783627531472,
+      "basic_genuine_mean": 0.07099717855453491,
+      "basic_impostor_mean": 0.4987691342830658,
+      "same_key_eer": 0.07931034482758621,
+      "same_key_genuine_mean": 0.07120900601148605,
+      "same_key_impostor_mean": 0.37152162194252014,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.5022217035293579,
+      "stolen_key_eer": 0.07931034482758621,
+      "stolen_attack_mean": 0.37152162194252014,
+      "revocation_mated_mean": 0.5015859603881836,
+      "revocation_unlinkability": 0.43037694692611694
+    },
+    {
+      "seed_index": 5,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_005",
+      "basic_eer": 0.0011853448275862069,
+      "basic_auc": 0.9999985888752052,
+      "basic_genuine_mean": 0.0718313604593277,
+      "basic_impostor_mean": 0.4996957778930664,
+      "same_key_eer": 0.07963875205254516,
+      "same_key_genuine_mean": 0.07193276286125183,
+      "same_key_impostor_mean": 0.3720625042915344,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.503293514251709,
+      "stolen_key_eer": 0.07963875205254516,
+      "stolen_attack_mean": 0.3720625042915344,
+      "revocation_mated_mean": 0.5055259466171265,
+      "revocation_unlinkability": 0.43359318375587463
+    },
+    {
+      "seed_index": 6,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_006",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999960659551177,
+      "basic_genuine_mean": 0.07142309844493866,
+      "basic_impostor_mean": 0.49996063113212585,
+      "same_key_eer": 0.07963875205254516,
+      "same_key_genuine_mean": 0.07104454934597015,
+      "same_key_impostor_mean": 0.3720545470714569,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.498162180185318,
+      "stolen_key_eer": 0.07963875205254516,
+      "stolen_attack_mean": 0.3720545470714569,
+      "revocation_mated_mean": 0.501908540725708,
+      "revocation_unlinkability": 0.43086397647857666
+    },
+    {
+      "seed_index": 7,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_007",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999722478790367,
+      "basic_genuine_mean": 0.07205117493867874,
+      "basic_impostor_mean": 0.5001782774925232,
+      "same_key_eer": 0.07832512315270936,
+      "same_key_genuine_mean": 0.07162325829267502,
+      "same_key_impostor_mean": 0.3725759983062744,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.4981216788291931,
+      "stolen_key_eer": 0.07832512315270936,
+      "stolen_attack_mean": 0.3725759983062744,
+      "revocation_mated_mean": 0.49900564551353455,
+      "revocation_unlinkability": 0.42738237977027893
+    },
+    {
+      "seed_index": 8,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_008",
+      "basic_eer": 0.002334770114942529,
+      "basic_auc": 0.9999972205117679,
+      "basic_genuine_mean": 0.06973335891962051,
+      "basic_impostor_mean": 0.49974533915519714,
+      "same_key_eer": 0.07471264367816093,
+      "same_key_genuine_mean": 0.06975800544023514,
+      "same_key_impostor_mean": 0.36768192052841187,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.5011405944824219,
+      "stolen_key_eer": 0.07471264367816093,
+      "stolen_attack_mean": 0.36768192052841187,
+      "revocation_mated_mean": 0.4978620111942291,
+      "revocation_unlinkability": 0.4281040132045746
+    },
+    {
+      "seed_index": 9,
+      "ctm_master_key": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_009",
+      "basic_eer": 0.0,
+      "basic_auc": 0.9999952534893268,
+      "basic_genuine_mean": 0.071461021900177,
+      "basic_impostor_mean": 0.5008626580238342,
+      "same_key_eer": 0.08078817733990148,
+      "same_key_genuine_mean": 0.07233185321092606,
+      "same_key_impostor_mean": 0.37351274490356445,
+      "unknown_key_eer": 0.0,
+      "unknown_attack_mean": 0.49480170011520386,
+      "stolen_key_eer": 0.08078817733990148,
+      "stolen_attack_mean": 0.37351274490356445,
+      "revocation_mated_mean": 0.5028129816055298,
+      "revocation_unlinkability": 0.4304811358451843
+    }
+  ]
+}

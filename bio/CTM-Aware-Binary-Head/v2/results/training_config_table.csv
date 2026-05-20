@@ -1,0 +1,7 @@
+group_name,loss_config,trainable_parts,residual_adapter_lr,alpha_lr,reliability_head_lr,tau_lr,lambda_ctm,lambda_rel,lambda_tau,lambda_delta,lambda_preserve,lambda_selected_preserve,tau_max,max_batches,save_batches,tau_disabled,delta_disabled
+F1_feature_reliability_only,feature_reliability_only,reliability_head,2e-08,1e-05,1e-06,1e-05,0.0005,0.001,0.0,0.0,0.0,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true,true
+F2_feature_tau_only,feature_tau_only,tau_param,2e-08,1e-05,1e-06,1e-05,0.0,0.0,0.001,0.0,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",false,true
+F3_residual_adapter_light,residual_adapter_light,"residual_adapter,alpha,reliability_head",5e-08,1e-05,1e-06,1e-05,0.0005,0.001,0.0,0.01,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true,false
+F4_residual_tau_reliability,residual_tau_reliability,"residual_adapter,alpha,reliability_head,tau_param",5e-08,1e-05,1e-06,1e-05,0.0005,0.001,0.001,0.01,0.001,0.001,0.05,20,"[3, 5, 8, 10, 15, 20]",false,false
+F5_reliability_no_supervision,reliability_no_supervision,"residual_adapter,alpha,reliability_head",5e-08,1e-05,1e-06,1e-05,0.0005,0.0,0.0,0.01,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true,false
+F6_residual_weaker,residual_weaker,"residual_adapter,alpha,reliability_head",2e-08,1e-05,1e-06,1e-05,0.0003,0.001,0.0,0.02,0.001,0.0,0.05,20,"[3, 5, 8, 10, 15, 20]",true,false

@@ -1,0 +1,199 @@
+{
+  "scheme": "chaos_raw_hamming_ctm",
+  "base_matcher": "raw_hamming_1024_ctm",
+  "description": "与旧 Raw Hamming CTM 完全同 matcher，只把随机 key 换成 chaos key。",
+  "folder": "raw_hamming",
+  "base_model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+  "eval_beta": 31.0,
+  "hash_bit": 1024,
+  "cache_path": "/root/autodl-tmp/cui/bio/new/local_expansion_v2_cache.npz",
+  "version_id": "v1",
+  "master_key": "[hidden]",
+  "map_name": "logistic",
+  "burn_in": 256,
+  "preserve_key_order": false,
+  "ctm": {
+    "G384": {
+      "template_bits": 384,
+      "match_bits": 384,
+      "genuine": {
+        "mean": 0.25853171944618225,
+        "std": 0.06790264695882797,
+        "min": 0.0833333358168602,
+        "max": 0.4427083432674408,
+        "median": 0.2578125,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.49901220202445984,
+        "std": 0.02594037726521492,
+        "min": 0.2291666716337204,
+        "max": 0.5885416865348816,
+        "median": 0.5,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4792380928993225,
+        "std": 0.08879993855953217,
+        "min": 0.125,
+        "max": 0.6953125,
+        "median": 0.4921875,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.005090311986863711,
+        "auc": 0.9997861443427947,
+        "eer_threshold": 0.4322916567325592
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.09376026272577996,
+        "auc": 0.9633161310501213,
+        "eer_threshold": 0.34375
+      }
+    },
+    "G512": {
+      "template_bits": 512,
+      "match_bits": 512,
+      "genuine": {
+        "mean": 0.26205357909202576,
+        "std": 0.0686420351266861,
+        "min": 0.1015625,
+        "max": 0.427734375,
+        "median": 0.2548828125,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.4989455044269562,
+        "std": 0.022638997063040733,
+        "min": 0.34765625,
+        "max": 0.583984375,
+        "median": 0.5,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4791528880596161,
+        "std": 0.08705227822065353,
+        "min": 0.146484375,
+        "max": 0.669921875,
+        "median": 0.4921875,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.0008210180623973727,
+        "auc": 0.9999710688873251,
+        "eer_threshold": 0.427734375
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.10541871921182266,
+        "auc": 0.962249980451951,
+        "eer_threshold": 0.357421875
+      }
+    },
+    "G768": {
+      "template_bits": 768,
+      "match_bits": 768,
+      "genuine": {
+        "mean": 0.25861236453056335,
+        "std": 0.06698966771364212,
+        "min": 0.0963541641831398,
+        "max": 0.4401041567325592,
+        "median": 0.2630208432674408,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.4982326328754425,
+        "std": 0.019915029406547546,
+        "min": 0.1822916716337204,
+        "max": 0.5677083134651184,
+        "median": 0.4986979067325592,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.4796609878540039,
+        "std": 0.0866226926445961,
+        "min": 0.1341145783662796,
+        "max": 0.6627604365348816,
+        "median": 0.4947916567325592,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.0024630541871921183,
+        "auc": 0.9998342325435922,
+        "eer_threshold": 0.4401041567325592
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.09622331691297209,
+        "auc": 0.9650406599421377,
+        "eer_threshold": 0.3489583432674408
+      }
+    },
+    "G1024": {
+      "template_bits": 1024,
+      "match_bits": 1024,
+      "genuine": {
+        "mean": 0.2588123083114624,
+        "std": 0.06692786514759064,
+        "min": 0.1044921875,
+        "max": 0.4345703125,
+        "median": 0.2607421875,
+        "num": 210
+      },
+      "unknown_key": {
+        "mean": 0.47944390773773193,
+        "std": 0.08572051674127579,
+        "min": 0.12890625,
+        "max": 0.6552734375,
+        "median": 0.4951171875,
+        "num": 6090
+      },
+      "stolen_key": {
+        "mean": 0.47944390773773193,
+        "std": 0.08572051674127579,
+        "min": 0.12890625,
+        "max": 0.6552734375,
+        "median": 0.4951171875,
+        "num": 6090
+      },
+      "genuine_vs_unknown_key": {
+        "eer": 0.09638752052545156,
+        "auc": 0.9657936507936506,
+        "eer_threshold": 0.349609375
+      },
+      "genuine_vs_stolen_key": {
+        "eer": 0.09638752052545156,
+        "auc": 0.9657936507936506,
+        "eer_threshold": 0.349609375
+      }
+    }
+  },
+  "best_unknown_eer": {
+    "scheme": "chaos_raw_hamming_ctm",
+    "base_matcher": "raw_hamming_1024_ctm",
+    "g_name": "G512",
+    "template_bits": 512,
+    "match_bits": 512,
+    "unknown_eer": 0.0008210180623973727,
+    "unknown_auc": 0.9999710688873251,
+    "stolen_eer": 0.10541871921182266,
+    "stolen_auc": 0.962249980451951,
+    "genuine_mean": 0.26205357909202576,
+    "unknown_mean": 0.4989455044269562,
+    "stolen_mean": 0.4791528880596161
+  },
+  "best_stolen_eer": {
+    "scheme": "chaos_raw_hamming_ctm",
+    "base_matcher": "raw_hamming_1024_ctm",
+    "g_name": "G384",
+    "template_bits": 384,
+    "match_bits": 384,
+    "unknown_eer": 0.005090311986863711,
+    "unknown_auc": 0.9997861443427947,
+    "stolen_eer": 0.09376026272577996,
+    "stolen_auc": 0.9633161310501213,
+    "genuine_mean": 0.25853171944618225,
+    "unknown_mean": 0.49901220202445984,
+    "stolen_mean": 0.4792380928993225
+  },
+  "mean_unknown_eer": 0.02619047619047619,
+  "mean_stolen_eer": 0.09794745484400658
+}

@@ -1,0 +1,70 @@
+{
+  "scheme": "HeadMarginDecorr-v1",
+  "reports": [
+    {
+      "group": "H4_continue_bqctv3_ultratiny",
+      "config": {
+        "name": "H4_continue_bqctv3_ultratiny",
+        "enabled": true,
+        "source_checkpoint": "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/checkpoints/V3_R_exact_replication_seed20260510_batch12.pth",
+        "freeze_mode": "none",
+        "lr": 5e-09,
+        "weight_decay": 1e-05,
+        "lambda_original": 1.0,
+        "lambda_margin": 0.0005,
+        "lambda_decorr": 2e-05,
+        "lambda_same": 0.0,
+        "lambda_impostor": 0.0,
+        "lambda_tail": 0.0,
+        "lambda_preserve": 0.0005,
+        "prebinary_margin": 0.1,
+        "impostor_margin": 0.34,
+        "tail_margin": 0.1,
+        "decor_gamma": 1.0,
+        "preserve_threshold": 0.2
+      },
+      "freeze_info": {
+        "freeze_mode": "none",
+        "num_total_params": 21912484,
+        "num_trainable_params": 21895460
+      },
+      "saved_checkpoints": {
+        "batch6": "/root/autodl-tmp/cui/bio/newtry/HeadMarginDecorr-v1/checkpoints/H4_continue_bqctv3_ultratiny_batch6.pth"
+      },
+      "num_curve_rows": 6,
+      "last_loss": {
+        "group": "H4_continue_bqctv3_ultratiny",
+        "step": 6,
+        "loss_total": 4.612946033477783,
+        "loss_original": 4.612852096557617,
+        "loss_cls": 4.609312057495117,
+        "loss_quant": 0.32433128356933594,
+        "loss_balance": 0.029680676758289337,
+        "loss_margin": 0.0002962423604913056,
+        "loss_decorr": 0.12909112870693207,
+        "loss_same": 0.15775412321090698,
+        "loss_impostor": 0.0,
+        "loss_tail": 0.0,
+        "loss_preserve": 0.18319065868854523,
+        "same_mean": 0.15775412321090698,
+        "impostor_mean": 0.5158337354660034,
+        "tail_gap": 0.27709245681762695
+      },
+      "eval_rows": [
+        {
+          "group": "H4_continue_bqctv3_ultratiny",
+          "tag": "batch6",
+          "step": 6,
+          "full1024_gate_eer": 0.08292282430213464,
+          "allpairs_eer": 0.09540229885057472,
+          "overlap_proxy": 0.060595703124999956,
+          "final_d4_eer": 0.08116584564860428,
+          "unknown_key_eer": 0.0,
+          "revocation": 0.4103266236186027,
+          "delta_final_d4": 0.008272577996715935,
+          "deploy_candidate": false
+        }
+      ]
+    }
+  ]
+}

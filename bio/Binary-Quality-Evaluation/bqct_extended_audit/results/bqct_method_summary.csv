@@ -1,0 +1,10 @@
+method_id,paper_name,bqct_role,safe_feasible,deploy_feasible,stolen_key_eer,unknown_key_eer,revocation,headline
+raw1024_baseline,Raw 1024-bit Hard-binary Baseline,raw_reference_baseline,false,false,0.07816091954022988,0.0,0.4090270671248436,Raw baseline 是原始硬二值参照，用来给后续 protected-template 与二值化改进提供统一坐标系。
+reliability_aware_chaotic_ctm,Reliability-aware Chaotic CTM,deploy_quality,true,true,0.07289326765188835,0.0,0.4090328508615494,Main CTM 不是所有单项都最优，但它是当前唯一同时通过完整 deploy guardrail 的方法。
+postprocess_correction_low_eer_unsafe,Low-EER Post-processing Variant,low_eer_but_unstable,false,false,0.069599343186,0.0022840722495894913,0.412305865586,PostLow 说明更低的认证 EER 可能伴随 unknown-key 风险和结构漂移，因此不能只看 EER。
+freezebn_shortstep_best,Stable Freeze-BN Refinement,ctm_favorable_safe_frontier,true,false,0.072663382594,0.0,0.409105341136,FreezeBN/A 证明 RawBinary 线可以把 CTM EER 再压低，但 overlap 与 gate 未同时过线。
+light_rank_imp_tail_point,Light Tail-ranking Refinement,overlap_favorable_safe_frontier,true,false,0.072968801314,0.0,0.409105847776,Rank+Imp/B 证明 RawBinary 线也可以把 overlap 压得更好，但 CTM EER 会略回退。
+tailv2_interp_interp_ab_coarse_a400,Interpolated Refinement Point α=0.4,interpolation_tradeoff,true,false,0.072878489327,0.0,0.409103554189,Mix40 说明某些二维投影接近 deploy 边界，但完整 guardrail 仍然会把它挡在 deploy 区域外。
+tailv2_interp_interp_ab_coarse_a500,Interpolated Refinement Point α=0.5,interpolation_tradeoff,true,false,0.072822660099,0.0,0.409105126262,Mix50 进一步说明 overlap 与 all-pairs 的改善不等于最终 deploy 可行。
+tailv2_micro_v2_t3_batch10,Ultra-light Tail Refinement,ctm_favorable_tradeoff,true,false,0.072668308703,0.0,0.409104169011,Ultra-light Tail 说明极弱微调也能带来 CTM 侧收益，但 overlap 仍然没有进入 deploy 区域。
+trainable_protected_template_module,Trainable Protected Template Variant,high_revocation_low_auth,true,false,0.110804597701,0.0,0.468790823221,Trainable 模块 revocation 很高，但认证性能明显太差，是高 revocation 不能替代认证质量的反例。

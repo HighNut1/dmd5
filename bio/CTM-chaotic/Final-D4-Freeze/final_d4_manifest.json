@@ -1,0 +1,827 @@
+{
+  "mode_line": "CTM-CHAOTIC-FINAL-D4-FREEZE MODE: freeze final D4 hard-binary CTM candidate; no training; no model changes; no selector redesign.",
+  "created_utc": "2026-05-06T11:28:45.109271+00:00",
+  "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+  "short_name": "D4_hard_binary_CTM_final",
+  "final_candidate_frozen": true,
+  "proceed_to_paper_results": true,
+  "recompute_metrics": false,
+  "source_results": "Deploy-Refine + Binarization-Ablation",
+  "source_files": {
+    "deploy_best_candidate": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/best_deploy_refined_candidate.json",
+    "deploy_final_candidate_stability": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+    "deploy_control_audit": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/control_audit.csv",
+    "deploy_refine_summary": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+    "deploy_top_candidates": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/top_candidates.csv",
+    "binarization_ablation_summary_csv": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+    "binarization_ablation_summary_json": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.json",
+    "binarization_decision_report": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_decision_report.json",
+    "reliability_best_validated_candidate": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/best_validated_candidate.json",
+    "reliability_prefix_stability_report": "/root/autodl-tmp/cui/bio/CTM-chaotic/Reliability-Validation-Stability/results/prefix_stability_report.csv",
+    "rankfusion_fix_summary": "/root/autodl-tmp/cui/bio/CTM-chaotic/RankFusion-Fix/results/rankfusion_fix_summary.csv",
+    "profile_cache": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl"
+  },
+  "embedding": {
+    "base_embedding_name": "iter2_mix_embedding",
+    "test_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+    "train_embedding_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+    "sha256_test_embeddings_npz": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+    "sha256_train_embeddings_npz": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+    "test_samples": 240,
+    "test_users": 30,
+    "train_samples": 3360,
+    "train_users": 70,
+    "embedding_dim": 1024,
+    "loaded_npz_keys": {
+      "test": [
+        "embeddings",
+        "norm_embeddings",
+        "labels",
+        "user_ids",
+        "impression_ids",
+        "variants",
+        "image_paths"
+      ],
+      "train": [
+        "embeddings",
+        "norm_embeddings",
+        "labels",
+        "user_ids",
+        "impression_ids",
+        "variants",
+        "image_paths"
+      ]
+    },
+    "path_overlap_train_test": {
+      "available": true,
+      "count": 0,
+      "has_overlap": false
+    },
+    "user_overlap_train_test": {
+      "available": true,
+      "count": 0,
+      "has_overlap": false,
+      "overlap_user_ids": []
+    },
+    "test_npz": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "sha256": "be38cffb082d86a3182d103594e690be0e316cd6ef443704d491553a41a4d46f",
+      "loaded_npz_keys": [
+        "embeddings",
+        "norm_embeddings",
+        "labels",
+        "user_ids",
+        "impression_ids",
+        "variants",
+        "image_paths"
+      ],
+      "npz_shapes": {
+        "embeddings": [
+          240,
+          1024
+        ],
+        "norm_embeddings": [
+          240,
+          1024
+        ],
+        "labels": [
+          240
+        ],
+        "user_ids": [
+          240
+        ],
+        "impression_ids": [
+          240
+        ],
+        "variants": [
+          240
+        ],
+        "image_paths": [
+          240
+        ]
+      },
+      "npz_dtypes": {
+        "embeddings": "float32",
+        "norm_embeddings": "float32",
+        "labels": "int64",
+        "user_ids": "<U3",
+        "impression_ids": "int32",
+        "variants": "<U1",
+        "image_paths": "<U66"
+      },
+      "samples": 240,
+      "users": 30,
+      "embedding_dim": 1024,
+      "labels_preview": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "impression_ids_preview": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variants_preview": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "train_npz": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "sha256": "156c6feff3d01c415b938d75e6c61c3257dc72ec8a0e22e71210cfdb67be9963",
+      "loaded_npz_keys": [
+        "embeddings",
+        "norm_embeddings",
+        "labels",
+        "user_ids",
+        "impression_ids",
+        "variants",
+        "image_paths"
+      ],
+      "npz_shapes": {
+        "embeddings": [
+          3360,
+          1024
+        ],
+        "norm_embeddings": [
+          3360,
+          1024
+        ],
+        "labels": [
+          3360
+        ],
+        "user_ids": [
+          3360
+        ],
+        "impression_ids": [
+          3360
+        ],
+        "variants": [
+          3360
+        ],
+        "image_paths": [
+          3360
+        ]
+      },
+      "npz_dtypes": {
+        "embeddings": "float32",
+        "norm_embeddings": "float32",
+        "labels": "int64",
+        "user_ids": "<U3",
+        "impression_ids": "int32",
+        "variants": "<U4",
+        "image_paths": "<U75"
+      },
+      "samples": 3360,
+      "users": 70,
+      "embedding_dim": 1024,
+      "labels_preview": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "impression_ids_preview": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "variants_preview": [
+        "aug1",
+        "aug2",
+        "aug3",
+        "aug4",
+        "aug5"
+      ]
+    }
+  },
+  "config": {
+    "candidate_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+    "short_name": "D4_hard_binary_CTM_final",
+    "base_embedding_name": "iter2_mix_embedding",
+    "stage": "Final-D4-Freeze",
+    "purpose": "freeze final D4 hard-binary CTM candidate for Paper-Results and tables",
+    "training": {
+      "uses_training": false,
+      "uses_model_changes": false,
+      "uses_checkpoint_changes": false,
+      "uses_raw_embedding_changes": false,
+      "uses_raw_binary_changes": false
+    },
+    "binarization": {
+      "binarization_type": "hard_sign",
+      "threshold": 0,
+      "hard_binary_rule": "raw_embedding >= 0",
+      "binary_length": 1024,
+      "uses_binarization": true,
+      "uses_soft_binary": false,
+      "uses_continuous_template": false,
+      "uses_KC_NCT": false,
+      "uses_quant_logits": false,
+      "uses_protected_template": false
+    },
+    "reliability": {
+      "reliability_source": "train_only",
+      "formula": "0.3 * rank_percentile(train_confidence_mean_i) + 0.7 * rank_percentile(train_genuine_stability_i)",
+      "train_confidence_mean_i": "mean(abs(train_embedding[:, i]))",
+      "train_genuine_stability_i": "1 - train_genuine_flip_rate_i",
+      "normalize_method": "rank_percentile",
+      "w_conf": 0.3,
+      "w_stab": 0.7,
+      "uses_test_global_reliability": false,
+      "uses_random_reliability": false,
+      "uses_shuffled_reliability": false,
+      "uses_constant_reliability": false,
+      "uses_hidden_index_prior": false
+    },
+    "selector": {
+      "selector_type": "reliability_aware_chaotic_CTM_selector",
+      "selector_name": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100",
+      "map_type": "chebyshev",
+      "order": 6,
+      "burn_in": 100,
+      "G": 768,
+      "eta": 0.04,
+      "fix_mode": "stable_fixed_rank",
+      "combine_mode": "rank_fusion",
+      "stable_fixed_rank_rules": [
+        "If reliability is constant, fall back to pure chaos selector.",
+        "Reliability ties use average rank.",
+        "Do not use bit index tie-break.",
+        "Do not use old current rank_fusion.",
+        "Do not allow hidden low-index prior."
+      ],
+      "uses_old_current_rank_fusion": false,
+      "uses_bit_index_tie_break": false,
+      "hidden_index_bias_allowed": false
+    },
+    "matching": {
+      "distance": "confidence_weighted_hamming",
+      "matching_type": "confidence_weighted_hamming",
+      "template": "hard_binary[selected_bits]",
+      "confidence": "abs(raw_embedding)",
+      "confidence_power": 2.0,
+      "per_sample_mean_normalization": true,
+      "distance_smaller_is_more_similar": true,
+      "ctm_unweighted_distance": "normalized_hamming over selected bits",
+      "ctm_weighted_distance": "confidence-weighted normalized hamming"
+    },
+    "forbidden_features": {
+      "uses_training": false,
+      "uses_KC_NCT": false,
+      "uses_KeyEncoder": false,
+      "uses_NeuralChaosBlock": false,
+      "uses_confidence_gate": false,
+      "uses_trainable_chaos_block": false,
+      "uses_test_global_reliability": false,
+      "uses_old_current_rank_fusion": false,
+      "uses_hidden_bit_index_tie_break": false,
+      "uses_parameter_search": false,
+      "uses_continuous_template": false,
+      "uses_soft_binary": false,
+      "overwrites_old_results": false
+    }
+  },
+  "reliability_summary": {
+    "recomputed_from": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "reliability_source": "train_only",
+    "formula": "0.3 * rank_percentile(train_confidence_mean) + 0.7 * rank_percentile(train_genuine_stability)",
+    "selector_reliability_note": "rank_percentile of the formula score; selector behavior is determined by this order.",
+    "train_confidence_mean_mean": 0.7981708034640178,
+    "train_confidence_mean_std": 0.15018143596226532,
+    "train_genuine_stability_mean": 0.9492626928389374,
+    "train_genuine_stability_std": 0.016009616815612,
+    "reliability_score_mean": 0.5,
+    "reliability_score_std": 0.2889571816914948,
+    "formula_score_mean": 0.5,
+    "formula_score_std": 0.24606271439714575,
+    "top_reliability_bits_preview": [
+      1017,
+      773,
+      742,
+      680,
+      669,
+      710,
+      570,
+      330,
+      503,
+      553,
+      272,
+      51,
+      415,
+      242,
+      683,
+      718,
+      237,
+      1004,
+      266,
+      1014
+    ],
+    "bottom_reliability_bits_preview": [
+      651,
+      192,
+      470,
+      644,
+      688,
+      978,
+      925,
+      933,
+      246,
+      941,
+      568,
+      7,
+      617,
+      634,
+      956,
+      397,
+      873,
+      708,
+      187,
+      1007
+    ]
+  },
+  "pair_audit_from_profile_cache": {
+    "num_train_samples": 3360,
+    "num_train_users": 70,
+    "num_genuine_pairs_used": 78960,
+    "num_impostor_pairs_used": 200000,
+    "pair_sampling_seed": 20260504
+  },
+  "source_reference_values": {
+    "full1024_eer": {
+      "value": 0.07816091954022988,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100"
+    },
+    "stability_large30_stolen_key_eer": {
+      "value": 0.07294471811713191,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_30"
+    },
+    "stability_large50_stolen_key_eer": {
+      "value": 0.07290311986863711,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_50"
+    },
+    "stability_large100_stolen_key_eer": {
+      "value": 0.07289326765188835,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_100"
+    },
+    "stability_unknown_key_eer": {
+      "value": 0.0,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/unknown_key_eer"
+    },
+    "stability_revocation_unlinkability": {
+      "value": 0.4090328508615494,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/revocation"
+    },
+    "prefix_stability_large100": {
+      "value": 0.07289326765188835,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_100"
+    },
+    "prefix_alt1_large100": {
+      "value": 0.07314121510673235,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt1/large_100"
+    },
+    "prefix_alt2_large100": {
+      "value": 0.07299671592775041,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt2/large_100"
+    },
+    "prefix_alt3_large100": {
+      "value": 0.07299507389162561,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt3/large_100"
+    },
+    "prefix_mean_large100": {
+      "value": 0.07300656814449918,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/all_prefixes/large_100_mean"
+    },
+    "prefix_std_large100": {
+      "value": 8.831193306748772e-05,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/all_prefixes/large_100_std"
+    },
+    "R7_original_large100": {
+      "value": 0.07398357963875206,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "B5_R7_original/stability/large_100"
+    },
+    "A_best_large100": {
+      "value": 0.07806732348111659,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B2_A_best_pure_chaos/stability/large_100"
+    },
+    "train_confidence_mean_large100": {
+      "value": 0.07595238095238095,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B4_train_confidence_mean_fixed/stability/large_100"
+    },
+    "random_ctm_core": {
+      "value": 0.07935139573070607,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B0_random_baseline/stability/core_window_mean"
+    },
+    "PRNG_ctm_core": {
+      "value": 0.0789367816091954,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B1_PRNG_control/stability/core_window_mean"
+    },
+    "ctm_weighted_eer": {
+      "value": 0.07289326765188835,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/ctm_weighted_eer"
+    },
+    "ctm_unweighted_eer": {
+      "value": 0.07556978653530379,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/ctm_unweighted_eer"
+    },
+    "unknown_key_auc": {
+      "value": 1.0,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/unknown_key_auc"
+    },
+    "stolen_key_auc": {
+      "value": 0.976899695050434,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/stolen_key_auc"
+    },
+    "ctm_weighted_genuine_mean": {
+      "value": 0.06339632861316204,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/weighted_genuine_mean"
+    },
+    "ctm_weighted_impostor_mean": {
+      "value": 0.35253459483385086,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/weighted_impostor_mean"
+    },
+    "ctm_weighted_gap": {
+      "value": 0.28913826622068883,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/weighted_gap"
+    },
+    "ctm_unweighted_genuine_mean": {
+      "value": 0.25825930267572406,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/unweighted_genuine_mean"
+    },
+    "ctm_unweighted_impostor_mean": {
+      "value": 0.465115949511528,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/unweighted_impostor_mean"
+    },
+    "ctm_unweighted_gap": {
+      "value": 0.206856646835804,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100/unweighted_gap"
+    }
+  },
+  "source_alignment_checks": [
+    {
+      "metric": "full1024_eer",
+      "expected": 0.07816091954022988,
+      "actual": 0.07816091954022988,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv",
+      "source_filter": "G4_D4_binary_CTM/stability/large_100"
+    },
+    {
+      "metric": "stability_large30_stolen_key_eer",
+      "expected": 0.07294471811713191,
+      "actual": 0.07294471811713191,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_30"
+    },
+    {
+      "metric": "stability_large50_stolen_key_eer",
+      "expected": 0.07290311986863711,
+      "actual": 0.07290311986863711,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_50"
+    },
+    {
+      "metric": "stability_large100_stolen_key_eer",
+      "expected": 0.07289326765188835,
+      "actual": 0.07289326765188835,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_100"
+    },
+    {
+      "metric": "stability_unknown_key_eer",
+      "expected": 0.0,
+      "actual": 0.0,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/unknown_key_eer"
+    },
+    {
+      "metric": "stability_revocation_unlinkability",
+      "expected": 0.4090328508615494,
+      "actual": 0.4090328508615494,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/revocation"
+    },
+    {
+      "metric": "prefix_stability_large100",
+      "expected": 0.07289326765188835,
+      "actual": 0.07289326765188835,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_100"
+    },
+    {
+      "metric": "prefix_alt1_large100",
+      "expected": 0.07314121510673235,
+      "actual": 0.07314121510673235,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt1/large_100"
+    },
+    {
+      "metric": "prefix_alt2_large100",
+      "expected": 0.07299671592775041,
+      "actual": 0.07299671592775041,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt2/large_100"
+    },
+    {
+      "metric": "prefix_alt3_large100",
+      "expected": 0.07299507389162561,
+      "actual": 0.07299507389162561,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability_alt3/large_100"
+    },
+    {
+      "metric": "prefix_mean_large100",
+      "expected": 0.07300656814449918,
+      "actual": 0.07300656814449918,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/all_prefixes/large_100_mean"
+    },
+    {
+      "metric": "R7_original_large100",
+      "expected": 0.07398357963875206,
+      "actual": 0.07398357963875206,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+      "source_filter": "B5_R7_original/stability/large_100"
+    },
+    {
+      "metric": "A_best_large100",
+      "expected": 0.07806732348111659,
+      "actual": 0.07806732348111659,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B2_A_best_pure_chaos/stability/large_100"
+    },
+    {
+      "metric": "train_confidence_mean_large100",
+      "expected": 0.07595238095238095,
+      "actual": 0.07595238095238095,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B4_train_confidence_mean_fixed/stability/large_100"
+    },
+    {
+      "metric": "random_ctm_core",
+      "expected": 0.07935139573070607,
+      "actual": 0.07935139573070607,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B0_random_baseline/stability/core_window_mean"
+    },
+    {
+      "metric": "PRNG_ctm_core",
+      "expected": 0.0789367816091954,
+      "actual": 0.0789367816091954,
+      "abs_delta": 0.0,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+      "source_filter": "B1_PRNG_control/stability/core_window_mean"
+    }
+  ],
+  "failure_reasons": [],
+  "selected_bits_audit": {
+    "status": "reconstructed",
+    "rows": 400,
+    "seed_prefixes": [
+      "stability",
+      "stability_alt1",
+      "stability_alt2",
+      "stability_alt3"
+    ],
+    "ctm_seed_range": "0..99",
+    "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv"
+  },
+  "frozen_flags": {
+    "uses_soft_binary": false,
+    "uses_continuous_template": false,
+    "uses_KC_NCT": false,
+    "uses_quant_logits": false,
+    "uses_protected_template": false,
+    "uses_test_global_reliability": false,
+    "uses_old_current_rank_fusion": false,
+    "uses_bit_index_tie_break": false,
+    "uses_training": false
+  },
+  "verification_updated_utc": "2026-05-06T11:28:59.927325+00:00",
+  "verification": {
+    "baseline_reference_alignment": {
+      "passed": true,
+      "checks": [
+        {
+          "metric": "random_ctm_core",
+          "expected": 0.07935139573070607,
+          "actual": 0.07935139573070607,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+          "source_filter": "B0_random_baseline/stability/core_window_mean"
+        },
+        {
+          "metric": "PRNG_ctm_core",
+          "expected": 0.0789367816091954,
+          "actual": 0.0789367816091954,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+          "source_filter": "B1_PRNG_control/stability/core_window_mean"
+        },
+        {
+          "metric": "A_best_large100",
+          "expected": 0.07806732348111659,
+          "actual": 0.07806732348111659,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+          "source_filter": "B2_A_best_pure_chaos/stability/large_100"
+        },
+        {
+          "metric": "train_confidence_mean_large100",
+          "expected": 0.07595238095238095,
+          "actual": 0.07595238095238095,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+          "source_filter": "B4_train_confidence_mean_fixed/stability/large_100"
+        },
+        {
+          "metric": "R7_original_large100",
+          "expected": 0.07398357963875206,
+          "actual": 0.07398357963875206,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+          "source_filter": "B5_R7_original/stability/large_100"
+        },
+        {
+          "metric": "stability_large100_stolen_key_eer",
+          "expected": 0.07289326765188835,
+          "actual": 0.07289326765188835,
+          "abs_delta": 0.0,
+          "passed": true,
+          "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+          "source_filter": "D4_chaos_w0p3_0p7_eta0p04_G768_o6_b100/stability/large_100"
+        }
+      ],
+      "source_files": {
+        "random_ctm_core": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+        "PRNG_ctm_core": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+        "A_best_large100": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+        "train_confidence_mean_large100": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/deploy_refine_summary.csv",
+        "R7_original_large100": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv",
+        "stability_large100_stolen_key_eer": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/results/final_candidate_stability.csv"
+      }
+    },
+    "full1024_eer": {
+      "expected": 0.07816091954022988,
+      "actual": 0.07816091954022988,
+      "tolerance": 1e-06,
+      "passed": true,
+      "source_file": "/root/autodl-tmp/cui/bio/CTM-chaotic/Binarization-Ablation/results/binarization_ablation_summary.csv"
+    },
+    "D4_vs_R7": {
+      "D4_stability_large100": 0.07289326765188835,
+      "R7_stability_large100": 0.07398357963875206,
+      "delta_D4_minus_R7": -0.0010903119868637123,
+      "expected_delta": -0.0010903119868637123,
+      "per_prefix": {
+        "stability": {
+          "D4": 0.07289326765188835,
+          "R7": 0.07398357963875206,
+          "delta_D4_minus_R7": -0.0010903119868637123,
+          "D4_lt_R7": true
+        },
+        "stability_alt1": {
+          "D4": 0.07314121510673235,
+          "R7": 0.07405911330049261,
+          "delta_D4_minus_R7": -0.0009178981937602582,
+          "D4_lt_R7": true
+        },
+        "stability_alt2": {
+          "D4": 0.07299671592775041,
+          "R7": 0.07419704433497537,
+          "delta_D4_minus_R7": -0.0012003284072249626,
+          "D4_lt_R7": true
+        },
+        "stability_alt3": {
+          "D4": 0.07299507389162561,
+          "R7": 0.07400656814449919,
+          "delta_D4_minus_R7": -0.001011494252873571,
+          "D4_lt_R7": true
+        }
+      },
+      "passed": true
+    },
+    "security_guardrail": {
+      "unknown_key_eer": 0.0,
+      "unknown_threshold": 0.001,
+      "unknown_guardrail_passed": true,
+      "revocation_unlinkability": 0.4090328508615494,
+      "revocation_threshold": 0.396,
+      "revocation_guardrail_passed": true,
+      "passed": true
+    },
+    "forbidden_features": {
+      "passed": true,
+      "checks": {
+        "uses_KC_NCT": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_test_global_reliability": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_old_current_rank_fusion": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_bit_index_tie_break": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_soft_binary": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_continuous_template": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        },
+        "uses_training": {
+          "actual": false,
+          "expected": false,
+          "passed": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+group,tag,checkpoint,final_d4_eer,delta_final_d4,full1024_gate_eer,allpairs_eer,overlap_proxy,unknown_key_eer,revocation,deploy_candidate
+S1_aligned_score_soft,step6,/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S1_aligned_score_soft_step6.pth,0.07240722495894909,-0.0004860426929392536,0.07865353037766831,0.09281609195402299,0.057666015624999956,3.284072249589491e-06,0.4104259091615677,False
+S1_aligned_score_soft,step12,/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S1_aligned_score_soft_step12.pth,0.07223973727422005,-0.0006535303776682988,0.07816091954022988,0.09288793103448276,0.05859375,0.0,0.40959772408008577,False
+S1_aligned_score_soft,step24,/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S1_aligned_score_soft_step24.pth,0.0728440065681445,-4.9261083743840084e-05,0.07816091954022988,0.09288793103448276,0.0576171875,3.284072249589491e-06,0.4103448688983917,False

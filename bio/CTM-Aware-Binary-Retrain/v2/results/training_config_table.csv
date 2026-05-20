@@ -1,0 +1,7 @@
+group_name,seed,enabled,loss_config,lr,lambda_g,lambda_i,lambda_tail,lambda_margin,lambda_preserve,m_imp,m_gap,margin,topK_genuine,topK_impostor,max_batches,save_batches,freeze_bn,bn_eval_mode,beta,beta_mode
+H1_hard_impostor_gap,20260514,true,hard_impostor_gap,2e-08,0.0,0.001,0.0,0.0,0.003,0.45,0.1,0.1,16,32,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+H2_hard_genuine_impostor,20260514,true,hard_genuine_impostor,2e-08,0.001,0.001,0.0,0.0,0.003,0.45,0.1,0.1,16,32,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+H3_tail_gap,20260514,true,tail_gap,2e-08,0.0,0.0,0.001,0.0,0.003,0.45,0.1,0.1,16,32,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+H4_tail_gap_margin,20260514,true,tail_gap_margin,2e-08,0.0,0.0,0.001,0.0003,0.003,0.45,0.1,0.1,16,32,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+H5_tail_gap_no_preserve_diagnostic,20260514,true,tail_gap_no_preserve_diagnostic,2e-08,0.0,0.0,0.001,0.0,0.0,0.45,0.1,0.1,16,32,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1
+H6_topK_sensitivity,20260514,true,topK_sensitivity,2e-08,0.001,0.001,0.0,0.0,0.003,0.45,0.1,0.1,8,16,20,"[3, 5, 8, 10, 15, 20]",true,true,1.0,fixed1

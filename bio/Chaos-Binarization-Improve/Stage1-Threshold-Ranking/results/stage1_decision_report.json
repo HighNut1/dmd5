@@ -1,0 +1,37 @@
+{
+  "answers": {
+    "1_r0_reproduced": true,
+    "2_any_threshold_lowered_full1024_eer": true,
+    "3_any_threshold_lowered_overlap_proxy": true,
+    "4_any_method_improved_impostor_p5": true,
+    "5_any_method_lowered_genuine_p95": true,
+    "6_any_frozen_d4_improvement": false,
+    "7_any_recomputed_d4_improvement": false,
+    "8_guardrail_kept": true,
+    "9_stage1_success": false,
+    "10_recommend_stage2_chaos_binary_head": true,
+    "11_failure_mode": "D4 not benefiting",
+    "12_next_step": "move to Stage2 Chaos Binary Head"
+  },
+  "decision_flags": {
+    "stage1_valid": true,
+    "r0_reproduced": true,
+    "r0_full1024_reproduced": true,
+    "r0_d4_reproduced": true,
+    "any_full1024_improvement": true,
+    "any_overlap_improvement": true,
+    "any_impostor_p5_improvement": true,
+    "any_frozen_d4_improvement": false,
+    "any_recomputed_d4_improvement": false,
+    "best_candidate_available": false,
+    "recommend_stage2_chaos_binary_head": true,
+    "recommend_stage1_refine": false,
+    "recommend_stop_threshold_route": false
+  },
+  "best_candidate": {
+    "best_candidate_available": false,
+    "selected_group_name": null,
+    "selection_reason": "no candidate satisfied both guardrails and the minimum full1024/overlap improvements"
+  },
+  "recommendation_text": "Stage 1 先完成了 R0 门禁复现，因此本轮结果可以作为后续判断的有效参考。 从 full1024 角度看，当前阈值路线出现了可见改善。 从 overlap_proxy 与 tail 指标看，当前方法对 tail overlap 有一定缓解。 Frozen D4 和 recomputed D4 整体没有稳定受益。 unknown-key 与 revocation guardrail 总体保持。 综合来看，更适合转向 Stage 2 Chaos Binary Head 继续推进。"
+}

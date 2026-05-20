@@ -1,0 +1,13 @@
+{
+  "bootstrap_mode": "pair",
+  "iterations_requested": 500,
+  "iterations_valid": 500,
+  "mean_improvement": 0.0,
+  "ci95_low": 0.0,
+  "ci95_high": 0.0,
+  "p_improve": 0.0,
+  "statistically_stable": false,
+  "candidate_score_csv": "/root/autodl-tmp/cui/bio/ReliabilityWeighted-CTM-v2/cache/scores_final_test_R0_DataHub_Replay__near_zero_gate__near_zero_ratio_tau005__t0p1.csv",
+  "baseline_score_csv": "/root/autodl-tmp/cui/bio/ReliabilityWeighted-CTM-v2/cache/scores_final_test_R0_DataHub_Replay__baseline__hard_finald4_baseline.csv",
+  "diagnostic_only": true
+}

@@ -1,0 +1,116 @@
+{
+  "actually_trained": false,
+  "source_id": "OFGv1_G2_multichannel_epoch001",
+  "candidate_pool": "OFG_G2_only_score_views_and_pairwise_fusions",
+  "selection_rule": "min_validation_eer_then_max_validation_margin_p1_p99_then_max_validation_gap",
+  "selected_before_final_test": true,
+  "final_test_used_for_config_selection": false,
+  "selected_candidate": {
+    "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+    "kind": "fusion",
+    "normalization": "robust",
+    "component_a": "g2_soft_b10_sel",
+    "component_b": "g2_ternary_t02_sel",
+    "alpha": 0.05,
+    "calibration_threshold": -3.942713499069214
+  },
+  "calibration": {
+    "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+    "split": "calibration",
+    "EER": 0.0,
+    "AUC": 1.0,
+    "threshold": -3.942713499069214,
+    "FAR_at_EER": 0.0,
+    "FRR_at_EER": 0.0,
+    "margin_p1_p99": 3.198367283344269,
+    "margin_p5_p95": 3.6453382283449183,
+    "gap_mean": 4.897223472595215,
+    "genuine_p99": -4.298599824905396,
+    "impostor_p1": -1.1002325415611267
+  },
+  "validation": {
+    "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+    "split": "validation",
+    "EER": 0.0,
+    "AUC": 1.0,
+    "threshold": -3.8773553371429443,
+    "FAR_at_EER": 0.0,
+    "FRR_at_EER": 0.0,
+    "margin_p1_p99": 3.127734591960907,
+    "margin_p5_p95": 3.631159144639969,
+    "gap_mean": 4.913568019866943,
+    "genuine_p99": -4.284984350204468,
+    "impostor_p1": -1.1572497582435608
+  },
+  "validation_at_calibration_threshold": {
+    "FAR_at_threshold": 0.0,
+    "FRR_at_threshold": 2.5329280648429583e-05,
+    "FA_count": 0,
+    "FR_count": 1
+  },
+  "final_test": {
+    "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+    "split": "final_test",
+    "EER": 0.06683087027914614,
+    "AUC": 0.9773711783564001,
+    "threshold": -1.4001063108444214,
+    "FAR_at_EER": 0.06683087027914614,
+    "FRR_at_EER": 0.0714285714285714,
+    "margin_p1_p99": -1.7131954360008237,
+    "margin_p5_p95": -0.4552445590496055,
+    "gap_mean": 2.4451489448547363,
+    "genuine_p99": -0.6076103901863101,
+    "impostor_p1": -2.320805826187134
+  },
+  "final_test_at_calibration_threshold": {
+    "FAR_at_threshold": 0.00016420361247947455,
+    "FRR_at_threshold": 0.9619047619047619,
+    "FA_count": 1,
+    "FR_count": 202
+  },
+  "final_allpairs": {
+    "candidate": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+    "split": "final_allpairs",
+    "EER": 0.09102011494252873,
+    "AUC": 0.968984375,
+    "threshold": -1.2740005254745483,
+    "FAR_at_EER": 0.09102011494252873,
+    "FRR_at_EER": 0.09047619047619049,
+    "margin_p1_p99": -2.1025937110185633,
+    "margin_p5_p95": -0.741263946890831,
+    "gap_mean": 2.475088119506836,
+    "genuine_p99": -0.4868176621198644,
+    "impostor_p1": -2.589411373138428
+  },
+  "sub7_final_eer": true,
+  "deploy_candidate": false,
+  "deploy_blocker": "score-level fusion has no hard-binary security/revocation proof and uses OFG G2 multi-view scores rather than a single deployable HashNet checkpoint",
+  "artifacts": {
+    "grid": "/root/autodl-tmp/cui/bio/newtry/OFGG2ScoreFusionCalibrated-v1/results/calibrated_fusion_grid.csv",
+    "component_eval": "/root/autodl-tmp/cui/bio/newtry/OFGG2ScoreFusionCalibrated-v1/results/component_eval.csv",
+    "selected_config": "/root/autodl-tmp/cui/bio/newtry/OFGG2ScoreFusionCalibrated-v1/results/selected_frozen_config.json",
+    "decision_report": "/root/autodl-tmp/cui/bio/newtry/OFGG2ScoreFusionCalibrated-v1/results/ofg_g2_score_fusion_calibrated_report.json"
+  },
+  "selected_info_train": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  },
+  "selected_info_test": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  }
+}

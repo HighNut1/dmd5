@@ -1,0 +1,37 @@
+{
+  "actually_evaluated": true,
+  "actually_trained": true,
+  "checkpoint_trace_rows": [
+    {
+      "allpairs_eer": 0.09324712643678161,
+      "bit_flip_vs_R0": 0.005159505208333333,
+      "checkpoint": "/root/autodl-tmp/cui/bio/CTM-Net-v1/checkpoints/E1_head_only_fixed_selector/quick/last.pth",
+      "corrected_FA_count": 2.0,
+      "deploy_candidate": false,
+      "diagnostic_candidate": false,
+      "diagnostic_guarded_score": 0.07546464379789274,
+      "epoch": 1.0,
+      "experiment": "E1_head_only_fixed_selector",
+      "frozen_d4_eer": 0.07356321839080461,
+      "full1024_eer": 0.07816091954022988,
+      "guarded_score": 0.07546464379789274,
+      "invalid_candidate": false,
+      "minimum_pass": false,
+      "new_FA_count": 7.4,
+      "overlap_proxy": 0.0546875,
+      "profile": "quick",
+      "revocation": 0.4090328508615494,
+      "security_eval_available": true,
+      "security_eval_mode": "reused_final_d4_anchor",
+      "selected_bit_flip_vs_R0": 0.005213758680555555,
+      "source": "CTM-Net-v1 checkpoint candidate evaluation",
+      "step": 2,
+      "unavailable_metrics": [],
+      "unknown_key_eer": 0.0
+    }
+  ],
+  "created_utc": "2026-05-19T04:37:45.710851+00:00",
+  "experiment": "E1_head_only_fixed_selector",
+  "profile": "quick",
+  "source": "CTM-Net-v1 train_e1_quick"
+}

@@ -1,0 +1,56 @@
+{
+  "embeddings_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_softsame_E3_l060_proto030_anchor008_g22to28_lr1e7/test_embeddings.npz",
+  "stats_scope": "bit statistics use each eval record protected with its own user key",
+  "distance_scope": "same-key protocol; impostor probes are protected with the target user's key",
+  "per_bit_mean_abs_definition": "mean(abs(mean(signed_bits, axis=records)))",
+  "rows": [
+    {
+      "checkpoint_label": "v4_O2_batch_neg_floor_e5_s512",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v4_from_original/checkpoints/v4_O2_batch_neg_floor_e5_s512_stage1_best.pth",
+      "source": "binary_template",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.1599934846162796,
+      "impostor_mean": 0.3295627534389496,
+      "gap": 0.16956926882266998,
+      "eer": 0.2569786535303777,
+      "bit_positive_ratio": 0.5014200846354167,
+      "per_bit_mean_abs": 0.1274007260799408,
+      "per_bit_variance_mean": 0.9744472503662109,
+      "bit_balance": 0.8725992441177368
+    },
+    {
+      "checkpoint_label": "v4_O2_batch_neg_floor_e5_s512",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v4_from_original/checkpoints/v4_O2_batch_neg_floor_e5_s512_stage1_best.pth",
+      "source": "quant_logits_sign",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.1599934846162796,
+      "impostor_mean": 0.3295627534389496,
+      "gap": 0.16956926882266998,
+      "eer": 0.2569786535303777,
+      "bit_positive_ratio": 0.5014200846354167,
+      "per_bit_mean_abs": 0.1274007260799408,
+      "per_bit_variance_mean": 0.9744472503662109,
+      "bit_balance": 0.8725992441177368
+    },
+    {
+      "checkpoint_label": "v4_O2_batch_neg_floor_e5_s512",
+      "checkpoint_path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v4_from_original/checkpoints/v4_O2_batch_neg_floor_e5_s512_stage1_best.pth",
+      "source": "protected_embedding_sign",
+      "num_records": 240,
+      "num_users": 30,
+      "template_dim": 1024,
+      "genuine_mean": 0.14311756193637848,
+      "impostor_mean": 0.261319637298584,
+      "gap": 0.1182020753622055,
+      "eer": 0.17389162561576355,
+      "bit_positive_ratio": 0.5002197265625,
+      "per_bit_mean_abs": 0.23979490995407104,
+      "per_bit_variance_mean": 0.9103345274925232,
+      "bit_balance": 0.7602050304412842
+    }
+  ]
+}

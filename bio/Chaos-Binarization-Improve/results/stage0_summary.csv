@@ -1,0 +1,2 @@
+stage,full1024_eer_observed,full1024_eer_target,full1024_reproduced,genuine_mean,genuine_p95,impostor_mean,impostor_p5,overlap_proxy,global_near_zero_ratio_010,num_high_flip_bits,num_low_impdiff_bits,d4_selected_better_rate_quality,recommend_stage1_training,recommendation_short
+stage0,0.07816091954022988,0.07816091954022988,True,0.2629057466983795,0.39067382812499996,0.4685870409011841,0.333984375,0.056689453124999956,0.19082438151041667,50,50,0.9975,True,adaptive_threshold + pair_ranking_loss + impostor_floor_loss

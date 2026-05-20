@@ -1,0 +1,43 @@
+{
+  "reports": [
+    {
+      "group": "E2_all_tiny_external",
+      "group_config": {
+        "name": "E2_all_tiny_external",
+        "enabled": true,
+        "external_batches": 40,
+        "finetune_batches": 20,
+        "freeze_external": "none",
+        "freeze_finetune": "none",
+        "external_lr": 2e-07,
+        "finetune_lr": 2e-08,
+        "weight_decay": 1e-05,
+        "lambda_margin": 0.001,
+        "lambda_decorr": 2e-05,
+        "prebinary_margin": 0.1
+      },
+      "checkpoint": "/root/autodl-tmp/cui/bio/newtry/ExternalSupervisedPretrain-v1/checkpoints/E2_all_tiny_external_final.pth",
+      "external_freeze": {
+        "freeze_mode": "none",
+        "num_total_params": 22122609,
+        "num_trainable_params": 22105585
+      },
+      "finetune_freeze": {
+        "freeze_mode": "none",
+        "num_total_params": 21881734,
+        "num_trainable_params": 21864710
+      },
+      "eval_row": {
+        "group": "E2_all_tiny_external",
+        "full1024_gate_eer": 0.07799671592775041,
+        "allpairs_eer": 0.09346264367816091,
+        "overlap_proxy": 0.05859375,
+        "final_d4_eer": 0.07344991789819376,
+        "unknown_key_eer": 4.926108374384236e-06,
+        "revocation": 0.4100833085179329,
+        "delta_final_d4": 0.0005566502463054124,
+        "deploy_candidate": false
+      }
+    }
+  ]
+}

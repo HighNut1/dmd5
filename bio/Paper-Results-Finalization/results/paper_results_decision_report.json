@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-05-11T10:28:26.573939+00:00",
+  "paper_results_finalization_valid": true,
+  "sources_loaded": {
+    "loaded_count": 21,
+    "missing_count": 0,
+    "total_configured": 21
+  },
+  "missing_sources": [],
+  "main_method": "Reliability-aware Chaotic CTM",
+  "main_method_deploy_feasible": true,
+  "postlow_role": "informative_but_infeasible",
+  "rawbinary_tail_refine_status": "stopped",
+  "num_tables_generated": 5,
+  "num_figures_generated": 5,
+  "num_latex_tables_generated": 4,
+  "paper_draft_sections_generated": 7,
+  "recommend_next_step": "paper_writing",
+  "recommend_ctm_aware_retrain": true,
+  "recommendation_text": "最终主方法是 Reliability-aware Chaotic CTM，它仍然是当前唯一 deploy-feasible 的平衡方案。 Low-EER Post-processing Variant 不作为最终候选，因为它虽然 fixed-threshold FAR 为 0，但 unknown-key EER bootstrap CI 稳定高于 guardrail，且结构漂移明显。 RawBinary Tail-v2 已经收口：FreezeBN/A、Rank+Imp/B、插值点和 ultra-light microtrain 都没有形成新的 deploy 或 near-deploy 候选。 因此当前最适合进入论文撰写与结果定稿阶段，而不是继续做 Tail-v3。 如果后续还想追求更大幅度的提升，应另开 CTM-Aware-Hash-Retrain 作为新的研究方向。"
+}

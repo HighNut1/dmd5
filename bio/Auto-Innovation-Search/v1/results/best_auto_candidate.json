@@ -1,0 +1,27 @@
+{
+  "available": true,
+  "method_name": "SEC-QEC-CTM",
+  "config_name": "SEC_QEC_Gaux64_pool256_union0p75",
+  "candidate_role": "no_gain",
+  "candidate_status": "not_candidate",
+  "test_stolen_key_eer": 0.0767832512315271,
+  "test_unknown_key_eer": 0.0,
+  "revocation": 0.4069062384963036,
+  "auc": 0.9767158261005552,
+  "union_coverage": 0.75,
+  "mask_overlap": 1.0,
+  "storage_multiplier": 2.0,
+  "beats_main_ctm": false,
+  "beats_ctm_aware_v3": false,
+  "beats_representation_v1_best": false,
+  "security_guardrails_passed": true,
+  "why_this_method": "SEC-QEC directly targets train near-threshold errors while bounding auxiliary exposure.",
+  "why_not_others": {
+    "Revocation-Aware Controlled-Pool MultiMask": "promising v2 direction, but larger K risks repeating union-coverage failure",
+    "Bit-Cluster Region/Quality Hybrid CTM": "requires more design choices and is less directly tied to the known error pairs",
+    "Confidence-Gated Two-Stage CTM": "gate stability is a risk and could look like threshold engineering",
+    "Pareto-Constrained Score Calibration": "monotonic calibration is unlikely to change EER ranking enough to beat main CTM"
+  },
+  "guardrail_failed_reasons": "",
+  "selection_rule": "security-constrained deploy feasibility first, then EER"
+}

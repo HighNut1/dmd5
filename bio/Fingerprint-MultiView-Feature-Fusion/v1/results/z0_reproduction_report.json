@@ -1,0 +1,18 @@
+{
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "z0_strict_bit_flip_pass": false,
+  "z0_train_bit_flip_vs_R0": 1.0172526041666666e-05,
+  "z0_test_bit_flip_vs_R0": 3.255208333333333e-05,
+  "z0_z_cosine_mean_vs_R0": 1.0,
+  "z0_gate_eer": 0.07816091954022988,
+  "z0_allpairs_eer": 0.0927801724137931,
+  "z0_overlap_proxy": 0.056689453124999956,
+  "r0_raw_full1024_gate_eer": 0.07816091954022988,
+  "r0_raw_allpairs_eer": 0.0927801724137931,
+  "r0_raw_overlap_proxy": 0.056689453124999956,
+  "r0_main_ctm_stolen_key_eer": 0.07289326765188835,
+  "r0_unknown_key_eer": 0.0,
+  "r0_revocation": 0.4090270671248436,
+  "notes": "Z0 exported by real image dataloader and aligned checkpoint before training."
+}

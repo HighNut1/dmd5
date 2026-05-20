@@ -1,0 +1,21 @@
+{
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "bit_flip_vs_R0": 0.0,
+  "z_cosine_mean_vs_R0": 1.0,
+  "z_max_abs_diff_vs_R0": 0.0,
+  "r0_full1024_gate_eer": 0.07816091954022988,
+  "r0_allpairs_eer": 0.0927801724137931,
+  "r0_overlap_proxy": 0.056689453124999956,
+  "r0_main_ctm_stolen_key_eer_reference": 0.07289326765188835,
+  "r0_unknown_key_eer_reference": 0.0,
+  "r0_revocation_reference": 0.4090270671248436,
+  "r0_selected_bit_quality_gap_reference": 0.43661274332468797,
+  "r0_weighted_hamming_gap_reference": 0.28913826828261524,
+  "z0_full1024_gate_eer": 0.07816091954022988,
+  "z0_allpairs_eer": 0.0927801724137931,
+  "z0_overlap_proxy": 0.056689453124999956,
+  "z0_frozen_ctm_stolen_key_eer_reference": 0.07289326765188835,
+  "recommend_back_to_loader_align": false,
+  "notes": "Z0 uses aligned checkpoint + Binary Head with tau=0 and no training"
+}

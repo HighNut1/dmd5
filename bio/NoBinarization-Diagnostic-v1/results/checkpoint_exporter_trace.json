@@ -1,0 +1,5 @@
+{
+  "attempted": false,
+  "reason": "All required embeddings are expected to be read from existing npz files in this diagnostic. No training or checkpoint export was run.",
+  "actually_trained": false
+}

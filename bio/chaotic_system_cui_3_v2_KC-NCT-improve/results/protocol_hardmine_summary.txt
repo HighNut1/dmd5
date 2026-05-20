@@ -1,0 +1,268 @@
+Protocol-aware stolen hard mining summary
+========================================
+
+Experiment root:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining
+
+Read-only sources:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/v1_scheme3_pair_anchor_nocls/v1_scheme3_pair_anchor_nocls_best.pth
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/results/embeddings_v1_scheme3_pair_anchor_nocls/train_embeddings.npz
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth
+
+Hard pairs:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_G768_p2_s8_top24.npz
+
+Mining protocol:
+template_mode=raw_xor_key_mask
+distance_mode=confidence_hamming
+select_bits=768
+confidence_power=2.0
+num_ctm_seeds=8
+top_per_target=24
+
+Mined pair stats:
+num_pairs=13440
+reference_distance_mean=0.198870
+reference_distance_min=0.084756
+reference_distance_p05=0.149381
+reference_distance_median=0.200954
+reference_distance_max=0.289422
+
+Best candidate:
+v1_protocol_hardmine_te_l020_m030_pa05_pb8
+
+Best candidate checkpoint:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_te_l020_m030_pa05_pb8/v1_protocol_hardmine_te_l020_m030_pa05_pb8_best.pth
+
+Best candidate embeddings:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_te_l020_m030_pa05_pb8
+
+Best candidate 20-seed report:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/reports/v1_protocol_hardmine_te_l020_m030_pa05_pb8_G768_p2_20seed.json
+
+Current v1 best 20-seed, same protocol:
+basic_eer=0.000506
+unknown_key_eer=0.000131
+stolen_key_eer=0.083309
+same_key_genuine_mean=0.073973
+stolen_attack_mean=0.369459
+revocation_unlinkability=0.423946
+raw_eer=0.081117
+raw_hamming_eer=0.082266
+raw_hamming_positive_mean=0.267090
+
+Best hardmine 20-seed, same protocol:
+basic_eer=0.000539
+unknown_key_eer=0.000008
+stolen_key_eer=0.079023
+same_key_genuine_mean=0.071730
+stolen_attack_mean=0.372374
+revocation_unlinkability=0.428598
+raw_eer=0.080624
+raw_hamming_eer=0.086535
+raw_hamming_positive_mean=0.263309
+
+Relative changes vs current v1 best:
+basic_eer: +6.38% relative, nearly flat in absolute terms
+unknown_key_eer: -93.75% relative
+stolen_key_eer: -5.14% relative
+same_key_genuine_mean: -3.03% relative
+stolen_attack_mean: +0.79% relative
+revocation_unlinkability: +1.10% relative
+raw_eer: -0.61% relative
+raw_hamming_eer: +5.19% relative
+raw_hamming_positive_mean: -1.42% relative
+
+Interpretation:
+This is the first candidate in this branch that cleanly pushes 20-seed stolen-key EER below 8%.
+The useful variant is teacher-enroll one-sided hard mining with protocol_beta=8. Using beta=31 inside the
+hardmine loss made the tanh hash too saturated and did not move the mined-pair signal enough.
+
+Micro tuning pass
+=================
+
+Sweep script:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/pipeline/run_micro_tune_sweep.py
+
+10-seed sweep summary:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/micro_tune_sweep_10seed.json
+
+Candidates tested:
+1. lambda_protocol_hard 0.25, margin 0.30, pair_anchor 0.50, protocol_beta 8
+2. lambda_protocol_hard 0.20, margin 0.32, pair_anchor 0.50, protocol_beta 8
+3. lambda_protocol_hard 0.20, margin 0.30, pair_anchor 0.25, protocol_beta 8
+4. lambda_protocol_hard 0.20, margin 0.30, pair_anchor 0.75, protocol_beta 8
+5. lambda_protocol_hard 0.20, margin 0.30, pair_anchor 0.50, protocol_beta 6
+6. lambda_protocol_hard 0.20, margin 0.30, pair_anchor 0.50, protocol_beta 10
+7. same as #3 but training seed 47
+8. pair_anchor 0.35, protocol_beta 8, training seed 47
+
+Best stolen-key candidate after micro tuning remains:
+v1_protocol_hardmine_te_l020_m030_pa05_pb8
+
+Best stolen-key candidate 20-seed:
+stolen_key_eer=0.079023
+basic_eer=0.000539
+unknown_key_eer=0.000008
+same_key_genuine_mean=0.071730
+stolen_attack_mean=0.372374
+raw_hamming_eer=0.086535
+
+Closest micro-tuned stolen-key variant:
+v1_protocol_hardmine_te_l020_m030_pa025_pb8_s47
+stolen_key_eer=0.079245
+basic_eer=0.000575
+unknown_key_eer=0.000008
+same_key_genuine_mean=0.071806
+stolen_attack_mean=0.372155
+raw_hamming_eer=0.086207
+
+Most balanced micro-tuned variant:
+v1_protocol_hardmine_te_l020_m030_pa025_pb8
+stolen_key_eer=0.080452
+basic_eer=0.000474
+unknown_key_eer=0.000033
+same_key_genuine_mean=0.071947
+stolen_attack_mean=0.371042
+raw_eer=0.078818
+raw_hamming_eer=0.079639
+
+Micro tuning conclusion:
+The small sweep did not beat the previous stolen-key best. Lowering pair_anchor to 0.25 can improve raw and
+standard-Hamming behavior in one run, but it gives back roughly 0.14 percentage points of stolen-key EER versus
+the current stolen-key best. Increasing protocol_beta to 10 raises attack distance but also raises genuine distance,
+so the EER does not improve. protocol_beta=8 and pair_anchor=0.50 remains the best stolen-key setting for now.
+
+Iterative hard mining pass
+==========================
+
+Goal:
+Re-mine hard stolen-key pairs after the first hardmine model, then continue fine-tuning from the first hardmine
+best checkpoint.
+
+Source checkpoint:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_te_l020_m030_pa05_pb8/v1_protocol_hardmine_te_l020_m030_pa05_pb8_best.pth
+
+Second-round train embeddings:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_te_l020_m030_pa05_pb8/train_embeddings.npz
+
+Second-round same-prefix mined pairs:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_iter2_sameprefix_from_pb8_G768_p2_s8_top24.npz
+
+Second-round same-prefix pair stats:
+num_pairs=13440
+reference_distance_mean=0.204746
+reference_distance_min=0.089007
+reference_distance_p05=0.157191
+reference_distance_median=0.207230
+reference_distance_max=0.292095
+
+Mixed round1+iter2 pairs:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/mining/protocol_hard_pairs_mix_round1_iter2_sameprefix_G768_p2.npz
+
+Mixed pair stats:
+num_pairs=26880
+reference_distance_mean=0.201808
+reference_distance_min=0.084756
+reference_distance_p05=0.153367
+reference_distance_median=0.204196
+reference_distance_max=0.292095
+
+Direct iter2 candidate:
+v1_protocol_hardmine_iter2_sameprefix_te_l020_m030_pa05_pb8_lr1e6
+20-seed stolen_key_eer=0.079278
+20-seed basic_eer=0.000386
+20-seed unknown_key_eer=0.000501
+same_key_genuine_mean=0.070743
+stolen_attack_mean=0.370187
+raw_eer=0.077833
+raw_hamming_eer=0.083251
+
+Best iterative candidate:
+v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6
+
+Best iterative checkpoint:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth
+
+Best iterative embeddings:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6
+
+Best iterative 20-seed report:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/results/reports/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_G768_p2_20seed.json
+
+Best iterative 20-seed metrics:
+basic_eer=0.000508
+unknown_key_eer=0.000558
+stolen_key_eer=0.078670
+same_key_genuine_mean=0.072778
+stolen_attack_mean=0.376858
+revocation_unlinkability=0.427330
+raw_eer=0.077011
+raw_hamming_eer=0.078161
+raw_hamming_positive_mean=0.264718
+raw_hamming_impostor_mean=0.470821
+
+Improvement summary:
+Compared with current v1 best, stolen-key EER improves from 0.083309 to 0.078670, a relative reduction of 5.57%.
+Compared with the first hardmine best, stolen-key EER improves from 0.079023 to 0.078670, a smaller relative
+reduction of 0.45%.
+The mixed iterative candidate also improves raw Hamming EER from 0.082266 to 0.078161 versus current v1 best.
+
+Iterative hard mining conclusion:
+Direct second-round hard mining alone did not beat the first hardmine best. Mixing the first-round and second-round
+hard pairs is useful: it preserves the original low-distance attack cases while adding the remaining hard cases from
+the updated model. The gain is modest but real, and this is now the best stolen-key candidate in this branch.
+
+A++ follow-up experiments
+=========================
+
+Goal:
+Check whether the A branch still has remaining performance by trying structural variants beyond ordinary parameter
+sweeps.
+
+New pair-set tools:
+/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/pipeline/make_tail_weighted_pairs.py
+
+Experiments tested:
+1. Tail-weighted round1+iter2 mixed pairs, continuing from iter2 mixed best.
+2. Tail-only p50 round1+iter2 mixed pairs, continuing from iter2 mixed best.
+3. round1:iter2 ratio 2:1, training from first hardmine best.
+4. round1:iter2 ratio 1:2, training from first hardmine best.
+5. Third-round mining from iter2 mixed best, then round1+iter2+iter3 mixed continuation.
+
+10-seed A++ results:
+current iter2 mixed best 10-seed:
+stolen_key_eer=0.078654
+basic_eer=0.000392
+raw_hamming_eer=0.078161
+
+tail-weighted continuation:
+stolen_key_eer=0.082791
+basic_eer=0.000230
+raw_hamming_eer=0.080952
+
+tail-only p50 continuation:
+stolen_key_eer=0.080936
+basic_eer=0.000399
+raw_hamming_eer=0.076519
+
+round1:iter2 = 2:1:
+stolen_key_eer=0.080197
+basic_eer=0.000216
+raw_hamming_eer=0.079803
+
+round1:iter2 = 1:2:
+stolen_key_eer=0.079507
+basic_eer=0.000359
+raw_hamming_eer=0.077176
+
+round1+iter2+iter3 continuation:
+stolen_key_eer=0.079737
+basic_eer=0.000363
+raw_hamming_eer=0.081117
+
+A++ conclusion:
+None of these A++ follow-up variants beat the current iter2 mixed best on stolen-key EER. Tail-only p50 and the
+1:2 mix can improve raw/standard Hamming, but both give back stolen-key EER. Third-round mining confirms that
+the remaining hard cases are farther away on average, but continuing with them does not improve the final EER.
+The A branch appears to be near a practical plateau around 7.85%-7.90% stolen-key EER under this protocol.

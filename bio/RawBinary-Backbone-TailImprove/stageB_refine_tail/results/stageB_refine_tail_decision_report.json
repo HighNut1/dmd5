@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-05-07T05:27:58.790696+00:00",
+  "answers": {
+    "1_r0_eval_reproduced": true,
+    "2_z0_aligned_no_train_reproduced": true,
+    "3_b20_init_eval_reproduced": true,
+    "4_original_continuation_helped": true,
+    "5_genuine_rank_light_helped": true,
+    "6_impostor_floor_light_helped": true,
+    "7_d4_selected_preservation_helped": true,
+    "8_safe_tail_candidate_available": true,
+    "9_strong_tail_candidate_available": true,
+    "10_deploy_candidate_available": false,
+    "11_next_step": "StageB_Refine_Tail_v2"
+  },
+  "decision_flags": {
+    "stageB_refine_tail_valid": true,
+    "r0_reproduced": true,
+    "z0_aligned_reproduced": true,
+    "b20_init_reproduced": true,
+    "original_continuation_helped": true,
+    "genuine_rank_helped": true,
+    "impostor_floor_helped": true,
+    "d4_preservation_helped": true,
+    "safe_tail_candidate_available": true,
+    "strong_tail_candidate_available": true,
+    "deploy_candidate_available": false,
+    "recommend_stageB_refine_tail_v2": true,
+    "recommend_stageC_small_full_training": false,
+    "recommend_stop_tail_refine": false,
+    "need_more_stability_fix": false,
+    "recommend_back_to_loader_align": false,
+    "recommend_back_to_freezebn_v3": false
+  },
+  "recommendation_text": "本阶段已经证明轻量 tail refine 仍有进一步优化空间，但还没有达到 deploy 级门槛。 建议进入 StageB-Refine-Tail-v2，围绕当前最好组继续做更细的短步数和更小权重实验。 下一轮仍应坚持 freeze BN、低学习率、短步数和 D4 selected-bit 保护。 优先保留当前表现最稳的 group/checkpoint 作为新的初始化点。 如果下一轮无法持续压低 gate、overlap 或 recomputed D4，就应停止 tail refine。"
+}

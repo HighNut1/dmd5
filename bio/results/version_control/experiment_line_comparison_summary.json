@@ -1,0 +1,1645 @@
+{
+  "generated_at_utc": "2026-04-19T04:59:52.850982+00:00",
+  "output_markdown": "/root/autodl-tmp/cui/bio/results/version_control/experiment_line_comparison_report.md",
+  "families": {
+    "annealing": {
+      "result_root": "/root/autodl-tmp/cui/bio/results",
+      "num_experiments": 6
+    },
+    "chaotic_system": {
+      "result_root": "/root/autodl-tmp/cui/bio/chaotic_system/results",
+      "num_experiments": 3
+    },
+    "chaotic_system_1": {
+      "result_root": "/root/autodl-tmp/cui/bio/chaotic_system_1/results",
+      "num_experiments": 2
+    }
+  },
+  "target_g_list": [
+    512,
+    768
+  ],
+  "all_g_list_reference": [
+    128,
+    256,
+    512,
+    768,
+    1024
+  ],
+  "rows": [
+    {
+      "family": "annealing",
+      "experiment": "stage_annealing_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/stage_annealing_eval/stage_annealing_v1_test_summary.json",
+      "summary_file_relative": "results/stage_annealing_eval/stage_annealing_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/stage_annealing/stage_annealing_v1_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.09529454022988505,
+      "raw_auc": 0.9654579955186098,
+      "raw_genuine_mean": 0.261323481798172,
+      "raw_impostor_mean": 0.4646416902542114,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.040656814449917894,
+      "mean_stolen_eer": 0.12088669950738916,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.11494252873563218,
+          "unknown_auc": 0.9568918601923528,
+          "stolen_eer": 0.11494252873563218,
+          "stolen_auc": 0.9568918601923528,
+          "genuine_mean": 0.27431175112724304,
+          "unknown_mean": 0.4648161828517914,
+          "stolen_mean": 0.4648161828517914
+        },
+        "G128": {
+          "unknown_eer": 0.04991789819376026,
+          "unknown_auc": 0.9882735163030729,
+          "stolen_eer": 0.1425287356321839,
+          "stolen_auc": 0.9360645867542419,
+          "genuine_mean": 0.27384671568870544,
+          "unknown_mean": 0.4981706738471985,
+          "stolen_mean": 0.46442168951034546
+        },
+        "G256": {
+          "unknown_eer": 0.019376026272577996,
+          "unknown_auc": 0.996060677144421,
+          "stolen_eer": 0.13251231527093596,
+          "stolen_auc": 0.9477680037532253,
+          "genuine_mean": 0.27542781829833984,
+          "unknown_mean": 0.49975624680519104,
+          "stolen_mean": 0.46456730365753174
+        },
+        "G512": {
+          "unknown_eer": 0.00935960591133005,
+          "unknown_auc": 0.9993252013449058,
+          "stolen_eer": 0.10492610837438424,
+          "stolen_auc": 0.9596927046680741,
+          "genuine_mean": 0.27121466398239136,
+          "unknown_mean": 0.49907922744750977,
+          "stolen_mean": 0.4658094048500061
+        },
+        "G768": {
+          "unknown_eer": 0.009688013136288998,
+          "unknown_auc": 0.9996133395887091,
+          "stolen_eer": 0.10952380952380952,
+          "stolen_auc": 0.9579017124091016,
+          "genuine_mean": 0.27278026938438416,
+          "unknown_mean": 0.4990391433238983,
+          "stolen_mean": 0.4648565649986267
+        }
+      },
+      "g512_unknown_eer": 0.00935960591133005,
+      "g512_stolen_eer": 0.10492610837438424,
+      "g512_unknown_auc": 0.9993252013449058,
+      "g512_stolen_auc": 0.9596927046680741,
+      "g768_unknown_eer": 0.009688013136288998,
+      "g768_stolen_eer": 0.10952380952380952,
+      "g768_unknown_auc": 0.9996133395887091,
+      "g768_stolen_auc": 0.9579017124091016
+    },
+    {
+      "family": "annealing",
+      "experiment": "intra_outer_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/intra_outer_eval/intra_outer_v1_test_summary.json",
+      "summary_file_relative": "results/intra_outer_eval/intra_outer_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/intra_outer/intra_outer_v1_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.09744971264367816,
+      "raw_auc": 0.9628192562944717,
+      "raw_genuine_mean": 0.23892532289028168,
+      "raw_impostor_mean": 0.47815215587615967,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.05178981937602627,
+      "mean_stolen_eer": 0.12259441707717571,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.11412151067323481,
+          "unknown_auc": 0.9550152474783017,
+          "stolen_eer": 0.11412151067323481,
+          "stolen_auc": 0.9550152474783017,
+          "genuine_mean": 0.2513950765132904,
+          "unknown_mean": 0.47810736298561096,
+          "stolen_mean": 0.47810736298561096
+        },
+        "G128": {
+          "unknown_eer": 0.06551724137931035,
+          "unknown_auc": 0.984995699429197,
+          "stolen_eer": 0.13481116584564862,
+          "stolen_auc": 0.9402549065603253,
+          "genuine_mean": 0.24996279180049896,
+          "unknown_mean": 0.5002027153968811,
+          "stolen_mean": 0.4754028022289276
+        },
+        "G256": {
+          "unknown_eer": 0.04958949096880132,
+          "unknown_auc": 0.9805016029400266,
+          "stolen_eer": 0.12807881773399016,
+          "stolen_auc": 0.9402994761122839,
+          "genuine_mean": 0.2556919753551483,
+          "unknown_mean": 0.49891728162765503,
+          "stolen_mean": 0.4786009192466736
+        },
+        "G512": {
+          "unknown_eer": 0.011822660098522168,
+          "unknown_auc": 0.9987301587301588,
+          "stolen_eer": 0.12183908045977011,
+          "stolen_auc": 0.9570283055751037,
+          "genuine_mean": 0.24949777126312256,
+          "unknown_mean": 0.49942657351493835,
+          "stolen_mean": 0.47788381576538086
+        },
+        "G768": {
+          "unknown_eer": 0.017898193760262728,
+          "unknown_auc": 0.996668230510595,
+          "stolen_eer": 0.11412151067323481,
+          "stolen_auc": 0.9546633825944171,
+          "genuine_mean": 0.251054048538208,
+          "unknown_mean": 0.4991381764411926,
+          "stolen_mean": 0.4779028296470642
+        }
+      },
+      "g512_unknown_eer": 0.011822660098522168,
+      "g512_stolen_eer": 0.12183908045977011,
+      "g512_unknown_auc": 0.9987301587301588,
+      "g512_stolen_auc": 0.9570283055751037,
+      "g768_unknown_eer": 0.017898193760262728,
+      "g768_stolen_eer": 0.11412151067323481,
+      "g768_unknown_auc": 0.996668230510595,
+      "g768_stolen_auc": 0.9546633825944171
+    },
+    {
+      "family": "annealing",
+      "experiment": "stage_margin_decorr_v2",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/stage_margin_decorr_v2_eval/stage_margin_decorr_v1_test_summary.json",
+      "summary_file_relative": "results/stage_margin_decorr_v2_eval/stage_margin_decorr_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/stage_margin_decorr/stage_margin_decorr_v2_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.11012931034482759,
+      "raw_auc": 0.9591954664408866,
+      "raw_genuine_mean": 0.280087411403656,
+      "raw_impostor_mean": 0.4737226068973541,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.04489326765188834,
+      "mean_stolen_eer": 0.12210180623973726,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.11494252873563218,
+          "unknown_auc": 0.956247556493862,
+          "stolen_eer": 0.11494252873563218,
+          "stolen_auc": 0.956247556493862,
+          "genuine_mean": 0.2911272346973419,
+          "unknown_mean": 0.4756218492984772,
+          "stolen_mean": 0.4756218492984772
+        },
+        "G128": {
+          "unknown_eer": 0.06486042692939245,
+          "unknown_auc": 0.9855055125498475,
+          "stolen_eer": 0.12660098522167487,
+          "stolen_auc": 0.940919149268903,
+          "genuine_mean": 0.29226189851760864,
+          "unknown_mean": 0.5005375146865845,
+          "stolen_mean": 0.4760647714138031
+        },
+        "G256": {
+          "unknown_eer": 0.026108374384236452,
+          "unknown_auc": 0.9965540699038236,
+          "stolen_eer": 0.13399014778325122,
+          "stolen_auc": 0.9477754320118852,
+          "genuine_mean": 0.2936941981315613,
+          "unknown_mean": 0.49954909086227417,
+          "stolen_mean": 0.4772796034812927
+        },
+        "G512": {
+          "unknown_eer": 0.011330049261083743,
+          "unknown_auc": 0.9995238095238096,
+          "stolen_eer": 0.12052545155993431,
+          "stolen_auc": 0.9546051294080851,
+          "genuine_mean": 0.2899274528026581,
+          "unknown_mean": 0.4991578161716461,
+          "stolen_mean": 0.4750298261642456
+        },
+        "G768": {
+          "unknown_eer": 0.00722495894909688,
+          "unknown_auc": 0.9998741105637657,
+          "stolen_eer": 0.11444991789819375,
+          "stolen_auc": 0.956277269528501,
+          "genuine_mean": 0.29133185744285583,
+          "unknown_mean": 0.4988544285297394,
+          "stolen_mean": 0.4757876694202423
+        }
+      },
+      "g512_unknown_eer": 0.011330049261083743,
+      "g512_stolen_eer": 0.12052545155993431,
+      "g512_unknown_auc": 0.9995238095238096,
+      "g512_stolen_auc": 0.9546051294080851,
+      "g768_unknown_eer": 0.00722495894909688,
+      "g768_stolen_eer": 0.11444991789819375,
+      "g768_unknown_auc": 0.9998741105637657,
+      "g768_stolen_auc": 0.956277269528501
+    },
+    {
+      "family": "annealing",
+      "experiment": "stage_margin_decorr_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/stage_margin_decorr_eval/stage_margin_decorr_v1_test_summary.json",
+      "summary_file_relative": "results/stage_margin_decorr_eval/stage_margin_decorr_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/stage_margin_decorr/stage_margin_decorr_v1_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.11030890804597701,
+      "raw_auc": 0.9557272424055829,
+      "raw_genuine_mean": 0.26088982820510864,
+      "raw_impostor_mean": 0.46554136276245117,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.04160919540229885,
+      "mean_stolen_eer": 0.12078817733990148,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.11822660098522167,
+          "unknown_auc": 0.9563073735241223,
+          "stolen_eer": 0.11822660098522167,
+          "stolen_auc": 0.9563073735241223,
+          "genuine_mean": 0.26714563369750977,
+          "unknown_mean": 0.4669317305088043,
+          "stolen_mean": 0.4669317305088043
+        },
+        "G128": {
+          "unknown_eer": 0.046469622331691295,
+          "unknown_auc": 0.9820228321213543,
+          "stolen_eer": 0.13645320197044336,
+          "stolen_auc": 0.9372941590429275,
+          "genuine_mean": 0.2684895694255829,
+          "unknown_mean": 0.5004682540893555,
+          "stolen_mean": 0.4694337546825409
+        },
+        "G256": {
+          "unknown_eer": 0.020689655172413793,
+          "unknown_auc": 0.9920251778872469,
+          "stolen_eer": 0.12512315270935961,
+          "stolen_auc": 0.9514129329892878,
+          "genuine_mean": 0.2712797522544861,
+          "unknown_mean": 0.49937719106674194,
+          "stolen_mean": 0.4672715365886688
+        },
+        "G512": {
+          "unknown_eer": 0.012807881773399015,
+          "unknown_auc": 0.9912772695285011,
+          "stolen_eer": 0.11050903119868637,
+          "stolen_auc": 0.9556458675424193,
+          "genuine_mean": 0.26556921005249023,
+          "unknown_mean": 0.4990538954734802,
+          "stolen_mean": 0.46772149205207825
+        },
+        "G768": {
+          "unknown_eer": 0.009852216748768473,
+          "unknown_auc": 0.9920853858784893,
+          "stolen_eer": 0.11362889983579638,
+          "stolen_auc": 0.9563312221440301,
+          "genuine_mean": 0.2669456899166107,
+          "unknown_mean": 0.4983291029930115,
+          "stolen_mean": 0.4673110842704773
+        }
+      },
+      "g512_unknown_eer": 0.012807881773399015,
+      "g512_stolen_eer": 0.11050903119868637,
+      "g512_unknown_auc": 0.9912772695285011,
+      "g512_stolen_auc": 0.9556458675424193,
+      "g768_unknown_eer": 0.009852216748768473,
+      "g768_stolen_eer": 0.11362889983579638,
+      "g768_unknown_auc": 0.9920853858784893,
+      "g768_stolen_auc": 0.9563312221440301
+    },
+    {
+      "family": "annealing",
+      "experiment": "zero_margin_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+      "summary_file_relative": "results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/zero_annealing/zero_margin_v1_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.11666666666666667,
+      "raw_auc": 0.9500478285782704,
+      "raw_genuine_mean": 0.2445068359375,
+      "raw_impostor_mean": 0.40303876996040344,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.03077175697865353,
+      "mean_stolen_eer": 0.12955665024630542,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.11559934318555008,
+          "unknown_auc": 0.9486754241926655,
+          "stolen_eer": 0.11559934318555008,
+          "stolen_auc": 0.9486754241926655,
+          "genuine_mean": 0.25206008553504944,
+          "unknown_mean": 0.4032171964645386,
+          "stolen_mean": 0.4032171964645386
+        },
+        "G128": {
+          "unknown_eer": 0.021839080459770115,
+          "unknown_auc": 0.9974345140354993,
+          "stolen_eer": 0.1651888341543514,
+          "stolen_auc": 0.9172378606615059,
+          "genuine_mean": 0.2549479305744171,
+          "unknown_mean": 0.49931368231773376,
+          "stolen_mean": 0.4054623246192932
+        },
+        "G256": {
+          "unknown_eer": 0.011658456486042693,
+          "unknown_auc": 0.9996493079990617,
+          "stolen_eer": 0.13825944170771756,
+          "stolen_auc": 0.9371096254593791,
+          "genuine_mean": 0.2503906190395355,
+          "unknown_mean": 0.4981674551963806,
+          "stolen_mean": 0.4046746790409088
+        },
+        "G512": {
+          "unknown_eer": 0.004761904761904762,
+          "unknown_auc": 0.9998131206505592,
+          "stolen_eer": 0.11247947454844007,
+          "stolen_auc": 0.9458323559308781,
+          "genuine_mean": 0.2523437440395355,
+          "unknown_mean": 0.49739229679107666,
+          "stolen_mean": 0.40296560525894165
+        },
+        "G768": {
+          "unknown_eer": 0.0,
+          "unknown_auc": 1.0,
+          "stolen_eer": 0.11625615763546798,
+          "stolen_auc": 0.948436547032606,
+          "genuine_mean": 0.25181668996810913,
+          "unknown_mean": 0.49561607837677,
+          "stolen_mean": 0.4028671383857727
+        }
+      },
+      "g512_unknown_eer": 0.004761904761904762,
+      "g512_stolen_eer": 0.11247947454844007,
+      "g512_unknown_auc": 0.9998131206505592,
+      "g512_stolen_auc": 0.9458323559308781,
+      "g768_unknown_eer": 0.0,
+      "g768_stolen_eer": 0.11625615763546798,
+      "g768_unknown_auc": 1.0,
+      "g768_stolen_auc": 0.948436547032606
+    },
+    {
+      "family": "annealing",
+      "experiment": "intra_consistency_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/results/intra_consistency_eval/intra_consistency_v1_test_summary.json",
+      "summary_file_relative": "results/intra_consistency_eval/intra_consistency_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/intra_consistency/intra_consistency_v1_best.pth",
+      "eval_beta": null,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.12399425287356322,
+      "raw_auc": 0.9528875248015873,
+      "raw_genuine_mean": 0.2348109632730484,
+      "raw_impostor_mean": 0.45348691940307617,
+      "available_g": [
+        1024,
+        128,
+        256,
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.04174055829228243,
+      "mean_stolen_eer": 0.127816091954023,
+      "ctm": {
+        "G1024": {
+          "unknown_eer": 0.12348111658456486,
+          "unknown_auc": 0.9489944483540542,
+          "stolen_eer": 0.12348111658456486,
+          "stolen_auc": 0.9489944483540542,
+          "genuine_mean": 0.24370814859867096,
+          "unknown_mean": 0.45323485136032104,
+          "stolen_mean": 0.45323485136032104
+        },
+        "G128": {
+          "unknown_eer": 0.03793103448275862,
+          "unknown_auc": 0.9826354679802956,
+          "stolen_eer": 0.13924466338259442,
+          "stolen_auc": 0.9299824067558058,
+          "genuine_mean": 0.2395833283662796,
+          "unknown_mean": 0.4990776479244232,
+          "stolen_mean": 0.4530788064002991
+        },
+        "G256": {
+          "unknown_eer": 0.024302134646962233,
+          "unknown_auc": 0.9919778716084136,
+          "stolen_eer": 0.13382594417077176,
+          "stolen_auc": 0.9402099460473844,
+          "genuine_mean": 0.24588914215564728,
+          "unknown_mean": 0.49888136982917786,
+          "stolen_mean": 0.4532122313976288
+        },
+        "G512": {
+          "unknown_eer": 0.012807881773399015,
+          "unknown_auc": 0.9974020642739855,
+          "stolen_eer": 0.11921182266009853,
+          "stolen_auc": 0.947911877394636,
+          "genuine_mean": 0.23942522704601288,
+          "unknown_mean": 0.4987312853336334,
+          "stolen_mean": 0.45264649391174316
+        },
+        "G768": {
+          "unknown_eer": 0.010180623973727421,
+          "unknown_auc": 0.9984549221987646,
+          "stolen_eer": 0.12331691297208539,
+          "stolen_auc": 0.9496661193212917,
+          "genuine_mean": 0.24301835894584656,
+          "unknown_mean": 0.4976487457752228,
+          "stolen_mean": 0.4526668190956116
+        }
+      },
+      "g512_unknown_eer": 0.012807881773399015,
+      "g512_stolen_eer": 0.11921182266009853,
+      "g512_unknown_auc": 0.9974020642739855,
+      "g512_stolen_auc": 0.947911877394636,
+      "g768_unknown_eer": 0.010180623973727421,
+      "g768_stolen_eer": 0.12331691297208539,
+      "g768_unknown_auc": 0.9984549221987646,
+      "g768_stolen_auc": 0.9496661193212917
+    },
+    {
+      "family": "chaotic_system",
+      "experiment": "chaotic_ic_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+      "summary_file_relative": "chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_ic/chaotic_ic_v1_best.pth",
+      "eval_beta": 30.0,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.10391522988505747,
+      "raw_auc": 0.959449832375479,
+      "raw_genuine_mean": 0.25478166341781616,
+      "raw_impostor_mean": 0.4428364336490631,
+      "available_g": [
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.005993431855500821,
+      "mean_stolen_eer": 0.1174055829228243,
+      "ctm": {
+        "G512": {
+          "unknown_eer": 0.004269293924466338,
+          "unknown_auc": 0.9999343185550081,
+          "stolen_eer": 0.11543513957307061,
+          "stolen_auc": 0.9569200093830637,
+          "genuine_mean": 0.2613746225833893,
+          "unknown_mean": 0.49960681796073914,
+          "stolen_mean": 0.44393184781074524
+        },
+        "G768": {
+          "unknown_eer": 0.0077175697865353035,
+          "unknown_auc": 0.9999026507154587,
+          "stolen_eer": 0.119376026272578,
+          "stolen_auc": 0.9541676440691219,
+          "genuine_mean": 0.26214659214019775,
+          "unknown_mean": 0.4976951777935028,
+          "stolen_mean": 0.4434085786342621
+        }
+      },
+      "g512_unknown_eer": 0.004269293924466338,
+      "g512_stolen_eer": 0.11543513957307061,
+      "g512_unknown_auc": 0.9999343185550081,
+      "g512_stolen_auc": 0.9569200093830637,
+      "g768_unknown_eer": 0.0077175697865353035,
+      "g768_stolen_eer": 0.119376026272578,
+      "g768_unknown_auc": 0.9999026507154587,
+      "g768_stolen_auc": 0.9541676440691219
+    },
+    {
+      "family": "chaotic_system",
+      "experiment": "chaotic_zm_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_zm_eval/chaotic_zm_v1_test_summary.json",
+      "summary_file_relative": "chaotic_system/results/chaotic_zm_eval/chaotic_zm_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_zm/chaotic_zm_v1_best.pth",
+      "eval_beta": 27.63265306122449,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.10664511494252873,
+      "raw_auc": 0.9606497160645868,
+      "raw_genuine_mean": 0.2786295711994171,
+      "raw_impostor_mean": 0.49007245898246765,
+      "available_g": [
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.022742200328407226,
+      "mean_stolen_eer": 0.10689655172413792,
+      "ctm": {
+        "G512": {
+          "unknown_eer": 0.03201970443349754,
+          "unknown_auc": 0.9952455234967551,
+          "stolen_eer": 0.10804597701149425,
+          "stolen_auc": 0.9580788177339902,
+          "genuine_mean": 0.28683966398239136,
+          "unknown_mean": 0.4990818202495575,
+          "stolen_mean": 0.4906086325645447
+        },
+        "G768": {
+          "unknown_eer": 0.013464696223316914,
+          "unknown_auc": 0.9958272734381108,
+          "stolen_eer": 0.10574712643678161,
+          "stolen_auc": 0.9621436390648214,
+          "genuine_mean": 0.2873387932777405,
+          "unknown_mean": 0.49901196360588074,
+          "stolen_mean": 0.4906942844390869
+        }
+      },
+      "g512_unknown_eer": 0.03201970443349754,
+      "g512_stolen_eer": 0.10804597701149425,
+      "g512_unknown_auc": 0.9952455234967551,
+      "g512_stolen_auc": 0.9580788177339902,
+      "g768_unknown_eer": 0.013464696223316914,
+      "g768_stolen_eer": 0.10574712643678161,
+      "g768_unknown_auc": 0.9958272734381108,
+      "g768_stolen_auc": 0.9621436390648214
+    },
+    {
+      "family": "chaotic_system",
+      "experiment": "chaotic_base_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_base_eval/chaotic_base_v1_test_summary.json",
+      "summary_file_relative": "chaotic_system/results/chaotic_base_eval/chaotic_base_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_base/chaotic_base_v1_best.pth",
+      "eval_beta": 43.0,
+      "hash_bit": 1024,
+      "raw_key": "raw_1024bit",
+      "raw_eer": 0.11027298850574713,
+      "raw_auc": 0.9578998614532019,
+      "raw_genuine_mean": 0.26741769909858704,
+      "raw_impostor_mean": 0.45652565360069275,
+      "available_g": [
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.02200328407224959,
+      "mean_stolen_eer": 0.12274220032840721,
+      "ctm": {
+        "G512": {
+          "unknown_eer": 0.026600985221674877,
+          "unknown_auc": 0.9897126436781609,
+          "stolen_eer": 0.12610837438423644,
+          "stolen_auc": 0.9447454844006569,
+          "genuine_mean": 0.284272700548172,
+          "unknown_mean": 0.49837398529052734,
+          "stolen_mean": 0.45725926756858826
+        },
+        "G768": {
+          "unknown_eer": 0.017405582922824302,
+          "unknown_auc": 0.9966166236609587,
+          "stolen_eer": 0.119376026272578,
+          "stolen_auc": 0.9498768472906404,
+          "genuine_mean": 0.2860676944255829,
+          "unknown_mean": 0.4981653094291687,
+          "stolen_mean": 0.45820721983909607
+        }
+      },
+      "g512_unknown_eer": 0.026600985221674877,
+      "g512_stolen_eer": 0.12610837438423644,
+      "g512_unknown_auc": 0.9897126436781609,
+      "g512_stolen_auc": 0.9447454844006569,
+      "g768_unknown_eer": 0.017405582922824302,
+      "g768_stolen_eer": 0.119376026272578,
+      "g768_unknown_auc": 0.9966166236609587,
+      "g768_stolen_auc": 0.9498768472906404
+    },
+    {
+      "family": "chaotic_system_1",
+      "experiment": "local_expansion_v2",
+      "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+      "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+      "eval_beta": 31.0,
+      "hash_bit": 1024,
+      "raw_key": "raw_hash",
+      "raw_eer": 0.09026580459770114,
+      "raw_auc": 0.9685231296182266,
+      "raw_genuine_mean": 0.24265602231025696,
+      "raw_impostor_mean": 0.48020684719085693,
+      "available_g": [
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.0011494252873563218,
+      "mean_stolen_eer": 0.09819376026272578,
+      "ctm": {
+        "G512": {
+          "unknown_eer": 0.0013136288998357964,
+          "unknown_auc": 0.9999867073266088,
+          "stolen_eer": 0.09638752052545156,
+          "stolen_auc": 0.9642149503479552,
+          "genuine_mean": 0.2599051296710968,
+          "unknown_mean": 0.499388724565506,
+          "stolen_mean": 0.4799184203147888
+        },
+        "G768": {
+          "unknown_eer": 0.0009852216748768472,
+          "unknown_auc": 0.9999953084682149,
+          "stolen_eer": 0.1,
+          "stolen_auc": 0.9641883650011729,
+          "genuine_mean": 0.25929439067840576,
+          "unknown_mean": 0.49859121441841125,
+          "stolen_mean": 0.47974029183387756
+        }
+      },
+      "g512_unknown_eer": 0.0013136288998357964,
+      "g512_stolen_eer": 0.09638752052545156,
+      "g512_unknown_auc": 0.9999867073266088,
+      "g512_stolen_auc": 0.9642149503479552,
+      "g768_unknown_eer": 0.0009852216748768472,
+      "g768_stolen_eer": 0.1,
+      "g768_unknown_auc": 0.9999953084682149,
+      "g768_stolen_auc": 0.9641883650011729
+    },
+    {
+      "family": "chaotic_system_1",
+      "experiment": "local_expansion_v1",
+      "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v1_test_summary.json",
+      "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v1_test_summary.json",
+      "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v1_best.pth",
+      "eval_beta": 41.0,
+      "hash_bit": 1024,
+      "raw_key": "raw_hash",
+      "raw_eer": 0.1,
+      "raw_auc": 0.960552369834428,
+      "raw_genuine_mean": 0.2297537624835968,
+      "raw_impostor_mean": 0.3959611654281616,
+      "available_g": [
+        512,
+        768
+      ],
+      "mean_unknown_eer": 0.0032019704433497538,
+      "mean_stolen_eer": 0.12126436781609196,
+      "ctm": {
+        "G512": {
+          "unknown_eer": 0.00361247947454844,
+          "unknown_auc": 0.999979279067949,
+          "stolen_eer": 0.12216748768472907,
+          "stolen_auc": 0.9487289858472125,
+          "genuine_mean": 0.24371279776096344,
+          "unknown_mean": 0.4970119297504425,
+          "stolen_mean": 0.3954305350780487
+        },
+        "G768": {
+          "unknown_eer": 0.0027914614121510675,
+          "unknown_auc": 0.9999847525216983,
+          "stolen_eer": 0.12036124794745484,
+          "stolen_auc": 0.9483079208694972,
+          "genuine_mean": 0.24502728879451752,
+          "unknown_mean": 0.4951126277446747,
+          "stolen_mean": 0.3967069387435913
+        }
+      },
+      "g512_unknown_eer": 0.00361247947454844,
+      "g512_stolen_eer": 0.12216748768472907,
+      "g512_unknown_auc": 0.999979279067949,
+      "g512_stolen_auc": 0.9487289858472125,
+      "g768_unknown_eer": 0.0027914614121510675,
+      "g768_stolen_eer": 0.12036124794745484,
+      "g768_unknown_auc": 0.9999847525216983,
+      "g768_stolen_auc": 0.9483079208694972
+    }
+  ],
+  "best_cases": {
+    "overall": {
+      "best_raw_eer": {
+        "family": "chaotic_system_1",
+        "experiment": "local_expansion_v2",
+        "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+        "eval_beta": 31.0,
+        "hash_bit": 1024,
+        "raw_key": "raw_hash",
+        "raw_eer": 0.09026580459770114,
+        "raw_auc": 0.9685231296182266,
+        "raw_genuine_mean": 0.24265602231025696,
+        "raw_impostor_mean": 0.48020684719085693,
+        "available_g": [
+          512,
+          768
+        ],
+        "mean_unknown_eer": 0.0011494252873563218,
+        "mean_stolen_eer": 0.09819376026272578,
+        "ctm": {
+          "G512": {
+            "unknown_eer": 0.0013136288998357964,
+            "unknown_auc": 0.9999867073266088,
+            "stolen_eer": 0.09638752052545156,
+            "stolen_auc": 0.9642149503479552,
+            "genuine_mean": 0.2599051296710968,
+            "unknown_mean": 0.499388724565506,
+            "stolen_mean": 0.4799184203147888
+          },
+          "G768": {
+            "unknown_eer": 0.0009852216748768472,
+            "unknown_auc": 0.9999953084682149,
+            "stolen_eer": 0.1,
+            "stolen_auc": 0.9641883650011729,
+            "genuine_mean": 0.25929439067840576,
+            "unknown_mean": 0.49859121441841125,
+            "stolen_mean": 0.47974029183387756
+          }
+        },
+        "g512_unknown_eer": 0.0013136288998357964,
+        "g512_stolen_eer": 0.09638752052545156,
+        "g512_unknown_auc": 0.9999867073266088,
+        "g512_stolen_auc": 0.9642149503479552,
+        "g768_unknown_eer": 0.0009852216748768472,
+        "g768_stolen_eer": 0.1,
+        "g768_unknown_auc": 0.9999953084682149,
+        "g768_stolen_auc": 0.9641883650011729
+      },
+      "best_mean_unknown_eer": {
+        "family": "chaotic_system_1",
+        "experiment": "local_expansion_v2",
+        "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+        "eval_beta": 31.0,
+        "hash_bit": 1024,
+        "raw_key": "raw_hash",
+        "raw_eer": 0.09026580459770114,
+        "raw_auc": 0.9685231296182266,
+        "raw_genuine_mean": 0.24265602231025696,
+        "raw_impostor_mean": 0.48020684719085693,
+        "available_g": [
+          512,
+          768
+        ],
+        "mean_unknown_eer": 0.0011494252873563218,
+        "mean_stolen_eer": 0.09819376026272578,
+        "ctm": {
+          "G512": {
+            "unknown_eer": 0.0013136288998357964,
+            "unknown_auc": 0.9999867073266088,
+            "stolen_eer": 0.09638752052545156,
+            "stolen_auc": 0.9642149503479552,
+            "genuine_mean": 0.2599051296710968,
+            "unknown_mean": 0.499388724565506,
+            "stolen_mean": 0.4799184203147888
+          },
+          "G768": {
+            "unknown_eer": 0.0009852216748768472,
+            "unknown_auc": 0.9999953084682149,
+            "stolen_eer": 0.1,
+            "stolen_auc": 0.9641883650011729,
+            "genuine_mean": 0.25929439067840576,
+            "unknown_mean": 0.49859121441841125,
+            "stolen_mean": 0.47974029183387756
+          }
+        },
+        "g512_unknown_eer": 0.0013136288998357964,
+        "g512_stolen_eer": 0.09638752052545156,
+        "g512_unknown_auc": 0.9999867073266088,
+        "g512_stolen_auc": 0.9642149503479552,
+        "g768_unknown_eer": 0.0009852216748768472,
+        "g768_stolen_eer": 0.1,
+        "g768_unknown_auc": 0.9999953084682149,
+        "g768_stolen_auc": 0.9641883650011729
+      },
+      "best_mean_stolen_eer": {
+        "family": "chaotic_system_1",
+        "experiment": "local_expansion_v2",
+        "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+        "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+        "eval_beta": 31.0,
+        "hash_bit": 1024,
+        "raw_key": "raw_hash",
+        "raw_eer": 0.09026580459770114,
+        "raw_auc": 0.9685231296182266,
+        "raw_genuine_mean": 0.24265602231025696,
+        "raw_impostor_mean": 0.48020684719085693,
+        "available_g": [
+          512,
+          768
+        ],
+        "mean_unknown_eer": 0.0011494252873563218,
+        "mean_stolen_eer": 0.09819376026272578,
+        "ctm": {
+          "G512": {
+            "unknown_eer": 0.0013136288998357964,
+            "unknown_auc": 0.9999867073266088,
+            "stolen_eer": 0.09638752052545156,
+            "stolen_auc": 0.9642149503479552,
+            "genuine_mean": 0.2599051296710968,
+            "unknown_mean": 0.499388724565506,
+            "stolen_mean": 0.4799184203147888
+          },
+          "G768": {
+            "unknown_eer": 0.0009852216748768472,
+            "unknown_auc": 0.9999953084682149,
+            "stolen_eer": 0.1,
+            "stolen_auc": 0.9641883650011729,
+            "genuine_mean": 0.25929439067840576,
+            "unknown_mean": 0.49859121441841125,
+            "stolen_mean": 0.47974029183387756
+          }
+        },
+        "g512_unknown_eer": 0.0013136288998357964,
+        "g512_stolen_eer": 0.09638752052545156,
+        "g512_unknown_auc": 0.9999867073266088,
+        "g512_stolen_auc": 0.9642149503479552,
+        "g768_unknown_eer": 0.0009852216748768472,
+        "g768_stolen_eer": 0.1,
+        "g768_unknown_auc": 0.9999953084682149,
+        "g768_stolen_auc": 0.9641883650011729
+      }
+    },
+    "by_family": {
+      "annealing": {
+        "best_raw_eer": {
+          "family": "annealing",
+          "experiment": "stage_annealing_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/results/stage_annealing_eval/stage_annealing_v1_test_summary.json",
+          "summary_file_relative": "results/stage_annealing_eval/stage_annealing_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/stage_annealing/stage_annealing_v1_best.pth",
+          "eval_beta": null,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.09529454022988505,
+          "raw_auc": 0.9654579955186098,
+          "raw_genuine_mean": 0.261323481798172,
+          "raw_impostor_mean": 0.4646416902542114,
+          "available_g": [
+            1024,
+            128,
+            256,
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.040656814449917894,
+          "mean_stolen_eer": 0.12088669950738916,
+          "ctm": {
+            "G1024": {
+              "unknown_eer": 0.11494252873563218,
+              "unknown_auc": 0.9568918601923528,
+              "stolen_eer": 0.11494252873563218,
+              "stolen_auc": 0.9568918601923528,
+              "genuine_mean": 0.27431175112724304,
+              "unknown_mean": 0.4648161828517914,
+              "stolen_mean": 0.4648161828517914
+            },
+            "G128": {
+              "unknown_eer": 0.04991789819376026,
+              "unknown_auc": 0.9882735163030729,
+              "stolen_eer": 0.1425287356321839,
+              "stolen_auc": 0.9360645867542419,
+              "genuine_mean": 0.27384671568870544,
+              "unknown_mean": 0.4981706738471985,
+              "stolen_mean": 0.46442168951034546
+            },
+            "G256": {
+              "unknown_eer": 0.019376026272577996,
+              "unknown_auc": 0.996060677144421,
+              "stolen_eer": 0.13251231527093596,
+              "stolen_auc": 0.9477680037532253,
+              "genuine_mean": 0.27542781829833984,
+              "unknown_mean": 0.49975624680519104,
+              "stolen_mean": 0.46456730365753174
+            },
+            "G512": {
+              "unknown_eer": 0.00935960591133005,
+              "unknown_auc": 0.9993252013449058,
+              "stolen_eer": 0.10492610837438424,
+              "stolen_auc": 0.9596927046680741,
+              "genuine_mean": 0.27121466398239136,
+              "unknown_mean": 0.49907922744750977,
+              "stolen_mean": 0.4658094048500061
+            },
+            "G768": {
+              "unknown_eer": 0.009688013136288998,
+              "unknown_auc": 0.9996133395887091,
+              "stolen_eer": 0.10952380952380952,
+              "stolen_auc": 0.9579017124091016,
+              "genuine_mean": 0.27278026938438416,
+              "unknown_mean": 0.4990391433238983,
+              "stolen_mean": 0.4648565649986267
+            }
+          },
+          "g512_unknown_eer": 0.00935960591133005,
+          "g512_stolen_eer": 0.10492610837438424,
+          "g512_unknown_auc": 0.9993252013449058,
+          "g512_stolen_auc": 0.9596927046680741,
+          "g768_unknown_eer": 0.009688013136288998,
+          "g768_stolen_eer": 0.10952380952380952,
+          "g768_unknown_auc": 0.9996133395887091,
+          "g768_stolen_auc": 0.9579017124091016
+        },
+        "best_mean_unknown_eer": {
+          "family": "annealing",
+          "experiment": "zero_margin_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+          "summary_file_relative": "results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/zero_annealing/zero_margin_v1_best.pth",
+          "eval_beta": null,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.11666666666666667,
+          "raw_auc": 0.9500478285782704,
+          "raw_genuine_mean": 0.2445068359375,
+          "raw_impostor_mean": 0.40303876996040344,
+          "available_g": [
+            1024,
+            128,
+            256,
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.03077175697865353,
+          "mean_stolen_eer": 0.12955665024630542,
+          "ctm": {
+            "G1024": {
+              "unknown_eer": 0.11559934318555008,
+              "unknown_auc": 0.9486754241926655,
+              "stolen_eer": 0.11559934318555008,
+              "stolen_auc": 0.9486754241926655,
+              "genuine_mean": 0.25206008553504944,
+              "unknown_mean": 0.4032171964645386,
+              "stolen_mean": 0.4032171964645386
+            },
+            "G128": {
+              "unknown_eer": 0.021839080459770115,
+              "unknown_auc": 0.9974345140354993,
+              "stolen_eer": 0.1651888341543514,
+              "stolen_auc": 0.9172378606615059,
+              "genuine_mean": 0.2549479305744171,
+              "unknown_mean": 0.49931368231773376,
+              "stolen_mean": 0.4054623246192932
+            },
+            "G256": {
+              "unknown_eer": 0.011658456486042693,
+              "unknown_auc": 0.9996493079990617,
+              "stolen_eer": 0.13825944170771756,
+              "stolen_auc": 0.9371096254593791,
+              "genuine_mean": 0.2503906190395355,
+              "unknown_mean": 0.4981674551963806,
+              "stolen_mean": 0.4046746790409088
+            },
+            "G512": {
+              "unknown_eer": 0.004761904761904762,
+              "unknown_auc": 0.9998131206505592,
+              "stolen_eer": 0.11247947454844007,
+              "stolen_auc": 0.9458323559308781,
+              "genuine_mean": 0.2523437440395355,
+              "unknown_mean": 0.49739229679107666,
+              "stolen_mean": 0.40296560525894165
+            },
+            "G768": {
+              "unknown_eer": 0.0,
+              "unknown_auc": 1.0,
+              "stolen_eer": 0.11625615763546798,
+              "stolen_auc": 0.948436547032606,
+              "genuine_mean": 0.25181668996810913,
+              "unknown_mean": 0.49561607837677,
+              "stolen_mean": 0.4028671383857727
+            }
+          },
+          "g512_unknown_eer": 0.004761904761904762,
+          "g512_stolen_eer": 0.11247947454844007,
+          "g512_unknown_auc": 0.9998131206505592,
+          "g512_stolen_auc": 0.9458323559308781,
+          "g768_unknown_eer": 0.0,
+          "g768_stolen_eer": 0.11625615763546798,
+          "g768_unknown_auc": 1.0,
+          "g768_stolen_auc": 0.948436547032606
+        },
+        "best_mean_stolen_eer": {
+          "family": "annealing",
+          "experiment": "stage_margin_decorr_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/results/stage_margin_decorr_eval/stage_margin_decorr_v1_test_summary.json",
+          "summary_file_relative": "results/stage_margin_decorr_eval/stage_margin_decorr_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/stage_margin_decorr/stage_margin_decorr_v1_best.pth",
+          "eval_beta": null,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.11030890804597701,
+          "raw_auc": 0.9557272424055829,
+          "raw_genuine_mean": 0.26088982820510864,
+          "raw_impostor_mean": 0.46554136276245117,
+          "available_g": [
+            1024,
+            128,
+            256,
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.04160919540229885,
+          "mean_stolen_eer": 0.12078817733990148,
+          "ctm": {
+            "G1024": {
+              "unknown_eer": 0.11822660098522167,
+              "unknown_auc": 0.9563073735241223,
+              "stolen_eer": 0.11822660098522167,
+              "stolen_auc": 0.9563073735241223,
+              "genuine_mean": 0.26714563369750977,
+              "unknown_mean": 0.4669317305088043,
+              "stolen_mean": 0.4669317305088043
+            },
+            "G128": {
+              "unknown_eer": 0.046469622331691295,
+              "unknown_auc": 0.9820228321213543,
+              "stolen_eer": 0.13645320197044336,
+              "stolen_auc": 0.9372941590429275,
+              "genuine_mean": 0.2684895694255829,
+              "unknown_mean": 0.5004682540893555,
+              "stolen_mean": 0.4694337546825409
+            },
+            "G256": {
+              "unknown_eer": 0.020689655172413793,
+              "unknown_auc": 0.9920251778872469,
+              "stolen_eer": 0.12512315270935961,
+              "stolen_auc": 0.9514129329892878,
+              "genuine_mean": 0.2712797522544861,
+              "unknown_mean": 0.49937719106674194,
+              "stolen_mean": 0.4672715365886688
+            },
+            "G512": {
+              "unknown_eer": 0.012807881773399015,
+              "unknown_auc": 0.9912772695285011,
+              "stolen_eer": 0.11050903119868637,
+              "stolen_auc": 0.9556458675424193,
+              "genuine_mean": 0.26556921005249023,
+              "unknown_mean": 0.4990538954734802,
+              "stolen_mean": 0.46772149205207825
+            },
+            "G768": {
+              "unknown_eer": 0.009852216748768473,
+              "unknown_auc": 0.9920853858784893,
+              "stolen_eer": 0.11362889983579638,
+              "stolen_auc": 0.9563312221440301,
+              "genuine_mean": 0.2669456899166107,
+              "unknown_mean": 0.4983291029930115,
+              "stolen_mean": 0.4673110842704773
+            }
+          },
+          "g512_unknown_eer": 0.012807881773399015,
+          "g512_stolen_eer": 0.11050903119868637,
+          "g512_unknown_auc": 0.9912772695285011,
+          "g512_stolen_auc": 0.9556458675424193,
+          "g768_unknown_eer": 0.009852216748768473,
+          "g768_stolen_eer": 0.11362889983579638,
+          "g768_unknown_auc": 0.9920853858784893,
+          "g768_stolen_auc": 0.9563312221440301
+        }
+      },
+      "chaotic_system": {
+        "best_raw_eer": {
+          "family": "chaotic_system",
+          "experiment": "chaotic_ic_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+          "summary_file_relative": "chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_ic/chaotic_ic_v1_best.pth",
+          "eval_beta": 30.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.10391522988505747,
+          "raw_auc": 0.959449832375479,
+          "raw_genuine_mean": 0.25478166341781616,
+          "raw_impostor_mean": 0.4428364336490631,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.005993431855500821,
+          "mean_stolen_eer": 0.1174055829228243,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.004269293924466338,
+              "unknown_auc": 0.9999343185550081,
+              "stolen_eer": 0.11543513957307061,
+              "stolen_auc": 0.9569200093830637,
+              "genuine_mean": 0.2613746225833893,
+              "unknown_mean": 0.49960681796073914,
+              "stolen_mean": 0.44393184781074524
+            },
+            "G768": {
+              "unknown_eer": 0.0077175697865353035,
+              "unknown_auc": 0.9999026507154587,
+              "stolen_eer": 0.119376026272578,
+              "stolen_auc": 0.9541676440691219,
+              "genuine_mean": 0.26214659214019775,
+              "unknown_mean": 0.4976951777935028,
+              "stolen_mean": 0.4434085786342621
+            }
+          },
+          "g512_unknown_eer": 0.004269293924466338,
+          "g512_stolen_eer": 0.11543513957307061,
+          "g512_unknown_auc": 0.9999343185550081,
+          "g512_stolen_auc": 0.9569200093830637,
+          "g768_unknown_eer": 0.0077175697865353035,
+          "g768_stolen_eer": 0.119376026272578,
+          "g768_unknown_auc": 0.9999026507154587,
+          "g768_stolen_auc": 0.9541676440691219
+        },
+        "best_mean_unknown_eer": {
+          "family": "chaotic_system",
+          "experiment": "chaotic_ic_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+          "summary_file_relative": "chaotic_system/results/chaotic_ic_eval/chaotic_ic_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_ic/chaotic_ic_v1_best.pth",
+          "eval_beta": 30.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.10391522988505747,
+          "raw_auc": 0.959449832375479,
+          "raw_genuine_mean": 0.25478166341781616,
+          "raw_impostor_mean": 0.4428364336490631,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.005993431855500821,
+          "mean_stolen_eer": 0.1174055829228243,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.004269293924466338,
+              "unknown_auc": 0.9999343185550081,
+              "stolen_eer": 0.11543513957307061,
+              "stolen_auc": 0.9569200093830637,
+              "genuine_mean": 0.2613746225833893,
+              "unknown_mean": 0.49960681796073914,
+              "stolen_mean": 0.44393184781074524
+            },
+            "G768": {
+              "unknown_eer": 0.0077175697865353035,
+              "unknown_auc": 0.9999026507154587,
+              "stolen_eer": 0.119376026272578,
+              "stolen_auc": 0.9541676440691219,
+              "genuine_mean": 0.26214659214019775,
+              "unknown_mean": 0.4976951777935028,
+              "stolen_mean": 0.4434085786342621
+            }
+          },
+          "g512_unknown_eer": 0.004269293924466338,
+          "g512_stolen_eer": 0.11543513957307061,
+          "g512_unknown_auc": 0.9999343185550081,
+          "g512_stolen_auc": 0.9569200093830637,
+          "g768_unknown_eer": 0.0077175697865353035,
+          "g768_stolen_eer": 0.119376026272578,
+          "g768_unknown_auc": 0.9999026507154587,
+          "g768_stolen_auc": 0.9541676440691219
+        },
+        "best_mean_stolen_eer": {
+          "family": "chaotic_system",
+          "experiment": "chaotic_zm_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system/results/chaotic_zm_eval/chaotic_zm_v1_test_summary.json",
+          "summary_file_relative": "chaotic_system/results/chaotic_zm_eval/chaotic_zm_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system/checkpoints/chaotic_zm/chaotic_zm_v1_best.pth",
+          "eval_beta": 27.63265306122449,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.10664511494252873,
+          "raw_auc": 0.9606497160645868,
+          "raw_genuine_mean": 0.2786295711994171,
+          "raw_impostor_mean": 0.49007245898246765,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.022742200328407226,
+          "mean_stolen_eer": 0.10689655172413792,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.03201970443349754,
+              "unknown_auc": 0.9952455234967551,
+              "stolen_eer": 0.10804597701149425,
+              "stolen_auc": 0.9580788177339902,
+              "genuine_mean": 0.28683966398239136,
+              "unknown_mean": 0.4990818202495575,
+              "stolen_mean": 0.4906086325645447
+            },
+            "G768": {
+              "unknown_eer": 0.013464696223316914,
+              "unknown_auc": 0.9958272734381108,
+              "stolen_eer": 0.10574712643678161,
+              "stolen_auc": 0.9621436390648214,
+              "genuine_mean": 0.2873387932777405,
+              "unknown_mean": 0.49901196360588074,
+              "stolen_mean": 0.4906942844390869
+            }
+          },
+          "g512_unknown_eer": 0.03201970443349754,
+          "g512_stolen_eer": 0.10804597701149425,
+          "g512_unknown_auc": 0.9952455234967551,
+          "g512_stolen_auc": 0.9580788177339902,
+          "g768_unknown_eer": 0.013464696223316914,
+          "g768_stolen_eer": 0.10574712643678161,
+          "g768_unknown_auc": 0.9958272734381108,
+          "g768_stolen_auc": 0.9621436390648214
+        }
+      },
+      "chaotic_system_1": {
+        "best_raw_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        },
+        "best_mean_unknown_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        },
+        "best_mean_stolen_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        }
+      }
+    },
+    "by_target_g": {
+      "G512": {
+        "best_unknown_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        },
+        "best_stolen_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        }
+      },
+      "G768": {
+        "best_unknown_eer": {
+          "family": "annealing",
+          "experiment": "zero_margin_v1",
+          "summary_file": "/root/autodl-tmp/cui/bio/results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+          "summary_file_relative": "results/zero_annealing_eval/zero_margin_v1_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/checkpoints/zero_annealing/zero_margin_v1_best.pth",
+          "eval_beta": null,
+          "hash_bit": 1024,
+          "raw_key": "raw_1024bit",
+          "raw_eer": 0.11666666666666667,
+          "raw_auc": 0.9500478285782704,
+          "raw_genuine_mean": 0.2445068359375,
+          "raw_impostor_mean": 0.40303876996040344,
+          "available_g": [
+            1024,
+            128,
+            256,
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.03077175697865353,
+          "mean_stolen_eer": 0.12955665024630542,
+          "ctm": {
+            "G1024": {
+              "unknown_eer": 0.11559934318555008,
+              "unknown_auc": 0.9486754241926655,
+              "stolen_eer": 0.11559934318555008,
+              "stolen_auc": 0.9486754241926655,
+              "genuine_mean": 0.25206008553504944,
+              "unknown_mean": 0.4032171964645386,
+              "stolen_mean": 0.4032171964645386
+            },
+            "G128": {
+              "unknown_eer": 0.021839080459770115,
+              "unknown_auc": 0.9974345140354993,
+              "stolen_eer": 0.1651888341543514,
+              "stolen_auc": 0.9172378606615059,
+              "genuine_mean": 0.2549479305744171,
+              "unknown_mean": 0.49931368231773376,
+              "stolen_mean": 0.4054623246192932
+            },
+            "G256": {
+              "unknown_eer": 0.011658456486042693,
+              "unknown_auc": 0.9996493079990617,
+              "stolen_eer": 0.13825944170771756,
+              "stolen_auc": 0.9371096254593791,
+              "genuine_mean": 0.2503906190395355,
+              "unknown_mean": 0.4981674551963806,
+              "stolen_mean": 0.4046746790409088
+            },
+            "G512": {
+              "unknown_eer": 0.004761904761904762,
+              "unknown_auc": 0.9998131206505592,
+              "stolen_eer": 0.11247947454844007,
+              "stolen_auc": 0.9458323559308781,
+              "genuine_mean": 0.2523437440395355,
+              "unknown_mean": 0.49739229679107666,
+              "stolen_mean": 0.40296560525894165
+            },
+            "G768": {
+              "unknown_eer": 0.0,
+              "unknown_auc": 1.0,
+              "stolen_eer": 0.11625615763546798,
+              "stolen_auc": 0.948436547032606,
+              "genuine_mean": 0.25181668996810913,
+              "unknown_mean": 0.49561607837677,
+              "stolen_mean": 0.4028671383857727
+            }
+          },
+          "g512_unknown_eer": 0.004761904761904762,
+          "g512_stolen_eer": 0.11247947454844007,
+          "g512_unknown_auc": 0.9998131206505592,
+          "g512_stolen_auc": 0.9458323559308781,
+          "g768_unknown_eer": 0.0,
+          "g768_stolen_eer": 0.11625615763546798,
+          "g768_unknown_auc": 1.0,
+          "g768_stolen_auc": 0.948436547032606
+        },
+        "best_stolen_eer": {
+          "family": "chaotic_system_1",
+          "experiment": "local_expansion_v2",
+          "summary_file": "/root/autodl-tmp/cui/bio/chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "summary_file_relative": "chaotic_system_1/results/local_expansion/local_expansion_v2_test_summary.json",
+          "model_weights": "/root/autodl-tmp/cui/bio/chaotic_system_1/checkpoints/local_expansion/local_expansion_v2_best.pth",
+          "eval_beta": 31.0,
+          "hash_bit": 1024,
+          "raw_key": "raw_hash",
+          "raw_eer": 0.09026580459770114,
+          "raw_auc": 0.9685231296182266,
+          "raw_genuine_mean": 0.24265602231025696,
+          "raw_impostor_mean": 0.48020684719085693,
+          "available_g": [
+            512,
+            768
+          ],
+          "mean_unknown_eer": 0.0011494252873563218,
+          "mean_stolen_eer": 0.09819376026272578,
+          "ctm": {
+            "G512": {
+              "unknown_eer": 0.0013136288998357964,
+              "unknown_auc": 0.9999867073266088,
+              "stolen_eer": 0.09638752052545156,
+              "stolen_auc": 0.9642149503479552,
+              "genuine_mean": 0.2599051296710968,
+              "unknown_mean": 0.499388724565506,
+              "stolen_mean": 0.4799184203147888
+            },
+            "G768": {
+              "unknown_eer": 0.0009852216748768472,
+              "unknown_auc": 0.9999953084682149,
+              "stolen_eer": 0.1,
+              "stolen_auc": 0.9641883650011729,
+              "genuine_mean": 0.25929439067840576,
+              "unknown_mean": 0.49859121441841125,
+              "stolen_mean": 0.47974029183387756
+            }
+          },
+          "g512_unknown_eer": 0.0013136288998357964,
+          "g512_stolen_eer": 0.09638752052545156,
+          "g512_unknown_auc": 0.9999867073266088,
+          "g512_stolen_auc": 0.9642149503479552,
+          "g768_unknown_eer": 0.0009852216748768472,
+          "g768_stolen_eer": 0.1,
+          "g768_unknown_auc": 0.9999953084682149,
+          "g768_stolen_auc": 0.9641883650011729
+        }
+      }
+    }
+  }
+}

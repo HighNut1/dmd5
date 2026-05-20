@@ -1,0 +1,1109 @@
+{
+  "FVC2002": {
+    "parsed": [
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_3.bmp",
+        "impression_id": "3",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_4.bmp",
+        "impression_id": "4",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_5.bmp",
+        "impression_id": "5",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_6.bmp",
+        "impression_id": "6",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_7.bmp",
+        "impression_id": "7",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/100_8.bmp",
+        "impression_id": "8",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:010",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/10_1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:010"
+      },
+      {
+        "finger_id": "DB1_A:010",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/10_2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:010"
+      },
+      {
+        "finger_id": "DB1_A:010",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/10_3.bmp",
+        "impression_id": "3",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:010"
+      },
+      {
+        "finger_id": "DB1_A:010",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB1_A/image/10_4.bmp",
+        "impression_id": "4",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:010"
+      }
+    ],
+    "unparsed": [
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_1.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_2.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_3.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_4.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_5.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_6.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_7.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t100_8.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t10_1.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t10_2.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t10_3.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002/DB2_A/feature/t10_4.bmp",
+        "impression_id": "",
+        "notes": "no reliable subject/finger/impression pattern found",
+        "parse_rule_used": "unparseable_filename_and_directory",
+        "subject_id": ""
+      }
+    ]
+  },
+  "FVC2004core": {
+    "parsed": [
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_3.bmp",
+        "impression_id": "3",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_4.bmp",
+        "impression_id": "4",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_5.bmp",
+        "impression_id": "5",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_6.bmp",
+        "impression_id": "6",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_7.bmp",
+        "impression_id": "7",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/001_8.bmp",
+        "impression_id": "8",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:001"
+      },
+      {
+        "finger_id": "FVC2004core:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:004"
+      },
+      {
+        "finger_id": "FVC2004core:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:004"
+      },
+      {
+        "finger_id": "FVC2004core:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_3.bmp",
+        "impression_id": "3",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:004"
+      },
+      {
+        "finger_id": "FVC2004core:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test/004_4.bmp",
+        "impression_id": "4",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004core:004"
+      }
+    ],
+    "unparsed": []
+  },
+  "FVC2004enhance": {
+    "parsed": [
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=aug1; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug2.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=aug2; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug3.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=aug3; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug4.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=aug4; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_aug5.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=aug5; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_1_orig.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=orig; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_aug1.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=aug1; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_aug2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=aug2; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_aug3.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=aug3; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_aug4.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=aug4; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_aug5.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=aug5; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      },
+      {
+        "finger_id": "FVC2004enhance:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train/002_2_orig.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=orig; source=plain FVC image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "FVC2004enhance:002"
+      }
+    ],
+    "unparsed": []
+  },
+  "FVC2004merge": {
+    "parsed": [],
+    "unparsed": [
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_5.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_6.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_7.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/001_8.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge/test/004_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      }
+    ]
+  },
+  "FVC2006": {
+    "parsed": [
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_1.bmp",
+        "impression_id": "1",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_10.bmp",
+        "impression_id": "10",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_11.bmp",
+        "impression_id": "11",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_12.bmp",
+        "impression_id": "12",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_2.bmp",
+        "impression_id": "2",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_3.bmp",
+        "impression_id": "3",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_4.bmp",
+        "impression_id": "4",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_5.bmp",
+        "impression_id": "5",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_6.bmp",
+        "impression_id": "6",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_7.bmp",
+        "impression_id": "7",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_8.bmp",
+        "impression_id": "8",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      },
+      {
+        "finger_id": "DB1_A:100",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006/DB1_A/feature/100_9.bmp",
+        "impression_id": "9",
+        "notes": "FVC-style finger/impression parsed; variant=none; source=derived/prefixed or copied feature image",
+        "parse_rule_used": "fvc_numeric_finger_impression_with_optional_aug",
+        "subject_id": "DB1_A:100"
+      }
+    ],
+    "unparsed": []
+  },
+  "NIST14": {
+    "parsed": [],
+    "unparsed": [
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000001.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000001"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000002.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000002"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000003.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000003"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000004.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000004"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000005.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000005"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000006.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000006"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000007.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000007"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000008.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000008"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000009.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000009"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000010.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000010"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000011.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000011"
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14/feature/bF0000012.bmp",
+        "impression_id": "",
+        "notes": "sequential record id found, but no reliable finger/impression grouping in path or filename",
+        "parse_rule_used": "nist14_sequential_record_id_only",
+        "subject_id": "record_0000012"
+      }
+    ]
+  },
+  "processed_test": {
+    "parsed": [
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_1.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_2.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_3.bmp",
+        "impression_id": "3",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_4.bmp",
+        "impression_id": "4",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_5.bmp",
+        "impression_id": "5",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_6.bmp",
+        "impression_id": "6",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_7.bmp",
+        "impression_id": "7",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:001",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/001_8.bmp",
+        "impression_id": "8",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:001"
+      },
+      {
+        "finger_id": "processed_test:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_1.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:004"
+      },
+      {
+        "finger_id": "processed_test:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_2.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:004"
+      },
+      {
+        "finger_id": "processed_test:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_3.bmp",
+        "impression_id": "3",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:004"
+      },
+      {
+        "finger_id": "processed_test:004",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/test/004_4.bmp",
+        "impression_id": "4",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_test:004"
+      }
+    ],
+    "unparsed": []
+  },
+  "processed_train": {
+    "parsed": [
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_aug1.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_aug2.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_aug3.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_aug4.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_aug5.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_1_orig.bmp",
+        "impression_id": "1",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_aug1.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_aug2.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_aug3.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_aug4.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_aug5.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      },
+      {
+        "finger_id": "processed_train:002",
+        "image_path": "/root/autodl-tmp/cui/bio/data/processed/train/002_2_orig.bmp",
+        "impression_id": "2",
+        "notes": "numeric finger/impression pattern parsed without explicit FVC token",
+        "parse_rule_used": "numeric_finger_impression_no_dataset_keyword",
+        "subject_id": "processed_train:002"
+      }
+    ],
+    "unparsed": []
+  },
+  "raw_FVC2004": {
+    "parsed": [],
+    "unparsed": [
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_5.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_6.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_7.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/100_8.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/10_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/10_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/10_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004/DB1_A/feature/10_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      }
+    ]
+  },
+  "raw_FVC2004merge": {
+    "parsed": [],
+    "unparsed": [
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_5.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_6.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_7.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/001_8.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/002_1.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/002_2.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/002_3.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      },
+      {
+        "finger_id": "",
+        "image_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge/002_4.bmp",
+        "impression_id": "",
+        "notes": "unreadable image",
+        "parse_rule_used": "none",
+        "subject_id": ""
+      }
+    ]
+  }
+}

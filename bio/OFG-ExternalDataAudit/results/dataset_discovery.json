@@ -1,0 +1,236 @@
+{
+  "data_root": "/root/autodl-tmp/cui/bio/data",
+  "dataset_count": 10,
+  "datasets": [
+    {
+      "dataset_name": "FVC2002",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 3381
+      },
+      "image_count": 3381,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/FVC2002",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2002",
+      "subdirectories": [
+        "DB1_A",
+        "DB1_A/feature",
+        "DB1_A/image",
+        "DB1_A/matches",
+        "DB1_A/minuate",
+        "DB1_B",
+        "DB1_B/image",
+        "DB2_A",
+        "DB2_A/feature",
+        "DB2_A/image",
+        "DB2_B",
+        "DB2_B/image",
+        "DB3_A",
+        "DB3_A/feature",
+        "DB3_A/image",
+        "DB3_B",
+        "DB3_B/image"
+      ]
+    },
+    {
+      "dataset_name": "FVC2004core",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 800
+      },
+      "image_count": 800,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/FVC2004core",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core",
+      "subdirectories": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "dataset_name": "FVC2004enhance",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 3360
+      },
+      "image_count": 3360,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/FVC2004enhance",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance",
+      "subdirectories": [
+        "train"
+      ]
+    },
+    {
+      "dataset_name": "FVC2004merge",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 800
+      },
+      "image_count": 800,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/FVC2004merge",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004merge",
+      "subdirectories": [
+        "test",
+        "train"
+      ]
+    },
+    {
+      "dataset_name": "FVC2006",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 4548
+      },
+      "image_count": 4548,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/FVC2006",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/FVC2006",
+      "subdirectories": [
+        "DB1_A",
+        "DB1_A/feature",
+        "DB1_A/image",
+        "DB2_A",
+        "DB2_A/feature",
+        "DB2_A/image",
+        "DB3_A",
+        "DB3_A/feature",
+        "DB3_A/image"
+      ]
+    },
+    {
+      "dataset_name": "NIST14",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 8181
+      },
+      "image_count": 8181,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/NIST14",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/NIST14",
+      "subdirectories": [
+        "feature"
+      ]
+    },
+    {
+      "dataset_name": "processed_test",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 240
+      },
+      "image_count": 240,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/test",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/test",
+      "subdirectories": []
+    },
+    {
+      "dataset_name": "processed_train",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 3360
+      },
+      "image_count": 3360,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "processed/train",
+      "root_path": "/root/autodl-tmp/cui/bio/data/processed/train",
+      "subdirectories": []
+    },
+    {
+      "dataset_name": "raw_FVC2004",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 4474
+      },
+      "image_count": 4474,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "raw/FVC2004",
+      "root_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004",
+      "subdirectories": [
+        "DB1_A",
+        "DB1_A/feature",
+        "DB1_A/feature13",
+        "DB1_A/image",
+        "DB1_A/true_pair",
+        "DB1_A/true_pair/14_1_14_3",
+        "DB1_A/true_pair/19_1_19_8",
+        "DB1_A/true_pair/19_4_19_8",
+        "DB1_A/true_pair/1_1_1_8",
+        "DB1_A/true_pair/20_3_20_6",
+        "DB1_A/true_pair/20_3_20_8",
+        "DB1_A/true_pair/22_2_22_8",
+        "DB1_A/true_pair/29_3_29_6",
+        "DB1_A/true_pair/2_1_2_4",
+        "DB1_A/true_pair/2_4_2_8",
+        "DB1_A/true_pair/34_1_34_3",
+        "DB1_A/true_pair/39_6_39_7",
+        "DB1_A/true_pair/40_3_40_5",
+        "DB1_A/true_pair/47_1_47_3",
+        "DB1_A/true_pair/54_1_54_3",
+        "DB1_A/true_pair/54_3_54_8",
+        "DB1_A/true_pair/57_1_57_2",
+        "DB1_A/true_pair/63_1_63_4",
+        "DB1_A/true_pair/63_2_63_3",
+        "DB1_A/true_pair/63_2_63_4",
+        "DB1_A/true_pair/63_3_63_4",
+        "DB1_A/true_pair/63_4_63_7",
+        "DB1_A/true_pair/63_4_63_8",
+        "DB1_A/true_pair/64_1_64_3",
+        "DB1_A/true_pair/64_3_64_4",
+        "DB1_A/true_pair/68_3_68_8",
+        "DB1_A/true_pair/72_1_72_6",
+        "DB1_A/true_pair/75_3_75_7",
+        "DB1_A/true_pair/78_2_78_4",
+        "DB1_A/true_pair/82_2_82_3",
+        "DB1_A/true_pair/88_1_88_8",
+        "DB1_B",
+        "DB1_B/feature",
+        "DB1_B/image",
+        "DB2_A",
+        "DB2_A/feature",
+        "DB2_A/feature13",
+        "DB2_A/image",
+        "DB2_B",
+        "DB2_B/image",
+        "DB3_A",
+        "DB3_A/feature",
+        "DB3_A/feature13",
+        "DB3_A/image",
+        "DB3_B",
+        "DB3_B/image"
+      ]
+    },
+    {
+      "dataset_name": "raw_FVC2004merge",
+      "discovery_reason": "keyword_or_image_volume",
+      "file_extensions": {
+        ".bmp": 800
+      },
+      "image_count": 800,
+      "license_files": [],
+      "license_status": "unknown",
+      "manual_license_check_required": true,
+      "relative_root": "raw/FVC2004merge",
+      "root_path": "/root/autodl-tmp/cui/bio/data/raw/FVC2004merge",
+      "subdirectories": []
+    }
+  ]
+}

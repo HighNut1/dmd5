@@ -1,0 +1,11 @@
+{
+  "group": "E2_all_tiny_external",
+  "full1024_gate_eer": 0.07799671592775041,
+  "allpairs_eer": 0.09346264367816091,
+  "overlap_proxy": 0.05859375,
+  "final_d4_eer": 0.07344991789819376,
+  "unknown_key_eer": 4.926108374384236e-06,
+  "revocation": 0.4100833085179329,
+  "delta_final_d4": 0.0005566502463054124,
+  "deploy_candidate": false
+}

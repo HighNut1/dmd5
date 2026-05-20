@@ -1,0 +1,29 @@
+{
+  "target_group": "F4_Gated_Fusion_Light_CTM",
+  "target_checkpoint": "epoch3",
+  "target_train_embeddings_found": true,
+  "target_test_embeddings_found": true,
+  "target_train_embeddings_path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/embeddings/F4_Gated_Fusion_Light_CTM_epoch3/train_embeddings.npz",
+  "target_test_embeddings_path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/v1/embeddings/F4_Gated_Fusion_Light_CTM_epoch3/test_embeddings.npz",
+  "used_fields": {
+    "z_global": "z_global",
+    "soft_global": "soft_global",
+    "hard_global": "hard_global",
+    "labels": "labels",
+    "finger_ids": "finger_ids",
+    "paths": "paths",
+    "order_ids": "order_ids"
+  },
+  "hard_global_reconstructed_from_z": false,
+  "soft_global_reconstructed_from_z": false,
+  "num_train_samples": 3360,
+  "num_test_samples": 240,
+  "summary_reported_global_ctm": 0.07198275862068965,
+  "summary_reported_global_gate": 0.07758800287356322,
+  "summary_reported_global_allpairs": 0.09173850574712644,
+  "summary_reported_global_overlap": 0.05585937499999982,
+  "summary_reported_fused_ctm": 0.0755952380952381,
+  "summary_reported_fused_bit_flip": 0.38235270182291664,
+  "reexported_global_embeddings": false,
+  "notes": "Exact v1 embedding NPZ was used read-only; no re-export was required."
+}

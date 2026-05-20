@@ -1,0 +1,23 @@
+{
+  "scenario": "genuine",
+  "select_bits_G": 768,
+  "num_records": 210,
+  "distance_mean": 0.27020710706710815,
+  "distance_std": 0.06927713006734848,
+  "distance_min": 0.0924479141831398,
+  "distance_max": 0.4635416567325592,
+  "distance_median": 0.2708333432674408,
+  "details_file": "/root/autodl-tmp/cui/bio/results/EA_CTM/genuine_details_G768.json",
+  "stats": {
+    "num_genuine": 210,
+    "num_impostor": 0,
+    "genuine_mean": 0.27020710706710815,
+    "genuine_std": 0.06927713006734848,
+    "genuine_min": 0.0924479141831398,
+    "genuine_max": 0.4635416567325592,
+    "impostor_mean": null,
+    "impostor_std": null,
+    "impostor_min": null,
+    "impostor_max": null
+  }
+}

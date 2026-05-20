@@ -1,0 +1,13 @@
+{
+  "group": "S3_head_score_probe",
+  "tag": "step4",
+  "checkpoint": "/root/autodl-tmp/cui/bio/newtry/OFGScoreTeacherDistill-v1/checkpoints/S3_head_score_probe_step4.pth",
+  "final_d4_eer": 0.07257471264367815,
+  "delta_final_d4": -0.00031855500821019456,
+  "full1024_gate_eer": 0.07832512315270936,
+  "allpairs_eer": 0.09306752873563219,
+  "overlap_proxy": 0.056640625,
+  "unknown_key_eer": 3.284072249589491e-06,
+  "revocation": 0.4100434768199921,
+  "deploy_candidate": false
+}

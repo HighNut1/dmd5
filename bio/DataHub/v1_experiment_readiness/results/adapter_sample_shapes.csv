@@ -1,0 +1,7 @@
+adapter,case_name,manifest,dataset_length,image_shape,label,dataset_name,global_finger_id,finite,passed,ori_sin_shape,ori_cos_shape,quality_shape,sample_index,view1_shape,view2_shape
+standard_rgb_dataset,standard_fvc2004_current_finetune_train,fvc2004_current_finetune_train,3360,"[3, 224, 224]",240,FVC2004train,FVC2004train::train::002,True,True,,,,,,
+standard_rgb_dataset,standard_external_supervised_train,external_supervised_train_split,6937,"[3, 224, 224]",99,FVC2002,FVC2002::DB1_A::100,True,True,,,,,,
+ofg_prior_dataset,ofg_fvc2004_current_finetune_train,fvc2004_current_finetune_train,3360,"[3, 224, 224]",240,FVC2004train,FVC2004train::train::002,True,True,"[1, 224, 224]","[1, 224, 224]","[1, 224, 224]",,,
+ofg_prior_dataset,ofg_fvc2004_current_final_test,fvc2004_current_final_test,240,"[3, 224, 224]",210,FVC2004test,FVC2004test::test::001,True,True,"[1, 224, 224]","[1, 224, 224]","[1, 224, 224]",,,
+ssl_pair_dataset,ssl_external_ssl_train,external_ssl_train_split,16101,,,FVC2002,FVC2002::DB1_A::100,True,True,,,,0,"[3, 224, 224]","[3, 224, 224]"
+ssl_pair_dataset,ssl_external_ssl_train_nist14,external_ssl_train_split,16101,,,NIST14,,True,True,,,,7929,"[3, 224, 224]","[3, 224, 224]"

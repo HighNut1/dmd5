@@ -1,0 +1,135 @@
+{
+  "bit_index_correlations": {
+    "corr(bit_index, train_genuine_flip_rate)": 0.012935955688720791,
+    "corr(bit_index, test_genuine_flip_rate)": -0.037980465451247204,
+    "corr(bit_index, train_impostor_diff_rate)": -0.023035989477521845,
+    "corr(bit_index, test_impostor_diff_rate)": -0.013801685139775425,
+    "corr(bit_index, train_confidence_mean)": 0.014350849526442647,
+    "corr(bit_index, test_confidence_mean)": 0.02054627962844557,
+    "corr(bit_index, train_stable_discriminative_score)": -0.028057835622951603,
+    "corr(bit_index, test_stable_discriminative_score)": 0.02114364851975589
+  },
+  "selector_frequency_correlations": {
+    "A_best": {
+      "corr(selected_frequency, bit_index)": -0.02825974089903337,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.01000507485136625,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.009205459524816169,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.004316950722588971,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.02139776003317707,
+      "corr(selected_frequency, train_confidence_mean)": -0.022257604438899715,
+      "corr(selected_frequency, test_confidence_mean)": -0.006588447253958848,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.007124097063133147,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.017733057386480927
+    },
+    "old_constant_current": {
+      "corr(selected_frequency, bit_index)": -0.7664120347360802,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.006698814869506617,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.005867404690940814,
+      "corr(selected_frequency, train_impostor_diff_rate)": -0.033560157565709584,
+      "corr(selected_frequency, test_impostor_diff_rate)": -0.04427400034576082,
+      "corr(selected_frequency, train_confidence_mean)": 0.03044232928093932,
+      "corr(selected_frequency, test_confidence_mean)": 0.025812877309962835,
+      "corr(selected_frequency, train_stable_discriminative_score)": -0.03458839005476224,
+      "corr(selected_frequency, test_stable_discriminative_score)": -0.062024606744034594
+    },
+    "constant_fixed_pure_chaos_when_constant": {
+      "corr(selected_frequency, bit_index)": -0.02825974089903337,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.01000507485136625,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.009205459524816169,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.004316950722588971,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.02139776003317707,
+      "corr(selected_frequency, train_confidence_mean)": -0.022257604438899715,
+      "corr(selected_frequency, test_confidence_mean)": -0.006588447253958848,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.007124097063133147,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.017733057386480927
+    },
+    "constant_fixed_average_tie": {
+      "corr(selected_frequency, bit_index)": -0.008063145076906144,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.014412315745697023,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.04142589035341792,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.017669976084240275,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.02401766570872441,
+      "corr(selected_frequency, train_confidence_mean)": 0.013642217829658724,
+      "corr(selected_frequency, test_confidence_mean)": -0.013809649988606062,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.022627174073686133,
+      "corr(selected_frequency, test_stable_discriminative_score)": -0.011711793339032193
+    },
+    "constant_fixed_stable_fixed_rank": {
+      "corr(selected_frequency, bit_index)": -0.02825974089903337,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.01000507485136625,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.009205459524816169,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.004316950722588971,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.02139776003317707,
+      "corr(selected_frequency, train_confidence_mean)": -0.022257604438899715,
+      "corr(selected_frequency, test_confidence_mean)": -0.006588447253958848,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.007124097063133147,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.017733057386480927
+    },
+    "train_global_current": {
+      "corr(selected_frequency, bit_index)": -0.04324322651464956,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.21763460535011006,
+      "corr(selected_frequency, test_genuine_flip_rate)": -0.15083995125253155,
+      "corr(selected_frequency, train_impostor_diff_rate)": -0.12566124250323046,
+      "corr(selected_frequency, test_impostor_diff_rate)": -0.11755979693145305,
+      "corr(selected_frequency, train_confidence_mean)": 0.4173509475500574,
+      "corr(selected_frequency, test_confidence_mean)": 0.3075764758102774,
+      "corr(selected_frequency, train_stable_discriminative_score)": -0.0821141923649246,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.0045247129419812805
+    },
+    "train_global_fixed": {
+      "corr(selected_frequency, bit_index)": -0.04324322651464956,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.21763460535011006,
+      "corr(selected_frequency, test_genuine_flip_rate)": -0.15083995125253155,
+      "corr(selected_frequency, train_impostor_diff_rate)": -0.12566124250323046,
+      "corr(selected_frequency, test_impostor_diff_rate)": -0.11755979693145305,
+      "corr(selected_frequency, train_confidence_mean)": 0.4173509475500574,
+      "corr(selected_frequency, test_confidence_mean)": 0.3075764758102774,
+      "corr(selected_frequency, train_stable_discriminative_score)": -0.0821141923649246,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.0045247129419812805
+    },
+    "shuffled_train_fixed_seed20": {
+      "corr(selected_frequency, bit_index)": -0.029881798584512297,
+      "corr(selected_frequency, train_genuine_flip_rate)": 0.021807356993858176,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.01068892692417218,
+      "corr(selected_frequency, train_impostor_diff_rate)": -0.010183511822043445,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.0014119774442112492,
+      "corr(selected_frequency, train_confidence_mean)": -0.028952251737317466,
+      "corr(selected_frequency, test_confidence_mean)": -0.007455806973442613,
+      "corr(selected_frequency, train_stable_discriminative_score)": -0.016363807194211873,
+      "corr(selected_frequency, test_stable_discriminative_score)": -0.00908081586451983
+    },
+    "random_fixed_seed5": {
+      "corr(selected_frequency, bit_index)": -0.005114008783157624,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.017842312469768917,
+      "corr(selected_frequency, test_genuine_flip_rate)": -0.055125836302597195,
+      "corr(selected_frequency, train_impostor_diff_rate)": -0.010568012777544478,
+      "corr(selected_frequency, test_impostor_diff_rate)": -0.031822081528215765,
+      "corr(selected_frequency, train_confidence_mean)": 0.007050882753766908,
+      "corr(selected_frequency, test_confidence_mean)": 0.03140994661020058,
+      "corr(selected_frequency, train_stable_discriminative_score)": -0.007019114766480363,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.015760312575045857
+    },
+    "random_fixed_seed20260504": {
+      "corr(selected_frequency, bit_index)": -0.0241875927281271,
+      "corr(selected_frequency, train_genuine_flip_rate)": -0.010937764937373938,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.029135074728737824,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.004312444790656615,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.009748568932427742,
+      "corr(selected_frequency, train_confidence_mean)": 0.009718921933629814,
+      "corr(selected_frequency, test_confidence_mean)": 0.003217508873430311,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.007348815693113732,
+      "corr(selected_frequency, test_stable_discriminative_score)": -0.01728150119852234
+    },
+    "inverted_train_fixed": {
+      "corr(selected_frequency, bit_index)": -0.004685360108364062,
+      "corr(selected_frequency, train_genuine_flip_rate)": 0.323204745595248,
+      "corr(selected_frequency, test_genuine_flip_rate)": 0.28796667019056704,
+      "corr(selected_frequency, train_impostor_diff_rate)": 0.3578855711346897,
+      "corr(selected_frequency, test_impostor_diff_rate)": 0.33243666081139517,
+      "corr(selected_frequency, train_confidence_mean)": -0.5900897346286368,
+      "corr(selected_frequency, test_confidence_mean)": -0.4866512658886727,
+      "corr(selected_frequency, train_stable_discriminative_score)": 0.30687717662856817,
+      "corr(selected_frequency, test_stable_discriminative_score)": 0.128114629382013
+    }
+  }
+}

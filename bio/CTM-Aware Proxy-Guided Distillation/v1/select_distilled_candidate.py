@@ -1,0 +1,1 @@
+PRIORITY = ["strong_distillation_success", "moderate_distillation_success", "strict_deploy", "effective_distillation_progress", "teacher_fit_but_geometry_failed", "ctm_improved_but_geometry_failed", "teacher_not_learned", "not_candidate", "unsafe_progress"]

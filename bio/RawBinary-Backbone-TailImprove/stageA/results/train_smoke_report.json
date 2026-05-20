@@ -1,0 +1,13 @@
+{
+  "train_smoke_attempted": true,
+  "train_smoke_status": "success",
+  "checkpoint_loaded": true,
+  "num_batches_run": 20,
+  "loss_initial": 9.562748908996582,
+  "loss_final": 4.130665302276611,
+  "smoke_checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/checkpoints/original_loss_smoke_last.pth",
+  "smoke_embedding_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/embeddings/original_loss_smoke_test_embeddings.npz",
+  "smoke_full1024_eer": 0.2315270935960591,
+  "failure_reason": "",
+  "recommendation_for_stageB": "如果需要继续训练，请保持 stageA 这种本地 wrapper 方式，不要直接运行会写回旧目录的老脚本。"
+}

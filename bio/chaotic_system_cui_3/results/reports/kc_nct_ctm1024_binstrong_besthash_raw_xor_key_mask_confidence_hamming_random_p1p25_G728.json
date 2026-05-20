@@ -1,0 +1,189 @@
+{
+  "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3/checkpoints/kc_nct_ctm1024_binstrong_stage1_best.pth",
+  "stage": "stage1",
+  "epoch": 1,
+  "best_metric": 0.22085385878489328,
+  "embeddings_path": "bio/chaotic_system_cui_3/results/embeddings_best_hash/test_embeddings.npz",
+  "num_records": 240,
+  "num_users": 30,
+  "template_dim": 1024,
+  "select_bits": 728,
+  "template_mode": "raw_xor_key_mask",
+  "distance_mode": "confidence_hamming",
+  "selector_mode": "random",
+  "selector_pool_factor": 2.0,
+  "confidence_power": 1.25,
+  "selector_score_source": null,
+  "chaos_master_key": "chaotic_system_cui_3_kc_nct_v1",
+  "ctm_master_key": "chaotic_system_cui_3_kc_nct_v1::ctm",
+  "ctm": {
+    "basic_ctm": {
+      "positive": {
+        "mean": 0.12097056955099106,
+        "std": 0.08090607076883316,
+        "min": 0.0031943530775606632,
+        "max": 0.4554075598716736,
+        "median": 0.10442762076854706,
+        "num": 840
+      },
+      "impostor": {
+        "mean": 0.5002838969230652,
+        "std": 0.02636786364018917,
+        "min": 0.38296476006507874,
+        "max": 0.6136289834976196,
+        "median": 0.5002608895301819,
+        "num": 27840
+      },
+      "eer": 0.00021551724137931034,
+      "auc": 0.9999063526272578,
+      "eer_threshold": 0.40573179721832275,
+      "margin": 0.37931331992149353
+    },
+    "same_key": {
+      "positive": {
+        "mean": 0.12154488265514374,
+        "std": 0.07277405261993408,
+        "min": 0.01038703229278326,
+        "max": 0.40573179721832275,
+        "median": 0.10733828693628311,
+        "num": 210
+      },
+      "impostor": {
+        "mean": 0.4123513102531433,
+        "std": 0.11457367241382599,
+        "min": 0.0183673407882452,
+        "max": 0.6968698501586914,
+        "median": 0.42932969331741333,
+        "num": 6090
+      },
+      "eer": 0.08604269293924466,
+      "auc": 0.9720337790288529,
+      "eer_threshold": 0.23257873952388763,
+      "margin": 0.2908064126968384
+    },
+    "unknown_key": {
+      "positive": {
+        "mean": 0.12154488265514374,
+        "std": 0.07277405261993408,
+        "min": 0.01038703229278326,
+        "max": 0.40573179721832275,
+        "median": 0.10733828693628311,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.4983173906803131,
+        "std": 0.027320286259055138,
+        "min": 0.4079296290874481,
+        "max": 0.6113019585609436,
+        "median": 0.49781712889671326,
+        "num": 6090
+      },
+      "eer": 0.0,
+      "auc": 1.0,
+      "eer_threshold": 0.40573179721832275,
+      "margin": 0.37677252292633057
+    },
+    "stolen_key": {
+      "positive": {
+        "mean": 0.12154488265514374,
+        "std": 0.07277405261993408,
+        "min": 0.01038703229278326,
+        "max": 0.40573179721832275,
+        "median": 0.10733828693628311,
+        "num": 210
+      },
+      "attack": {
+        "mean": 0.4123513102531433,
+        "std": 0.11457367241382599,
+        "min": 0.0183673407882452,
+        "max": 0.6968698501586914,
+        "median": 0.42932969331741333,
+        "num": 6090
+      },
+      "eer": 0.08604269293924466,
+      "auc": 0.9720337790288529,
+      "eer_threshold": 0.23257873952388763,
+      "margin": 0.2908064126968384
+    },
+    "revocation": {
+      "same_version_genuine": {
+        "mean": 0.12154488265514374,
+        "std": 0.07277405261993408,
+        "min": 0.01038703229278326,
+        "max": 0.40573179721832275,
+        "median": 0.10733828693628311,
+        "num": 210
+      },
+      "mated_cross_version": {
+        "mean": 0.5003094673156738,
+        "std": 0.027045559138059616,
+        "min": 0.4338515102863312,
+        "max": 0.5851377248764038,
+        "median": 0.49813148379325867,
+        "num": 210
+      },
+      "non_mated_cross_version": {
+        "mean": 0.5008131861686707,
+        "std": 0.025990011170506477,
+        "min": 0.4062069058418274,
+        "max": 0.6009817719459534,
+        "median": 0.5007151365280151,
+        "num": 6090
+      },
+      "cross_version_eer": 0.4779967159277504,
+      "cross_version_auc": 0.518390022675737,
+      "unlinkability_score": 0.3787645697593689
+    }
+  },
+  "distance_note": "template_mode=raw_xor_key_mask, distance_mode=confidence_hamming, selector_mode=random: build a binary pool, then CTM user/version-specific bit selection and matching.",
+  "distance_summary": {
+    "basic_ctm_genuine": {
+      "mean": 0.12097056955099106,
+      "std": 0.08090607076883316,
+      "min": 0.0031943530775606632,
+      "max": 0.4554075598716736,
+      "median": 0.10442762076854706,
+      "num": 840
+    },
+    "basic_ctm_impostor": {
+      "mean": 0.5002838969230652,
+      "std": 0.02636786364018917,
+      "min": 0.38296476006507874,
+      "max": 0.6136289834976196,
+      "median": 0.5002608895301819,
+      "num": 27840
+    },
+    "same_key_genuine": {
+      "mean": 0.12154488265514374,
+      "std": 0.07277405261993408,
+      "min": 0.01038703229278326,
+      "max": 0.40573179721832275,
+      "median": 0.10733828693628311,
+      "num": 210
+    },
+    "same_key_impostor": {
+      "mean": 0.4123513102531433,
+      "std": 0.11457367241382599,
+      "min": 0.0183673407882452,
+      "max": 0.6968698501586914,
+      "median": 0.42932969331741333,
+      "num": 6090
+    },
+    "unknown_attack": {
+      "mean": 0.4983173906803131,
+      "std": 0.027320286259055138,
+      "min": 0.4079296290874481,
+      "max": 0.6113019585609436,
+      "median": 0.49781712889671326,
+      "num": 6090
+    },
+    "stolen_attack": {
+      "mean": 0.4123513102531433,
+      "std": 0.11457367241382599,
+      "min": 0.0183673407882452,
+      "max": 0.6968698501586914,
+      "median": 0.42932969331741333,
+      "num": 6090
+    }
+  }
+}

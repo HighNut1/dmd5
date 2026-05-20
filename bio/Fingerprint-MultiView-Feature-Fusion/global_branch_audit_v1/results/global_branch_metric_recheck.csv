@@ -1,0 +1,2 @@
+global_full1024_gate_eer,global_allpairs_eer,global_overlap_proxy,global_genuine_mean,global_impostor_mean,global_gap,global_auc,global_gate_pass,global_allpairs_pass,global_overlap_pass
+0.07758800287356322,0.09173850574712644,0.05585937499999982,0.2627836763858795,0.4685945212841034,0.20581084489822388,0.9679159183429119,true,true,true

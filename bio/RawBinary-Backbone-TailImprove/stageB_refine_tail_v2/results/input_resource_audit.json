@@ -1,0 +1,214 @@
+{
+  "resource_status": {
+    "pareto_master_table_v1_1_csv": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_1.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "pareto_v1_1_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_v1_1_decision_report.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "pareto_report_v1_1_md": {
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report_v1_1.md",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "best_aligned_candidate_json": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_loader_align/results/best_aligned_candidate.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "loader_align_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_loader_align/results/loader_align_decision_report.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "best_freezebn_candidate_json": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/best_freezebn_candidate.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_freezebn_v3_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/stageB_freezebn_v3_summary.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_freezebn_v3_trace_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/results/checkpoint_trace_eval.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_freezebn_v3_checkpoint_dir": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/checkpoints",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    },
+    "best_tail_candidate_json": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/best_tail_candidate.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_refine_tail_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/stageB_refine_tail_summary.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_refine_tail_trace_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/checkpoint_trace_eval.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_refine_tail_d4_selected_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/results/d4_selected_bit_drift.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageB_refine_tail_checkpoint_dir": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/checkpoints",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    },
+    "stageA_summary_csv": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_summary.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "stageA_decision_report_json": {
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/stageA_decision_report.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "baseline_train_embedding_path": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "baseline_test_embedding_path": {
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "final_d4_results_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_results.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "final_d4_config_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "final_d4_manifest_json": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_manifest.json",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "final_d4_selected_bits_csv": {
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "exists": true,
+      "is_file": true,
+      "is_dir": false
+    },
+    "train_data_root": {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    },
+    "test_data_root": {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/test",
+      "exists": true,
+      "is_file": false,
+      "is_dir": true
+    }
+  },
+  "a_checkpoint_selection": {
+    "selected_checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/checkpoints/Trace_S4_like_batch20.pth",
+    "selected_reason": "matched best_freezebn_candidate.json group=Trace_S4_like tag=batch20",
+    "all_candidates": [
+      {
+        "checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/checkpoints/Trace_S4_like_batch20.pth",
+        "source": "best_freezebn_candidate_json->trace_csv",
+        "exists": true
+      },
+      {
+        "checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_freezebn_v3/checkpoints/Trace_S4_like_batch20.pth",
+        "source": "checkpoint_dir_name_match",
+        "exists": true
+      }
+    ],
+    "found": true
+  },
+  "b_checkpoint_selection": {
+    "selected_checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/checkpoints/T5_b20_rank_imp005_batch10.pth",
+    "selected_reason": "prefer T5_b20_rank_imp005 checkpoint with matching gate/overlap/CTM metrics; batch10 > last > batch5",
+    "selected_group_name": "T5_b20_rank_imp005",
+    "selected_checkpoint_tag": "batch10",
+    "all_candidates": [
+      {
+        "group_name": "T5_b20_rank_imp005",
+        "checkpoint_tag": "batch10",
+        "checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/checkpoints/T5_b20_rank_imp005_batch10.pth",
+        "full1024_gate_eer": 0.07816091954022988,
+        "allpairs_eer": 0.09281609195402299,
+        "overlap_proxy": 0.05576171874999991,
+        "frozen_d4_stolen_eer": 0.07296880131362889,
+        "recomputed_d4_stolen_eer": 0.07400656814449917,
+        "bit_flip_vs_R0": 0.010017903645833333,
+        "notes": "light tail refine from FreezeBN batch20; prebinary export only",
+        "exists": true
+      },
+      {
+        "group_name": "T5_b20_rank_imp005",
+        "checkpoint_tag": "batch5",
+        "checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/checkpoints/T5_b20_rank_imp005_batch5.pth",
+        "full1024_gate_eer": 0.07898193760262726,
+        "allpairs_eer": 0.09306752873563219,
+        "overlap_proxy": 0.056689453124999956,
+        "frozen_d4_stolen_eer": 0.07300164203612479,
+        "recomputed_d4_stolen_eer": 0.07399178981937603,
+        "bit_flip_vs_R0": 0.009549967447916667,
+        "notes": "light tail refine from FreezeBN batch20; prebinary export only",
+        "exists": true
+      },
+      {
+        "group_name": "T5_b20_rank_imp005",
+        "checkpoint_tag": "last",
+        "checkpoint_path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail/checkpoints/T5_b20_rank_imp005_last.pth",
+        "full1024_gate_eer": 0.07816091954022988,
+        "allpairs_eer": 0.09281609195402299,
+        "overlap_proxy": 0.05576171874999991,
+        "frozen_d4_stolen_eer": 0.07296880131362889,
+        "recomputed_d4_stolen_eer": 0.07400656814449917,
+        "bit_flip_vs_R0": 0.010017903645833333,
+        "notes": "light tail refine from FreezeBN batch20; prebinary export only",
+        "exists": true
+      }
+    ],
+    "found": true
+  },
+  "interpolation_skipped_missing_B": false
+}

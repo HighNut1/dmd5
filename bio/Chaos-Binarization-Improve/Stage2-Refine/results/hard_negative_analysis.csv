@@ -1,0 +1,9 @@
+group_name,hard_negative,hard_negative_topk,hard_negative_prob,random_negative_prob,num_hard_negative_users_per_user,train_hard_negative_distance_mean_before,train_hard_negative_distance_mean_after,train_hard_negative_distance_p5_before,train_hard_negative_distance_p5_after,test_impostor_p5,test_impostor_p1,interpretation
+R0,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.333984375,0.2587890625,hard negative not used
+C2_base_repro,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.3232421875,0.242568359375,hard negative not used
+C2_rho005,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.32514648437500004,0.244140625,hard negative not used
+C2_rho002,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.3330078125,0.255859375,hard negative not used
+C2_alpha01,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.3291015625,0.248046875,hard negative not used
+C1_alpha01,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.330078125,0.25,hard negative not used
+C2_preserve03,False,0,0.0,1.0,0.0,nan,nan,nan,nan,0.330078125,0.2509765625,hard negative not used
+C2_hardneg,True,10,0.5,0.5,10.0,0.41972681879997253,0.4277750253677368,0.380859375,0.396484375,0.33984375,0.259765625,hard negative raised sampled low-tail distances

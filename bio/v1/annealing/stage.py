@@ -1,0 +1,301 @@
+import os
+os.environ["OMP_NUM_THREADS"] = "1"
+
+import sys
+import time
+import json
+import math
+import random
+from pathlib import Path
+
+import numpy as np
+import torch
+import torch.optim as optim
+
+# ============================================================
+# 0. 路径配置
+# ============================================================
+CURRENT_DIR = Path(__file__).resolve().parent
+BIO_ROOT = CURRENT_DIR.parent   # .../bio
+
+DATASET_DIR = BIO_ROOT / "dataProject"
+MODEL_DIR = BIO_ROOT / "models" / "backbone" / "resnet34"
+CHECKPOINT_DIR = BIO_ROOT / "checkpoints" / "stage_annealing"
+
+sys.path.append(str(DATASET_DIR))
+sys.path.append(str(MODEL_DIR))
+
+from dataset import get_dataloaders
+from model import FingerprintHashNet, HashLoss
+
+CHECKPOINT_DIR.mkdir(parents=True, exist_ok=True)
+
+# ============================================================
+# 1. 基础配置
+# ============================================================
+EPOCHS = 50
+BATCH_SIZE = 16
+LEARNING_RATE = 1e-4
+WEIGHT_DECAY = 1e-5
+SEED = 42
+
+HASH_BIT = 1024
+PRETRAINED = True
+
+# 损失函数权重
+ALPHA_2 = 0.01   # 二值逼近损失
+ALPHA_3 = 0.01   # 比特平衡损失
+
+# ============================================================
+# 2. 分段退火配置
+# ============================================================
+# 每一段单独线性变化
+# 例子含义：
+#   1~10   epoch: beta 从 1.0 线性到 2.0
+#   11~25  epoch: beta 从 2.0 线性到 10.0
+#   26~40  epoch: beta 从 10.0 线性到 30.0
+#   41~50  epoch: beta 从 30.0 线性到 50.0
+ANNEALING_STAGES = [
+    {"start_epoch": 1,  "end_epoch": 10, "beta_start": 1.0,  "beta_end": 2.0},
+    {"start_epoch": 11, "end_epoch": 25, "beta_start": 2.0,  "beta_end": 10.0},
+    {"start_epoch": 26, "end_epoch": 40, "beta_start": 10.0, "beta_end": 30.0},
+    {"start_epoch": 41, "end_epoch": 50, "beta_start": 30.0, "beta_end": 50.0},
+]
+
+EXPERIMENT_NAME = "stage_annealing_v1"
+
+# ============================================================
+# 3. 工具函数
+# ============================================================
+def set_seed(seed: int = 42):
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed(seed)
+        torch.cuda.manual_seed_all(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
+
+
+def validate_annealing_stages(stages, total_epochs: int):
+    """
+    检查分段配置是否连续、合法。
+    """
+    if not stages:
+        raise ValueError("ANNEALING_STAGES 不能为空")
+
+    stages = sorted(stages, key=lambda x: x["start_epoch"])
+
+    expected_start = 1
+    for i, stage in enumerate(stages):
+        s = int(stage["start_epoch"])
+        e = int(stage["end_epoch"])
+        bs = float(stage["beta_start"])
+        be = float(stage["beta_end"])
+
+        if s != expected_start:
+            raise ValueError(
+                f"分段不连续：第 {i+1} 段 start_epoch={s}，但期望从 {expected_start} 开始"
+            )
+        if e < s:
+            raise ValueError(
+                f"第 {i+1} 段非法：end_epoch={e} < start_epoch={s}"
+            )
+        if bs <= 0 or be <= 0:
+            raise ValueError(
+                f"Beta 必须 > 0，第 {i+1} 段配置为 beta_start={bs}, beta_end={be}"
+            )
+
+        expected_start = e + 1
+
+    if stages[-1]["end_epoch"] != total_epochs:
+        raise ValueError(
+            f"最后一段必须覆盖到 EPOCHS={total_epochs}，当前最后 end_epoch={stages[-1]['end_epoch']}"
+        )
+
+
+def get_piecewise_beta(epoch: int, stages) -> float:
+    """
+    给定当前 epoch，返回分段退火下的 beta。
+    每一段内部线性插值。
+    """
+    for stage in stages:
+        s = int(stage["start_epoch"])
+        e = int(stage["end_epoch"])
+        bs = float(stage["beta_start"])
+        be = float(stage["beta_end"])
+
+        if s <= epoch <= e:
+            if s == e:
+                return be
+
+            ratio = (epoch - s) / (e - s)
+            beta = bs + (be - bs) * ratio
+            return float(beta)
+
+    raise ValueError(f"epoch={epoch} 未落入任何分段，请检查 ANNEALING_STAGES")
+
+
+def save_json(obj, save_path: Path):
+    save_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(save_path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=2, ensure_ascii=False)
+
+
+def format_stage_summary(stages):
+    lines = []
+    for i, stage in enumerate(stages, start=1):
+        lines.append(
+            f"Stage {i}: epoch {stage['start_epoch']:>2} ~ {stage['end_epoch']:>2} | "
+            f"beta {stage['beta_start']:.2f} -> {stage['beta_end']:.2f}"
+        )
+    return "\n".join(lines)
+
+
+# ============================================================
+# 4. 训练主流程
+# ============================================================
+def train_model():
+    set_seed(SEED)
+    validate_annealing_stages(ANNEALING_STAGES, EPOCHS)
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"🔥 当前使用设备: {device}")
+    print(f"🧪 实验名: {EXPERIMENT_NAME}")
+    print("📈 分段退火配置:")
+    print(format_stage_summary(ANNEALING_STAGES))
+
+    print("\n📦 正在加载 DataLoader...")
+    train_loader, test_loader, num_classes = get_dataloaders(batch_size=BATCH_SIZE)
+    print(f"✅ num_classes = {num_classes}")
+    print(f"✅ train batches = {len(train_loader)}")
+    print(f"✅ test batches  = {len(test_loader)}")
+
+    print("\n🧠 正在初始化模型...")
+    model = FingerprintHashNet(
+        num_classes=num_classes,
+        hash_bit=HASH_BIT,
+        pretrained=PRETRAINED
+    ).to(device)
+
+    criterion = HashLoss(alpha_2=ALPHA_2, alpha_3=ALPHA_3)
+    optimizer = optim.Adam(
+        model.parameters(),
+        lr=LEARNING_RATE,
+        weight_decay=WEIGHT_DECAY
+    )
+
+    best_loss = float("inf")
+    history = []
+
+    config_snapshot = {
+        "experiment_name": EXPERIMENT_NAME,
+        "epochs": EPOCHS,
+        "batch_size": BATCH_SIZE,
+        "learning_rate": LEARNING_RATE,
+        "weight_decay": WEIGHT_DECAY,
+        "hash_bit": HASH_BIT,
+        "pretrained": PRETRAINED,
+        "alpha_2": ALPHA_2,
+        "alpha_3": ALPHA_3,
+        "seed": SEED,
+        "annealing_stages": ANNEALING_STAGES,
+    }
+    save_json(config_snapshot, CHECKPOINT_DIR / f"{EXPERIMENT_NAME}_config.json")
+
+    print("\n🚀================ 开始分段退火训练 ================🚀")
+
+    for epoch in range(1, EPOCHS + 1):
+        epoch_start_time = time.time()
+        current_beta = get_piecewise_beta(epoch, ANNEALING_STAGES)
+
+        model.train()
+        running_loss = 0.0
+        running_e1 = 0.0
+        running_e2 = 0.0
+        running_e3 = 0.0
+
+        for images, labels in train_loader:
+            images = images.to(device)
+            labels = labels.to(device)
+
+            optimizer.zero_grad()
+
+            hash_code, logits = model(images, beta=current_beta)
+            total_loss, e1, e2, e3 = criterion(hash_code, logits, labels)
+
+            total_loss.backward()
+            optimizer.step()
+
+            running_loss += total_loss.item()
+            running_e1 += e1.item()
+            running_e2 += e2.item()
+            running_e3 += e3.item()
+
+        avg_loss = running_loss / len(train_loader)
+        avg_e1 = running_e1 / len(train_loader)
+        avg_e2 = running_e2 / len(train_loader)
+        avg_e3 = running_e3 / len(train_loader)
+
+        epoch_time = time.time() - epoch_start_time
+
+        log_item = {
+            "epoch": epoch,
+            "beta": float(current_beta),
+            "total_loss": float(avg_loss),
+            "e1_semantic": float(avg_e1),
+            "e2_binary": float(avg_e2),
+            "e3_balance": float(avg_e3),
+            "epoch_time_sec": float(epoch_time),
+        }
+        history.append(log_item)
+
+        print(f"Epoch [{epoch:02d}/{EPOCHS}] | Time: {epoch_time:.1f}s | 分段 Beta: {current_beta:.2f}")
+        print(f"  👉 [总损失 Total] : {avg_loss:.4f}")
+        print(f"  👉 [E1 语义分类]  : {avg_e1:.4f}")
+        print(f"  👉 [E2 二值逼近]  : {avg_e2:.4f}")
+        print(f"  👉 [E3 比特平衡]  : {avg_e3:.4f}")
+        print("-" * 60)
+
+        # 保存最佳模型
+        if avg_loss < best_loss:
+            best_loss = avg_loss
+            best_path = CHECKPOINT_DIR / f"{EXPERIMENT_NAME}_best.pth"
+            torch.save(
+                {
+                    "epoch": epoch,
+                    "model_state_dict": model.state_dict(),
+                    "optimizer_state_dict": optimizer.state_dict(),
+                    "best_loss": best_loss,
+                    "beta": current_beta,
+                    "config": config_snapshot,
+                },
+                best_path
+            )
+            print(f"🌟 发现更优模型，已保存: {best_path}")
+
+        # 每轮覆盖保存 last
+        last_path = CHECKPOINT_DIR / f"{EXPERIMENT_NAME}_last.pth"
+        torch.save(
+            {
+                "epoch": epoch,
+                "model_state_dict": model.state_dict(),
+                "optimizer_state_dict": optimizer.state_dict(),
+                "best_loss": best_loss,
+                "beta": current_beta,
+                "config": config_snapshot,
+            },
+            last_path
+        )
+
+        save_json({"history": history}, CHECKPOINT_DIR / f"{EXPERIMENT_NAME}_history.json")
+
+    print("\n🎉 分段退火训练完成！")
+    print(f"🏆 best model : {CHECKPOINT_DIR / f'{EXPERIMENT_NAME}_best.pth'}")
+    print(f"📦 last model : {CHECKPOINT_DIR / f'{EXPERIMENT_NAME}_last.pth'}")
+    print(f"📝 history    : {CHECKPOINT_DIR / f'{EXPERIMENT_NAME}_history.json'}")
+
+
+if __name__ == "__main__":
+    train_model()

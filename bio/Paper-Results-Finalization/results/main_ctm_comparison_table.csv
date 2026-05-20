@@ -1,0 +1,8 @@
+Method,Reliability estimation,Chaotic selection,Weighted Hamming,Stolen-key EER (%),Unknown-key EER (%),Revocation,Deploy feasible,Paper note
+Raw 1024-bit Hard-binary Baseline,No,No,No,7.816,0.000,0.409027067125,No,Raw hard-binary reference.
+Random CTM,No,Random,No,7.933,0.108,0.39651599586,No,Random protected-template selector baseline.
+PRNG CTM,No,PRNG,No,7.870,0.018,0.4287549299,No,Pseudo-random protected-template selector baseline.
+Pure Chaos CTM,No,Pure chaos,No,7.807,0.020,0.428718253076,No,Chaotic selector without reliability guidance.
+Confidence-based CTM,Confidence,Chaos,No,7.595,0.001,0.416711370647,No,Train-only confidence selector ablation.
+Confidence-Stability CTM,Confidence + stability,Chaos,No,7.398,0.000,0.420572565198,No,Deployable reliability baseline before the final refinement.
+Reliability-aware Chaotic CTM (Ours),Confidence + stability,Reliability-aware chaos,Yes,7.289,0.000,0.409032850862,Yes,Ours. Final selected method.

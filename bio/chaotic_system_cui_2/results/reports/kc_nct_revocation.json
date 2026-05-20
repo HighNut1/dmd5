@@ -1,0 +1,61 @@
+{
+  "checkpoint": "/root/autodl-tmp/cui/bio/chaotic_system_cui_2/checkpoints/kc_nct_stage3_best.pth",
+  "continuous": {
+    "same_version_genuine": {
+      "mean": 0.3913781940937042,
+      "std": 0.12950046360492706,
+      "min": 0.14256584644317627,
+      "max": 0.7390176057815552,
+      "median": 0.38333046436309814,
+      "num": 210
+    },
+    "mated_cross_version": {
+      "mean": 0.7821887731552124,
+      "std": 0.1413695514202118,
+      "min": 0.44492876529693604,
+      "max": 1.1786189079284668,
+      "median": 0.7894399166107178,
+      "num": 210
+    },
+    "non_mated_cross_version": {
+      "mean": 0.9797110557556152,
+      "std": 0.12697739899158478,
+      "min": 0.5211606025695801,
+      "max": 1.4235996007919312,
+      "median": 0.9831064939498901,
+      "num": 6090
+    },
+    "cross_version_eer": 0.24154351395730705,
+    "cross_version_auc": 0.849987489248573,
+    "unlinkability_score": 0.3908105790615082
+  },
+  "binary": {
+    "same_version_genuine": {
+      "mean": 0.09780506044626236,
+      "std": 0.019181570038199425,
+      "min": 0.046875,
+      "max": 0.15625,
+      "median": 0.09765625,
+      "num": 210
+    },
+    "mated_cross_version": {
+      "mean": 0.1389973908662796,
+      "std": 0.018052849918603897,
+      "min": 0.091796875,
+      "max": 0.193359375,
+      "median": 0.140625,
+      "num": 210
+    },
+    "non_mated_cross_version": {
+      "mean": 0.15489885210990906,
+      "std": 0.015253131277859211,
+      "min": 0.095703125,
+      "max": 0.21875,
+      "median": 0.154296875,
+      "num": 6090
+    },
+    "cross_version_eer": 0.31001642036124794,
+    "cross_version_auc": 0.751851200250215,
+    "unlinkability_score": 0.04119233042001724
+  }
+}

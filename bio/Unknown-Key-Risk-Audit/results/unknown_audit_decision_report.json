@@ -1,0 +1,29 @@
+{
+  "unknown_key_audit_valid": true,
+  "score_records_available": true,
+  "fixed_threshold_audit_available": true,
+  "bootstrap_available": true,
+  "postlow_unknown_risk_status": "rejected",
+  "postlow_unknown_eer": 0.0022840722495894913,
+  "postlow_fixed_unknown_far": 0.0,
+  "postlow_bootstrap_ci": [
+    0.001901375205254516,
+    0.002282840722495895,
+    0.002629741379310345
+  ],
+  "postlow_authentication_gain_vs_main": 0.0032939244663382633,
+  "postlow_rejected_reason": "status=rejected; reason=unknown_guardrail_failed_and_multiple_structure_drifts:full1024_gate_eer_worse,allpairs_eer_worse,overlap_proxy_worse,bit_flip_vs_R0_high; accepted_unknown=0; near_threshold=0",
+  "recommend_keep_postlow_as_final_candidate": false,
+  "recommend_keep_postlow_as_pareto_informative_point": true,
+  "recommend_update_pareto_v1_1": true,
+  "plots_saved_paths": [
+    "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/plots/unknown_score_distribution.png",
+    "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/plots/unknown_score_ecdf.png",
+    "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/plots/unknown_threshold_margin.png",
+    "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/plots/unknown_bootstrap_ci.png",
+    "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/plots/unknown_method_comparison.png"
+  ],
+  "plots_skipped": [],
+  "recommendation_text": "本次审计表明 unknown-key 风险不能只靠 Pareto 表中的单个 summary 数值判断，而应同时看 score-level 分布、固定阈值误接受和 bootstrap 区间。 PostLow 点虽然在 stolen-key EER 上优于当前主 CTM，但它的 unknown-key EER 复现结果仍高于 0.001 guardrail。 如果 fixed-threshold FAR 同时高于 guardrail，那么它就不应被视为可部署候选，而只能作为诊断点。 即使 fixed-threshold FAR 较低，只要 bootstrap 区间持续跨越或高于 guardrail，也说明该风险不是一次性的偶然波动。 从结构指标看，PostLow 的 bit flip、overlap 和 all-pairs 也比主 CTM 更差，这支持“后处理扰动破坏二值结构”的解释。 相比之下，主 CTM、freeze BN 短步数点和 rank+imp 点都更接近安全区域内的稳定折中。 因此 Pareto V1.1 建议新增 fixed_unknown_far、bootstrap CI 和 unknown_risk_status 字段，而不是继续只看 unknown-key EER。 PostLow 仍然保留为 informative but infeasible point 有价值，因为它揭示了更低认证误差可能伴随 unknown 风险上升的方向性代价。",
+  "missing_sources": []
+}

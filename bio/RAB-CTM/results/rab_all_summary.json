@@ -1,0 +1,57 @@
+[
+  {
+    "version": "Final-D4-reference",
+    "fusion_type": "hard-binary weighted CTM",
+    "stolen_key_eer": 0.07289326765188835,
+    "unknown_key_eer": 0.0,
+    "revocation": 0.4090328508615494,
+    "deploy_candidate": true
+  },
+  {
+    "version": "RAB-v0",
+    "fusion_type": "global+best_multi_region",
+    "stolen_key_eer": 0.06592775041050902,
+    "unknown_key_eer": null,
+    "revocation": null,
+    "deploy_candidate": false,
+    "diagnostic_candidate": true
+  },
+  {
+    "version": "RAB-v1",
+    "fusion_type": "global+block_stable-bit",
+    "alpha": 0.7,
+    "stolen_key_eer": 0.07963875205254517,
+    "unknown_key_eer": null,
+    "revocation": null,
+    "corrected_FA_count": 21,
+    "corrected_FR_count": 0,
+    "new_FA_count": 41,
+    "new_FR_count": 2,
+    "deploy_candidate": false,
+    "diagnostic_candidate": true
+  },
+  {
+    "version": "RAB-v2",
+    "fusion_type": "global+block_average",
+    "alpha": 0.7,
+    "K": 0,
+    "stolen_key_eer": 0.07963875205254517,
+    "unknown_key_eer": null,
+    "revocation": null,
+    "corrected_FA_count": 21,
+    "corrected_FR_count": 0,
+    "new_FA_count": 41,
+    "new_FR_count": 2,
+    "deploy_candidate": false,
+    "diagnostic_candidate": true
+  },
+  {
+    "version": "RAB-v3",
+    "fusion_type": "block_subkey_protection",
+    "stolen_key_eer": 0.2266830870279146,
+    "unknown_key_eer": 0.031773399014778325,
+    "revocation": 0.15239956974983215,
+    "deploy_candidate": false,
+    "diagnostic_candidate": true
+  }
+]

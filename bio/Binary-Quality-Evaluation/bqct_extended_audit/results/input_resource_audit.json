@@ -1,0 +1,280 @@
+{
+  "generated_utc": "2026-05-12T04:32:38.752093+00:00",
+  "mode_line": "BQCT-EXTENDED-AUDIT MODE: aggregate all key methods under BQ-CT, explain why EER alone is insufficient, assign BQ-CT roles, and generate final extended audit report; no training; no model modification; no old-directory writes.",
+  "base_dir": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit",
+  "loaded_resources": [
+    "baseline_bqct_schema_csv",
+    "baseline_bqct_metrics_csv",
+    "best_ctm_bqct_metrics_csv",
+    "baseline_vs_best_comparison_csv",
+    "global_vs_selected_quality_csv",
+    "baseline_vs_best_dimension_summary_csv",
+    "baseline_vs_best_decision_report_json",
+    "baseline_vs_best_report_md",
+    "pareto_master_table_v1_2_csv",
+    "final_candidate_table_v1_2_csv",
+    "tail_v2_tradeoff_summary_csv",
+    "pareto_v1_2_decision_report_json",
+    "pareto_report_v1_2_md",
+    "unknown_audit_summary_csv",
+    "fixed_threshold_audit_csv",
+    "bootstrap_unknown_ci_csv",
+    "unknown_audit_decision_report_json",
+    "unknown_key_audit_report_md",
+    "final_master_results_csv",
+    "final_candidate_table_csv",
+    "main_ctm_comparison_table_csv",
+    "pareto_key_points_table_csv",
+    "unknown_key_audit_table_csv",
+    "rawbinary_tradeoff_table_csv",
+    "final_results_report_md",
+    "paper_storyline_md",
+    "tail_v2_append_csv",
+    "stageB_refine_tail_v2_summary_csv",
+    "stageB_refine_tail_v2_decision_report_json",
+    "stageB_refine_tail_v2_report_md"
+  ],
+  "missing_sources": [],
+  "resource_status": [
+    {
+      "resource_id": "baseline_bqct_schema_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_metric_schema.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "best_ctm_bqct_metrics_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_comparison_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_vs_best_bqct_comparison.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "global_vs_selected_quality_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/global_vs_selected_bit_quality.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_dimension_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_dimension_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/bqct_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "baseline_vs_best_report_md",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/reports/baseline_vs_best_bqct_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "pareto_master_table_v1_2_csv",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_master_table_v1_2.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_candidate_table_v1_2_csv",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/final_candidate_table_v1_2.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "tail_v2_tradeoff_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/tail_v2_tradeoff_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "pareto_v1_2_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/results/pareto_v1_2_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "pareto_report_v1_2_md",
+      "path": "/root/autodl-tmp/cui/bio/Pareto-Analysis/reports/pareto_report_v1_2.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "unknown_audit_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "fixed_threshold_audit_csv",
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/fixed_threshold_audit.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "bootstrap_unknown_ci_csv",
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/bootstrap_unknown_ci.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "unknown_audit_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/results/unknown_audit_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "unknown_key_audit_report_md",
+      "path": "/root/autodl-tmp/cui/bio/Unknown-Key-Risk-Audit/reports/unknown_key_audit_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_master_results_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_master_results.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_candidate_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/final_candidate_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "main_ctm_comparison_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/main_ctm_comparison_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "pareto_key_points_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/pareto_key_points_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "unknown_key_audit_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/unknown_key_audit_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "rawbinary_tradeoff_table_csv",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/results/rawbinary_tradeoff_table.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "final_results_report_md",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/reports/final_results_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "paper_storyline_md",
+      "path": "/root/autodl-tmp/cui/bio/Paper-Results-Finalization/reports/paper_storyline.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "tail_v2_append_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/pareto_append_v1_1.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageB_refine_tail_v2_summary_csv",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/stageB_refine_tail_v2_summary.csv",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageB_refine_tail_v2_decision_report_json",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/results/stageB_refine_tail_v2_decision_report.json",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    },
+    {
+      "resource_id": "stageB_refine_tail_v2_report_md",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageB_refine_tail_v2/reports/stageB_refine_tail_v2_report.md",
+      "required": false,
+      "exists": true,
+      "kind": "file",
+      "status": "loaded"
+    }
+  ]
+}

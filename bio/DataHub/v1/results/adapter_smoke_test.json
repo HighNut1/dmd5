@@ -1,0 +1,53 @@
+{
+  "all_smoke_tests_passed": true,
+  "tests": {
+    "ofg_prior_dataset": {
+      "dataset_len": 7929,
+      "image_batch_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "ok": true,
+      "ori_sin_batch_shape": [
+        4,
+        1,
+        224,
+        224
+      ],
+      "quality_batch_shape": [
+        4,
+        1,
+        224,
+        224
+      ]
+    },
+    "ssl_pair_dataset": {
+      "dataset_len": 16101,
+      "ok": true,
+      "view1_batch_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "view2_batch_shape": [
+        4,
+        3,
+        224,
+        224
+      ]
+    },
+    "standard_rgb_dataset": {
+      "dataset_len": 3360,
+      "image_batch_shape": [
+        4,
+        3,
+        224,
+        224
+      ],
+      "ok": true
+    }
+  }
+}

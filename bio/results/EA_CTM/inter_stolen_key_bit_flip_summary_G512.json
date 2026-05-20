@@ -1,0 +1,35 @@
+{
+  "protocol_name": "stolen_key",
+  "num_records": 6090,
+  "num_bits": 512,
+  "overall_mean_flip_rate": 0.46727409958839417,
+  "bit_flip_rate_mean": 0.46727409958839417,
+  "bit_flip_rate_std": 0.032428618520498276,
+  "bit_flip_rate_min": 0.2847290635108948,
+  "bit_flip_rate_max": 0.5502462983131409,
+  "bit_flip_rate_median": 0.4691297113895416,
+  "top10_most_stable_bits": [
+    509,
+    508,
+    500,
+    356,
+    123,
+    6,
+    504,
+    505,
+    121,
+    368
+  ],
+  "top10_most_unstable_bits": [
+    461,
+    178,
+    70,
+    83,
+    188,
+    408,
+    317,
+    312,
+    497,
+    153
+  ]
+}

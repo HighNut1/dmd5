@@ -1,0 +1,182 @@
+{
+  "mode_line": "AUXILIARY-ENHANCED-GLOBAL-REPRESENTATION-V1 MODE: training-time auxiliary branches, deployment-time global branch only; local/CTM auxiliary guidance with adaptive raw guardrails; no fused deploy; no old-directory writes.",
+  "stage": "auxiliary_enhanced_global_representation_v1",
+  "created_at": "2026-05-15T14:21:03.416422+00:00",
+  "write_root": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1",
+  "no_old_directory_writes": true,
+  "real_model_initialized_only_from_aligned_checkpoint": true,
+  "forbidden_old_experiment_checkpoint_initialization": true,
+  "loaded_resources": [
+    "aligned_checkpoint",
+    "baseline_train_embeddings",
+    "baseline_test_embeddings",
+    "ctm_final_d4_dir",
+    "ctm_final_d4_config",
+    "ctm_selected_bits_audit",
+    "repr_v1_decision",
+    "repr_v1_best",
+    "repr_v1_summary",
+    "global_audit_decision",
+    "global_audit_candidate",
+    "global_replication_decision",
+    "global_replication_best",
+    "global_replication_eval",
+    "overlap_repair_decision",
+    "overlap_repair_best",
+    "overlap_repair_summary",
+    "bqct_master",
+    "bqct_guardrail",
+    "baseline_bqct",
+    "best_ctm_bqct",
+    "stageA_full1024",
+    "stageA_allpairs",
+    "stageA_frozen_d4",
+    "stageA_recomputed_d4"
+  ],
+  "missing_sources": [],
+  "resources": [
+    {
+      "name": "aligned_checkpoint",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v1_Protocol-aware-stolen-hard-mining/checkpoints/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6_best.pth",
+      "exists": true
+    },
+    {
+      "name": "baseline_train_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/train_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "baseline_test_embeddings",
+      "path": "/root/autodl-tmp/cui/bio/chaotic_system_cui_3_v2_KC-NCT-improve/results/embeddings/v1_protocol_hardmine_iter2_mix_te_l020_m030_pa05_pb8_lr1e6/test_embeddings.npz",
+      "exists": true
+    },
+    {
+      "name": "ctm_final_d4_dir",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze",
+      "exists": true
+    },
+    {
+      "name": "ctm_final_d4_config",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_config.json",
+      "exists": true
+    },
+    {
+      "name": "ctm_selected_bits_audit",
+      "path": "/root/autodl-tmp/cui/bio/CTM-chaotic/Final-D4-Freeze/final_d4_selected_bits_audit.csv",
+      "exists": true
+    },
+    {
+      "name": "repr_v1_decision",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "repr_v1_best",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/best_representation_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "repr_v1_summary",
+      "path": "/root/autodl-tmp/cui/bio/CTM-Compatible-Representation-Learning/v1/results/representation_learning_v1_summary.csv",
+      "exists": true
+    },
+    {
+      "name": "global_audit_decision",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_audit_v1/results/global_branch_audit_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "global_audit_candidate",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_audit_v1/results/global_branch_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "global_replication_decision",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/global_branch_replication_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "global_replication_best",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/best_global_replication_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "global_replication_eval",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_replication_v2/results/checkpoint_eval_global.csv",
+      "exists": true
+    },
+    {
+      "name": "overlap_repair_decision",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1/results/overlap_repair_decision_report.json",
+      "exists": true
+    },
+    {
+      "name": "overlap_repair_best",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1/results/best_overlap_repair_candidate.json",
+      "exists": true
+    },
+    {
+      "name": "overlap_repair_summary",
+      "path": "/root/autodl-tmp/cui/bio/Fingerprint-MultiView-Feature-Fusion/global_branch_overlap_repair_v1/results/overlap_repair_summary.csv",
+      "exists": true
+    },
+    {
+      "name": "bqct_master",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_extended_master_table.csv",
+      "exists": true
+    },
+    {
+      "name": "bqct_guardrail",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/bqct_extended_audit/results/bqct_guardrail_table.csv",
+      "exists": true
+    },
+    {
+      "name": "baseline_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/baseline_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "name": "best_ctm_bqct",
+      "path": "/root/autodl-tmp/cui/bio/Binary-Quality-Evaluation/baseline_vs_best_bqct/results/best_ctm_bqct_metrics.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_full1024",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/full1024_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_allpairs",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/allpairs_tail_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_frozen_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/frozen_d4_eval.csv",
+      "exists": true
+    },
+    {
+      "name": "stageA_recomputed_d4",
+      "path": "/root/autodl-tmp/cui/bio/RawBinary-Backbone-TailImprove/stageA/results/recomputed_d4_eval.csv",
+      "exists": true
+    }
+  ],
+  "dataset_candidates": [
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004core/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/train",
+      "exists": true
+    },
+    {
+      "path": "/root/autodl-tmp/cui/bio/data/processed/FVC2004enhance",
+      "exists": true
+    }
+  ]
+}

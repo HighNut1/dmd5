@@ -1,0 +1,34 @@
+{
+  "security_eval_available": false,
+  "security_eval_mode": "unavailable_for_reliability_weighted",
+  "unknown_key_eer": null,
+  "revocation": null,
+  "cross_version_distance": "unavailable",
+  "cross_version_distance_pass": false,
+  "stolen_key_eer": null,
+  "same_key_genuine_mean": null,
+  "same_key_impostor_mean": null,
+  "other_key_impostor_mean": null,
+  "deploy_candidate": false,
+  "diagnostic_candidate": true,
+  "source_id": "R0_DataHub_Replay",
+  "weight_config_id": "near_zero_gate__near_zero_ratio_tau005__t0p1",
+  "formula_type": "near_zero_gate",
+  "note": "Static reliability weights are fixed public per-bit metadata, but checkpoint-specific weighted unknown-key/revocation/cross-version protocols were not available in this run. Hard-binary security metrics are therefore not inherited.",
+  "user_key_resource_hits": [
+    "/root/autodl-tmp/cui/bio/results/ctm_eval/user_keys_768.json",
+    "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_128.json",
+    "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_256.json",
+    "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_512.json",
+    "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_768.json",
+    "/root/autodl-tmp/cui/bio/results/ctm_eval_more/user_keys_1024.json",
+    "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_128.json",
+    "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_256.json",
+    "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_512.json",
+    "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_768.json",
+    "/root/autodl-tmp/cui/bio/v1/results/ctm_eval_more/user_keys_1024.json"
+  ],
+  "profile_cache_hits": [
+    "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl"
+  ]
+}

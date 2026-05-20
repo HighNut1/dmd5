@@ -1,0 +1,16 @@
+{
+  "r0_reproduced": true,
+  "z0_reproduced": true,
+  "bit_flip_vs_R0": 0.0,
+  "z_cosine_mean_vs_R0": 1.0,
+  "raw_full1024_gate_eer": 0.07816091954022988,
+  "raw_allpairs_eer": 0.0927801724137931,
+  "raw_overlap_proxy": 0.056689453124999956,
+  "main_ctm_stolen_key_eer_reference": 0.07289326765188835,
+  "unknown_key_eer_reference": 0.0,
+  "revocation_reference": 0.4090270671248436,
+  "r0_selected_bit_quality_gap_reference": 0.43661274332468797,
+  "r0_weighted_hamming_gap_reference": 0.28913826828261524,
+  "recommend_back_to_loader_align": false,
+  "notes": "R0/Z0 read from baseline aligned embeddings; Z0 is an identity no-train export."
+}

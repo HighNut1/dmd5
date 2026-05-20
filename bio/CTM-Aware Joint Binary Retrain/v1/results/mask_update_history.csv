@@ -1,0 +1,4 @@
+cycle,mask_source,num_selected_bits,mask_overlap_with_previous,mask_overlap_with_final_d4,selected_quality_gap,weighted_hamming_gap,mean_weight,std_weight,notes
+0,Final-D4 fixed selected bits from v3 per-bit target,768,1.0,1.0,0.4494924928177528,0.21212419867515564,0.8611575961112976,0.14963391423225403,cycle0 fixed Final-D4 mask
+1,dynamic top-768 from current train embeddings,768,0.8372395833333334,0.8372395833333334,0.46113451791960325,0.21833086013793945,0.37391066551208496,0.21032997965812683,dynamic mask update succeeded
+2,dynamic top-768 from current train embeddings,768,1.0,0.8372395833333334,0.4611780648047972,0.21833601593971252,0.3717159926891327,0.21022911369800568,dynamic mask update succeeded

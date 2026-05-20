@@ -1,0 +1,7 @@
+method_name,template_type,EER_percent,unknown_key_EER_percent,revocation
+full hard binary,full_embedding,7.816091954022989,NA,NA
+best full continuous,full_embedding,7.6190476190476195,NA,NA
+best full soft-binary,full_embedding,7.471264367816093,NA,NA
+D4 hard-binary CTM,selected_bits,7.289326765188835,0.0,0.4090328508615494
+D4 continuous CTM,selected_dims,7.485878489326765,0.0,0.6580574750900269
+D4 soft-binary CTM,selected_dims,7.464367816091954,0.10706075533661738,0.44930212676525116
