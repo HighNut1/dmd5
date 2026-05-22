@@ -1,0 +1,10 @@
+{
+  "draft_name": "KOST-CTM ManuscriptDraft-v1",
+  "title": "KOST-KG: Key-Gated Orthogonal Score-Preserving Templates for Cancelable Fingerprint Authentication",
+  "source_final_candidate": "newtry/KOST-CTM-FinalCandidate-v1",
+  "source_claim_audit": "newtry/KOST-CTM-ClaimAudit-v1",
+  "no_new_experiments": true,
+  "no_new_candidates": true,
+  "no_new_threshold_protocols": true,
+  "deploy_ready_claim_allowed": false
+}

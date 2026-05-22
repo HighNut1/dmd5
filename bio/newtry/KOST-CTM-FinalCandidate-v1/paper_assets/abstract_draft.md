@@ -1,0 +1,3 @@
+# Abstract Draft
+
+We present KOST-KG-H2-zNorm-T11, a frozen key-gated orthogonal protected matcher that preserves the G2 score geometry while adding key-gated storage alignment, z-normalized threshold transfer, and revocation/security audits. Under the current protocol, the frozen candidate reaches reference EER 0.064204, allpairs 0.090158, and frozen-threshold balanced error 0.072003. Unknown-key, stolen-key, revocation, and no-key leakage checks pass under the diagnostic protocol. Because the final-reference set has already been observed and no fresh held-out protocol is available, this supports a current-protocol frozen diagnostic claim, not a formal deploy-ready claim.

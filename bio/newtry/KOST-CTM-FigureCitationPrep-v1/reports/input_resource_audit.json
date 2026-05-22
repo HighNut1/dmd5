@@ -1,0 +1,226 @@
+{
+  "allow_missing_optional": true,
+  "missing_optional": [],
+  "missing_required": [],
+  "pass": true,
+  "read_only": true,
+  "resources": {
+    "claim_audit": {
+      "claim_audit_report": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ClaimAudit-v1/reports/kost_ctm_claim_audit_report.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "520017df50fb3f4aafe09d8aed06778e55e861cf541902996046997f4f977b5c",
+        "size": 2078
+      },
+      "final_claim_matrix": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ClaimAudit-v1/results/final_claim_matrix.json",
+        "read_only": true,
+        "required": true,
+        "sha256": "73ff7c43d4b85ae2bb5501d041c9e4c89ef613c34d8b1c6f11ea62579ce17f1d",
+        "size": 6685
+      }
+    },
+    "final_candidate": {
+      "final_candidate_metrics": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/results/final_candidate_metrics.json",
+        "read_only": true,
+        "required": true,
+        "sha256": "8c92af90a49f1a3d05c1cf1b69bc6cf9d16988654541d6acfc40e39b2fc23964",
+        "size": 1795
+      },
+      "paper_assets": {
+        "abstract_draft.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/abstract_draft.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "e7559507a92dfd77761e4d39b4fdfaf30852283ffe2bfaf9a1fedff0bf5b5b7b",
+          "size": 682
+        },
+        "contribution_bullets.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/contribution_bullets.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "563a7ac5e79d192d52595a839a0df1907c2d9fad084c583fcf52b0049380e47e",
+          "size": 569
+        },
+        "limitations.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/limitations.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "8f5d1658a97609862e4e139cca1f6d098ea3f50a588cdc335e71650cc73994a1",
+          "size": 1365
+        },
+        "method_equations.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/method_equations.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "2337a8b3aed6423a23e4159fccdd5a1f5e78c791e020151dc48f552de2ae8a69",
+          "size": 1559
+        },
+        "table_ablation_methods.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/table_ablation_methods.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "bfbd062bb495716d29c3a672da0128dc02a1b3b6700c1c2cdb46f498035a7021",
+          "size": 1228
+        },
+        "table_failure_history.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/table_failure_history.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "2df42a77a8f154d12dadd4ef1190c3105b90ee985d3de508a3661e406b340b67",
+          "size": 906
+        },
+        "table_security.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/table_security.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "75b5db9781b29c6d161e7f093a1710f384e67f89cb1c060f3649f2836a35ed7c",
+          "size": 739
+        },
+        "table_threshold.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FinalCandidate-v1/paper_assets/table_threshold.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "dd0d441fb7355a1a721e1017d6bf3d6a5b8823ede0ab53e51bc4588d1cc0a85b",
+          "size": 1032
+        }
+      }
+    },
+    "manuscript_polish": {
+      "citation_todo": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/citation_placeholders/citation_todo.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "5b36b13c7e981f940f49b2120e1de7161905a56e1ff500696e4d0244e750588f",
+        "size": 494
+      },
+      "figure_captions": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/figure_plan/figure_captions.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "f9c76d650739e8da9446604125dd4550021de269160593b6f7ea4d237e72c8aa",
+        "size": 1047
+      },
+      "figure_plan": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/figure_plan/figure_plan.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "099138b827823e15b58189e5d4c1a901aa53509c766f39de118ad7df4540e41d",
+        "size": 1468
+      },
+      "final_consistency_check": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/reports/final_consistency_check.json",
+        "read_only": true,
+        "required": true,
+        "sha256": "9e5d9d93ebb0eb24ccd78bd2f6e0323685364372bedab25cc7356ee99e2f8364",
+        "size": 1719
+      },
+      "manuscript": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/manuscript/kost_ctm_manuscript_polished.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "d7261444f99819b8cd060da08c8642188666c6840149439efb213d1a0289aec7",
+        "size": 11160
+      },
+      "reviewer_risk_audit": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/reports/reviewer_risk_audit.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "7a65efdd82606fed73bc905effe1d32a66311a918fb254535d601edf3905a561",
+        "size": 1886
+      },
+      "submission_checklist": {
+        "found": true,
+        "missing": false,
+        "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/checklist/submission_checklist.md",
+        "read_only": true,
+        "required": true,
+        "sha256": "2bd136a203887997c0d7e8408c6c3e534a98953c3c4ce5aa457d4de5ccb41c36",
+        "size": 561
+      },
+      "tables_with_caption": {
+        "table_ablation_history_with_caption.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/tables/table_ablation_history_with_caption.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "09a22215c8da2c66ca80df648267427caf0860861903d78a900e235db73fd42a",
+          "size": 1250
+        },
+        "table_claim_matrix_with_caption.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/tables/table_claim_matrix_with_caption.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "5328e4212ec01e15ed67a35bcbffa654803b9297f9113aa65c202547749b9765",
+          "size": 2179
+        },
+        "table_main_performance_with_caption.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/tables/table_main_performance_with_caption.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "c71e206da4d7b0e17857cda614ab7be0a353456a2ce91de581663340987c6c6a",
+          "size": 512
+        },
+        "table_security_with_caption.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/tables/table_security_with_caption.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "ab80316ac03634256186fb58536721f690774f963b312645b963fa75335ea4cb",
+          "size": 966
+        },
+        "table_threshold_with_caption.md": {
+          "found": true,
+          "missing": false,
+          "path": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-ManuscriptPolish-v1/tables/table_threshold_with_caption.md",
+          "read_only": true,
+          "required": true,
+          "sha256": "fc23fa24216048bdb62f108a4b80c6900b0711d09d0c734b902dfbacf1d7dffd",
+          "size": 968
+        }
+      }
+    }
+  }
+}

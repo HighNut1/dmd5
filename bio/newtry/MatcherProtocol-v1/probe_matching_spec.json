@@ -1,0 +1,53 @@
+{
+  "spec_name": "MatcherProtocol-v1 Probe Matching Spec",
+  "spec_version": "1.0",
+  "date": "2026-05-21",
+  "probe_input": {
+    "probe_image": "fingerprint_image",
+    "claimed_template_id": "string",
+    "key_version_id": "string",
+    "matcher_system_id": "System-A or System-B",
+    "threshold_artifact_id": "string"
+  },
+  "matching_steps": [
+    "load enrollment template",
+    "verify system id, selected-dim id, model id, and key-version compatibility",
+    "run probe image through frozen OFG_G2 source model",
+    "extract prebinary vector",
+    "apply frozen selected_finald4 dimensions",
+    "derive probe soft-score inputs",
+    "derive probe ternary signs and valid mask with tau 0.02",
+    "compute g2_soft_b10_sel component",
+    "compute g2_ternary_t02_sel component",
+    "compute fixed fusion score",
+    "compare score to frozen threshold"
+  ],
+  "score_direction": {
+    "type": "distance_like",
+    "lower_is_more_similar": true,
+    "decision_rule": "accept if fusion_score <= frozen_threshold"
+  },
+  "invalid_pair_policy": {
+    "ternary_no_shared_valid_dims": {
+      "emit_invalid_pair_flag": true,
+      "fallback_distance": 0.5
+    },
+    "missing_template_field": {
+      "emit_invalid_pair_flag": true,
+      "decision": "reject"
+    },
+    "key_version_mismatch": {
+      "emit_security_event": true,
+      "decision": "reject"
+    }
+  },
+  "required_outputs": {
+    "fusion_score": "float",
+    "soft_component": "float",
+    "ternary_component": "float",
+    "shared_valid_dims": "integer",
+    "invalid_pair": "boolean",
+    "threshold": "float",
+    "accepted": "boolean"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "canonical_metrics_consistent": true,
+  "forbidden_claim_found": false,
+  "forbidden_failures": [],
+  "forbidden_hits": [
+    {
+      "allowed_negative": true,
+      "snippet": "ference results | Frozen z-norm T11 threshold transfer passes diagnostically. | | False | deploy-ready | fresh protocol unavailable | formal deploy claim not allowed | Do not use; say fresh validation is required",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "ble=false | not yet available | Future fresh held-out validation is required. | | False | production-ready | formal_deploy_claim_allowed=false | no production claim | Do not use. |   **Caption.** Table 1. Main curren",
+      "term": "production-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "| True | protected matcher | key-gated storage, unknown/revocation/leakage checks | not a formal security proof | A protected matcher candidate with diagnostic security checks passed. | | True | unknown-key pass | strict ",
+      "term": "formal security proof"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "rmal deploy claim not allowed | Do not use; say fresh validation is required. | | False | formal security proof | audits only | no formal proof | Use diagnostic security audit, not proof. | | False | validated on fresh he",
+      "term": "formal security proof"
+    }
+  ],
+  "fresh_validation_caveat_present": true,
+  "metric_checks": {
+    "allpairs": true,
+    "balanced": true,
+    "far": true,
+    "frr": true,
+    "no_key_nn_top1": true,
+    "reference_eer": true,
+    "threshold": true
+  },
+  "pass": true,
+  "strict_reject_caveat_present": true,
+  "threshold_caveat_present": true
+}

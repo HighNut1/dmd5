@@ -1,0 +1,44 @@
+{
+  "candidate": "O0_G2_oracle_reference",
+  "M": 0,
+  "quant_bits": null,
+  "quant_scale_source": "oracle",
+  "quantization": {
+    "q_bits": null,
+    "scales": {},
+    "source": "oracle"
+  },
+  "selected_dims_source": "Final-D4/G768",
+  "key_version_policy": "claimed_user_id + version_id + component_name deterministic CountSketch",
+  "alpha_soft": 0.05,
+  "alpha_ternary": 0.95,
+  "tau": 0.02,
+  "cohort_norm_enabled": false,
+  "storage_bits_per_template": 0,
+  "raw_z_stored": false,
+  "per_dim_confidence_stored": false,
+  "final_test_used_for_template_config": false,
+  "leakage_preflag": "oracle_only_not_protected",
+  "selected_info_train": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  },
+  "selected_info_test": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  }
+}

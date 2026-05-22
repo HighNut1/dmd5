@@ -1,0 +1,67 @@
+{
+  "spec_name": "MatcherProtocol-v1 Score Fusion Spec",
+  "spec_version": "1.0",
+  "date": "2026-05-21",
+  "fixed_fusion_id": "ofg_g2_soft_b10_ternary_t02_selected_finald4_v1",
+  "source_result": {
+    "folder": "OFGG2ScoreFusionCalibrated-v1",
+    "reported_final_protocol_eer": 0.06683087027914614,
+    "reported_final_allpairs_eer": 0.09102011494252873,
+    "selection_source": "calibration_validation_only",
+    "final_test_used_for_weight_selection": false
+  },
+  "components": {
+    "g2_soft_b10_sel": {
+      "model_id": "OFG_G2",
+      "selected_dim_id": "selected_finald4",
+      "type": "soft_distance",
+      "beta": 10.0,
+      "raw_formula": "mean((1 - tanh(beta * z_enroll) * tanh(beta * z_probe)) / 2)",
+      "score_direction": "lower_is_more_similar"
+    },
+    "g2_ternary_t02_sel": {
+      "model_id": "OFG_G2",
+      "selected_dim_id": "selected_finald4",
+      "type": "ternary_valid_bit_distance",
+      "tau": 0.02,
+      "sign_rule": "-1 if z < -tau, 0 if abs(z) <= tau, +1 if z > tau",
+      "comparison_dims": "only dimensions where enrollment and probe are both non-zero",
+      "fallback_distance_if_no_shared_valid_dims": 0.5,
+      "score_direction": "lower_is_more_similar"
+    }
+  },
+  "fusion": {
+    "formula": "0.05 * g2_soft_b10_sel + 0.95 * g2_ternary_t02_sel",
+    "weights": {
+      "g2_soft_b10_sel": 0.05,
+      "g2_ternary_t02_sel": 0.95
+    },
+    "weights_are_frozen": true,
+    "new_weight_search_allowed": false,
+    "score_direction": "lower_is_more_similar"
+  },
+  "normalization_policy": {
+    "allowed": true,
+    "fit_source": "calibration_or_development_only",
+    "must_record_parameters": true,
+    "final_test_may_fit_parameters": false,
+    "note": "If the existing calibrated artifact already includes normalization, ThresholdTransfer-v1 must load and freeze that exact normalization."
+  },
+  "threshold_policy": {
+    "threshold_source": "calibration_or_development_only",
+    "final_test_may_choose_threshold": false,
+    "final_optimal_threshold_is_reference_only": true,
+    "decision_rule": "accept if fusion_score <= threshold"
+  },
+  "required_threshold_transfer_metrics": [
+    "calibration_threshold",
+    "validation_threshold",
+    "hard_validation_threshold",
+    "nested_fold_thresholds",
+    "final_optimal_threshold",
+    "final_frozen_threshold_far",
+    "final_frozen_threshold_frr",
+    "final_frozen_threshold_balanced_error",
+    "threshold_transfer_gap"
+  ]
+}

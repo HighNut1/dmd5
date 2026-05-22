@@ -1,0 +1,81 @@
+from __future__ import annotations
+
+from typing import Any
+
+from . import REPORTS_DIR, RESULTS_DIR
+
+
+NOTICE = "KOST Phase2D freezes the diagnostic-success protocol observed in Phase2C. Because final-reference results have already been observed, this run is confirmatory/diagnostic only and cannot by itself establish a formal deploy claim. Formal claim requires fresh held-out data or a previously unobserved frozen protocol."
+
+
+def write_report(
+    registry: dict[str, Any],
+    score: dict[str, Any],
+    znorm: dict[str, Any],
+    threshold: dict[str, Any],
+    final_eval: dict[str, Any],
+    bootstrap: dict[str, Any],
+    subgroup: dict[str, Any],
+    security: dict[str, Any],
+    fresh: dict[str, Any],
+    decision: dict[str, Any],
+) -> None:
+    lines = [
+        "# KOST-CTM Phase2D Frozen Confirm Report",
+        "",
+        NOTICE,
+        "",
+        "## Frozen Protocol",
+        "",
+        f"- candidate: `{registry['candidate']}`",
+        f"- score_variant: `{registry['score_variant']}`",
+        f"- threshold_protocol: `{registry['threshold_protocol']}`",
+        f"- target_far: `{registry['target_far']}`",
+        f"- registry before eval: `{registry['registry_written_before_eval']}`",
+        "",
+        "## Replay",
+        "",
+        f"- raw EER diff: `{score['eer_diff']}`; pass `{score['replay_pass']}`",
+        f"- z_norm MAE: `{znorm['znorm_score_mae_vs_phase2c']}`; pass `{znorm['znorm_replay_pass']}`",
+        f"- T11 threshold diff: `{threshold['threshold_diff']}`; pass `{threshold['threshold_replay_pass']}`",
+        "",
+        "## Final Confirm",
+        "",
+        f"- final FAR/FRR: `{final_eval['final_far']}` / `{final_eval['final_frr']}`",
+        f"- balanced error: `{final_eval['final_balanced_error']}`",
+        f"- threshold pass: `{final_eval['threshold_transfer_pass']}`",
+        f"- reference EER: `{final_eval['final_reference_eer']}`",
+        f"- allpairs: `{final_eval['allpairs_eer']}`",
+        "",
+        "## Stability",
+        "",
+        f"- balanced CI95: `{bootstrap['balanced_CI95']}`",
+        f"- FAR CI95: `{bootstrap['FAR_CI95']}`",
+        f"- FRR CI95: `{bootstrap['FRR_CI95']}`",
+        f"- bootstrap pass: `{bootstrap['bootstrap_stability_pass']}`",
+        f"- worst subgroup FAR: `{subgroup['worst_subgroup_far']['FAR']}`",
+        f"- worst subgroup FRR: `{subgroup['worst_subgroup_frr']['FRR']}`",
+        f"- subgroup collapse: `{subgroup['major_subgroup_collapse']}`",
+        "",
+        "## Security",
+        "",
+        f"- unknown_pass: `{security['unknown_pass']}`",
+        f"- stolen_sub7: `{security['stolen_sub7']}`",
+        f"- revocation_pass: `{security['revocation_pass']}`",
+        f"- leakage_improved: `{security['leakage_improved']}`",
+        f"- no-key NN top1: `{security['no_key_NN_top1']}`",
+        "",
+        "## Fresh Protocol",
+        "",
+        f"- fresh_protocol_available: `{fresh['fresh_protocol_available']}`",
+        f"- can_form_fresh_confirm_without_leakage: `{fresh['can_form_fresh_confirm_without_leakage']}`",
+        f"- recommended plan: {fresh['recommended_fresh_confirm_plan']}",
+        "",
+        "## Decision",
+        "",
+        f"- phase2d_frozen_confirm_pass: `{decision['phase2d_frozen_confirm_pass']}`",
+        f"- phase2d_stability_pass: `{decision['phase2d_stability_pass']}`",
+        f"- formal_deploy_claim_allowed: `{decision['formal_deploy_claim_allowed']}`",
+        f"- recommended_next_phase: {decision['recommended_next_phase']}",
+    ]
+    (REPORTS_DIR / "kost_phase2d_frozen_confirm_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

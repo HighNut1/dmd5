@@ -1,0 +1,8 @@
+{
+  "scheme": "KOST-CTM-v1",
+  "mode": "smoke",
+  "max_pairs": 4096,
+  "max_templates": 64,
+  "final_test_used_for_selection": false
+}
+

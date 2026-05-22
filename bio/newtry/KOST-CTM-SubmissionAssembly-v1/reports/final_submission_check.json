@@ -1,0 +1,80 @@
+{
+  "canonical_metrics_consistent": true,
+  "citation_todo_marked": true,
+  "deploy_claim_ready": false,
+  "figure_checks": {
+    "figure_1": true,
+    "figure_2": true,
+    "figure_3": true,
+    "figure_4": true,
+    "figure_5": true
+  },
+  "figure_placeholders_inserted": true,
+  "forbidden_claim_found": false,
+  "forbidden_failures": [],
+  "forbidden_hits": [
+    {
+      "allowed_negative": true,
+      "snippet": "ployment-oriented claims. - Unknown-key diagnostics assume strict key/tag rejection. - Do not claim deploy-ready status.   # Figure Placeholders  ## [Figure 1: Pipeline overview]  Caption draft: KOST-KG pipeline: image -> prebinary ",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "d final-reference results | Frozen z-norm T11 threshold transfer passes diagnostically. | | False | deploy-ready | fresh protocol unavailable | formal deploy claim not allowed | Do not use; say fresh validation is required. | | Fals",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "t package supports manuscript preparation for a current-protocol frozen diagnostic result only, not deploy-ready use.   # Ethics and Security Note Draft  This work is framed as biometric template protection research. It studies a ke",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "er, unknown-key behavior, revocation, and leakage reduction.  The method should not be presented as deploy-ready. Fresh held-out or external validation is required before any deployment-oriented claim. The unknown-key diagnostic ass",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "col_available=false | not yet available | Future fresh held-out validation is required. | | False | production-ready | formal_deploy_claim_allowed=false | no production claim | Do not use. |   # Citation TODO Embedded  No real citation ",
+      "term": "production-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "ce EER. | | True | protected matcher | key-gated storage, unknown/revocation/leakage checks | not a formal security proof | A protected matcher candidate with diagnostic security checks passed. | | True | unknown-key pass | strict reject FAR",
+      "term": "formal security proof"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "lable | formal deploy claim not allowed | Do not use; say fresh validation is required. | | False | formal security proof | audits only | no formal proof | Use diagnostic security audit, not proof. | | False | validated on fresh held-out dat",
+      "term": "formal security proof"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": " Do not use; say fresh validation is required. | | False | formal security proof | audits only | no formal proof | Use diagnostic security audit, not proof. | | False | validated on fresh held-out data | fresh_protocol_available=fal",
+      "term": "formal proof"
+    }
+  ],
+  "fresh_validation_caveat_present": true,
+  "metric_checks": {
+    "allpairs": true,
+    "balanced": true,
+    "eer": true,
+    "far": true,
+    "frr": true,
+    "no_key_nn_top1": true,
+    "threshold": true
+  },
+  "no_experiments_run": true,
+  "pass": true,
+  "ready_for_human_final_edit": true,
+  "ready_for_submission": false,
+  "strict_reject_caveat_present": true,
+  "table_checks": {
+    "table_1": true,
+    "table_2": true,
+    "table_3": true,
+    "table_4": true,
+    "table_5": true
+  },
+  "tables_numbered": true
+}

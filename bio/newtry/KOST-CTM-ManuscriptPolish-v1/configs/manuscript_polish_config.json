@@ -1,0 +1,12 @@
+{
+  "task_name": "KOST-CTM ManuscriptPolish-v1",
+  "source_manuscript_draft": "newtry/KOST-CTM-ManuscriptDraft-v1",
+  "source_final_candidate": "newtry/KOST-CTM-FinalCandidate-v1",
+  "source_claim_audit": "newtry/KOST-CTM-ClaimAudit-v1",
+  "no_new_experiments": true,
+  "no_new_candidates": true,
+  "no_new_threshold_protocols": true,
+  "train_models": false,
+  "deploy_claim_ready": false,
+  "fresh_validation_required": true
+}

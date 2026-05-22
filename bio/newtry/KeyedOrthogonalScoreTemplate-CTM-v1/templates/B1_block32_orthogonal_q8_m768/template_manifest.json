@@ -1,0 +1,46 @@
+{
+  "candidate": "B1_block32_orthogonal_q8_m768",
+  "transform_type": "block_orthogonal",
+  "M": 768,
+  "q_bits": 8,
+  "block_size": 32,
+  "selected_dims_source": "Final-D4/G768",
+  "quant_scale_source": "calibration_validation_only",
+  "quantization": {
+    "q_bits": 8,
+    "scales": {
+      "soft": 2.6387395918369294,
+      "ternary": 2.710189554691315,
+      "active": 2.726397752761841
+    },
+    "source": "calibration_validation_only"
+  },
+  "raw_z_stored": false,
+  "per_dim_confidence_stored": false,
+  "final_test_used_for_template_config": false,
+  "storage_bits_per_template": 18432,
+  "leakage_preflag": "block32_q8_warning",
+  "protected_oracle": "protected_q",
+  "selected_info_train": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  },
+  "selected_info_test": {
+    "source": "/root/autodl-tmp/cui/bio/CTM-chaotic/Deploy-Refine/cache/profile_cache.pkl",
+    "num_profile_rows": 1024,
+    "G": 768,
+    "eta": 0.04,
+    "order": 6,
+    "burn_in": 100,
+    "seed_prefix": "stability",
+    "seed_index": 0,
+    "ctm_seed": "chaotic_system_cui_3_v1_kc_nct_v1::ctm::stability_000::v1"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "spec_name": "MatcherProtocol-v1 Enrollment Template Spec",
+  "spec_version": "1.0",
+  "date": "2026-05-21",
+  "claim_boundary": {
+    "inherits_baseline_protected_pipeline": true,
+    "new_component": "reliability_aware_soft_ternary_matcher",
+    "does_not_claim_ctm_or_sstm_invention": true
+  },
+  "common_fields": {
+    "template_id": "string",
+    "subject_id": "string_or_redacted_identifier",
+    "finger_id": "string_or_redacted_identifier",
+    "system_id": "System-A or System-B",
+    "model_id": "OFG_G2",
+    "selected_dim_id": "selected_finald4",
+    "key_version_id": "string",
+    "threshold_artifact_id": "string_or_null",
+    "created_at": "iso8601_string"
+  },
+  "selected_dimension_policy": {
+    "source": "frozen selected_finald4 index set",
+    "final_test_may_select_dimensions": false,
+    "key_participation": "key/version id selects or validates the frozen selected-dim view"
+  },
+  "system_a_template": {
+    "purpose": "performance prototype and score-level upper-bound validation",
+    "allowed_payload": [
+      "selected_prebinary_values_or_equivalent_soft_score_inputs",
+      "ternary_signs_tau_0_02",
+      "valid_mask_tau_0_02",
+      "score_normalization_version"
+    ],
+    "protected_status": "not_deploy_ready_until_security_v1_passes",
+    "raw_continuous_confidence_allowed": true
+  },
+  "system_b_template": {
+    "purpose": "protected-template-oriented matcher variant",
+    "allowed_payload": [
+      "ternary_signs_tau_0_02",
+      "valid_mask_tau_0_02",
+      "quantized_confidence_bins",
+      "optional_inherited_sketch_payload",
+      "optional_salt_or_version_metadata"
+    ],
+    "protected_status": "candidate_deploy_variant_after_security_v1",
+    "raw_continuous_confidence_allowed": false
+  },
+  "forbidden_fields": [
+    "final_test_selected_threshold",
+    "final_test_selected_fusion_weight",
+    "raw_unselected_full_embedding_for_system_b",
+    "raw_training_labels"
+  ],
+  "audit_requirements": [
+    "record model checkpoint hash if available",
+    "record selected dimension artifact hash if available",
+    "record threshold artifact hash if available",
+    "record whether any continuous confidence value is retained"
+  ]
+}

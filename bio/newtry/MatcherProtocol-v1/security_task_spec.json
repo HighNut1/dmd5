@@ -1,0 +1,77 @@
+{
+  "spec_name": "MatcherProtocol-v1 Security Task Spec",
+  "spec_version": "1.0",
+  "date": "2026-05-21",
+  "systems_to_evaluate": [
+    {
+      "system_id": "System-A",
+      "description": "full soft/ternary score prototype",
+      "security_expectation": "performance upper bound; may expose more confidence information"
+    },
+    {
+      "system_id": "System-B",
+      "description": "quantized confidence plus ternary protected variant",
+      "security_expectation": "candidate protected deployment variant"
+    }
+  ],
+  "tasks": {
+    "unknown_key_eer": {
+      "goal": "measure whether a wrong key/version can still authenticate",
+      "positive_pairs": "genuine identity pairs with correct key/version",
+      "negative_pairs": "same image or same identity attempts under unknown key/version",
+      "target": "<= 0.001 preferred"
+    },
+    "stolen_key_eer": {
+      "goal": "measure attack behavior when the matcher key/version is compromised",
+      "positive_pairs": "genuine pairs under stolen key/version",
+      "negative_pairs": "impostor pairs under stolen key/version",
+      "target": "must be reported; no inherited hard-binary result assumed"
+    },
+    "revocation_unlinkability": {
+      "goal": "measure whether templates generated under different versions are unlinkable",
+      "metric": "cross-version similarity or distance summary",
+      "target": ">= 0.396 preferred if using prior revocation scale"
+    },
+    "cross_version_distance": {
+      "goal": "measure distance distribution across template versions",
+      "report": [
+        "genuine_cross_version_mean",
+        "impostor_cross_version_mean",
+        "overlap_proxy",
+        "eer_if_applicable"
+      ]
+    },
+    "template_leakage_proxy": {
+      "goal": "estimate whether stored template fields reveal excessive fingerprint structure",
+      "system_a_focus": "continuous confidence leakage",
+      "system_b_focus": "quantized confidence and valid-mask leakage"
+    },
+    "confidence_mask_leakage_analysis": {
+      "goal": "measure how much valid masks and confidence bins alone separate identity",
+      "report": [
+        "mask_only_eer_or_auc",
+        "confidence_bin_only_eer_or_auc",
+        "mask_stability_by_identity",
+        "mask_correlation_across_versions"
+      ]
+    }
+  },
+  "decision_rules": {
+    "system_a_can_be_main_performance_result_if": [
+      "final_optimal_eer_below_0_07",
+      "frozen_threshold_balanced_error_close_to_optimal",
+      "security_metrics_are_measurable"
+    ],
+    "system_b_can_be_deploy_candidate_if": [
+      "security_metrics_do_not_collapse",
+      "unknown_key_eer_less_or_equal_0_001_preferred",
+      "revocation_unlinkability_at_or_above_prior_baseline_preferred",
+      "eer_competitive_with_final_d4_or_h1"
+    ],
+    "downgrade_to_upper_bound_if": [
+      "threshold_transfer_fails",
+      "security_cannot_be_evaluated",
+      "template_leakage_is_clearly_worse_than_baseline"
+    ]
+  }
+}

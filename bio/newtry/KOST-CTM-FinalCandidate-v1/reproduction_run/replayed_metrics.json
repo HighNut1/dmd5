@@ -1,0 +1,14 @@
+{
+  "allpairs_eer": 0.09015804597701149,
+  "balanced_error": 0.0720032840722496,
+  "bootstrap_stability_pass": true,
+  "final_far": 0.07257799671592775,
+  "final_frr": 0.07142857142857142,
+  "final_reference_eer": 0.06420361247947455,
+  "leakage_improved": true,
+  "revocation_pass": true,
+  "source": "Phase2D frozen artifacts, read-only replay",
+  "stolen_sub7": true,
+  "threshold_transfer_pass": true,
+  "unknown_pass": true
+}

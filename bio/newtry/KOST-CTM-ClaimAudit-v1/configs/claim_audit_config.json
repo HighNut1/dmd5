@@ -1,0 +1,15 @@
+{
+  "audit_name": "KOST-CTM ClaimAudit-v1",
+  "final_candidate_root": "newtry/KOST-CTM-FinalCandidate-v1",
+  "canonical_method": "KOST-KG-H2-zNorm-T11",
+  "forbidden_actions": [
+    "modify old directories",
+    "run new experiments",
+    "add candidates",
+    "add threshold protocols",
+    "train models",
+    "use final_test for new selection"
+  ],
+  "deploy_claim_ready_expected": false,
+  "fresh_validation_required_expected": true
+}

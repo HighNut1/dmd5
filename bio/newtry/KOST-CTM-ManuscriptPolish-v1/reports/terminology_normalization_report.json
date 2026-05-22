@@ -1,0 +1,42 @@
+{
+  "avoid_or_caveat_counts_in_draft": {
+    "deploy-ready": 3,
+    "formal security proof": 1,
+    "fully validated": 0,
+    "guaranteed secure": 0,
+    "production-ready": 0
+  },
+  "avoid_or_caveat_terms": [
+    "deploy-ready",
+    "production-ready",
+    "formal security proof",
+    "fully validated",
+    "guaranteed secure"
+  ],
+  "normalization_actions": [
+    "Use the exact method name KOST-KG-H2-zNorm-T11.",
+    "Use diagnostic wording for security checks and threshold transfer.",
+    "Use fresh held-out validation required whenever discussing deployment-oriented claims.",
+    "Prefer strict key/tag rejection over generic unknown-key pass wording.",
+    "Avoid absolute security language and claims of completed external validation."
+  ],
+  "pass": true,
+  "preferred_counts_in_draft": {
+    "KOST-KG-H2-zNorm-T11": 6,
+    "current-protocol frozen diagnostic success": 4,
+    "fresh held-out validation required": 0,
+    "frozen diagnostic threshold-transfer pass": 0,
+    "key-gated orthogonal score-preserving template": 1,
+    "reference EER": 7,
+    "strict key/tag rejection": 0
+  },
+  "preferred_terms": [
+    "KOST-KG-H2-zNorm-T11",
+    "key-gated orthogonal score-preserving template",
+    "current-protocol frozen diagnostic success",
+    "reference EER",
+    "frozen diagnostic threshold-transfer pass",
+    "strict key/tag rejection",
+    "fresh held-out validation required"
+  ]
+}

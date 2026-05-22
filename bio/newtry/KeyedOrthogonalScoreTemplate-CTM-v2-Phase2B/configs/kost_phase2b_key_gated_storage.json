@@ -1,0 +1,10 @@
+{
+  "scheme": "KOST-CTM-v2-Phase2B",
+  "mode": "key_gated_storage_alignment",
+  "frozen": true,
+  "final_test_used_for_selection": false,
+  "master_key_label": "phase2b_frozen_key_gated_storage_v1",
+  "strict_key_check": true,
+  "reject_score": 9.0,
+  "run_dropout_ablation": true
+}

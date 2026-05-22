@@ -1,0 +1,68 @@
+{
+  "caption_caveats": true,
+  "combined_metric_checks": {
+    "allpairs": true,
+    "balanced": true,
+    "eer": true,
+    "far": true,
+    "frr": true,
+    "no_key_nn_top1": true,
+    "threshold": true
+  },
+  "csv": "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-FigureCitationPrep-v1/tables_checked/table_metric_consistency.csv",
+  "forbidden_claim": false,
+  "metric_consistency": true,
+  "pass": true,
+  "tables_checked": [
+    {
+      "caption_caveat_ok": true,
+      "current_protocol_caption": true,
+      "forbidden_claim_found": false,
+      "found": true,
+      "fresh_or_claim_caveat": true,
+      "metric_consistent": true,
+      "notes": "",
+      "table": "table_main_performance_with_caption.md"
+    },
+    {
+      "caption_caveat_ok": true,
+      "current_protocol_caption": true,
+      "forbidden_claim_found": false,
+      "found": true,
+      "fresh_or_claim_caveat": true,
+      "metric_consistent": true,
+      "notes": "",
+      "table": "table_security_with_caption.md"
+    },
+    {
+      "caption_caveat_ok": true,
+      "current_protocol_caption": true,
+      "forbidden_claim_found": false,
+      "found": true,
+      "fresh_or_claim_caveat": true,
+      "metric_consistent": true,
+      "notes": "",
+      "table": "table_threshold_with_caption.md"
+    },
+    {
+      "caption_caveat_ok": true,
+      "current_protocol_caption": true,
+      "forbidden_claim_found": false,
+      "found": true,
+      "fresh_or_claim_caveat": true,
+      "metric_consistent": true,
+      "notes": "",
+      "table": "table_ablation_history_with_caption.md"
+    },
+    {
+      "caption_caveat_ok": true,
+      "current_protocol_caption": false,
+      "forbidden_claim_found": false,
+      "found": true,
+      "fresh_or_claim_caveat": true,
+      "metric_consistent": true,
+      "notes": "claim-matrix forbidden terms are allowed only in false/avoidance rows",
+      "table": "table_claim_matrix_with_caption.md"
+    }
+  ]
+}

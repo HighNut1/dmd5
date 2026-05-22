@@ -1,0 +1,14 @@
+{
+  "scheme": "KOST-CTM-v2-Phase2C",
+  "mode": "threshold_transfer_refinement",
+  "frozen": true,
+  "primary_protocol": "T4_dev_imp_far_0p010",
+  "final_test_used_for_selection": false,
+  "pass_criteria": {
+    "final_balanced_error_max": 0.08,
+    "final_far_frr_gap_max": 0.12,
+    "final_frr_max": 0.20,
+    "final_far_max": 0.08
+  },
+  "quality_norm_effective_parameters_max": 2
+}

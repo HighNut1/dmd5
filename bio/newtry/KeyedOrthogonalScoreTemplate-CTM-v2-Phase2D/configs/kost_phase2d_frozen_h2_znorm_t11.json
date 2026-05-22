@@ -1,0 +1,17 @@
+{
+  "scheme": "KOST-CTM-v2-Phase2D",
+  "mode": "frozen_h2_znorm_t11_confirm",
+  "candidate": "H2_KG_shuffle_q8",
+  "score_variant": "z_norm",
+  "threshold_protocol": "T11_znorm_imp_far_0p010",
+  "target_far": 0.010,
+  "final_test_used_for_selection": false,
+  "bootstrap_seed": 20260521,
+  "bootstrap_n": 1000,
+  "pass_criteria": {
+    "final_balanced_error_max": 0.08,
+    "final_far_frr_gap_max": 0.12,
+    "final_frr_max": 0.20,
+    "final_far_max": 0.08
+  }
+}

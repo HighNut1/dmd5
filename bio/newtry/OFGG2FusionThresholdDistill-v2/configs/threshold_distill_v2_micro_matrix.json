@@ -1,0 +1,14 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "micro_matrix",
+  "requires_phase0b_pass": true,
+  "batch_pairs": 32,
+  "num_eval_seeds": 100,
+  "pre_registered_candidates_only": true,
+  "safety": {
+    "final_test_used_for_training": false,
+    "final_test_used_for_matrix_selection": false,
+    "final_test_reference_eval_only": true
+  }
+}
+

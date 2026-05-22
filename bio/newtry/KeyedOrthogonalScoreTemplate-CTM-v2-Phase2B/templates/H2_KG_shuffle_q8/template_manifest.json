@@ -1,0 +1,20 @@
+{
+  "M": 768,
+  "P_D_stored_plaintext": false,
+  "base_candidate": "H2_hadamard_q8_m768",
+  "block_size": null,
+  "candidate": "H2_KG_shuffle_q8",
+  "canonical_vector_stored": false,
+  "dropout_rate": 0.0,
+  "final_test_used_for_template_config": false,
+  "leakage_expected_improvement": true,
+  "per_template_permutation": true,
+  "per_template_salt": true,
+  "per_template_sign_mask": true,
+  "q_bits": 8,
+  "raw_z_stored": false,
+  "storage_bits_per_template": 18432,
+  "storage_wrapper": "key_gated_shuffle_sign",
+  "strict_key_check": true,
+  "transform": "hadamard_orthogonal"
+}

@@ -1,0 +1,49 @@
+{
+  "candidate": {
+    "name": "H3_head_s4_lr1e7_k128",
+    "scope": "head_only",
+    "steps": 4,
+    "lr": 1e-07,
+    "hard_k": 128,
+    "lambda_reg": 1.0,
+    "lambda_boundary": 0.1,
+    "lambda_hard": 0.2,
+    "lambda_preserve": 5.0,
+    "is_baseline": false
+  },
+  "status": "trained",
+  "stop_reason": "",
+  "checkpoint_path": "/root/autodl-tmp/cui/bio/newtry/OFGG2FusionThresholdDistill-v2/checkpoints/H3_head_s4_lr1e7_k128/H3_head_s4_lr1e7_k128_last.pth",
+  "checkpoint_saved": true,
+  "checkpoint_path_inside_v2": true,
+  "trainable_info": {
+    "trainable_scope": "head_only",
+    "residual_adapter_supported": false,
+    "num_total_params": 21912484,
+    "num_trainable_params": 627812
+  },
+  "num_curve_rows": 4,
+  "last_curve_row": {
+    "candidate": "H3_head_s4_lr1e7_k128",
+    "step": 4,
+    "loss_total": 0.9541753530502319,
+    "loss_reg": 0.6291988492012024,
+    "loss_boundary_threshold": 0.5813943147659302,
+    "loss_boundary_percentile": 0.46999096870422363,
+    "loss_hard": 1.0991897583007812,
+    "loss_preserve": 5.482085008168269e-09,
+    "grad_norm_head": 1.4432159971729097,
+    "grad_norm_layer4": 0.0,
+    "grad_norm_total": 1.4432159971729097,
+    "loss_preserve_all": 1.5221878202353878e-09,
+    "loss_preserve_selected": 1.9576358312178854e-09,
+    "loss_sign_preserve_proxy": 4.462562958051919e-11,
+    "selected_bit_flip_proxy": 0.0,
+    "num_pairs": 32,
+    "num_genuine": 16,
+    "num_impostor": 16
+  },
+  "parameter_delta_norm": 0.000183272138327775,
+  "selected_dim_delta_norm": 0.000183272138327775,
+  "final_test_used_for_training": false
+}

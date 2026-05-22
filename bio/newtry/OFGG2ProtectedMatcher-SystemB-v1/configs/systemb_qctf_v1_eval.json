@@ -1,0 +1,23 @@
+{
+  "scheme": "QCTF-SystemB-v1",
+  "mode": "full_eval",
+  "fixed_fusion": {
+    "alpha_soft": 0.05,
+    "alpha_ternary": 0.95
+  },
+  "variants": [
+    "V0_replay_float_oracle",
+    "V1_q8_conf_t02",
+    "V2_q16_conf_t02",
+    "V3_q4_conf_t02",
+    "V4_q8_conf_t02_perm",
+    "V5_q8_conf_t02_keyed_bins"
+  ],
+  "safety": {
+    "final_test_used_for_selection": false,
+    "final_test_used_for_threshold_or_config": false,
+    "no_old_directory_writes": true,
+    "no_h1_training": true,
+    "security_required": true
+  }
+}

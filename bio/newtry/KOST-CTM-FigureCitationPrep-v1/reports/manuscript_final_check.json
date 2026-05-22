@@ -1,0 +1,27 @@
+{
+  "abstract_has_caveat": true,
+  "all_tables_referenced": true,
+  "citation_placeholders_remain_marked": true,
+  "contribution_bullets_clear": true,
+  "figure_placeholders_referenced": false,
+  "forbidden_failures": [],
+  "forbidden_hits": [],
+  "fresh_validation_requirement_present": true,
+  "limitations_has_caveat": true,
+  "manual_insertions_required": [
+    "insert numbered figure placeholders into manuscript",
+    "verify final table numbering after venue formatting"
+  ],
+  "no_forbidden_claim": true,
+  "pass_for_human_editing": true,
+  "ready_for_submission": false,
+  "strict_reject_caveat_present": true,
+  "table_topics_referenced": {
+    "ablation": true,
+    "claim_matrix": true,
+    "main_performance": true,
+    "security": true,
+    "threshold": true
+  },
+  "title_present": true
+}

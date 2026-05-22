@@ -1,0 +1,62 @@
+# Repomix outputs
+repomix*.md
+repomix*.xml
+repomix*.txt
+
+# Git / cache
+.git/**
+**/__pycache__/**
+**/.pytest_cache/**
+**/.mypy_cache/**
+**/.ipynb_checkpoints/**
+
+# Data / model / experiment outputs
+data/**
+**/data/**
+checkpoints/**
+**/checkpoints/**
+results/**
+**/results/**
+logs/**
+**/logs/**
+runs/**
+**/runs/**
+wandb/**
+**/wandb/**
+outputs/**
+**/outputs/**
+
+# Large model/data/result files
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.log
+*.zip
+*.tar
+*.gz
+
+# Very large experiment summaries
+*summary.json
+*_summary.json
+*result.json
+*_result.json
+*metrics.json
+*_metrics.json
+*eval*.json
+*history*.json
+
+# Secrets
+.env
+*.key
+auth.json
+credentials.json

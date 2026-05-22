@@ -1,0 +1,16 @@
+{
+  "scheme": "QCTF-SystemB-v1",
+  "mode": "smoke_only",
+  "max_pairs": 2048,
+  "max_templates": 64,
+  "fixed_fusion": {
+    "alpha_soft": 0.05,
+    "alpha_ternary": 0.95
+  },
+  "safety": {
+    "final_test_used_for_selection": false,
+    "final_test_used_for_threshold_or_config": false,
+    "no_old_directory_writes": true,
+    "no_h1_training": true
+  }
+}

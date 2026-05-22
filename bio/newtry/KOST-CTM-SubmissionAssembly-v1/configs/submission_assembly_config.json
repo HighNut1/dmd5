@@ -1,0 +1,12 @@
+{
+  "task_name": "KOST-CTM SubmissionAssembly-v1",
+  "source_manuscript_polish": "newtry/KOST-CTM-ManuscriptPolish-v1",
+  "source_figure_citation_prep": "newtry/KOST-CTM-FigureCitationPrep-v1",
+  "source_final_candidate": "newtry/KOST-CTM-FinalCandidate-v1",
+  "no_new_experiments": true,
+  "no_new_candidates": true,
+  "no_new_threshold_protocols": true,
+  "train_models": false,
+  "fabricate_citations": false,
+  "deploy_claim_ready": false
+}

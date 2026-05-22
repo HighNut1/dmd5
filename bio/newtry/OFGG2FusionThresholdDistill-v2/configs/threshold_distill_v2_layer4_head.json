@@ -1,0 +1,33 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "planned_training_not_run",
+  "trainable_scope": "layer4_head",
+  "steps": [2, 4, 8, 12],
+  "lr": [5e-8, 1e-8],
+  "loss": {
+    "lambda_reg": 1.0,
+    "lambda_boundary": [0.05, 0.1],
+    "lambda_hard": [0.1, 0.2],
+    "margin_g": 0.05,
+    "margin_i": 0.05,
+    "hard_window": 3.0,
+    "preserve_weight": "strong"
+  },
+  "selection_policy": {
+    "final_test_used_for_training": false,
+    "final_test_used_for_checkpoint_selection": false,
+    "required_eval_after_training": [
+      "100-seed Final-D4 EER",
+      "full1024 EER",
+      "allpairs EER",
+      "overlap proxy",
+      "unknown-key EER",
+      "revocation",
+      "bit_flip_vs_H1",
+      "selected_bit_flip_vs_H1",
+      "new_FA_count",
+      "corrected_FA_count"
+    ]
+  }
+}
+

@@ -1,0 +1,24 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "phase0b_loss_activation",
+  "student_score_probe": {
+    "beta": 1.0
+  },
+  "hard_pair_mining": {
+    "k_values": [64, 128, 256]
+  },
+  "loss_activation": {
+    "max_pairs": 64,
+    "lambda_reg": 1.0,
+    "lambda_boundary": 0.1,
+    "lambda_hard": 0.2,
+    "lambda_preserve": 5.0,
+    "selected_preserve_multiplier": 2.0
+  },
+  "safety": {
+    "final_test_used": false,
+    "final_test_used_for_training": false,
+    "final_test_used_for_hard_pair_mining": false
+  }
+}
+

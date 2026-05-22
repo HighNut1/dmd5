@@ -1,0 +1,60 @@
+{
+  "canonical_metrics_consistent": true,
+  "forbidden_deploy_ready_wording": false,
+  "forbidden_failures": [],
+  "forbidden_hits": [
+    {
+      "allowed_negative": true,
+      "snippet": "ailable, this supports a current-protocol frozen diagnostic claim, not a formal deploy-ready claim.  This is a current-protocol frozen diagnostic success, not a formal deploy-ready claim; fres",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "eady claim.  This is a current-protocol frozen diagnostic success, not a formal deploy-ready claim; fresh held-out or externally frozen validation is required before deployment-oriented claims",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": " this package supports a current-protocol frozen diagnostic claim, not a formal deploy-ready claim. - Formal deploy claim is not allowed in this package. - No unused fresh held-out protocol wa",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "sults | Frozen z-norm T11 threshold transfer passes diagnostically. | | False | deploy-ready | fresh protocol unavailable | formal deploy claim not allowed | Do not use; say fresh validation i",
+      "term": "deploy-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "| not yet available | Future fresh held-out validation is required. | | False | production-ready | formal_deploy_claim_allowed=false | no production claim | Do not use. |   # Main Performance  | m",
+      "term": "production-ready"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "ey can recover canonical alignment. Revocation is a diagnostic metric and not a formal security proof.  ## 8. Threshold Transfer  Threshold transfer was the final blocker after key-gated storage repair",
+      "term": "formal security proof"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "rotected matcher | key-gated storage, unknown/revocation/leakage checks | not a formal security proof | A protected matcher candidate with diagnostic security checks passed. | | True | unknown-key pass",
+      "term": "formal security proof"
+    },
+    {
+      "allowed_negative": true,
+      "snippet": "y claim not allowed | Do not use; say fresh validation is required. | | False | formal security proof | audits only | no formal proof | Use diagnostic security audit, not proof. | | False | validated o",
+      "term": "formal security proof"
+    }
+  ],
+  "fresh_validation_caveat_present": true,
+  "metric_checks": {
+    "allpairs": true,
+    "balanced": true,
+    "final_far": true,
+    "final_frr": true,
+    "no_key_nn_top1": true,
+    "reference_eer": true,
+    "threshold": true
+  },
+  "not_deploy_ready_caveat_present": true,
+  "pass": true,
+  "strict_reject_caveat_present": true
+}

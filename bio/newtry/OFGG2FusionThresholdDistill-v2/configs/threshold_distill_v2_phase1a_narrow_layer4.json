@@ -1,0 +1,20 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "phase1a_narrow_layer4_expansion",
+  "batch_pairs": 32,
+  "requires_phase0b_pass": true,
+  "scope_constraint": "layer4_head_only",
+  "start_checkpoint": "H1_datahub_score_soft_step6",
+  "pre_registered_candidates_only": true,
+  "phase1a_is_exploratory_diagnostic": true,
+  "confirmatory_note": "Phase1A is exploratory diagnostic. Any final deploy claim requires a later frozen single-candidate confirmatory run or a fresh held-out protocol.",
+  "safety": {
+    "final_test_used_for_training": false,
+    "final_test_used_for_matrix_selection": false,
+    "final_test_used_for_dev_selection": false,
+    "final_test_reference_eval_only": true,
+    "no_head_only_expansion": true,
+    "no_layer3_or_deeper_unfreeze": true
+  }
+}
+

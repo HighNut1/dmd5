@@ -1,0 +1,31 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "phase1a_confirm_a1",
+  "batch_pairs": 32,
+  "requires_phase0b_pass": true,
+  "requires_phase1a_a1_artifacts": true,
+  "frozen_single_config": {
+    "base_candidate": "A1_l4h_s4_lr5e8_k128_h01_p8",
+    "scope": "layer4_head",
+    "steps": 4,
+    "lr": 5e-8,
+    "hard_k": 128,
+    "lambda_reg": 1.0,
+    "lambda_boundary": 0.05,
+    "lambda_hard": 0.1,
+    "lambda_preserve": 8.0,
+    "seed_primary": 20260521,
+    "repeat_seeds": [20260521, 20260522, 20260523]
+  },
+  "confirmatory_note": "Phase1A-Confirm-A1 is a frozen single-config confirmatory diagnostic after Phase1A exploratory final-reference results. Because final reference results have already been observed, any formal deploy claim still requires a later frozen single-candidate confirmatory protocol or fresh held-out protocol.",
+  "safety": {
+    "final_test_used_for_training": false,
+    "final_test_used_for_config_selection": false,
+    "final_test_reference_eval_only": true,
+    "no_hyperparameter_search": true,
+    "no_training_time_candidates_added": true,
+    "no_phase1b": true,
+    "no_head_only": true,
+    "no_layer3_or_deeper_unfreeze": true
+  }
+}

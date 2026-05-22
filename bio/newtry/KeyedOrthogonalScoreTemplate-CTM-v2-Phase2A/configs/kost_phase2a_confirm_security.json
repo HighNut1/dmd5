@@ -1,0 +1,11 @@
+{
+  "scheme": "KOST-CTM-v2-Phase2A",
+  "mode": "frozen_confirm_security_diagnosis",
+  "final_test_used_for_selection": false,
+  "frozen_candidates": [
+    "H2_hadamard_q8_m768",
+    "H3_hadamard_q6_m768",
+    "B2_block32_orthogonal_q6_m768"
+  ]
+}
+

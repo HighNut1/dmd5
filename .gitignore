@@ -4,6 +4,11 @@
 **/runs/
 **/wandb/
 **/cache/
+**/data/
+**/results/
+**/logs/
+**/outputs/
+**/templates/**/*.jsonl
 *.pth
 *.pt
 *.ckpt
@@ -12,6 +17,16 @@
 *.pkl
 *.h5
 *.hdf5
+*.csv
+*.log
+*.zip
+*.tar
+*.gz
+
+# Generated repository bundles
+repomix*.md
+repomix*.xml
+repomix*.txt
 
 # Python and local runtime files
 __pycache__/

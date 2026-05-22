@@ -1,0 +1,11 @@
+{
+  "scheme": "KOST-CTM-FinalCandidate-v1",
+  "method_name": "KOST-KG-H2-zNorm-T11",
+  "candidate": "H2_KG_shuffle_q8",
+  "score_variant": "z_norm",
+  "threshold_protocol": "T11_znorm_imp_far_0p010",
+  "threshold": -2.097459635896624,
+  "fresh_validation_required": true,
+  "formal_deploy_claim_allowed": false,
+  "final_test_used_for_new_tuning": false
+}

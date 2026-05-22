@@ -1,0 +1,30 @@
+{
+  "scheme": "OFGG2FusionThresholdDistill-v2",
+  "mode": "smoke_only",
+  "teacher_formula": "0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel",
+  "teacher_dev_threshold": -3.942713499069214,
+  "max_smoke_pairs": 512,
+  "loss": {
+    "lambda_reg": 1.0,
+    "lambda_boundary": 0.1,
+    "lambda_hard": 0.2,
+    "margin_g": 0.05,
+    "margin_i": 0.05,
+    "hard_window": 3.0
+  },
+  "trainer": {
+    "trainable_scope": "head_only",
+    "optimizer_step": false,
+    "save_checkpoint": false,
+    "num_smoke_users": 2,
+    "samples_per_user": 2
+  },
+  "safety": {
+    "no_train": true,
+    "smoke_only": true,
+    "final_test_used_for_training": false,
+    "final_test_used_for_selection": false,
+    "write_old_directories": false
+  }
+}
+

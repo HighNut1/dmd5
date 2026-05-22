@@ -85,6 +85,24 @@
 - Aligned-start sign/soft probe: best Final-D4 `0.07277504105090311`, deploy `False`.
 - Conclusion: the G2 fusion teacher can be made guardrail-safe near H1, but it does not beat H1's 100-seed `0.07242364532019703`; the sub-7 signal remains score-space only.
 
+### MatcherProtocol-v1
+
+- Defined a minimal protected matcher protocol for the fixed G2 score fusion `0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel`.
+- Split the new system into `System-A` full soft/ternary score prototype and `System-B` quantized confidence plus ternary protected variant.
+- Produced enrollment, probe matching, score fusion, and security task specs.
+- No training, no checkpoint change, no threshold search, and no final-test selection in this phase.
+- Conclusion: the next required step is `ThresholdTransfer-v1`; do not continue ordinary model retraining until frozen-threshold transfer is tested.
+
+### ThresholdTransfer-v1
+
+- Fixed fusion: `0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel`; no new fusion-weight search.
+- Final optimal reference remains sub-7: EER `0.06683087027914614`, threshold `-1.4001063108444214`.
+- Primary frozen calibration threshold: `-3.942713499069214`.
+- Final FAR / FRR at primary frozen threshold: `0.00016420361247947455` / `0.9619047619047619`.
+- Final balanced error at primary frozen threshold: `0.4810344827586207`.
+- Threshold transfer pass: `False`.
+- Conclusion: the sub-7 score separation is real as an optimal-threshold reference, but the current calibration/development threshold does not transfer. System-A should not be claimed as deploy-ready without a new threshold-transfer solution.
+
 ## Current Best
 
 - Best deploy-like real model: `OFGScoreDataHubDistill-v1 / H1_datahub_score_soft_step6`
@@ -100,7 +118,7 @@
 - Best sub-7 score-level result: `OFGG2ScoreFusionCalibrated-v1 / 0.05*g2_soft_b10_sel+0.95*g2_ternary_t02_sel`
 - Final protocol EER: `0.06683087027914614`
 - Final allpairs EER: `0.09102011494252873`
-- Caveat: score-level only; threshold and security are not deploy-ready.
+- Caveat: score-level only; `ThresholdTransfer-v1` shows frozen threshold transfer fails, and security is not deploy-ready.
 
 ## Recommendation
 

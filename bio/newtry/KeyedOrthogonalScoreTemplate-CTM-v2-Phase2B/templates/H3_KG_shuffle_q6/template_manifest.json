@@ -1,0 +1,20 @@
+{
+  "M": 768,
+  "P_D_stored_plaintext": false,
+  "base_candidate": "H3_hadamard_q6_m768",
+  "block_size": null,
+  "candidate": "H3_KG_shuffle_q6",
+  "canonical_vector_stored": false,
+  "dropout_rate": 0.0,
+  "final_test_used_for_template_config": false,
+  "leakage_expected_improvement": true,
+  "per_template_permutation": true,
+  "per_template_salt": true,
+  "per_template_sign_mask": true,
+  "q_bits": 6,
+  "raw_z_stored": false,
+  "storage_bits_per_template": 13824,
+  "storage_wrapper": "key_gated_shuffle_sign",
+  "strict_key_check": true,
+  "transform": "hadamard_orthogonal"
+}
