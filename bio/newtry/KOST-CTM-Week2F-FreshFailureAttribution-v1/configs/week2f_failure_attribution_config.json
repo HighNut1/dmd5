@@ -1,0 +1,17 @@
+{
+  "task": "KOST-CTM Week2F Fresh Validation Failure Attribution for FVC2002_DB1_A",
+  "mode": "read_only_attribution",
+  "fresh_dataset": "data/processed/FVC2002/DB1_A",
+  "week2_fresh_validation_dir": "newtry/KOST-CTM-Week2FreshValidation-v1",
+  "forbidden_actions": [
+    "modify_week2_results",
+    "train_model",
+    "add_candidate",
+    "add_score_variant",
+    "add_threshold_protocol",
+    "change_split",
+    "rerun_fresh_validation_with_new_settings",
+    "fresh_final_tuning",
+    "deploy_ready_claim"
+  ]
+}

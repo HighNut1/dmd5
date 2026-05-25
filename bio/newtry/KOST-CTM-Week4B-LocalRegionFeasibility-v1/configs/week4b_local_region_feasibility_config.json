@@ -1,0 +1,19 @@
+{
+  "task": "KOST-CTM Week4B Local-Region / Feature-Map Representation Feasibility Audit",
+  "mode": "db1_diagnostic_local_region_feasibility_only",
+  "db2_access_allowed": false,
+  "db1_status": "diagnostic_observed_not_fresh",
+  "patch_grids": ["4x4", "5x5", "3x3"],
+  "prebinary_block_tokens": ["full1024_16x64", "selected768_12x64", "selected768_24x32"],
+  "forbidden_actions": [
+    "modify_old_directories",
+    "train_model",
+    "evaluate_db2",
+    "read_db2_image_contents",
+    "build_db2_split",
+    "freeze_db2_candidate",
+    "use_db1_final_for_selection",
+    "claim_db1_fresh_success",
+    "claim_deploy_ready"
+  ]
+}

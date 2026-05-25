@@ -1,0 +1,75 @@
+{
+  "experiment": "KOST-CTM Week8C ACP-KOST-v1",
+  "seed": 20260523,
+  "paths": {
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week7a_root": "newtry/KOST-CTM-Week7A-RMDGUpstream-v1",
+    "week8a2_root": "newtry/KOST-CTM-Week8A2-GatedRevivalAudit-v1",
+    "a2_checkpoint": "Auxiliary-Enhanced-Global-Representation/v1/checkpoints/A2_local_guided_global_epoch1.5.pth",
+    "true_selected_dims": "newtry/KOST-CTM-Week4A-UpstreamRescueAudit-v1/results/selected_dim_sets/top768_calibration_reliability.json"
+  },
+  "data": {
+    "current_inner_val_fraction": 0.2,
+    "db1_inner_val_fraction": 0.3,
+    "max_current_images": 1200,
+    "current_split_seed": 20260523,
+    "db1_split_seed": 20260523
+  },
+  "model": {
+    "image_size": 96,
+    "prebinary_dim": 1024,
+    "texture_dim": 512,
+    "local_dim": 128,
+    "protected_token_dim": 128,
+    "fbp_enabled": false,
+    "ndb_enabled": false,
+    "enhancement_enabled_by_default": false
+  },
+  "training": {
+    "batch_size": 20,
+    "num_workers": 2,
+    "max_steps": 2000,
+    "max_epochs": 1,
+    "lr_head": 0.0002,
+    "lr_backbone": 0.00005,
+    "weight_decay": 0.0001,
+    "log_every": 100,
+    "no_dynamic_extension": true
+  },
+  "loss_weights": {
+    "id": 1.0,
+    "binarization": 0.05,
+    "balance": 0.01,
+    "token_consistency": 0.05,
+    "prebinary_l2": 0.0001
+  },
+  "kost": {
+    "m": 768,
+    "q_scale": 32.0,
+    "key_seed": 20260523,
+    "wrong_key_seed": 20260524
+  },
+  "e0_gate": {
+    "metric_tolerance": 0.000001,
+    "expected_a2_dev_balanced": 0.2527354691876751,
+    "expected_a2_diag_balanced": 0.3402172046703297
+  },
+  "decision": {
+    "min_dev_balanced_improvement_vs_e0": 0.05,
+    "diagnostic_collapse_margin": 0.05,
+    "freeze_dev_balanced_threshold": 0.15,
+    "freeze_diag_balanced_threshold": 0.17,
+    "week8c_goal": "prove ACP direction beats A2 recoverable baseline under strict dev-only selection",
+    "week8c_not_required_to_beat_p1": true,
+    "p1_role": "frozen absolute anchor only"
+  },
+  "safety": {
+    "network_allowed": false,
+    "DB2_access_allowed": false,
+    "DB1_final_training_allowed": false,
+    "DB1_final_selection_allowed": false,
+    "P1_initialization_allowed": false,
+    "external_assets_default_allowed": false
+  }
+}

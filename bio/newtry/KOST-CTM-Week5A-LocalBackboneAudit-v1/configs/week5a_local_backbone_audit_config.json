@@ -1,0 +1,18 @@
+{
+  "task": "KOST-CTM Week5A Existing Local/Region/Auxiliary Backbone Audit and Next Architecture Selection",
+  "mode": "read_only_architecture_audit",
+  "db2_access_allowed": false,
+  "smoke_hooks_default": false,
+  "forbidden_actions": [
+    "modify_old_directories",
+    "modify_checkpoints",
+    "train_model",
+    "evaluate_db2",
+    "read_db2_images",
+    "build_db2_split",
+    "create_formal_candidate",
+    "claim_deploy_ready",
+    "hide_db1_fresh_failure",
+    "run_long_experiment"
+  ]
+}

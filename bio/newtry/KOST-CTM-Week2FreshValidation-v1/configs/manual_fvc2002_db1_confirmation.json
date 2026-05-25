@@ -1,0 +1,9 @@
+{
+  "dataset_path": "data/processed/FVC2002/DB1_A",
+  "license_or_usage_confirmed_by_user": true,
+  "not_used_for_training_or_tuning_confirmed_by_user": true,
+  "permission_to_run_fresh_validation": true,
+  "confirmed_by": "user_manual_confirmation",
+  "confirmation_time": "2026-05-22T00:00:00+08:00",
+  "confirmation_notes": "User manually confirmed that FVC2002_DB1_A can be used for frozen fresh validation and was not used for KOST/H1/G2/QCTF/KSP training, tuning, threshold selection, or current final protocol development."
+}

@@ -1,0 +1,31 @@
+{
+  "task_name": "KOST-CTM Week1Freeze-v1",
+  "scope": "submission_version_freeze_and_fresh_validation_preregistration",
+  "write_root": "newtry/KOST-CTM-Week1Freeze-v1",
+  "strict_limits": {
+    "modify_old_directories": false,
+    "modify_results": false,
+    "new_experiments": false,
+    "run_fresh_validation": false,
+    "run_kost_matching": false,
+    "run_h1_g2_evaluation": false,
+    "new_candidate": false,
+    "new_score_variant": false,
+    "new_threshold_protocol": false,
+    "change_t11_threshold": false,
+    "change_z_norm_cohort": false,
+    "final_test_for_selection": false,
+    "train_model": false,
+    "deploy_ready_claim": false
+  },
+  "final_method": "KOST-KG-H2-zNorm-T11",
+  "canonical_metrics": {
+    "reference_EER": 0.0642036125,
+    "allpairs": 0.090158046,
+    "final_FAR": 0.0725779967,
+    "final_FRR": 0.0714285714,
+    "balanced": 0.0720032841,
+    "threshold": -2.097459635896624,
+    "no_key_NN_top1": 0.033333
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "experiment": "KOST-CTM Week6B Local-Supervised Domain-Robust Backbone Prototype",
+  "seed": 20260523,
+  "paths": {
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week3b_root": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1",
+    "week5b_root": "newtry/KOST-CTM-Week5B-BackboneDGSmoke-v1",
+    "week5b2_root": "newtry/KOST-CTM-Week5B2-AdapterEffectAudit-v1",
+    "week6a_root": "newtry/KOST-CTM-Week6A-MinutiaeLocalFeasibility-v1",
+    "aux_root": "Auxiliary-Enhanced-Global-Representation/v1",
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv"
+  },
+  "training": {
+    "image_size": 96,
+    "batch_size": 24,
+    "num_workers": 2,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "mixed_precision": false,
+    "log_every": 50,
+    "train_backbone_layer4": true,
+    "max_current_images": 960,
+    "max_steps_default": 1000
+  },
+  "loss_weights": {
+    "id": 1.0,
+    "supcon": 0.05,
+    "pair": 0.10,
+    "quant": 0.05,
+    "preserve": 0.0,
+    "domain": 0.05,
+    "active": 0.05,
+    "local_consistency": 0.05
+  },
+  "kost": {
+    "m": 768,
+    "source_dim": 1024,
+    "q_scale": 32.0,
+    "key_seed": 20260523,
+    "unknown_key_seed": 20260524
+  },
+  "selection": {
+    "baseline_dev_balanced": 0.10864634646962235,
+    "baseline_dev_eer": 0.10476062192118227,
+    "baseline_db1_diag_eer": 0.12410285027472528,
+    "min_abs_dev_balanced_improvement": 0.05,
+    "min_relative_dev_balanced_improvement": 0.20,
+    "max_threshold_stability": 1.5
+  },
+  "safety": {
+    "db2_access_allowed": false,
+    "db1_final_training_allowed": false,
+    "db1_final_selection_allowed": false,
+    "deploy_claim_allowed": false,
+    "unregistered_candidate_allowed": false
+  }
+}

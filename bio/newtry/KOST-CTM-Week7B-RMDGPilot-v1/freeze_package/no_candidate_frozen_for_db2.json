@@ -1,0 +1,6 @@
+{
+  "DB2_confirm_not_run": true,
+  "frozen_candidate": "",
+  "manual_gate_required_before_DB2": true,
+  "reason": "No P2-P5 group met dev-only positive pilot criteria vs P0."
+}

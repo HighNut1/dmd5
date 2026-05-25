@@ -1,0 +1,66 @@
+{
+  "DB2_access_allowed": false,
+  "approved_assets": [],
+  "asset_record_template": {
+    "approval_date_utc": "",
+    "approval_id": "",
+    "approved_by": "",
+    "approved_use": "",
+    "asset_name": "",
+    "fail_closed_if_missing": [
+      "license",
+      "source_url",
+      "commit_or_version",
+      "sha256",
+      "notice_or_notice_absence_record",
+      "approval_id"
+    ],
+    "parts": {
+      "code": {
+        "allowed_use": "",
+        "commit_or_version": "",
+        "license": "",
+        "license_file_present": "",
+        "notice_file_present": "",
+        "release_scope": "",
+        "sha256": "",
+        "source_url": ""
+      },
+      "data": {
+        "allowed_use": "",
+        "commit_or_version": "",
+        "license": "",
+        "license_file_present": "",
+        "notice_file_present": "",
+        "release_scope": "",
+        "sha256": "",
+        "source_url": ""
+      },
+      "generated_samples": {
+        "allowed_use": "",
+        "commit_or_version": "",
+        "license": "",
+        "license_file_present": "",
+        "notice_file_present": "",
+        "release_scope": "",
+        "sha256": "",
+        "source_url": ""
+      },
+      "weights": {
+        "allowed_use": "",
+        "commit_or_version": "",
+        "license": "",
+        "license_file_present": "",
+        "notice_file_present": "",
+        "release_scope": "",
+        "sha256": "",
+        "source_url": ""
+      }
+    }
+  },
+  "candidate_source": "external_asset_candidates may be used only as input to manual review; Week8B runtime must read this approved manifest only",
+  "external_api_upload_allowed": false,
+  "manifest_name": "approved_assets_manifest_template",
+  "manual_approval_required": true,
+  "network_download_allowed_without_approval": false
+}

@@ -1,0 +1,27 @@
+{
+  "task": "KOST-CTM Week5B2 Adapter Effect and Pipeline Wiring Audit",
+  "week5b_root": "newtry/KOST-CTM-Week5B-BackboneDGSmoke-v1",
+  "db1_pair_tables": {
+    "calibration": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_calibration.csv",
+    "validation": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_validation.csv",
+    "final_test": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_final_test.csv"
+  },
+  "groups": [
+    "G0_no_train_replay",
+    "G1_head_only_micro",
+    "G2_layer4_head_micro",
+    "G3_aux_global_micro",
+    "G4_domain_adapt_head_micro"
+  ],
+  "trained_groups": [
+    "G1_head_only_micro",
+    "G2_layer4_head_micro",
+    "G3_aux_global_micro",
+    "G4_domain_adapt_head_micro"
+  ],
+  "selected_dims_count": 768,
+  "embedding_effect_tol": 1e-7,
+  "score_effect_tol": 1e-7,
+  "diagnostic_only": true,
+  "db2_policy": "do not access DB2 images, do not evaluate DB2"
+}

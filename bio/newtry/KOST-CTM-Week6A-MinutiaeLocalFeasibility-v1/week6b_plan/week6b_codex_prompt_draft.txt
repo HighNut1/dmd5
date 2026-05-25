@@ -1,0 +1,1 @@
+Draft the next branch after Week6A: either a new local-supervised backbone plan or a failure-aware write-up. Do not use DB2 and do not claim deployment readiness.

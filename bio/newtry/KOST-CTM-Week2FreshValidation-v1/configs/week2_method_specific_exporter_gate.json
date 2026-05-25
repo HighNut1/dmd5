@@ -1,0 +1,19 @@
+{
+  "task": "KOST-CTM Week2D Method-Specific Exporter Acceptance Gate",
+  "method": "KOST-KG-H2-zNorm-T11",
+  "candidate": "H2_KG_shuffle_q8",
+  "base_candidate": "H2_hadamard_q8_m768",
+  "score_variant": "z_norm",
+  "threshold_protocol": "T11_znorm_imp_far_0p010",
+  "target_far": 0.010,
+  "raw_g2_oracle_exact_replay_required_for_final_lane": false,
+  "raw_g2_oracle_exact_replay_must_remain_caveated": true,
+  "final_kost_lane_requires_kost_kg_replay": true,
+  "final_kost_lane_requires_znorm_t11_replay": true,
+  "h1_replay_blocks_only_h1_baseline": true,
+  "fresh_dataset_used_for_gate": false,
+  "fresh_final_used_for_gate": false,
+  "no_h1_substitution_for_g2": true,
+  "no_training": true,
+  "deploy_claim_allowed": false
+}

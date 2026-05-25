@@ -1,0 +1,8 @@
+{
+  "allow_local_nbis_mindtct": false,
+  "allow_local_nbis_nfiq": false,
+  "allow_local_bozorth3": false,
+  "allow_local_sourceafis": false,
+  "license_or_usage_confirmed_by_user": false,
+  "notes": "Copy to manual_local_tool_confirmation.json only after the user confirms local license and usage status. OpenCV and pure Python descriptors do not require this gate."
+}

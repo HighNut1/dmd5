@@ -17,11 +17,11 @@
   "corrected_FA_count": 456,
   "new_FA_count": 0,
   "net_error_change": -273,
-  "nested_cv_mean_eer": 0.06095238095238096,
-  "nested_cv_std_eer": 0.023599069892121655,
+  "nested_cv_mean_eer": 0.06190476190476191,
+  "nested_cv_std_eer": 0.021717627144745486,
   "bootstrap_ci95": [
-    -0.011173937494073236,
-    0.010919334691600576
+    -0.011502223593843232,
+    0.009300954716456191
   ],
   "bootstrap_p_improve": 0.52,
   "security_eval_available": false,

@@ -1,0 +1,25 @@
+{
+  "default_network_download": false,
+  "manual_approval_required": true,
+  "allowed_license_families_after_approval": [
+    "Apache-2.0",
+    "MIT",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "LGPL-2.1",
+    "LGPL-3.0"
+  ],
+  "asset_parts": [
+    "code",
+    "weights",
+    "data",
+    "generated_samples"
+  ],
+  "fail_closed_rules": [
+    "DB2 access forbidden",
+    "unknown/no-license rejected by default",
+    "code license does not automatically approve weights/data/generated samples",
+    "non-commercial/research-only requires separate explicit approval",
+    "no release redistribution unless explicitly permitted"
+  ]
+}

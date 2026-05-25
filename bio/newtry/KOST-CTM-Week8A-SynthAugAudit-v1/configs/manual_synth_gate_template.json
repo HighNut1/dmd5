@@ -1,0 +1,11 @@
+{
+  "allow_local_generator_code": false,
+  "allow_local_generator_weights": false,
+  "allow_local_sample_generation": false,
+  "allow_noncommercial_research_license": false,
+  "allow_license_unspecified_assets": false,
+  "allow_local_nbis_tools": false,
+  "allow_local_sourceafis_tools": false,
+  "allow_any_network_download": false,
+  "notes": ""
+}

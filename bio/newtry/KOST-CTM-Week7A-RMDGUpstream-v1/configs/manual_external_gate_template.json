@@ -1,0 +1,7 @@
+{
+  "allow_local_external_backbone_weights": false,
+  "allow_local_mindtct_or_fingernet_proxy_labels": false,
+  "allow_local_sourceafis_teacher": false,
+  "allow_any_network_download": false,
+  "notes": ""
+}

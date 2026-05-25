@@ -1,0 +1,19 @@
+{
+  "task": "KOST-CTM Week4A Upstream Feature Rescue Feasibility Audit",
+  "mode": "db1_diagnostic_upper_bound_only",
+  "db1_status": "diagnostic_observed_not_fresh",
+  "db2_access_allowed": false,
+  "selected_dims_rule": "Final-D4/G768 default: first 768 dimensions unless explicit artifact is available",
+  "target_far": 0.01,
+  "forbidden_actions": [
+    "modify_old_directories",
+    "train_model",
+    "evaluate_db2",
+    "read_db2_image_contents",
+    "build_db2_split",
+    "freeze_new_db2_candidate",
+    "use_db1_final_for_selection",
+    "claim_db1_fresh_success",
+    "claim_deploy_ready"
+  ]
+}

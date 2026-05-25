@@ -1,0 +1,33 @@
+{
+  "DB1_final_used_for_selection": false,
+  "DB1_final_used_for_training": false,
+  "DB2_accessed": false,
+  "P1_used_as_initialization": false,
+  "candidate_ready_for_db2": false,
+  "candidate_ready_for_freeze": false,
+  "checkpoint_records": [
+    {
+      "checkpoint": "checkpoints/E1/last.pth",
+      "checkpoint_sha256": "3fa2f432131f3acb152cc9292282442446e0436ca4f4ad373c88fe72ac0ac294",
+      "experiment_id": "E1"
+    },
+    {
+      "checkpoint": "checkpoints/E3/last.pth",
+      "checkpoint_sha256": "19d19b870a62314b52b1d10b3129e73d80766d719231385c1f5da2191145c477",
+      "experiment_id": "E3"
+    },
+    {
+      "checkpoint": "checkpoints/E4/last.pth",
+      "checkpoint_sha256": "bc99b2990c09e24d848622094326125246f9be207aa5c2d58ccccab7c13b0cec",
+      "experiment_id": "E4"
+    },
+    {
+      "checkpoint": "checkpoints/E5/last.pth",
+      "checkpoint_sha256": "4411c1f7d355df70cdda8fc3a7d74d2371c0668e023912fbf1b6fe3739a9e025",
+      "experiment_id": "E5"
+    }
+  ],
+  "config_sha256": "8982558011a44e9de9d145ea6ac4572db229aeb3b06e2d48bd5224c8330055b5",
+  "deploy_ready_claim": false,
+  "freeze_candidate": ""
+}

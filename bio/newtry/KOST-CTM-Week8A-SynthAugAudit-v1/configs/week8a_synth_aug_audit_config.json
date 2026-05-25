@@ -1,0 +1,36 @@
+{
+  "experiment": "KOST-CTM Week8A Synthetic Augmentation Feasibility & Gate Audit",
+  "seed": 20260523,
+  "paths": {
+    "week7b_root": "newtry/KOST-CTM-Week7B-RMDGPilot-v1",
+    "week7a_root": "newtry/KOST-CTM-Week7A-RMDGUpstream-v1",
+    "week6a_root": "newtry/KOST-CTM-Week6A-MinutiaeLocalFeasibility-v1",
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "true_selected_dims": "newtry/KOST-CTM-Week4A-UpstreamRescueAudit-v1/results/selected_dim_sets/top768_calibration_reliability.json"
+  },
+  "inventory": {
+    "search_roots": [
+      "."
+    ],
+    "max_hits_per_kind": 200,
+    "skip_path_fragments": [
+      ".git",
+      "__pycache__",
+      "data/processed/FVC2002/DB2_A",
+      "FVC2002/DB2_A",
+      "DB2_A"
+    ]
+  },
+  "sample_smoke": {
+    "max_assets": 2,
+    "max_samples": 200
+  },
+  "safety": {
+    "DB2_access_allowed": false,
+    "DB1_final_training_allowed": false,
+    "network_download_allowed": false,
+    "deploy_claim_allowed": false,
+    "multi_token_deploy_allowed": false
+  }
+}

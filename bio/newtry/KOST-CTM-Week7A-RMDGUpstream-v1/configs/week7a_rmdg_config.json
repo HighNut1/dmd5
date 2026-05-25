@@ -1,0 +1,69 @@
+{
+  "experiment": "KOST-CTM Week7A RMDG Upstream Smoke",
+  "seed": 20260523,
+  "paths": {
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week3b_root": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1",
+    "week5a_root": "newtry/KOST-CTM-Week5A-LocalBackboneAudit-v1",
+    "week5b2_root": "newtry/KOST-CTM-Week5B2-AdapterEffectAudit-v1",
+    "week6a_root": "newtry/KOST-CTM-Week6A-MinutiaeLocalFeasibility-v1",
+    "week6b_root": "newtry/KOST-CTM-Week6B-LocalSupervisedBackbone-v1",
+    "aux_root": "Auxiliary-Enhanced-Global-Representation/v1",
+    "true_selected_dims": "newtry/KOST-CTM-Week4A-UpstreamRescueAudit-v1/results/selected_dim_sets/top768_calibration_reliability.json",
+    "h2_meta": "newtry/KeyedOrthogonalScoreTemplate-CTM-v1/results/H2_hadamard_q8_m768/kost_matcher_meta.json",
+    "kg_meta": "newtry/KeyedOrthogonalScoreTemplate-CTM-v2-Phase2B/results/H2_KG_shuffle_q8/key_gated_matcher_meta.json"
+  },
+  "data": {
+    "current_inner_val_fraction": 0.2,
+    "db1_inner_val_fraction": 0.3,
+    "max_current_images": 1200,
+    "current_split_seed": 20260523,
+    "db1_split_seed": 20260523
+  },
+  "training": {
+    "image_size": 96,
+    "batch_size": 20,
+    "num_workers": 2,
+    "lr_head": 0.0002,
+    "lr_backbone": 0.00005,
+    "weight_decay": 0.0001,
+    "mixed_precision": false,
+    "log_every": 100,
+    "train_backbone_layer4": true,
+    "smoke_steps_default": 2000
+  },
+  "loss_weights": {
+    "id": 1.0,
+    "supcon": 0.05,
+    "pair": 0.10,
+    "local_consistency": 0.05,
+    "enh": 0.05,
+    "seg": 0.0,
+    "ori": 0.0,
+    "minu": 0.0,
+    "coral": 0.05,
+    "domain_grl": 0.02,
+    "quant": 0.05,
+    "preserve": 0.0
+  },
+  "kost": {
+    "m": 768,
+    "q_scale": 32.0,
+    "key_seed": 20260523,
+    "unknown_key_seed": 20260524
+  },
+  "decision": {
+    "min_abs_composite_improvement": 0.02,
+    "max_current_degradation": 0.01,
+    "max_threshold_stability": 1.5
+  },
+  "safety": {
+    "DB2_access_allowed": false,
+    "DB1_final_training_allowed": false,
+    "DB1_final_selection_allowed": false,
+    "network_download_allowed": false,
+    "deploy_claim_allowed": false,
+    "multi_token_deploy_allowed": false
+  }
+}

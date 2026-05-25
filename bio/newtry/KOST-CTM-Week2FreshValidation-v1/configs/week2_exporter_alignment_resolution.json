@@ -1,0 +1,16 @@
+{
+  "task": "KOST-CTM Week2C Exporter Alignment Resolution",
+  "method": "KOST-KG-H2-zNorm-T11",
+  "candidate": "H2_KG_shuffle_q8",
+  "score_variant": "z_norm",
+  "threshold_protocol": "T11_znorm_imp_far_0p010",
+  "target_far": 0.010,
+  "selected_dims_frozen": true,
+  "fresh_split_hash": "a80f9bafd90c851f96ea18126259943a3b6956c65f385dd107d3c13c7901f679",
+  "old_reference_only_for_tolerance": true,
+  "fresh_dataset_used_for_tolerance": false,
+  "do_not_relax_gate_directly": true,
+  "old_protocol_replay_required": true,
+  "no_h1_substitution_for_g2": true,
+  "deploy_claim_allowed": false
+}

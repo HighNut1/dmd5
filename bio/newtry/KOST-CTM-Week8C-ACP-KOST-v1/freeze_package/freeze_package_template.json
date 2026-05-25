@@ -1,0 +1,23 @@
+{
+  "DB2_accessed": false,
+  "P1_initialization_allowed": false,
+  "candidate_ready_for_db2": false,
+  "experiments": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "package_name": "week8c_freeze_package_template",
+  "requires": [
+    "experiment_id",
+    "checkpoint_sha256",
+    "config_sha256",
+    "dev_metrics",
+    "db1_diagnostic_metrics",
+    "security_audit",
+    "safety_flags"
+  ]
+}

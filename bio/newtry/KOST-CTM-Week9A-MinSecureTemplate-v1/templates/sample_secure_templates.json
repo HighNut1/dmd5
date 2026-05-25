@@ -1,0 +1,80 @@
+{
+  "raw_biometric_bits_written": false,
+  "raw_secret_bits_written": false,
+  "sample_only": true,
+  "selected_block_size_for_sample_templates": 24,
+  "selected_by_dev_metrics_only": true,
+  "selected_variant_for_sample_templates": "A2_SIMHASH_RP768",
+  "templates": [
+    {
+      "block_size": 24,
+      "final_template_hash_sha256": "77da2760e9e886d6f75ce5ea0e58bec8ef1178ce7ae998cf3a3a56467a261f59",
+      "helper_bits": 768,
+      "helper_sha256": "daee0628646290c34e7df6c79ec62c4eafbaf18c026b481f8d1f6144b759c533",
+      "path": "data/processed/FVC2002/DB1_A/image/13_1.bmp",
+      "prototype_not_formal_crypto_proof": true,
+      "salt_hex": "c2e86b80fa66aca49ec42f0798e1e65c",
+      "sample_index": 0,
+      "security_bits": 32,
+      "stores_raw_biometric_bits": false,
+      "stores_raw_secret_bits": false,
+      "variant": "A2_SIMHASH_RP768"
+    },
+    {
+      "block_size": 24,
+      "final_template_hash_sha256": "6909562d1cb43b2564de548d614d50fe67b0f09092aeb191959997236ef85f3b",
+      "helper_bits": 768,
+      "helper_sha256": "07cdba2de46a50d169c1d8794de485fc5fafd4db31dc6362ee6530df26754fbe",
+      "path": "data/processed/FVC2002/DB1_A/image/13_2.bmp",
+      "prototype_not_formal_crypto_proof": true,
+      "salt_hex": "92ac0191d7e91af7d5f0301ccfa90737",
+      "sample_index": 1,
+      "security_bits": 32,
+      "stores_raw_biometric_bits": false,
+      "stores_raw_secret_bits": false,
+      "variant": "A2_SIMHASH_RP768"
+    },
+    {
+      "block_size": 24,
+      "final_template_hash_sha256": "47ba10bc0a40d4ff9e68577c96e431ceedd05a9ce55c9601678d1fd5391f234a",
+      "helper_bits": 768,
+      "helper_sha256": "bce31144f66f5553784f61d6e819e4b0d733a484815c7d8cd16ea46380f79ae9",
+      "path": "data/processed/FVC2002/DB1_A/image/13_3.bmp",
+      "prototype_not_formal_crypto_proof": true,
+      "salt_hex": "0d82b9874c58754e71d426280decde17",
+      "sample_index": 2,
+      "security_bits": 32,
+      "stores_raw_biometric_bits": false,
+      "stores_raw_secret_bits": false,
+      "variant": "A2_SIMHASH_RP768"
+    },
+    {
+      "block_size": 24,
+      "final_template_hash_sha256": "28405dcc66ae7591c20f47d20bcfb499717d8192754ee68321cfa421071d1bee",
+      "helper_bits": 768,
+      "helper_sha256": "74d69fea9c2772bc5a5ae2cd33c6c8866cf9b5aa8e2a87e586f4d6b1dabedea2",
+      "path": "data/processed/FVC2002/DB1_A/image/13_4.bmp",
+      "prototype_not_formal_crypto_proof": true,
+      "salt_hex": "c86940c87f3c40f927e8a4d149499bab",
+      "sample_index": 3,
+      "security_bits": 32,
+      "stores_raw_biometric_bits": false,
+      "stores_raw_secret_bits": false,
+      "variant": "A2_SIMHASH_RP768"
+    },
+    {
+      "block_size": 24,
+      "final_template_hash_sha256": "ee7494c55c3c51f890133f4f776f3270d01101ea18c355bf592947b9118a0971",
+      "helper_bits": 768,
+      "helper_sha256": "3082ac82cb0ce55be014692e9de69fd5c3f522a4ba0f86825a5a5827ad1d1619",
+      "path": "data/processed/FVC2002/DB1_A/image/13_5.bmp",
+      "prototype_not_formal_crypto_proof": true,
+      "salt_hex": "825b87604e6d36ee0e926a8f5e6412ab",
+      "sample_index": 4,
+      "security_bits": 32,
+      "stores_raw_biometric_bits": false,
+      "stores_raw_secret_bits": false,
+      "variant": "A2_SIMHASH_RP768"
+    }
+  ]
+}

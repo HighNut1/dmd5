@@ -1,0 +1,58 @@
+{
+  "experiment": "KOST-CTM Week7B RMDG Controlled Pilot with Absolute Anchor Audit",
+  "seed": 20260523,
+  "paths": {
+    "week7a_root": "newtry/KOST-CTM-Week7A-RMDGUpstream-v1",
+    "week6a_root": "newtry/KOST-CTM-Week6A-MinutiaeLocalFeasibility-v1",
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week3b_root": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1",
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "true_selected_dims": "newtry/KOST-CTM-Week4A-UpstreamRescueAudit-v1/results/selected_dim_sets/top768_calibration_reliability.json",
+    "aux_multiview": "Auxiliary-Enhanced-Global-Representation/v1/multiview_patch_generator_aux.py"
+  },
+  "training": {
+    "image_size": 96,
+    "batch_size": 20,
+    "num_workers": 2,
+    "lr_head": 0.00015,
+    "lr_backbone": 0.00003,
+    "weight_decay": 0.0001,
+    "mixed_precision": false,
+    "train_backbone_layer4": true,
+    "target_total_steps": 12000,
+    "eval_every_steps": 500,
+    "min_steps_before_early_stop": 3000,
+    "patience_steps": 2000,
+    "log_every": 100,
+    "enh_warmup_steps": 1500
+  },
+  "loss_weights": {
+    "id": 1.0,
+    "supcon": 0.05,
+    "pair": 0.1,
+    "local_consistency": 0.05,
+    "enh": 0.04,
+    "mixstyle_regularizer": 0.0,
+    "quant": 0.05,
+    "preserve": 0.0
+  },
+  "kost": {
+    "m": 768,
+    "q_scale": 32.0,
+    "key_seed": 20260523,
+    "unknown_key_seed": 20260524
+  },
+  "selection": {
+    "pilot_min_abs_improvement_vs_p0": 0.02,
+    "max_current_degradation_vs_p0": 0.01,
+    "max_threshold_stability": 1.5
+  },
+  "safety": {
+    "DB2_access_allowed": false,
+    "DB1_final_training_allowed": false,
+    "DB1_final_selection_allowed": false,
+    "network_download_allowed": false,
+    "deploy_claim_allowed": false,
+    "multi_token_deploy_allowed": false
+  }
+}

@@ -23,6 +23,12 @@
 *.tar
 *.gz
 
+# Local literature binaries
+bio/other/文献学习/*.pdf
+bio/other/文献学习/*.docx
+bio/other/文献学习/**/*.pdf
+bio/other/文献学习/**/*.docx
+
 # Generated repository bundles
 repomix*.md
 repomix*.xml

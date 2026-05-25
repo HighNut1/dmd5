@@ -1,0 +1,65 @@
+{
+  "baselines": [
+    "H1 Final-D4",
+    "G2 oracle",
+    "KOST v1 H2",
+    "KOST-KG-H2-zNorm-T11",
+    "QCTF-SystemB best if resources available",
+    "KSP-CTM best if resources available",
+    "BioHashing/random projection baseline if implemented later"
+  ],
+  "dataset": {
+    "dataset_id": "FVC2002_DB1",
+    "manual_freshness_confirmation_required": true,
+    "path": "data/processed/FVC2002/DB1_A",
+    "selection_rule": "First clearly unused local candidate by fixed priority, then path lexicographic order.",
+    "selection_uses_performance": false
+  },
+  "evaluation_metrics": [
+    "reference EER",
+    "allpairs",
+    "FAR/FRR at frozen threshold",
+    "balanced error",
+    "unknown-key",
+    "stolen-key",
+    "revocation",
+    "leakage no-key NN",
+    "bootstrap CI",
+    "subgroup stability"
+  ],
+  "frozen_method": {
+    "candidate": "H2_KG_shuffle_q8",
+    "method_name": "KOST-KG-H2-zNorm-T11",
+    "score_variant": "z_norm",
+    "target_far": 0.01,
+    "threshold": -2.097459635896624,
+    "threshold_protocol": "T11_znorm_imp_far_0p010"
+  },
+  "hash_requirements": [
+    "Record split hash before matching/evaluation.",
+    "Record frozen config hash before matching/evaluation.",
+    "Record all result hashes after evaluation without changing this protocol."
+  ],
+  "no_tuning": {
+    "all_failures_reported": true,
+    "no_fresh_final_feedback": true,
+    "no_new_candidates": true,
+    "no_threshold_adjustment": true
+  },
+  "protocol_id": "P0_local_unused_fresh",
+  "split_policy": {
+    "allowed_splits": "train/calibration/validation/final or calibration/validation/final depending on data availability",
+    "fallback_disjointness": "impression-disjoint with explicit caveat if subject/finger-disjoint is infeasible",
+    "final_policy": "Final split is never used for threshold, candidate, cohort, or config selection.",
+    "preferred_disjointness": "subject/finger-disjoint if feasible",
+    "split_timing": "Split must be generated and hashed before matching/evaluation."
+  },
+  "status": "pre_registered_not_run",
+  "threshold_policy": {
+    "no_final_feedback": true,
+    "no_threshold_adjustment_after_results": true,
+    "target_far": 0.01,
+    "threshold_rule": "T11 impostor-tail threshold from calibration+validation impostors",
+    "z_norm_cohort": "calibration+validation only"
+  }
+}

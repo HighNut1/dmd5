@@ -1,0 +1,73 @@
+{
+  "asset_parts": [
+    "code",
+    "weights",
+    "data",
+    "generated_samples"
+  ],
+  "license_policy": {
+    "code_license_does_not_cover_weights_data_or_generated_samples": true,
+    "manual_approval_required": true,
+    "unknown_or_no_license_rejected_by_default": true
+  },
+  "part_template": {
+    "code": {
+      "allowed_use": "",
+      "commit_or_version": "",
+      "license": "",
+      "license_file_present": "",
+      "notice_file_present": "",
+      "release_scope": "",
+      "sha256": "",
+      "source_url": ""
+    },
+    "data": {
+      "allowed_use": "",
+      "commit_or_version": "",
+      "license": "",
+      "license_file_present": "",
+      "notice_file_present": "",
+      "release_scope": "",
+      "sha256": "",
+      "source_url": ""
+    },
+    "generated_samples": {
+      "allowed_use": "",
+      "commit_or_version": "",
+      "license": "",
+      "license_file_present": "",
+      "notice_file_present": "",
+      "release_scope": "",
+      "sha256": "",
+      "source_url": ""
+    },
+    "weights": {
+      "allowed_use": "",
+      "commit_or_version": "",
+      "license": "",
+      "license_file_present": "",
+      "notice_file_present": "",
+      "release_scope": "",
+      "sha256": "",
+      "source_url": ""
+    }
+  },
+  "release_scope_enum": [
+    "internal_only",
+    "paper_only",
+    "reproducible_no_bundle",
+    "redistributable"
+  ],
+  "required_fields_per_part": [
+    "license",
+    "license_file_present",
+    "notice_file_present",
+    "source_url",
+    "commit_or_version",
+    "sha256",
+    "allowed_use",
+    "release_scope"
+  ],
+  "schema_name": "week8a2_plus_asset_four_part_manifest",
+  "written": true
+}

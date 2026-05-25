@@ -1,0 +1,20 @@
+{
+  "task": "KOST-CTM Week3B Trusted Baseline Repair and Domain-Generalization Development Protocol Setup",
+  "mode": "diagnosis_and_protocol_only",
+  "observed_diagnostic_dataset": "FVC2002_DB1_A",
+  "reserved_confirm_dataset": "FVC2002_DB2_A",
+  "forbidden_actions": [
+    "modify_old_directories",
+    "train_model",
+    "change_kost_candidate",
+    "add_score_variant",
+    "add_threshold_protocol",
+    "change_z_norm",
+    "change_t11_target_far",
+    "change_db1_split",
+    "evaluate_db2",
+    "build_db2_final_split",
+    "use_db2_for_tuning",
+    "claim_deploy_ready"
+  ]
+}

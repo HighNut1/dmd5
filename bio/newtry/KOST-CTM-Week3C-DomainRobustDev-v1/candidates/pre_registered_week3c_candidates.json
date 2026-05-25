@@ -1,0 +1,109 @@
+{
+  "DB1_final_diagnostic_only": true,
+  "candidates": [
+    {
+      "active_bin_threshold": false,
+      "candidate": "C0_original_KOST_KG_zNorm_T11",
+      "dynamic": false,
+      "fusion": "0.05 soft + 0.95 ternary",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.05,
+      "ternary_weight": 0.95,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C1_soft_only_zNorm_T11",
+      "dynamic": false,
+      "fusion": "soft only",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 1.0,
+      "ternary_weight": 0.0,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C2_soft50_ternary50_zNorm_T11",
+      "dynamic": false,
+      "fusion": "0.50 soft + 0.50 ternary",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.5,
+      "ternary_weight": 0.5,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C3_soft30_ternary70_zNorm_T11",
+      "dynamic": false,
+      "fusion": "0.30 soft + 0.70 ternary",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.3,
+      "ternary_weight": 0.7,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C4_active_overlap_dynamic_zNorm_T11",
+      "dynamic": true,
+      "fusion": "active-overlap dynamic",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.05,
+      "ternary_weight": 0.95,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C5_original_qualityNorm_T11",
+      "dynamic": false,
+      "fusion": "0.05 soft + 0.95 ternary",
+      "norm": "quality/active-conditioned normalization",
+      "quality_norm": true,
+      "soft_weight": 0.05,
+      "ternary_weight": 0.95,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": false,
+      "candidate": "C6_dynamic_qualityNorm_T11",
+      "dynamic": true,
+      "fusion": "active-overlap dynamic",
+      "norm": "quality/active-conditioned normalization",
+      "quality_norm": true,
+      "soft_weight": 0.05,
+      "ternary_weight": 0.95,
+      "threshold": "T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": true,
+      "candidate": "C7_original_activeBin_T11",
+      "dynamic": false,
+      "fusion": "0.05 soft + 0.95 ternary",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.05,
+      "ternary_weight": 0.95,
+      "threshold": "active-overlap bin T11 target FAR 0.010"
+    },
+    {
+      "active_bin_threshold": true,
+      "candidate": "C8_soft50_activeBin_T11",
+      "dynamic": false,
+      "fusion": "0.50 soft + 0.50 ternary",
+      "norm": "z_norm",
+      "quality_norm": false,
+      "soft_weight": 0.5,
+      "ternary_weight": 0.5,
+      "threshold": "active-overlap bin T11 target FAR 0.010"
+    }
+  ],
+  "final_test_used_for_selection": false,
+  "no_DB2": true,
+  "no_candidate_added_after_eval": true,
+  "registry_written_before_eval": true,
+  "threshold_from_DB1_calibration_validation_only": true
+}

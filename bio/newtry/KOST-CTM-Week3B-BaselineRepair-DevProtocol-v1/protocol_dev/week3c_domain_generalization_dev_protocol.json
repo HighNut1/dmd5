@@ -1,0 +1,34 @@
+{
+  "candidate_development_themes": {
+    "A": "upstream feature robustness",
+    "B": "preprocessing harmonization",
+    "C": "active-overlap-aware KOST scoring",
+    "D": "threshold calibration robustness",
+    "E": "multi-domain calibration",
+    "F": "alternative backbone/local-region method"
+  },
+  "db2_excluded": true,
+  "development_data_allowed": [
+    "current-protocol data",
+    "FVC2002_DB1_A diagnostic data"
+  ],
+  "development_rules": [
+    "DB1 final may be used only as diagnostic/development, not confirm.",
+    "Any new candidate must be versioned separately.",
+    "Any new threshold protocol must be pre-registered before DB2.",
+    "DB2 must remain untouched.",
+    "Success on DB1 is not a fresh success."
+  ],
+  "excluded_data": [
+    "FVC2002_DB2_A confirm set"
+  ],
+  "no_experiment_run": true,
+  "output_requirements_for_week3c": [
+    "candidate registry before dev eval",
+    "DB1 dev metrics",
+    "ablation",
+    "security",
+    "decision whether to freeze for DB2 confirm"
+  ],
+  "week3c_dev_protocol_ready": true
+}

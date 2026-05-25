@@ -1,0 +1,18 @@
+{
+  "task": "KOST-CTM Week3C Domain-Robust KOST Development on DB1 Diagnostic Data",
+  "mode": "db1_diagnostic_development_only",
+  "db2_access_allowed": "guardrail_json_only",
+  "db1_status": "diagnostic_observed_not_fresh",
+  "forbidden_actions": [
+    "modify_old_directories",
+    "train_model",
+    "evaluate_db2",
+    "read_db2_image_contents",
+    "build_db2_split",
+    "change_template_storage",
+    "change_kg_wrapper",
+    "change_h2_hadamard_q8_m768_template_base",
+    "claim_db1_fresh_success",
+    "claim_deploy_ready"
+  ]
+}

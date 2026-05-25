@@ -86,7 +86,11 @@
         "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v2/results/selected_bit_source.json",
         "/root/autodl-tmp/cui/bio/BQCT-Guided-Margin-Retrain-v3/results/selected_bit_source.json",
         "/root/autodl-tmp/cui/bio/Auto-Innovation-Search/v1/results/selected_method_design.json",
-        "/root/autodl-tmp/cui/bio/ConfidenceWeighted-CTM-Calibrated-v1/results/selected_frozen_config.json"
+        "/root/autodl-tmp/cui/bio/ConfidenceWeighted-CTM-Calibrated-v1/results/selected_frozen_config.json",
+        "/root/autodl-tmp/cui/bio/ReliabilityWeighted-CTM-v2/results/selected_frozen_config.json",
+        "/root/autodl-tmp/cui/bio/Ternary-CTM-Calibrated-v1/results/selected_frozen_config.json",
+        "/root/autodl-tmp/cui/bio/newtry/OFGG2ScoreFusionCalibrated-v1/results/selected_frozen_config.json",
+        "/root/autodl-tmp/cui/bio/newtry/KOST-CTM-Week4B-LocalRegionFeasibility-v1/results/selected_dims_sanity_check.json"
       ],
       "mask_json_hits": [],
       "user_key_hits": [

@@ -1,0 +1,7 @@
+{
+  "DB2": "untouched",
+  "candidate_family": null,
+  "candidate_frozen_for_DB2": false,
+  "mode": "pivot_plan",
+  "recommended_direction": "Week4C should not freeze a local-region KOST candidate yet; consider supervised local/backbone training or stronger local descriptors."
+}

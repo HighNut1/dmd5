@@ -28,9 +28,9 @@
 
 ## Stability
 
-- Nested CV mean EER: `0.06095238095238096`
-- Nested CV std EER: `0.023599069892121655`
-- Bootstrap improvement CI95: `[-0.011173937494073236, 0.010919334691600576]`
+- Nested CV mean EER: `0.06190476190476191`
+- Nested CV std EER: `0.021717627144745486`
+- Bootstrap improvement CI95: `[-0.011502223593843232, 0.009300954716456191]`
 - Bootstrap p_improve: `0.52`
 
 ## Baseline Comparison
@@ -60,7 +60,7 @@
 5. calibration / validation / final test EER 分别是 `0.0` / `0.0` / `0.07717569786535304`。
 6. final test 是否仍接近 diagnostic 0.067：`0.07717569786535304` 对比 diagnostic `0.06748768472906404`。
 7. 与 R0 hard Final-D4、R0 weighted、OFG hard 的对比见 `results/baseline_comparison.csv`。
-8. nested CV 和 bootstrap 是否支持稳定收益：nested mean `0.06095238095238096`，bootstrap p_improve `0.52`，strong_diagnostic `False`。
+8. nested CV 和 bootstrap 是否支持稳定收益：nested mean `0.06190476190476191`，bootstrap p_improve `0.52`，strong_diagnostic `False`。
 9. unknown-key / revocation / cross-version security 是否可用：`False`，mode `unavailable_for_weighted`。
 10. 是否可以 deploy：`False`。
 11. 如果不能 deploy，是否值得 v2：recommend_security_weighted_v2 `False`，recommend_promote_to_v2 `False`。

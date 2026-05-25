@@ -1,0 +1,31 @@
+{
+  "A2_is_P1_equivalent": false,
+  "A2_not_P1_equivalent": true,
+  "DB2_accessed": false,
+  "P1_usage": "comparison only; not initialization",
+  "accepted_trainable_baseline": "A2_local_guided_global_epoch1.5.pth",
+  "accepted_trainable_baseline_path": "/root/autodl-tmp/cui/bio/Auxiliary-Enhanced-Global-Representation/v1/checkpoints/A2_local_guided_global_epoch1.5.pth",
+  "accepted_trainable_baseline_record": {
+    "found": true,
+    "missing": false,
+    "path": "Auxiliary-Enhanced-Global-Representation/v1/checkpoints/A2_local_guided_global_epoch1.5.pth",
+    "read_only": true,
+    "required": true,
+    "role": "closest recoverable trainable baseline",
+    "sha256": "2f81f9e3624f5a7ead037a47bf93100958aea48f2c543838509349449f420416",
+    "size_bytes": 286809385
+  },
+  "alternative_baseline": "rebuild strong global baseline",
+  "baseline_must_support": [
+    "load checkpoint",
+    "train/resume",
+    "export 1024-d prebinary",
+    "connect to KOST-KG",
+    "evaluate DB1 dev/diagnostic"
+  ],
+  "future_improvements_must_report": [
+    "vs trainable baseline",
+    "vs P1 frozen anchor"
+  ],
+  "training_run": false
+}

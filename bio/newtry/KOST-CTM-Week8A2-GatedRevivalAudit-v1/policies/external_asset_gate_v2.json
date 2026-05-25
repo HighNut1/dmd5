@@ -1,0 +1,50 @@
+{
+  "DB2_access_forbidden": true,
+  "allowed_license_families_after_approval": [
+    "Apache-2.0",
+    "MIT",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "LGPL-2.1",
+    "LGPL-3.0"
+  ],
+  "code_license_does_not_approve": [
+    "weights",
+    "data",
+    "generated_samples"
+  ],
+  "default_network_download": false,
+  "evaluation_db2_allowed": false,
+  "external_api_upload_policy": "forbidden",
+  "lgpl_constraint": "LGPL allowed only as external library/tool use unless separately approved; no vendoring or source modification by default.",
+  "manual_approval_required": true,
+  "policy_name": "external_asset_gate_v2",
+  "rejected_by_default": [
+    "license_unknown",
+    "no_license"
+  ],
+  "release_redistribution_requires_explicit_permission": true,
+  "required_asset_record_fields": [
+    "source_url",
+    "commit_or_version",
+    "sha256",
+    "license",
+    "notice",
+    "asset_type",
+    "approval_record"
+  ],
+  "requires_explicit_separate_approval": [
+    "BY-NC",
+    "CC-BY-NC",
+    "non-commercial",
+    "research-only"
+  ],
+  "runtime_auto_download_policy": "fail_closed",
+  "separate_approval_required_for": [
+    "code",
+    "weights",
+    "data",
+    "generated_samples"
+  ],
+  "training_allowed": false
+}

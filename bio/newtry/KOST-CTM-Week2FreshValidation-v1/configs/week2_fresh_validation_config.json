@@ -1,0 +1,36 @@
+{
+  "task_name": "KOST-CTM Week2FreshValidation-v1",
+  "protocol_id": "P0_local_unused_fresh",
+  "dataset_path": "data/processed/FVC2002/DB1_A",
+  "manual_gate_file": "newtry/KOST-CTM-Week2FreshValidation-v1/configs/manual_fvc2002_db1_confirmation.json",
+  "split_seed": 20260522,
+  "split_ratio": {
+    "calibration": 0.3,
+    "validation": 0.3,
+    "final": 0.4
+  },
+  "frozen_method": {
+    "method_name": "KOST-KG-H2-zNorm-T11",
+    "candidate": "H2_KG_shuffle_q8",
+    "base_candidate": "H2_hadamard_q8_m768",
+    "score_variant": "z_norm",
+    "threshold_protocol": "T11_znorm_imp_far_0p010",
+    "target_far": 0.01,
+    "z_norm_cohort_source": "calibration+validation only",
+    "q_bits": 8,
+    "M": 768
+  },
+  "strict_limits": {
+    "modify_old_directories": false,
+    "train_model": false,
+    "new_candidate": false,
+    "new_score_variant": false,
+    "new_threshold_protocol": false,
+    "change_target_far": false,
+    "change_z_norm_definition": false,
+    "change_selected_dims": false,
+    "fresh_final_tuning": false,
+    "current_final_test_tuning": false,
+    "deploy_ready_claim": false
+  }
+}

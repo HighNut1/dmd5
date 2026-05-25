@@ -1,0 +1,50 @@
+{
+  "experiment": "KOST-CTM Week6A Minutiae / Local Descriptor Feasibility Audit",
+  "paths": {
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week3b_root": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1",
+    "week4a_root": "newtry/KOST-CTM-Week4A-UpstreamRescueAudit-v1",
+    "week4b_root": "newtry/KOST-CTM-Week4B-LocalRegionFeasibility-v1",
+    "week5a_root": "newtry/KOST-CTM-Week5A-LocalBackboneAudit-v1",
+    "week5b2_root": "newtry/KOST-CTM-Week5B2-AdapterEffectAudit-v1",
+    "db1_image_dir": "data/processed/FVC2002/DB1_A/image"
+  },
+  "tool_search_roots": [
+    "tools",
+    "external",
+    "third_party",
+    "local_tools"
+  ],
+  "opencv_orb": {
+    "nfeatures": 384,
+    "keep_keypoints": 128,
+    "scaleFactor": 1.2,
+    "nlevels": 8,
+    "edgeThreshold": 16,
+    "patchSize": 31,
+    "fastThreshold": 10,
+    "equalize_hist": true
+  },
+  "local_patch": {
+    "patch_size": 32,
+    "max_patches_per_image": 48,
+    "orientation_normalized": false,
+    "too_few_patch_threshold": 8
+  },
+  "graph_descriptor": {
+    "top_q_points": 64,
+    "knn_k": 5
+  },
+  "local_scoring": {
+    "orb_lowe_ratio": 0.78,
+    "max_match_descriptors": 64
+  },
+  "safety": {
+    "training_allowed": false,
+    "db2_image_access_allowed": false,
+    "db2_eval_allowed": false,
+    "db1_final_selection_allowed": false,
+    "external_download_allowed": false,
+    "bozorth3_auto_use_allowed": false
+  }
+}

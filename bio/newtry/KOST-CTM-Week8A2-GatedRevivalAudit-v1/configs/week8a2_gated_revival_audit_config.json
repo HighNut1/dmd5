@@ -1,0 +1,41 @@
+{
+  "experiment": "KOST-CTM Week8A2-Plus Gated External Asset Revival and Trainable Baseline Policy Audit",
+  "seed": 20260523,
+  "paths": {
+    "a2_checkpoint": "Auxiliary-Enhanced-Global-Representation/v1/checkpoints/A2_local_guided_global_epoch1.5.pth",
+    "aux_root": "Auxiliary-Enhanced-Global-Representation/v1",
+    "current_train_manifest": "DataHub/v1/manifests/splits/fvc2004_current_finetune_train.csv",
+    "week2_root": "newtry/KOST-CTM-Week2FreshValidation-v1",
+    "week3b_root": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1",
+    "week5a_root": "newtry/KOST-CTM-Week5A-LocalBackboneAudit-v1",
+    "week5b_root": "newtry/KOST-CTM-Week5B-BackboneDGSmoke-v1",
+    "week5b2_root": "newtry/KOST-CTM-Week5B2-AdapterEffectAudit-v1",
+    "week6b_root": "newtry/KOST-CTM-Week6B-LocalSupervisedBackbone-v1",
+    "week7a_root": "newtry/KOST-CTM-Week7A-RMDGUpstream-v1",
+    "week7b_root": "newtry/KOST-CTM-Week7B-RMDGPilot-v1",
+    "week8a_root": "newtry/KOST-CTM-Week8A-SynthAugAudit-v1"
+  },
+  "inventory": {
+    "search_roots": [
+      "."
+    ],
+    "max_hits_per_kind": 250,
+    "skip_path_fragments": [
+      ".git",
+      "__pycache__",
+      "newtry/KOST-CTM-Week8A2-GatedRevivalAudit-v1",
+      "data/processed/FVC2002/DB2_A",
+      "FVC2002/DB2_A",
+      "DB2_A"
+    ]
+  },
+  "safety": {
+    "DB2_access_allowed": false,
+    "DB1_final_training_allowed": false,
+    "network_download_allowed": false,
+    "external_api_upload_allowed": false,
+    "training_allowed": false,
+    "deploy_claim_allowed": false,
+    "p1_overwrite_allowed": false
+  }
+}

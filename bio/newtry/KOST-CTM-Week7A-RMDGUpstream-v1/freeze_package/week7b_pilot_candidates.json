@@ -1,0 +1,8 @@
+{
+  "DB2_confirm_not_run": true,
+  "candidate_for_week7b_pilot": [
+    "G1_rmdg_base"
+  ],
+  "manual_gate_required_before_DB2": true,
+  "no_deploy_ready_claim": true
+}

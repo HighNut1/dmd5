@@ -1,0 +1,1 @@
+You are on AutoDL at /root/autodl-tmp/cui/bio. Continue only if Week8A synth_aug_feasible=true. Keep DB2 untouched, rebuild/use recoverable global baseline, run a capped dev-only synth augmentation micro-pilot, export single 1024-d prebinary vectors, and keep KOST-KG unchanged.

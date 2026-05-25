@@ -1,0 +1,8 @@
+{
+  "manifest_name": "approved_assets_manifest",
+  "default": "empty_fail_closed",
+  "approved_assets": [],
+  "network_download_allowed": false,
+  "DB2_access_allowed": false,
+  "external_api_upload_allowed": false
+}

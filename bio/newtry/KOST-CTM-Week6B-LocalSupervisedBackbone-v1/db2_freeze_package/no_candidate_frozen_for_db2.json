@@ -1,0 +1,7 @@
+{
+  "DB2_evaluated": false,
+  "DB2_untouched": true,
+  "frozen_candidate": null,
+  "manual_gate_required": true,
+  "reason": "no candidate met dev improvement, stability, security, and diagnostic-support criteria"
+}

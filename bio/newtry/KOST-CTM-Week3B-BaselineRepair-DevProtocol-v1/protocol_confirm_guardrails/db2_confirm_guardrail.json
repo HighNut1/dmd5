@@ -1,0 +1,14 @@
+{
+  "DB2_remains_confirm_set": true,
+  "db2_confirm_guardrail_ready": true,
+  "db2_evaluated": false,
+  "do_not_build_split_now_unless_protocol_frozen_immediately_before_confirm": true,
+  "do_not_evaluate_now": true,
+  "file_count_audited_only": 6501,
+  "future_DB2_run_must_be_one_shot_after_method_freeze": true,
+  "manual_gate_required": true,
+  "no_development_access": true,
+  "no_threshold_or_candidate_tuning_using_DB2": true,
+  "path": "data/processed/FVC2002/DB2_A",
+  "reserved_dataset": "FVC2002_DB2_A"
+}

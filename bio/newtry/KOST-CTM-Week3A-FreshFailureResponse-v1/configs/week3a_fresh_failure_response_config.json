@@ -1,0 +1,19 @@
+{
+  "task": "KOST-CTM Week3A Fresh Failure Response, Claim Update, and CCF-B Rescue Plan",
+  "mode": "planning_only_no_experiments",
+  "observed_failure_dataset": "FVC2002_DB1_A",
+  "observed_failure_path": "data/processed/FVC2002/DB1_A",
+  "forbidden_actions": [
+    "modify_old_directories",
+    "modify_week2_or_week2f_results",
+    "train_model",
+    "add_candidate",
+    "add_score_variant",
+    "add_threshold_protocol",
+    "change_split",
+    "rerun_fresh_validation",
+    "use_db1_final_for_tuning",
+    "claim_deploy_ready",
+    "claim_fvc2002_db1_success"
+  ]
+}

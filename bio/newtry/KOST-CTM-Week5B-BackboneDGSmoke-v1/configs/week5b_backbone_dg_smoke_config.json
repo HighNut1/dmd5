@@ -1,0 +1,28 @@
+{
+  "task": "KOST-CTM Week5B Backbone-DG-KOST Smoke / Prototype",
+  "mode": "feature_level_smoke",
+  "db1_g2_embeddings": "newtry/KOST-CTM-Week2FreshValidation-v1/embeddings/fvc2002_db1_g2_embeddings.npz",
+  "db1_pair_tables": {
+    "calibration": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_calibration.csv",
+    "validation": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_validation.csv",
+    "final_test": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_final_test.csv",
+    "final_allpairs": "newtry/KOST-CTM-Week2FreshValidation-v1/pair_tables/pairs_final_allpairs.csv"
+  },
+  "current_protocol_embedding_candidates": [
+    "chaotic_system_cui_3/results/embeddings/train_embeddings.npz",
+    "chaotic_system_cui_3_v1/results/embeddings/train_embeddings.npz",
+    "chaotic_system_cui_3/results/embeddings_best_hash/train_embeddings.npz"
+  ],
+  "selected_dims_rule": "Final-D4/G768 default: first 768 dimensions for smoke diagnostics",
+  "selected_dims_count": 768,
+  "split_hash_expected": "a80f9bafd90c851f96ea18126259943a3b6956c65f385dd107d3c13c7901f679",
+  "max_steps_default": 20,
+  "batch_pairs": 128,
+  "random_seed": 20260523,
+  "c0_db1_final_eer": 0.1241028503,
+  "c0_db1_final_balanced": 0.2656464629,
+  "positive_signal_abs": 0.03,
+  "positive_signal_rel": 0.10,
+  "db2_guardrail_path": "newtry/KOST-CTM-Week3B-BaselineRepair-DevProtocol-v1/protocol_confirm_guardrails/db2_confirm_guardrail.json",
+  "db2_access_policy": "read guardrail json only; never read DB2 images or build DB2 split"
+}

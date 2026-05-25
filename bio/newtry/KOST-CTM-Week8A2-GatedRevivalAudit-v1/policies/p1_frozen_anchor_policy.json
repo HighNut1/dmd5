@@ -1,0 +1,71 @@
+{
+  "DB2_accessed": false,
+  "P1_DB1_diagnostic_eer": 0.12410285027472528,
+  "P1_DB1_diagnostic_metric": 0.12299679487179487,
+  "P1_dev_metric": 0.10864634646962235,
+  "anchor_name": "P1_legacy_absolute_anchor_replay",
+  "checkpoint_found": false,
+  "checkpoint_found_status": "not_found_export_only_anchor",
+  "comparison_target_only": true,
+  "future_checkpoint_recovery_policy": "if direct P1 checkpoint is later recovered, create a new branch; do not overwrite P1 or A2 policy",
+  "future_methods_must_compare_against_p1_where_metrics_available": true,
+  "not_deleted": true,
+  "not_overwritten": true,
+  "not_trainable": true,
+  "not_used_as_checkpoint_initialization": true,
+  "retained": true,
+  "role": "frozen historical absolute anchor",
+  "source_artifacts": [
+    {
+      "found": true,
+      "missing": false,
+      "path": "newtry/KOST-CTM-Week7B-RMDGPilot-v1/results/absolute_anchor_replay_report.json",
+      "read_only": true,
+      "required": true,
+      "role": "Week7B absolute anchor replay report",
+      "sha256": "9ddf9ab6d9935fcd77d467cac09076aa85fb5812cf306334e9b45eca7eb48499",
+      "size_bytes": 785
+    },
+    {
+      "found": true,
+      "missing": false,
+      "path": "newtry/KOST-CTM-Week2FreshValidation-v1/results/KOST_KG_H2_zNorm_T11_final/fresh_scores_calibration.csv",
+      "read_only": true,
+      "required": true,
+      "role": "P1 calibration score source",
+      "sha256": "ae97748c460f686289d8f3c8f69cb8328c7665da78e3bb860bf1f41d3f675e9e",
+      "size_bytes": 1745478
+    },
+    {
+      "found": true,
+      "missing": false,
+      "path": "newtry/KOST-CTM-Week2FreshValidation-v1/results/KOST_KG_H2_zNorm_T11_final/fresh_scores_validation.csv",
+      "read_only": true,
+      "required": true,
+      "role": "P1 validation score source",
+      "sha256": "e2290e719d887f1440b46659a862e9e1bd8232d90c84be18ba07a9c119012d8d",
+      "size_bytes": 1692893
+    },
+    {
+      "found": true,
+      "missing": false,
+      "path": "newtry/KOST-CTM-Week2FreshValidation-v1/results/KOST_KG_H2_zNorm_T11_final/fresh_scores_final_test.csv",
+      "read_only": true,
+      "required": true,
+      "role": "P1 DB1 diagnostic score source",
+      "sha256": "42f41ceef1aa357eb30b6666dd1ca55cd2152e2b88ac9e8a3d4683b85233dc13",
+      "size_bytes": 3010171
+    },
+    {
+      "found": true,
+      "missing": false,
+      "path": "newtry/KOST-CTM-Week2FreshValidation-v1/embeddings/fvc2002_db1_g2_embeddings.npz",
+      "read_only": true,
+      "required": false,
+      "role": "P1/G2 embedding export",
+      "sha256": "4270bb4be615129564e0f4f08094bca84e2a87a9c5c9b0ec7363f53ec1426bfa",
+      "size_bytes": 7797384
+    }
+  ],
+  "training_run": false
+}

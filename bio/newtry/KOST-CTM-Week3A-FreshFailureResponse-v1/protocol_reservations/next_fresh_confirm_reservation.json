@@ -1,0 +1,32 @@
+{
+  "FVC2002_DB1_status": "diagnostic_observed_not_fresh",
+  "inventory_record": {
+    "appears_unused_candidate": true,
+    "appears_used_in_current_final": false,
+    "appears_used_in_threshold_selection": false,
+    "appears_used_in_training": "unknown",
+    "clearly_unused_candidate": true,
+    "confidence": "medium-high",
+    "dataset_id": "FVC2002_DB2",
+    "file_count": 6501,
+    "has_labels": true,
+    "has_pair_protocol": false,
+    "image_count_estimate": 2501,
+    "notes": "Local FVC-like dataset not matching current FVC2004-derived paths; pre-registration still requires manual freshness confirmation before evaluation.",
+    "npz_count": 0,
+    "path": "data/processed/FVC2002/DB2_A",
+    "priority_bucket": "FVC2002_DB2",
+    "protocol_file_count": 0,
+    "scan_truncated": false,
+    "subject/finger count estimate": 313
+  },
+  "manual_gate_required_before_run": true,
+  "not_evaluated": true,
+  "not_used_for_tuning": true,
+  "protocol_must_be_pre_registered_before_eval": true,
+  "reason": "deterministic priority after excluding observed FVC2002_DB1_A",
+  "reservation_only_no_split_no_eval": true,
+  "reserved_dataset": "FVC2002_DB2_A",
+  "reserved_dataset_path": "data/processed/FVC2002/DB2_A",
+  "selection_used_performance": false
+}

@@ -1,0 +1,7 @@
+{
+  "DB2_not_evaluated": true,
+  "DB2_remains_untouched": true,
+  "candidate_ready_to_freeze_for_DB2": false,
+  "reason": "best candidate did not beat C0 by the pre-registered dev margin; dev FAR/FRR guardrail not satisfied",
+  "recommended_next": "continue development or move upstream-feature robustness before DB2 confirm"
+}
